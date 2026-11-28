@@ -93,3 +93,9 @@ jobs:
           node --check ozel_tahmin_merkezi_v2.js
           grep -Fq 'ozel_tahmin_merkezi_v2.js' index.html
           echo "OZEL TAHMIN MERKEZI V2 TEST OK"
+      - name: Gunluk TOP V1 kod kontrolu
+        run: |
+          set -euo pipefail
+          node --check gunluk_top_v1.js
+          grep -Fq 'gunluk_top_v1.js' index.html
+          echo "GUNLUK TOP V1 KOD KONTROLU OK"
