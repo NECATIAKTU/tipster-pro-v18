@@ -287,6 +287,7 @@ jobs:
               'panel_neon_v19.css',
               'panel_neon_v19.js',
               'kupa_v19.svg',
+              'gunluk_top_v1.js',
           ):
               shutil.copy2(name, out / name)
           print('PANEL ICIN GUNCEL TAHMIN:', len(records))
