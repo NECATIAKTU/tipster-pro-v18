@@ -86,3 +86,10 @@ jobs:
           name: gol-merkez-test-raporu
           path: ${{ runner.temp }}/gol_merkez_test.json
           retention-days: 3
+      - name: Ozel Tahmin Merkezi V2 testleri
+        run: |
+          set -euo pipefail
+          python -m unittest -v test_ozel_tahmin_arsivi_v2
+          node --check ozel_tahmin_merkezi_v2.js
+          grep -Fq 'ozel_tahmin_merkezi_v2.js' index.html
+          echo "OZEL TAHMIN MERKEZI V2 TEST OK"
