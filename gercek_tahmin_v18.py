@@ -107,7 +107,7 @@ def historical_stats(lig, now, days, fetch=get_json):
 
     for record in banka_records:
         key = str(record["id"])
-        prefix = f"{lig}:"
+        prefix = f"{lig}|"
 
         if key.startswith(prefix):
             key = key[len(prefix):]
