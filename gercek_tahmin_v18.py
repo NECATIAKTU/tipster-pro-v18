@@ -112,9 +112,32 @@ def historical_stats(lig, now, days, fetch=get_json):
         if key.startswith(prefix):
             key = key[len(prefix):]
 
-        if key in events:
-            banka_eslesen += 1
-        else:
+        if key not in events:
+            banka_eslesmeyen += 1
+            continue
+
+        try:
+            competitors = events[key]["competitions"][0]["competitors"]
+
+            home = next(
+                c for c in competitors
+                if c["homeAway"] == "home"
+            )
+            away = next(
+                c for c in competitors
+                if c["homeAway"] == "away"
+            )
+
+            if (
+                int(home["score"]) == record["ev_gol"]
+                and int(away["score"]) == record["dep_gol"]
+            ):
+                banka_eslesen += 1
+            else:
+                banka_eslesmeyen += 1
+
+        except (KeyError, TypeError, ValueError,
+                IndexError, StopIteration):
             banka_eslesmeyen += 1
     teams = defaultdict(bos_takim)
     valid = 0
