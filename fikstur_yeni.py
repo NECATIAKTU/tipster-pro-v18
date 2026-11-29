@@ -45,7 +45,25 @@ if os.environ.get("TIPSTER_AVRUPA_ADAYLARI", "0") == "1":
     from avrupa_lig_kapsam import eksik_fikstur_ligleri
     for kayit in eksik_fikstur_ligleri():
         LIGLER.setdefault(kayit["espn_adayi"], kayit["ulke"] + " " + kayit["ust_lig"])
+# Kaynagi dogrulanan yeni ligleri ekle
+from pathlib import Path
 
+for dosya in sorted(Path(".").glob("lig_kaynak_raporu_*.json")):
+    try:
+        rapor = json.loads(dosya.read_text(encoding="utf-8"))
+
+        for kayit in rapor.get("ligler", []):
+            if kayit.get("durum") != "KAYNAK_ERISIMI_VAR":
+                continue
+
+            kod = kayit.get("lig_kodu")
+            ad = kayit.get("lig")
+
+            if kod and ad:
+                LIGLER.setdefault(kod, ad)
+
+    except (OSError, ValueError, TypeError):
+        continue
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer/{league}/scoreboard"
 OUTPUT = "gelecek_maclar.json"
 GUN_SAYISI = 30  # Maximum look-ahead; actual scan window configurable below
