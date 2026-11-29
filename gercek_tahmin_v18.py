@@ -286,7 +286,12 @@ def produce(fixture, now, days=90, fetch=get_json):
                 'deplasman': match['deplasman'], 'istatistik_ev': home,
                 'istatistik_deplasman': away, 'tahmin': result,
                 'hesaplama_zamani_utc': now.isoformat(),
-                'veri_kaynagi': 'ESPN tamamlanmis mac skorları',
+                'veri_kaynagi': (
+                    'ESPN + Kalici Veri Bankasi V2'
+                    if provenance['banka_eklenen'] > 0
+                    else 'ESPN tamamlanmis mac skorlari'
+                ),
+                'banka_eklenen': provenance['banka_eklenen'],
                 'gecmis_gun': days, 'kaynak_mac_sayisi': provenance['tamamlanmis_mac'],
                 'gol_gecmisi': {
                 'ev': teams[home]['son_maclar'],
