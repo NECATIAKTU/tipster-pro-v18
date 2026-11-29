@@ -27,7 +27,48 @@ from v18_lig_kapsam_denetimi import (
 
 SURUM = "GOL MERKEZ ENTEGRASYON V1"
 
+def arsiv_motor_verisi(archive):
+    records = []
 
+    for r in archive:
+        try:
+            if r["durum"] != "DOGRULANDI":
+                continue
+
+            m = r["mac"]
+            alternatif = m.get("alternatif_tahmin")
+
+            if not isinstance(alternatif, dict):
+                continue
+
+            temel = {
+                "id": r["kimlik"],
+                "lig_kodu": m["lig_kodu"],
+                "tarih": m["tarih"],
+                "hesaplama_zamani_utc":
+                    m["hesaplama_zamani_utc"],
+                "durum": "DOGRULANDI",
+                "toplam_gol":
+                    r["sonuc"]["toplam_gol"]
+            }
+
+            records.extend([
+                {
+                    **temel,
+                    "motor": "V18",
+                    "olasiliklar": r["olasiliklar"]
+                },
+                {
+                    **temel,
+                    "motor": "NEGATIF_BINOM",
+                    "olasiliklar": alternatif
+                }
+            ])
+
+        except (KeyError, TypeError, AttributeError):
+            continue
+
+    return records
 def run(archive, registry, motor_records=None):
 
     if not isinstance(archive, list):
@@ -96,15 +137,15 @@ def run(archive, registry, motor_records=None):
         )
     )
 
-    if motor_records is not None:
+    if motor_records is None:
+        motor_records = arsiv_motor_verisi(archive)
 
+    if motor_records:
         execute(
             "motor_karsilastirma",
             lambda: compare(motor_records)
         )
-
     else:
-
         reports["motor_karsilastirma"] = {
             "durum": "ORTAK_VERI_BEKLENIYOR"
         }
