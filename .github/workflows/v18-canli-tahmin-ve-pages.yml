@@ -372,7 +372,23 @@ jobs:
           done
 
           exit 1
+      - name: Form agirligi performans testi
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          git fetch origin main
+          git show origin/main:gol_veri_bankasi_v2.json > "$RUNNER_TEMP/form_veri.json"
+          python form_agirlik_testi.py \
+            --girdi "$RUNNER_TEMP/form_veri.json" \
+            --cikti "$RUNNER_TEMP/form_agirlik_raporu.json"
 
+      - name: Form agirligi raporunu sakla
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: form-agirlik-raporu
+          path: ${{ runner.temp }}/form_agirlik_raporu.json
+          retention-days: 30
       - name: Dunya Ligleri Merkezi V2 kapsam denetimi
         continue-on-error: true
         timeout-minutes: 3
