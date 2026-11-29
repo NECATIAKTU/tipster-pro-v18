@@ -8,10 +8,14 @@ from tempfile import TemporaryDirectory
 from gol_analiz_merkezi import audit
 from yuksek_gol_radari_v1 import radar
 
-from kalici_veri_bankasi_v1 import (
-    veri_kaydet,
-    lig_istatistikleri
+from kalici_veri_bankasi_v2 import (
+    BANKA,
+    SURUM as BANKA_SURUM,
+    guncelle
 )
+    
+    
+
 
 from dunya_ligleri_merkezi_v1 import build
 from motor_karsilastirma_merkezi_v1 import compare
@@ -58,24 +62,27 @@ def run(archive, registry, motor_records=None):
     )
 
     def database_report():
+        existing = []
+        path = Path(BANKA)
 
-        with TemporaryDirectory() as folder:
-
-            db = Path(folder) / "test.sqlite3"
-
-            result = veri_kaydet(
-                archive, db
+        if path.exists():
+            old = json.loads(
+                path.read_text(encoding="utf-8")
             )
 
-            result["ligler"] = (
-                lig_istatistikleri(db)
-            )
+            if old["surum"] != BANKA_SURUM:
+                raise ValueError("Banka surumu hatali")
 
-            result["depolama"] = (
-                "GECICI_TEST"
-            )
+            existing = old["maclar"]
 
-            return result
+        result = guncelle(archive, existing)
+
+        if result["celiskili_mac"]:
+            raise ValueError("Celiskili banka kayitlari")
+
+        result["depolama"] = "KALICI_V2_OKUMA"
+
+        return result
 
     execute(
         "veri_bankasi",
