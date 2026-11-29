@@ -84,6 +84,31 @@ class Tests(unittest.TestCase):
         self.assertEqual(audit["banka_toplam"], 0)
         self.assertEqual(audit["tamamlanmis_mac"], 1)
         self.assertEqual(stats["Home City"]["mac"], 1)
+    def test_banka_veri_aktarimi(self):
+        record = {
+            "id": "eng.1|99999",
+            "lig_kodu": "eng.1",
+            "tarih": (NOW - timedelta(days=2)).isoformat(),
+            "ev_sahibi": "Home City",
+            "deplasman": "Away United",
+            "ev_gol": 4,
+            "dep_gol": 2
+        }
+
+        with patch(
+            "gercek_tahmin_v18.banka_verisini_oku",
+            return_value=[record, record]
+        ):
+            stats, audit = historical_stats(
+                "eng.1", NOW, 5,
+                lambda lig, day: {"events": []}
+            )
+
+        self.assertEqual(audit["banka_eklenen"], 1)
+        self.assertEqual(audit["tamamlanmis_mac"], 1)
+        self.assertEqual(stats["Home City"]["mac"], 1)
+        self.assertEqual(stats["Home City"]["ev_attigi"], 4)
+        self.assertEqual(stats["Away United"]["dep_attigi"], 2)
     def test_stale_rejected(self):
         with self.assertRaisesRegex(ValueError, 'FIKSTUR_GUNCEL_DEGIL'):
             produce({'olusturulma_utc':'2026-11-09T00:00:00+00:00', 'maclar':[]}, NOW)
