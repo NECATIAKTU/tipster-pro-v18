@@ -3,8 +3,58 @@ from datetime import datetime, timezone, timedelta
 from gercek_tahmin_v18 import historical_stats, produce
 
 NOW = datetime(2026, 11, 12, 12, tzinfo=timezone.utc)
-
+from unittest.mock import patch
 class Tests(unittest.TestCase):
+    def setUp(self):
+        self.bank_patch = patch(
+            "gercek_tahmin_v18.banka_verisini_oku",
+            return_value=[]
+        )
+        self.bank_patch.start()
+        self.addCleanup(self.bank_patch.stop)
+    def test_banka_eslestirme(self):
+        record = {
+            "id": "eng.1|12345",
+            "lig_kodu": "eng.1",
+            "tarih": (NOW - timedelta(days=1)).isoformat(),
+            "ev_gol": 2,
+            "dep_gol": 1
+        }
+
+        with patch(
+            "gercek_tahmin_v18.banka_verisini_oku",
+            return_value=[record, record]
+        ):
+            def fetch(lig, day):
+                return {"events": [{
+                    "id": "12345",
+                    "status": {
+                        "type": {"completed": True}
+                    },
+                    "competitions": [{
+                        "competitors": [
+                            {
+                                "homeAway": "home",
+                                "team": {"displayName": "Home City"},
+                                "score": "2"
+                            },
+                            {
+                                "homeAway": "away",
+                                "team": {"displayName": "Away United"},
+                                "score": "1"
+                            }
+                        ]
+                    }]
+                }]}
+
+            stats, audit = historical_stats(
+                "eng.1", NOW, 5, fetch
+            )
+
+        self.assertEqual(audit["banka_toplam"], 1)
+        self.assertEqual(audit["banka_eslesen"], 1)
+        self.assertEqual(audit["banka_eslesmeyen"], 0)
+        self.assertEqual(stats["Home City"]["mac"], 1)
     def test_stale_rejected(self):
         with self.assertRaisesRegex(ValueError, 'FIKSTUR_GUNCEL_DEGIL'):
             produce({'olusturulma_utc':'2026-11-09T00:00:00+00:00', 'maclar':[]}, NOW)
