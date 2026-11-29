@@ -70,6 +70,20 @@ class Tests(unittest.TestCase):
         self.assertEqual(audit["banka_eslesen"], 0)
         self.assertEqual(audit["banka_eslesmeyen"], 1)
         self.assertEqual(stats["Home City"]["mac"], 1)
+        with patch(
+            "gercek_tahmin_v18.banka_verisini_oku",
+            side_effect=ValueError("Banka okuma hatasi")
+        ):
+            stats, audit = historical_stats(
+                "eng.1", NOW, 5, fetch
+            )
+
+        self.assertEqual(
+            audit["banka_hata"], "Banka okuma hatasi"
+        )
+        self.assertEqual(audit["banka_toplam"], 0)
+        self.assertEqual(audit["tamamlanmis_mac"], 1)
+        self.assertEqual(stats["Home City"]["mac"], 1)
     def test_stale_rejected(self):
         with self.assertRaisesRegex(ValueError, 'FIKSTUR_GUNCEL_DEGIL'):
             produce({'olusturulma_utc':'2026-11-09T00:00:00+00:00', 'maclar':[]}, NOW)
