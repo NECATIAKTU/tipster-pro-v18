@@ -159,7 +159,45 @@ def csv_oku(dosya):
 
     return maclar
 
+def banka_oku(dosya):
+    veri = json.loads(
+        Path(dosya).read_text(encoding="utf-8")
+    )
 
+    ligler = defaultdict(list)
+    gorulen = set()
+
+    for r in veri["maclar"]:
+        try:
+            lig = r["lig_kodu"]
+            key = (lig, str(r["id"]))
+            tarih = datetime.fromisoformat(
+                r["tarih"].replace("Z", "+00:00")
+            ).date()
+
+            ev = r["ev_sahibi"].strip()
+            dep = r["deplasman"].strip()
+            hg = int(r["ev_gol"])
+            ag = int(r["dep_gol"])
+
+            if key in gorulen:
+                continue
+
+            if not lig or not ev or not dep or ev == dep:
+                continue
+
+            if min(hg, ag) < 0:
+                continue
+
+            gorulen.add(key)
+            ligler[lig].append(
+                (tarih, ev, dep, hg, ag)
+            )
+
+        except (KeyError, ValueError, TypeError, AttributeError):
+            continue
+
+    return dict(ligler)
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--girdi", required=True)
@@ -169,12 +207,23 @@ def main():
     )
     args = parser.parse_args()
 
-    maclar = csv_oku(args.girdi)
+    if Path(args.girdi).suffix.lower() == ".json":
+        ligler = banka_oku(args.girdi)
+    else:
+        ligler = {"CSV": csv_oku(args.girdi)}
 
-    if not maclar:
+    if not any(ligler.values()):
         raise ValueError("Gecmis mac bulunamadi")
 
-    rapor = karsilastir(maclar)
+    rapor = {
+        "varsayilan_form_agirligi": 0.25,
+        "otomatik_model_degisti": False,
+        "lig_sayisi": len(ligler),
+        "ligler": {
+            lig: karsilastir(maclar)
+            for lig, maclar in ligler.items()
+        }
+    }
 
     with Path(args.cikti).open(
         "x", encoding="utf-8"
