@@ -146,6 +146,46 @@ def historical_stats(lig, now, days, fetch=get_json):
         except (KeyError, TypeError, ValueError,
                 IndexError, StopIteration):
             banka_eslesmeyen += 1
+    banka_eklenen = 0
+
+    for record in banka_records:
+        key = str(record["id"])
+        prefix = f"{lig}|"
+
+        if not key.startswith(prefix):
+            continue
+
+        key = key[len(prefix):]
+
+        if not key or key in events:
+            continue
+
+        h = record.get("ev_sahibi")
+        a = record.get("deplasman")
+
+        if not h or not a or h == a:
+            continue
+
+        events[key] = {
+            "id": key,
+            "date": record["tarih"],
+            "competitions": [{
+                "competitors": [
+                    {
+                        "homeAway": "home",
+                        "team": {"displayName": h},
+                        "score": str(record["ev_gol"])
+                    },
+                    {
+                        "homeAway": "away",
+                        "team": {"displayName": a},
+                        "score": str(record["dep_gol"])
+                    }
+                ]
+            }]
+        }
+
+        banka_eklenen += 1      
     teams = defaultdict(bos_takim)
     valid = 0
     for event in sorted(events.values(), key=lambda e: e.get('date') or ''):
@@ -177,7 +217,8 @@ def historical_stats(lig, now, days, fetch=get_json):
         "banka_eslesen": banka_eslesen,
         "banka_eslesmeyen": banka_eslesmeyen,
         "banka_toplam": len(banka_records),
-        "banka_hata": banka_hata
+        "banka_hata": banka_hata,
+        "banka_eklenen": banka_eklenen
     }
 
 
