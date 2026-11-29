@@ -55,6 +55,21 @@ class Tests(unittest.TestCase):
         self.assertEqual(audit["banka_eslesen"], 1)
         self.assertEqual(audit["banka_eslesmeyen"], 0)
         self.assertEqual(stats["Home City"]["mac"], 1)
+        hatali = dict(record)
+        hatali["ev_gol"] = 4
+
+        with patch(
+            "gercek_tahmin_v18.banka_verisini_oku",
+            return_value=[hatali]
+        ):
+            stats, audit = historical_stats(
+                "eng.1", NOW, 5, fetch
+            )
+
+        self.assertEqual(audit["banka_toplam"], 1)
+        self.assertEqual(audit["banka_eslesen"], 0)
+        self.assertEqual(audit["banka_eslesmeyen"], 1)
+        self.assertEqual(stats["Home City"]["mac"], 1)
     def test_stale_rejected(self):
         with self.assertRaisesRegex(ValueError, 'FIKSTUR_GUNCEL_DEGIL'):
             produce({'olusturulma_utc':'2026-11-09T00:00:00+00:00', 'maclar':[]}, NOW)
