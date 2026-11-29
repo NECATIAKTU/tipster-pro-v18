@@ -88,9 +88,16 @@ def banka_lig_kayitlari(records, lig, now, days):
 def historical_stats(lig, now, days, fetch=get_json):
     events = {}
     errors = 0
-    banka_records = banka_lig_kayitlari(
-        banka_verisini_oku(), lig, now, days
-    )
+    banka_hata = None
+
+    try:
+        banka_records = banka_lig_kayitlari(
+            banka_verisini_oku(), lig, now, days
+        )
+    except (OSError, ValueError, TypeError,
+            KeyError, AttributeError) as exc:
+        banka_records = []
+        banka_hata = str(exc)
     for i in range(1, days + 1):
         day = (now - timedelta(days=i)).date()
         try:
@@ -169,7 +176,8 @@ def historical_stats(lig, now, days, fetch=get_json):
         "sorgu_gunu": days,
         "banka_eslesen": banka_eslesen,
         "banka_eslesmeyen": banka_eslesmeyen,
-        "banka_toplam": len(banka_records)
+        "banka_toplam": len(banka_records),
+        "banka_hata": banka_hata
     }
 
 
