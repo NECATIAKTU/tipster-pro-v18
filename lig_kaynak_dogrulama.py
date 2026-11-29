@@ -231,7 +231,7 @@ def main():
     parser.add_argument(
         "--limit",
         type=int,
-        default=10
+        default=len(ADAYLAR)
     )
 
     args = parser.parse_args()
