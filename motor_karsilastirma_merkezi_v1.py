@@ -9,8 +9,14 @@ MOTORLAR = (
     "V18",
     "V19",
     "KARTAL",
-    "GELISTIRME_V1"
+    "GELISTIRME_V1",
+    "NEGATIF_BINOM"
 )
+    
+    
+    
+    
+
 
 LINES = (1.5, 2.5, 3.5, 4.5, 5.5, 6.5)
 

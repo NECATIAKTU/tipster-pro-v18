@@ -8,10 +8,14 @@ from tempfile import TemporaryDirectory
 from gol_analiz_merkezi import audit
 from yuksek_gol_radari_v1 import radar
 
-from kalici_veri_bankasi_v1 import (
-    veri_kaydet,
-    lig_istatistikleri
+from kalici_veri_bankasi_v2 import (
+    BANKA,
+    SURUM as BANKA_SURUM,
+    guncelle
 )
+    
+    
+
 
 from dunya_ligleri_merkezi_v1 import build
 from motor_karsilastirma_merkezi_v1 import compare
@@ -23,7 +27,48 @@ from v18_lig_kapsam_denetimi import (
 
 SURUM = "GOL MERKEZ ENTEGRASYON V1"
 
+def arsiv_motor_verisi(archive):
+    records = []
 
+    for r in archive:
+        try:
+            if r["durum"] != "DOGRULANDI":
+                continue
+
+            m = r["mac"]
+            alternatif = m.get("alternatif_tahmin")
+
+            if not isinstance(alternatif, dict):
+                continue
+
+            temel = {
+                "id": r["kimlik"],
+                "lig_kodu": m["lig_kodu"],
+                "tarih": m["tarih"],
+                "hesaplama_zamani_utc":
+                    m["hesaplama_zamani_utc"],
+                "durum": "DOGRULANDI",
+                "toplam_gol":
+                    r["sonuc"]["toplam_gol"]
+            }
+
+            records.extend([
+                {
+                    **temel,
+                    "motor": "V18",
+                    "olasiliklar": r["olasiliklar"]
+                },
+                {
+                    **temel,
+                    "motor": "NEGATIF_BINOM",
+                    "olasiliklar": alternatif
+                }
+            ])
+
+        except (KeyError, TypeError, AttributeError):
+            continue
+
+    return records
 def run(archive, registry, motor_records=None):
 
     if not isinstance(archive, list):
@@ -58,24 +103,27 @@ def run(archive, registry, motor_records=None):
     )
 
     def database_report():
+        existing = []
+        path = Path(BANKA)
 
-        with TemporaryDirectory() as folder:
-
-            db = Path(folder) / "test.sqlite3"
-
-            result = veri_kaydet(
-                archive, db
+        if path.exists():
+            old = json.loads(
+                path.read_text(encoding="utf-8")
             )
 
-            result["ligler"] = (
-                lig_istatistikleri(db)
-            )
+            if old["surum"] != BANKA_SURUM:
+                raise ValueError("Banka surumu hatali")
 
-            result["depolama"] = (
-                "GECICI_TEST"
-            )
+            existing = old["maclar"]
 
-            return result
+        result = guncelle(archive, existing)
+
+        if result["celiskili_mac"]:
+            raise ValueError("Celiskili banka kayitlari")
+
+        result["depolama"] = "KALICI_V2_OKUMA"
+
+        return result
 
     execute(
         "veri_bankasi",
@@ -89,15 +137,15 @@ def run(archive, registry, motor_records=None):
         )
     )
 
-    if motor_records is not None:
+    if motor_records is None:
+        motor_records = arsiv_motor_verisi(archive)
 
+    if motor_records:
         execute(
             "motor_karsilastirma",
             lambda: compare(motor_records)
         )
-
     else:
-
         reports["motor_karsilastirma"] = {
             "durum": "ORTAK_VERI_BEKLENIYOR"
         }

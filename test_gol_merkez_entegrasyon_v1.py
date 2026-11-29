@@ -15,7 +15,34 @@ class TestGolMerkezEntegrasyon(unittest.TestCase):
         self.registry = {
             "test.1": "Test Ligi"
         }
+        self.bank_patch = patch(
+            "gol_merkez_entegrasyon_v1.BANKA",
+            "__test_banka_olmayan__.json"
+        )
+        self.bank_patch.start()
+        self.addCleanup(self.bank_patch.stop)
+    def test_negatif_binom_baglantisi(self):
+        record = deepcopy(self.archive[0])
 
+        record["mac"]["alternatif_tahmin"] = dict(
+            record["olasiliklar"]
+        )
+
+        result = run([record], self.registry)
+
+        self.assertEqual(result["hatalar"], {})
+
+        report = result["raporlar"]["motor_karsilastirma"]
+
+        rows = report["karsilastirmalar"]
+
+        self.assertTrue(rows)
+
+        self.assertTrue(any(
+            {r["motor_a"], r["motor_b"]} ==
+            {"V18", "NEGATIF_BINOM"}
+            for r in rows
+        ))
     def test_merkezi_rapor(self):
 
         r = run(
@@ -82,7 +109,7 @@ class TestGolMerkezEntegrasyon(unittest.TestCase):
         db = r["raporlar"]["veri_bankasi"]
 
         self.assertEqual(
-            db["depolama"], "GECICI_TEST"
+             db["depolama"], "KALICI_V2_OKUMA"
         )
 
         self.assertEqual(

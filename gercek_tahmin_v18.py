@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 from fikstur_yeni import LIGLER
 from gol_modeli import mac_analizi, bos_takim, negatif_binom_ust
 from tahmin_motoru import otomatik_eslestir, indeks_olustur, tarih_utc
-
+from kalici_veri_bankasi_v2 import BANKA
 BASE = 'https://site.api.espn.com/apis/site/v2/sports/soccer/{}/scoreboard'
 
 
@@ -24,10 +24,80 @@ def get_json(lig, day):
     with urlopen(Request(url, headers={'User-Agent':'TIPSTER-PRO-V18/1.0'}), timeout=18) as response:
         return json.load(response)
 
+def banka_verisini_oku():
+    path = Path(BANKA)
 
+    if not path.exists():
+        return []
+
+    data = json.loads(
+        path.read_text(encoding="utf-8")
+    )
+
+    if data.get("surum") != "KALICI VERI BANKASI V2":
+        raise ValueError("Banka surumu hatali")
+
+    records = data.get("maclar")
+
+    if not isinstance(records, list):
+        raise ValueError("Banka verisi gecersiz")
+
+    return records
+def banka_lig_kayitlari(records, lig, now, days):
+    selected = []
+    seen = set()
+    cutoff = now - timedelta(days=days)
+
+    for record in records:
+        try:
+            if record["lig_kodu"] != lig:
+                continue
+
+            start = tarih_utc(record["tarih"])
+
+            if start is None:
+                continue
+
+            if start < cutoff:
+                continue
+
+            if start + timedelta(hours=3) >= now:
+                continue
+
+            key = record["id"]
+
+            if not key or key in seen:
+                continue
+
+            hg = record["ev_gol"]
+            ag = record["dep_gol"]
+
+            if type(hg) is not int or type(ag) is not int:
+                continue
+
+            if min(hg, ag) < 0:
+                continue
+
+            seen.add(key)
+            selected.append(record)
+
+        except (KeyError, TypeError, ValueError):
+            continue
+
+    return selected
 def historical_stats(lig, now, days, fetch=get_json):
     events = {}
     errors = 0
+    banka_hata = None
+
+    try:
+        banka_records = banka_lig_kayitlari(
+            banka_verisini_oku(), lig, now, days
+        )
+    except (OSError, ValueError, TypeError,
+            KeyError, AttributeError) as exc:
+        banka_records = []
+        banka_hata = str(exc)
     for i in range(1, days + 1):
         day = (now - timedelta(days=i)).date()
         try:
@@ -39,6 +109,83 @@ def historical_stats(lig, now, days, fetch=get_json):
                     events[str(e.get('id'))] = e
         except (OSError, ValueError, KeyError, TypeError):
             errors += 1
+    banka_eslesen = 0
+    banka_eslesmeyen = 0
+
+    for record in banka_records:
+        key = str(record["id"])
+        prefix = f"{lig}|"
+
+        if key.startswith(prefix):
+            key = key[len(prefix):]
+
+        if key not in events:
+            banka_eslesmeyen += 1
+            continue
+
+        try:
+            competitors = events[key]["competitions"][0]["competitors"]
+
+            home = next(
+                c for c in competitors
+                if c["homeAway"] == "home"
+            )
+            away = next(
+                c for c in competitors
+                if c["homeAway"] == "away"
+            )
+
+            if (
+                int(home["score"]) == record["ev_gol"]
+                and int(away["score"]) == record["dep_gol"]
+            ):
+                banka_eslesen += 1
+            else:
+                banka_eslesmeyen += 1
+
+        except (KeyError, TypeError, ValueError,
+                IndexError, StopIteration):
+            banka_eslesmeyen += 1
+    banka_eklenen = 0
+
+    for record in banka_records:
+        key = str(record["id"])
+        prefix = f"{lig}|"
+
+        if not key.startswith(prefix):
+            continue
+
+        key = key[len(prefix):]
+
+        if not key or key in events:
+            continue
+
+        h = record.get("ev_sahibi")
+        a = record.get("deplasman")
+
+        if not h or not a or h == a:
+            continue
+
+        events[key] = {
+            "id": key,
+            "date": record["tarih"],
+            "competitions": [{
+                "competitors": [
+                    {
+                        "homeAway": "home",
+                        "team": {"displayName": h},
+                        "score": str(record["ev_gol"])
+                    },
+                    {
+                        "homeAway": "away",
+                        "team": {"displayName": a},
+                        "score": str(record["dep_gol"])
+                    }
+                ]
+            }]
+        }
+
+        banka_eklenen += 1      
     teams = defaultdict(bos_takim)
     valid = 0
     for event in sorted(events.values(), key=lambda e: e.get('date') or ''):
@@ -63,7 +210,16 @@ def historical_stats(lig, now, days, fetch=get_json):
         teams[a]['dep_yedigi'] += hg
         teams[a]['son_maclar'].append((ag, hg))
         valid += 1
-    return dict(teams), {'tamamlanmis_mac': valid, 'hata_gunu': errors, 'sorgu_gunu': days}
+    return dict(teams), {
+        "tamamlanmis_mac": valid,
+        "hata_gunu": errors,
+        "sorgu_gunu": days,
+        "banka_eslesen": banka_eslesen,
+        "banka_eslesmeyen": banka_eslesmeyen,
+        "banka_toplam": len(banka_records),
+        "banka_hata": banka_hata,
+        "banka_eklenen": banka_eklenen
+    }
 
 
 def produce(fixture, now, days=90, fetch=get_json):
@@ -130,7 +286,12 @@ def produce(fixture, now, days=90, fetch=get_json):
                 'deplasman': match['deplasman'], 'istatistik_ev': home,
                 'istatistik_deplasman': away, 'tahmin': result,
                 'hesaplama_zamani_utc': now.isoformat(),
-                'veri_kaynagi': 'ESPN tamamlanmis mac skorları',
+                'veri_kaynagi': (
+                    'ESPN + Kalici Veri Bankasi V2'
+                    if provenance['banka_eklenen'] > 0
+                    else 'ESPN tamamlanmis mac skorlari'
+                ),
+                'banka_eklenen': provenance['banka_eklenen'],
                 'gecmis_gun': days, 'kaynak_mac_sayisi': provenance['tamamlanmis_mac'],
                 'gol_gecmisi': {
                 'ev': teams[home]['son_maclar'],

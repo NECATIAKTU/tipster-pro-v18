@@ -127,10 +127,11 @@ def form_ortalamasi(maclar, alan):
     ) / sum(range(1, len(son) + 1))
 
 
-def mac_analizi(ev, dep, takimlar):
+def mac_analizi(ev, dep, takimlar, form_agirligi=0.25):
     a = takimlar[ev]
     b = takimlar[dep]
-
+    if not 0 <= form_agirligi <= 1:
+        raise ValueError("Gecersiz form agirligi")
     if min(a["mac"], b["mac"]) < 5:
         raise ValueError("Yetersiz mac verisi")
 
@@ -180,11 +181,12 @@ def mac_analizi(ev, dep, takimlar):
         ) / 2
 
         beklenen_ev = (
-            0.75 * beklenen_ev + 0.25 * form_ev
+            (1 - form_agirligi) * beklenen_ev + form_agirligi * form_ev
         )
         beklenen_dep = (
-            0.75 * beklenen_dep + 0.25 * form_dep
+            (1 - form_agirligi) * beklenen_dep + form_agirligi * form_dep
         )
+            
 
     toplam = max(0.0, beklenen_ev + beklenen_dep)
 

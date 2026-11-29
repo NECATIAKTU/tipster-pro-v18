@@ -1,13 +1,41 @@
-"""UEFA top-flight coverage registry; no network and no changes to prediction logic."""
+"""TIPSTER PRO Avrupa lig kapsam kontrolu."""
+
 import json
 from pathlib import Path
 
+
 def kayitlari_al():
-    path = Path(__file__).with_name("avrupa_ust_ligler.json")
-    return json.loads(path.read_text(encoding="utf-8"))["ligler"]
+    path = Path(__file__).with_name(
+        "avrupa_ust_ligler.json"
+    )
+    return json.loads(
+        path.read_text(encoding="utf-8")
+    )["ligler"]
+
 
 def eksik_fikstur_ligleri():
-    return [r for r in kayitlari_al() if r["durum"] == "candidate_unverified"]
+    return [
+        r for r in kayitlari_al()
+        if r.get("durum") in (
+            "candidate_unverified",
+            "pending_verification"
+        )
+        and r.get("espn_adayi")
+        and r.get("ust_lig")
+    ]
+
 
 def motor_eksikleri():
-    return [r for r in kayitlari_al() if r["ust_lig"] and not r["tahmin_motoruna_bagli"]]
+    return [
+        r for r in kayitlari_al()
+        if r.get("ust_lig")
+        and not r.get("tahmin_motoruna_bagli")
+    ]
+
+
+def kaynak_bekleyen_ligler():
+    return [
+        r for r in kayitlari_al()
+        if r.get("ust_lig")
+        and not r.get("espn_adayi")
+    ]

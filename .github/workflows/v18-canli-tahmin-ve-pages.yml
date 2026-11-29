@@ -35,7 +35,9 @@ jobs:
 
       - name: V18 cevrimdisi testler
         run: python -m unittest -v test_gercek_tahmin_v18.py test_v18_panel_aktar.py
-
+      - name: Yeni lig kaynaklarini dogrula
+        continue-on-error: true
+        run: python lig_kaynak_dogrulama.py --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
       - name: ESPN guncel fikstur
         env:
           TIPSTER_FIKSTUR_GUN: '7'
@@ -60,6 +62,7 @@ jobs:
             v18_canli_cikti.json
             v18_tahmin_arsivi.json
             v18_dogrulanan_sonuclar.json
+            lig_kaynak_raporu_*.json
           if-no-files-found: warn
           retention-days: 30
 
@@ -369,7 +372,23 @@ jobs:
           done
 
           exit 1
+      - name: Form agirligi performans testi
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          git fetch origin main
+          git show origin/main:gol_veri_bankasi_v2.json > "$RUNNER_TEMP/form_veri.json"
+          python form_agirlik_testi.py \
+            --girdi "$RUNNER_TEMP/form_veri.json" \
+            --cikti "$RUNNER_TEMP/form_agirlik_raporu.json"
 
+      - name: Form agirligi raporunu sakla
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: form-agirlik-raporu
+          path: ${{ runner.temp }}/form_agirlik_raporu.json
+          retention-days: 30
       - name: Dunya Ligleri Merkezi V2 kapsam denetimi
         continue-on-error: true
         timeout-minutes: 3
