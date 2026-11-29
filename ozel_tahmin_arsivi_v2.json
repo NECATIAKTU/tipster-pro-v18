@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-11-28T23:21:05.359307+00:00",
+  "guncelleme_utc": "2026-11-29T15:44:27.081315+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -701,6 +701,166 @@
       "cizgi": "3.5",
       "yuzde": 51.2,
       "kilit": "2026-11-28T23:21:05.359307+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "aut.1|401881734",
+      "lig": "Avusturya Bundesliga",
+      "mac": "SV Josko Ried - WSG Swarovski Tirol",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.5,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ita.2|401899519",
+      "lig": "Italya Serie B",
+      "mac": "US Avellino - Sudtirol",
+      "tarih": "2026-12-06T14:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.5,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "eng.4|401881230",
+      "lig": "Ingiltere League Two",
+      "mac": "Tranmere Rovers - Salford City",
+      "tarih": "2026-12-05T15:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.2,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ger.1|401884712",
+      "lig": "Almanya Bundesliga",
+      "mac": "1. FC Union Berlin - Hamburg SV",
+      "tarih": "2026-12-05T14:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.2,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "aut.1|401881734",
+      "lig": "Avusturya Bundesliga",
+      "mac": "SV Josko Ried - WSG Swarovski Tirol",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.0,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ita.2|401899519",
+      "lig": "Italya Serie B",
+      "mac": "US Avellino - Sudtirol",
+      "tarih": "2026-12-06T14:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.0,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "sco.1|401878319",
+      "lig": "Iskocya Premiership",
+      "mac": "Celtic - St Johnstone",
+      "tarih": "2026-12-05T15:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.7,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "esp.1|401882788",
+      "lig": "Ispanya La Liga",
+      "mac": "Real Sociedad - Sevilla",
+      "tarih": "2026-11-29T20:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.6,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843501",
+      "lig": "Norvec Eliteserien",
+      "mac": "Sarpsborg FK - SK Brann",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 58.6,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "den.1|401874733",
+      "lig": "Danimarka Superliga",
+      "mac": "FC Midtjylland - Silkeborg IF",
+      "tarih": "2026-12-06T13:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.5,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875524",
+      "lig": "Hollanda Eredivisie",
+      "mac": "Heerenveen - SC Cambuur",
+      "tarih": "2026-12-06T11:15:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.3,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875528",
+      "lig": "Hollanda Eredivisie",
+      "mac": "Ajax Amsterdam - FC Utrecht",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 53.0,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875525",
+      "lig": "Hollanda Eredivisie",
+      "mac": "Go Ahead Eagles - FC Twente",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 52.3,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "aut.1|401881733",
+      "lig": "Avusturya Bundesliga",
+      "mac": "Wolfsberger - Austria Lustenau",
+      "tarih": "2026-12-06T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.5,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843500",
+      "lig": "Norvec Eliteserien",
+      "mac": "Vålerenga - Rosenborg",
+      "tarih": "2026-12-05T17:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.2,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843494",
+      "lig": "Norvec Eliteserien",
+      "mac": "SK Brann - Kristiansund BK",
+      "tarih": "2026-11-29T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.0,
+      "kilit": "2026-11-29T15:44:27.081315+00:00"
     }
   ]
 }
