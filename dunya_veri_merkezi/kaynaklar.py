@@ -10,8 +10,8 @@ TIMEOUT = 25
 KAYNAKLAR = {
     "openfootball": {
         "ad": "OpenFootball",
-        "url": "https://api.github.com/repos/openfootball/football.json/contents",
-        "format": "json",
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
+        "format": "json_matches",
         "ucretli": False,
         "api_key": False,
     },
@@ -52,8 +52,13 @@ def kaynak_kontrol(kod, kaynak):
         with urlopen(istek, timeout=TIMEOUT) as cevap:
             veri = cevap.read()
 
-        if kaynak["format"] == "json":
+        if kaynak["format"] in ("json", "json_matches"):
             kayitlar = json.loads(veri)
+
+            if kaynak["format"] == "json_matches":
+                if not isinstance(kayitlar, dict):
+                    raise ValueError("Gecersiz JSON")
+                kayitlar = kayitlar.get("matches")
 
             if not isinstance(kayitlar, list):
                 raise ValueError("Beklenen liste bulunamadi")
