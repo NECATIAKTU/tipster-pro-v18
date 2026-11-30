@@ -79,12 +79,13 @@ jobs:
           assert r["mac_verisi"]["toplanan_kayit"] > 0, "Pilot veri alinamadi"
           PY
 
-      - name: Test raporlarini sakla
+      - name: Test raporlarini ve bankayi sakla
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: dunya-veri-merkezi-v11-raporu
+          name: dunya-veri-merkezi-yedek
           path: |
             dunya_veri_merkezi/rapor.json
+            dunya_veri_merkezi/veri_bankasi.json
           retention-days: 7
           if-no-files-found: warn
