@@ -305,34 +305,11 @@ def football_data_maclari(
             if tarih > now.date():
                 raise ValueError("Gelecek tarihli skor")
 
-            saat = (m.get("Time") or "").strip()
-
-            if not saat:
-                tarihli_skorlar.append({
-                    "lig_kodu": lig_kodu,
-                    "ev_sahibi": ev,
-                    "deplasman": dep,
-                    "mac_gunu": tarih.isoformat(),
-                    "ev_gol": ev_gol,
-                    "dep_gol": dep_gol,
-                    "kaynak": "Football-Data",
-                    "durum": "SAAT_BEKLIYOR"
-                })
-                continue
-
-            dt = datetime.fromisoformat(
-                tarih.isoformat() + "T" + saat
-            )
-
-            dt = dt.replace(
-                tzinfo=ZoneInfo(saat_dilimi)
-            ).astimezone(timezone.utc)
-
             maclar.append({
                 "lig_kodu": lig_kodu,
                 "ev_sahibi": ev,
                 "deplasman": dep,
-                "tarih": dt.isoformat(),
+                "tarih": tarih.isoformat(),
                 "ev_gol": ev_gol,
                 "dep_gol": dep_gol,
                 "durum": "FINISHED",
