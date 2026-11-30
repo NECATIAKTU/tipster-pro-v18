@@ -17,13 +17,13 @@ jobs:
 
     steps:
       - name: Gelistirme dalini al
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: dunya-veri-merkezi
           persist-credentials: false
 
       - name: Python kurulumu
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -39,22 +39,52 @@ jobs:
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
 
-      - name: Kaynak erisim kontrolu
+      - name: Pilot veri toplama ve banka testi
         run: |
-          python dunya_veri_merkezi/dunya_merkezi.py
+          python dunya_veri_merkezi/dunya_merkezi.py --pilot
 
-      - name: Gercek mac verisi testi
+      - name: Veri bankasi kontrolu
         run: |
-          python dunya_veri_merkezi/veri_toplayici.py > dunya_veri_merkezi/kaynak_test_raporu.json
-          cat dunya_veri_merkezi/kaynak_test_raporu.json
+          python dunya_veri_merkezi/veri_bankasi.py
+
+      - name: Pilot sonuc kontrolu
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          p = Path("dunya_veri_merkezi/rapor.json")
+          r = json.loads(p.read_text(encoding="utf-8"))
+
+          assert r["ana_sistem_baglantisi"] is False
+          assert r["otomatik_aktivasyon"] is False
+          assert r["tahmin_uretimi"] is False
+          assert r["lig_raporu"]["aktif_lig"] == 0
+
+          print("KAYNAK SAYISI:", r["kaynak_sayisi"])
+          print("ERISILEBILIR:", r["erisilebilir_kaynak"])
+
+          for k in r["pilot_raporu"]:
+              print(
+                  k["lig_kodu"],
+                  k["kaynak"],
+                  k["durum"],
+                  "GECMIS:", k.get("gecmis", 0),
+                  "FIKSTUR:", k.get("fikstur", 0),
+                  "SAAT BEKLEYEN:", k.get("saat_bekleyen", 0)
+              )
+
+          print("BANKA:", r["banka_ozeti"])
+
+          assert r["mac_verisi"]["toplanan_kayit"] > 0, "Pilot veri alinamadi"
+          PY
 
       - name: Test raporlarini sakla
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
-          name: dunya-veri-merkezi-test-raporu
+          name: dunya-veri-merkezi-v11-raporu
           path: |
             dunya_veri_merkezi/rapor.json
-            dunya_veri_merkezi/kaynak_test_raporu.json
           retention-days: 7
           if-no-files-found: warn
