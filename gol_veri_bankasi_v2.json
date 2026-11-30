@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 549,
-  "yeni_mac": 58,
-  "tekrar_mac": 491,
+  "toplam_mac": 556,
+  "yeni_mac": 7,
+  "tekrar_mac": 549,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 269
+    "unverified_result": 327
   },
   "maclar": [
     {
@@ -5497,6 +5497,76 @@
       "ev_gol": 2,
       "dep_gol": 0,
       "toplam_gol": 2
+    },
+    {
+      "id": "bra.1|401841330",
+      "tarih": "2026-11-29T21:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Mirassol",
+      "deplasman": "Athletico-PR",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bra.1|401841331",
+      "tarih": "2026-11-29T21:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Internacional",
+      "deplasman": "Red Bull Bragantino",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "bra.1|401841334",
+      "tarih": "2026-11-29T21:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Corinthians",
+      "deplasman": "Grêmio",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "bra.1|401841328",
+      "tarih": "2026-11-29T22:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Atlético-MG",
+      "deplasman": "Vasco da Gama",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "arg.1|401936657",
+      "tarih": "2026-11-29T23:30:00+00:00",
+      "lig_kodu": "arg.1",
+      "ev_sahibi": "Boca Juniors",
+      "deplasman": "Gimnasia La Plata",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "col.1|401936044",
+      "tarih": "2026-11-29T23:30:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Independiente Medellín",
+      "deplasman": "Once Caldas",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "mex.1|401931983",
+      "tarih": "2026-11-30T01:07:00+00:00",
+      "lig_kodu": "mex.1",
+      "ev_sahibi": "Guadalajara",
+      "deplasman": "Pachuca",
+      "ev_gol": 4,
+      "dep_gol": 1,
+      "toplam_gol": 5
     }
   ]
 }
