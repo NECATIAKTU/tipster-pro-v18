@@ -43,6 +43,36 @@
     {"kod":"gib.1","ulke":"Cebelitarık","lig":"Football League"}
   ],
   "kaynak_eslestirmeleri": {
+        "cze.1": [
+      {
+        "kaynak": "OpenFootball-Europe",
+        "dosya": "czech-republic_2024-25_cz1.json",
+        "sezon": "2024-25",
+        "saat_dilimi": "Europe/Prague",
+        "durum": "TEST_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "cro.1": [
+      {
+        "kaynak": "OpenFootball-Europe",
+        "dosya": "croatia_2024-25_hr1.json",
+        "sezon": "2024-25",
+        "saat_dilimi": "Europe/Zagreb",
+        "durum": "TEST_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "hun.1": [
+      {
+        "kaynak": "OpenFootball-Europe",
+        "dosya": "hungary_2024-25_hu1.json",
+        "sezon": "2024-25",
+        "saat_dilimi": "Europe/Budapest",
+        "durum": "TEST_BEKLIYOR",
+        "aktif": false
+      }
+    ],
     "ger.1": [
       {
         "kaynak": "OpenLigaDB",
