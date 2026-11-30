@@ -144,11 +144,17 @@ def openfootball_maclari(
         if avrupa else OPENFOOTBALL
     )
 
-    url = (
-        taban.rstrip("/") + "/"
-        + quote(sezon, safe="")
-        + "/" + quote(dosya, safe="")
-    )
+    if avrupa:
+        url = (
+            taban.rstrip("/") + "/"
+            + quote(dosya, safe="")
+        )
+    else:
+        url = (
+            taban.rstrip("/") + "/"
+            + quote(sezon, safe="")
+            + "/" + quote(dosya, safe="")
+        )
 
     veri = json_getir(url)
 
