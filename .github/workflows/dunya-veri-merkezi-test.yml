@@ -1,0 +1,60 @@
+name: DUNYA VERI MERKEZI V1 TEST
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dunya-veri-merkezi-test
+  cancel-in-progress: false
+
+jobs:
+  bagimsiz-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Gelistirme dalini al
+        uses: actions/checkout@v4
+        with:
+          ref: dunya-veri-merkezi
+          persist-credentials: false
+
+      - name: Python kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Python kod kontrolu
+        run: |
+          python -m compileall -q dunya_veri_merkezi
+
+      - name: JSON kontrolu
+        run: |
+          python -m json.tool dunya_veri_merkezi/lig_haritasi.json > /dev/null
+
+      - name: 16 guvenlik testi
+        run: |
+          python dunya_veri_merkezi/test_dunya_merkezi.py
+
+      - name: Kaynak erisim kontrolu
+        run: |
+          python dunya_veri_merkezi/dunya_merkezi.py
+
+      - name: Gercek mac verisi testi
+        run: |
+          python dunya_veri_merkezi/veri_toplayici.py > dunya_veri_merkezi/kaynak_test_raporu.json
+          cat dunya_veri_merkezi/kaynak_test_raporu.json
+
+      - name: Test raporlarini sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dunya-veri-merkezi-test-raporu
+          path: |
+            dunya_veri_merkezi/rapor.json
+            dunya_veri_merkezi/kaynak_test_raporu.json
+          retention-days: 7
+          if-no-files-found: warn
