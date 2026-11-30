@@ -137,7 +137,15 @@ def banka_guncelle(maclar):
 
                 else:
                     kaynak_ekle(eski, mac)
+
+                    if (
+                        tarih_dogrula(eski["tarih"]) is None
+                        and tarih_dogrula(mac["tarih"]) is not None
+                    ):
+                        eski["tarih"] = mac["tarih"]
+
                     rapor["tekrar"] += 1
+                    
 
             else:
                 rapor["reddedilen"] += 1
