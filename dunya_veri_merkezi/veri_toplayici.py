@@ -1,4 +1,4 @@
-# DUNYA VERI MERKEZI V1.1
+# DUNYA VERI MERKEZI V1.2
 # Bagimsiz gercek mac verisi toplama motoru
 
 import csv
@@ -23,7 +23,9 @@ OPENFOOTBALL = (
 FOOTBALL_DATA = (
     "https://www.football-data.co.uk/new/"
 )
-
+OPENFOOTBALL_EUROPE = (
+    "https://openfootball.github.io/europe/"
+)
 
 def veri_getir(url):
     istek = Request(
@@ -134,10 +136,16 @@ def openligadb_maclari(kod, sezon, lig_kodu):
 
 
 def openfootball_maclari(
-    sezon, dosya, lig_kodu, saat_dilimi
+    sezon, dosya, lig_kodu, saat_dilimi,
+    avrupa=False
 ):
+    taban = (
+        OPENFOOTBALL_EUROPE
+        if avrupa else OPENFOOTBALL
+    )
+
     url = (
-        OPENFOOTBALL + "/"
+        taban.rstrip("/") + "/"
         + quote(sezon, safe="")
         + "/" + quote(dosya, safe="")
     )
