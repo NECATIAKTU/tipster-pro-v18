@@ -173,19 +173,6 @@ def openfootball_maclari(
     for m in veri["matches"]:
         try:
             saat = m.get("time")
-
-            if not saat:
-                saat_eksik += 1
-                continue
-
-            dt = datetime.fromisoformat(
-                m["date"] + "T" + saat
-            )
-
-            dt = dt.replace(
-                tzinfo=ZoneInfo(saat_dilimi)
-            ).astimezone(timezone.utc)
-
             ft = (m.get("score") or {}).get("ft")
 
             ev_gol = None
@@ -196,14 +183,36 @@ def openfootball_maclari(
                 durum = "FINISHED"
 
             elif ft is None:
-                if dt <= now:
-                    eski_fikstur += 1
-                    continue
-
                 durum = "SCHEDULED"
 
             else:
                 continue
+
+            if not saat:
+                saat_eksik += 1
+
+                if durum != "FINISHED":
+                    continue
+
+                dt = datetime.strptime(
+                    m["date"], "%Y-%m-%d"
+                ).date()
+
+                if dt >= now.date():
+                    continue
+
+            else:
+                dt = datetime.fromisoformat(
+                    m["date"] + "T" + saat
+                )
+
+                dt = dt.replace(
+                    tzinfo=ZoneInfo(saat_dilimi)
+                ).astimezone(timezone.utc)
+
+                if durum == "SCHEDULED" and dt <= now:
+                    eski_fikstur += 1
+                    continue
 
             maclar.append({
                 "lig_kodu": lig_kodu,
