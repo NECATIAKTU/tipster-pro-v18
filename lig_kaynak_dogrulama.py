@@ -57,35 +57,87 @@ ADAYLAR = {
 
 
 def veri_al(kod, baslangic, bitis):
+    from urllib.error import HTTPError
+
     if not re.fullmatch(r"[a-z0-9.]+", kod):
         raise ValueError("Gecersiz lig kodu")
 
-    tarih = (
-        baslangic.strftime("%Y%m%d")
-        + "-"
-        + bitis.strftime("%Y%m%d")
-    )
+    maclar = {}
+    ligler = {}
+    hatalar = []
+    basarili = 0
 
-    url = BASE.format(kod) + "?" + urlencode({
-        "dates": tarih,
-        "limit": 500
-    })
+    gun = baslangic.date()
+    son = bitis.date()
 
-    req = Request(
-        url,
-        headers={"User-Agent": "Mozilla/5.0"}
-    )
+    while gun <= son:
+        url = BASE.format(kod) + "?" + urlencode({
+            "dates": gun.strftime("%Y%m%d"),
+            "limit": 500
+        })
 
-    with urlopen(req, timeout=15) as response:
-        data = json.load(response)
+        req = Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0",
+                "Accept": "application/json"
+            }
+        )
 
-    if not isinstance(data, dict):
-        raise ValueError("Gecersiz kaynak")
+        try:
+            with urlopen(req, timeout=15) as response:
+                data = json.load(response)
 
-    if not isinstance(data.get("events"), list):
-        raise ValueError("Mac listesi bulunamadi")
+            if not isinstance(data, dict):
+                raise ValueError("Gecersiz JSON")
 
-    return data
+            if not isinstance(data.get("events"), list):
+                raise ValueError("Events listesi yok")
+
+            basarili += 1
+
+            for lig in data.get("leagues", []):
+                if lig.get("slug"):
+                    ligler[lig["slug"]] = lig
+
+            for mac in data["events"]:
+                if mac.get("id"):
+                    maclar[str(mac["id"])] = mac
+
+        except HTTPError as exc:
+            detay = exc.read(300).decode(
+                "utf-8", errors="replace"
+            )
+            hata = f"HTTP {exc.code}: {detay}"
+            hatalar.append(hata)
+
+            if exc.code in (400, 404, 429):
+                raise ValueError(f"{kod}: {hata}")
+
+        except Exception as exc:
+            hatalar.append(str(exc))
+
+            if basarili == 0 and len(hatalar) >= 3:
+                raise ValueError(
+                    f"{kod}: {hatalar[-1]}"
+                )
+
+        gun += timedelta(days=1)
+
+    if not basarili:
+        raise ValueError(
+            hatalar[-1] if hatalar else "Veri yok"
+        )
+
+    if hatalar:
+        raise ValueError(
+            f"{kod}: Eksik tarama: {hatalar[0]}"
+        )
+
+    return {
+        "events": list(maclar.values()),
+        "leagues": list(ligler.values())
+    }
 
 
 def mac_gecerli(mac):
