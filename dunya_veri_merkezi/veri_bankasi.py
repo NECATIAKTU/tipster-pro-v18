@@ -1,0 +1,237 @@
+# DUNYA VERI MERKEZI V1
+# Bagimsiz kalici veri bankasi
+
+import json
+import os
+from pathlib import Path
+from datetime import datetime, timezone
+
+from dogrulama import (
+    mac_dogrula,
+    mac_anahtari,
+    tarih_dogrula,
+    kayitlari_dogrula
+)
+
+BASE = Path(__file__).resolve().parent
+BANKA = BASE / "veri_bankasi.json"
+
+
+def bos_banka():
+    return {
+        "surum": "DVM-1.0",
+        "ana_sistem_baglantisi": False,
+        "gecmis": {},
+        "fikstur": {},
+        "karantina": {},
+        "guncelleme": None
+    }
+
+
+def banka_oku():
+    if not BANKA.exists():
+        return bos_banka()
+
+    with BANKA.open("r", encoding="utf-8") as f:
+        banka = json.load(f)
+
+    if banka.get("ana_sistem_baglantisi") is not False:
+        raise RuntimeError("Bagimsiz banka zorunlu")
+
+    for alan in ("gecmis", "fikstur", "karantina"):
+        if not isinstance(banka.get(alan), dict):
+            raise ValueError("Banka yapisi bozuk: " + alan)
+
+    return banka
+
+
+def banka_kaydet(banka):
+    gecici = BASE / "veri_bankasi.json.tmp"
+
+    banka["guncelleme"] = datetime.now(
+        timezone.utc
+    ).isoformat()
+
+    with gecici.open("w", encoding="utf-8") as f:
+        json.dump(
+            banka,
+            f,
+            ensure_ascii=False,
+            indent=2
+        )
+
+        f.flush()
+        os.fsync(f.fileno())
+
+    os.replace(gecici, BANKA)
+
+
+def skor(mac):
+    return (
+        mac.get("ev_gol"),
+        mac.get("dep_gol")
+    )
+
+
+def kaynak_ekle(eski, yeni):
+    kaynaklar = set(eski.get("kaynaklar", []))
+
+    kaynaklar.add(eski["kaynak"])
+    kaynaklar.add(yeni["kaynak"])
+
+    eski["kaynaklar"] = sorted(kaynaklar)
+
+
+def banka_guncelle(maclar):
+    banka = banka_oku()
+
+    kontrol = kayitlari_dogrula(maclar)
+
+    rapor = {
+        "yeni_gecmis": 0,
+        "yeni_fikstur": 0,
+        "tekrar": kontrol["tekrar"],
+        "reddedilen": kontrol["reddedilen"],
+        "cakisma": 0,
+        "eski_fikstur": 0
+    }
+
+    for cakisma in kontrol["cakismalar"]:
+        anahtar = cakisma["anahtar"]
+
+        banka["karantina"].setdefault(
+            anahtar, []
+        ).append(cakisma)
+
+        rapor["cakisma"] += 1
+
+    for mac in kontrol["maclar"]:
+        gecerli, hatalar = mac_dogrula(mac)
+
+        if not gecerli:
+            rapor["reddedilen"] += 1
+            continue
+
+        anahtar = mac_anahtari(mac)
+
+        if anahtar in banka["karantina"]:
+            rapor["reddedilen"] += 1
+            continue
+
+        durum = mac["durum"].upper()
+
+        if anahtar in banka["gecmis"]:
+            eski = banka["gecmis"][anahtar]
+
+            if durum == "FINISHED":
+                if skor(eski) != skor(mac):
+                    banka["karantina"].setdefault(
+                        anahtar, []
+                    ).append({
+                        "eski": eski,
+                        "yeni": mac,
+                        "neden": "SKOR_CAKISMASI"
+                    })
+
+                    rapor["cakisma"] += 1
+
+                else:
+                    kaynak_ekle(eski, mac)
+                    rapor["tekrar"] += 1
+
+            else:
+                rapor["reddedilen"] += 1
+
+            continue
+
+        if durum == "FINISHED":
+            banka["gecmis"][anahtar] = mac
+
+            banka["fikstur"].pop(
+                anahtar, None
+            )
+
+            rapor["yeni_gecmis"] += 1
+
+        elif durum == "SCHEDULED":
+            if anahtar in banka["fikstur"]:
+                eski = banka["fikstur"][anahtar]
+
+                if tarih_dogrula(eski["tarih"]) != (
+                    tarih_dogrula(mac["tarih"])
+                ):
+                    banka["karantina"].setdefault(
+                        anahtar, []
+                    ).append({
+                        "eski": eski,
+                        "yeni": mac,
+                        "neden": "TARIH_CAKISMASI"
+                    })
+
+                    rapor["cakisma"] += 1
+
+                else:
+                    kaynak_ekle(eski, mac)
+                    rapor["tekrar"] += 1
+
+            else:
+                banka["fikstur"][anahtar] = mac
+                rapor["yeni_fikstur"] += 1
+
+    now = datetime.now(timezone.utc)
+
+    for anahtar, mac in list(
+        banka["fikstur"].items()
+    ):
+        tarih = tarih_dogrula(mac["tarih"])
+
+        if tarih is None or tarih <= now:
+            del banka["fikstur"][anahtar]
+            rapor["eski_fikstur"] += 1
+
+    banka_kaydet(banka)
+
+    rapor["toplam_gecmis"] = len(
+        banka["gecmis"]
+    )
+
+    rapor["toplam_fikstur"] = len(
+        banka["fikstur"]
+    )
+
+    rapor["toplam_karantina"] = len(
+        banka["karantina"]
+    )
+
+    rapor["kullanilabilir_gecmis"] = sum(
+        k not in banka["karantina"]
+        for k in banka["gecmis"]
+    )
+
+    rapor["kullanilabilir_fikstur"] = sum(
+        k not in banka["karantina"]
+        for k in banka["fikstur"]
+    )
+
+    return rapor
+
+
+def banka_ozet():
+    banka = banka_oku()
+
+    return {
+        "surum": banka["surum"],
+        "ana_sistem_baglantisi": False,
+        "gecmis": len(banka["gecmis"]),
+        "fikstur": len(banka["fikstur"]),
+        "karantina": len(banka["karantina"]),
+        "guncelleme": banka["guncelleme"]
+    }
+
+
+if __name__ == "__main__":
+    print(json.dumps(
+        banka_ozet(),
+        ensure_ascii=False,
+        indent=2
+    ))
