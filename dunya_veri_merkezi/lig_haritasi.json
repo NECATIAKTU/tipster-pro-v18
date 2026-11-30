@@ -5,6 +5,13 @@
   "otomatik_aktivasyon": false,
   "ucretli_kaynak": false,
   "ligler": [
+    {"kod":"eng.2","ulke":"İngiltere","lig":"Championship"},
+    {"kod":"ger.2","ulke":"Almanya","lig":"2. Bundesliga"},
+    {"kod":"esp.1","ulke":"İspanya","lig":"La Liga"},
+    {"kod":"fra.1","ulke":"Fransa","lig":"Ligue 1"},
+    {"kod":"ita.1","ulke":"İtalya","lig":"Serie A"},
+    {"kod":"ned.1","ulke":"Hollanda","lig":"Eredivisie"},
+    {"kod":"por.1","ulke":"Portekiz","lig":"Primeira Liga"},
     {"kod":"rou.1","ulke":"Romanya","lig":"SuperLiga"},
     {"kod":"cze.1","ulke":"Çekya","lig":"First League"},
     {"kod":"cro.1","ulke":"Hırvatistan","lig":"HNL"},
@@ -43,6 +50,76 @@
     {"kod":"gib.1","ulke":"Cebelitarık","lig":"Football League"}
   ],
   "kaynak_eslestirmeleri": {
+        "eng.2": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "en.2.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/London",
+        "durum": "GUNCELLIK_TESTI_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "esp.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "es.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/Madrid",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "fra.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "fr.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/Paris",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "ita.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "it.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/Rome",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "ned.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "nl.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/Amsterdam",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "por.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "pt.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/Lisbon",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+        "ger.2": [
+      {
+        "kaynak": "OpenLigaDB",
+        "kaynak_kodu": "bl2",
+        "sezon": 2026,
+        "saat_dilimi": "Europe/Berlin",
+        "durum": "GUNCELLIK_TESTI_BEKLIYOR",
+        "aktif": false
+      }
+    ],
         "cze.1": [
       {
         "kaynak": "OpenFootball-Europe",
