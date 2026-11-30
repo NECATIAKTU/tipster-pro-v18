@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+    contents: write
 
 concurrency:
   group: dunya-veri-merkezi-test
@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: dunya-veri-merkezi
-          persist-credentials: false
+          persist-credentials: true
 
       - name: Python kurulumu
         uses: actions/setup-python@v6
@@ -39,6 +39,7 @@ jobs:
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
       - name: Onceki veri bankasini geri yukle
+        if: ${{ hashFiles('dunya_veri_merkezi/veri_bankasi.json') == '' }}
         uses: actions/cache/restore@v5
         with:
           path: dunya_veri_merkezi/veri_bankasi.json
@@ -100,3 +101,17 @@ jobs:
             dunya_veri_merkezi/veri_bankasi.json
           retention-days: 7
           if-no-files-found: warn
+      - name: Veri bankasini kalici kaydet
+        if: success() && github.ref == 'refs/heads/dunya-veri-merkezi'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -f dunya_veri_merkezi/veri_bankasi.json
+
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "DVM veri bankasi guncellemesi"
+            git push origin HEAD:refs/heads/dunya-veri-merkezi
+          fi
