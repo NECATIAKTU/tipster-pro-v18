@@ -1,0 +1,217 @@
+# DUNYA VERI MERKEZI V1
+# Bagimsiz guvenlik ve uyumluluk testleri
+
+import unittest
+import tempfile
+from pathlib import Path
+from datetime import datetime, timedelta, timezone
+from unittest.mock import patch
+
+import kaynaklar
+import veri_bankasi
+import veri_toplayici
+import dunya_merkezi
+
+from dogrulama import (
+    mac_dogrula,
+    mac_anahtari,
+    kayitlari_dogrula
+)
+
+
+def ornek_mac(durum="FINISHED"):
+    now = datetime.now(timezone.utc)
+
+    bitmis = durum == "FINISHED"
+
+    tarih = (
+        now - timedelta(days=2)
+        if bitmis
+        else now + timedelta(days=2)
+    )
+
+    return {
+        "lig_kodu": "test.1",
+        "ev_sahibi": "Test Takim A",
+        "deplasman": "Test Takim B",
+        "tarih": tarih.isoformat(),
+        "ev_gol": 3 if bitmis else None,
+        "dep_gol": 2 if bitmis else None,
+        "durum": durum,
+        "kaynak": "TEST"
+    }
+
+
+class DunyaMerkeziTest(unittest.TestCase):
+
+    def setUp(self):
+        self.gecici = tempfile.TemporaryDirectory()
+        self.addCleanup(self.gecici.cleanup)
+
+        klasor = Path(self.gecici.name)
+
+        self.patch_base = patch.object(
+            veri_bankasi, "BASE", klasor
+        )
+
+        self.patch_banka = patch.object(
+            veri_bankasi,
+            "BANKA",
+            klasor / "veri_bankasi.json"
+        )
+
+        self.patch_base.start()
+        self.addCleanup(self.patch_base.stop)
+
+        self.patch_banka.start()
+        self.addCleanup(self.patch_banka.stop)
+
+    def test_01_lig_haritasi(self):
+        sonuc = dunya_merkezi.ligleri_kontrol()
+
+        self.assertEqual(
+            sonuc["toplam_lig"], 36
+        )
+
+        self.assertEqual(
+            sonuc["aktif_lig"], 0
+        )
+
+    def test_02_kaynaklar(self):
+        self.assertGreaterEqual(
+            len(kaynaklar.KAYNAKLAR), 3
+        )
+
+        for kaynak in kaynaklar.KAYNAKLAR.values():
+            self.assertFalse(kaynak["ucretli"])
+
+    def test_03_gecerli_skor(self):
+        gecerli, hata = mac_dogrula(ornek_mac())
+        self.assertTrue(gecerli, hata)
+
+    def test_04_negatif_skor(self):
+        mac = ornek_mac()
+        mac["ev_gol"] = -1
+
+        self.assertFalse(mac_dogrula(mac)[0])
+
+    def test_05_eksik_takim(self):
+        mac = ornek_mac()
+        mac["ev_sahibi"] = ""
+
+        self.assertFalse(mac_dogrula(mac)[0])
+
+    def test_06_ayni_takim(self):
+        mac = ornek_mac()
+        mac["deplasman"] = mac["ev_sahibi"]
+
+        self.assertFalse(mac_dogrula(mac)[0])
+
+    def test_07_hatali_tarih(self):
+        mac = ornek_mac()
+        mac["tarih"] = "YANLIS"
+
+        self.assertFalse(mac_dogrula(mac)[0])
+
+    def test_08_gecerli_fikstur(self):
+        mac = ornek_mac("SCHEDULED")
+
+        self.assertTrue(mac_dogrula(mac)[0])
+
+    def test_09_fiksturde_skor(self):
+        mac = ornek_mac("SCHEDULED")
+        mac["ev_gol"] = 2
+
+        self.assertFalse(mac_dogrula(mac)[0])
+
+    def test_10_cift_kayit(self):
+        mac = ornek_mac()
+
+        sonuc = kayitlari_dogrula(
+            [mac, dict(mac)]
+        )
+
+        self.assertEqual(sonuc["gecerli"], 1)
+        self.assertEqual(sonuc["tekrar"], 1)
+
+    def test_11_skor_cakismasi(self):
+        mac = ornek_mac()
+        yeni = dict(mac)
+        yeni["ev_gol"] = 4
+
+        sonuc = kayitlari_dogrula(
+            [mac, yeni]
+        )
+
+        self.assertEqual(sonuc["gecerli"], 0)
+        self.assertEqual(sonuc["cakisma"], 1)
+
+    def test_12_gecmis_kaydi(self):
+        sonuc = veri_bankasi.banka_guncelle(
+            [ornek_mac()]
+        )
+
+        self.assertEqual(
+            sonuc["toplam_gecmis"], 1
+        )
+
+    def test_13_banka_tekrar_kaydi(self):
+        mac = ornek_mac()
+
+        veri_bankasi.banka_guncelle([mac])
+
+        sonuc = veri_bankasi.banka_guncelle(
+            [dict(mac)]
+        )
+
+        self.assertEqual(
+            sonuc["toplam_gecmis"], 1
+        )
+
+    def test_14_eski_skor_koruma(self):
+        mac = ornek_mac()
+
+        veri_bankasi.banka_guncelle([mac])
+
+        yeni = dict(mac)
+        yeni["ev_gol"] = 9
+
+        sonuc = veri_bankasi.banka_guncelle(
+            [yeni]
+        )
+
+        banka = veri_bankasi.banka_oku()
+        anahtar = mac_anahtari(mac)
+
+        self.assertEqual(
+            banka["gecmis"][anahtar]["ev_gol"],
+            3
+        )
+
+        self.assertEqual(
+            sonuc["toplam_karantina"], 1
+        )
+
+        self.assertEqual(
+            sonuc["kullanilabilir_gecmis"], 0
+        )
+
+    def test_15_fikstur_kaydi(self):
+        sonuc = veri_bankasi.banka_guncelle(
+            [ornek_mac("SCHEDULED")]
+        )
+
+        self.assertEqual(
+            sonuc["toplam_fikstur"], 1
+        )
+
+    def test_16_ana_sistem_kapali(self):
+        banka = veri_bankasi.bos_banka()
+
+        self.assertFalse(
+            banka["ana_sistem_baglantisi"]
+        )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
