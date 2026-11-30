@@ -202,15 +202,22 @@ def pilot_verileri_topla():
                 elif sonuc.get("saat_bekleyen", 0):
                     durum = "SAAT_DOGRULAMA_BEKLIYOR"
 
-                # Saat dilimi dogrulanmamis veriyi
-                # pilot bankaya bile aktarma.
-
+              # Saat onayi olmayan kaynaktan
+                # sadece gecmis skorlar alinir.
                 saat_onayi_bekliyor = (
                     kaynak.get("durum")
                     == "SAAT_DILIMI_DOGRULAMA_BEKLIYOR"
                 )
 
-                if not saat_onayi_bekliyor:
+                if saat_onayi_bekliyor:
+                    for mac in kayitlar:
+                        if mac["durum"] == "FINISHED":
+                            gecmis_mac = dict(mac)
+                            gecmis_mac["tarih"] = (
+                                str(mac["tarih"])[:10]
+                            )
+                            maclar.append(gecmis_mac)
+                else:
                     maclar.extend(kayitlar)
 
                 raporlar.append({
