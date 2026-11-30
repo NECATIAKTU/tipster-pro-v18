@@ -1,5 +1,5 @@
 {
-  "surum": "DVM-1.0",
+  "surum": "DVM-1.1",
   "aktif": false,
   "ana_sistem_baglantisi": false,
   "otomatik_aktivasyon": false,
@@ -42,13 +42,78 @@
     {"kod":"smr.1","ulke":"San Marino","lig":"Campionato"},
     {"kod":"gib.1","ulke":"Cebelitarık","lig":"Football League"}
   ],
-  "kaynak_eslestirmeleri": {},
+  "kaynak_eslestirmeleri": {
+    "ger.1": [
+      {
+        "kaynak": "OpenLigaDB",
+        "kaynak_kodu": "bl1",
+        "sezon": 2026,
+        "saat_dilimi": "Europe/Berlin",
+        "durum": "PILOT_VERI_ALINDI",
+        "aktif": false
+      }
+    ],
+    "eng.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "en.1.json",
+        "sezon": "2026-27",
+        "saat_dilimi": "Europe/London",
+        "durum": "GUNCELLIK_TESTI_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "rou.1": [
+      {
+        "kaynak": "Football-Data",
+        "dosya": "ROU.csv",
+        "saat_dilimi": "Europe/Bucharest",
+        "durum": "TEST_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "fin.1": [
+      {
+        "kaynak": "Football-Data",
+        "dosya": "FIN.csv",
+        "saat_dilimi": "Europe/Helsinki",
+        "durum": "TEST_BEKLIYOR",
+        "aktif": false
+      }
+    ],
+    "rus.1": [
+      {
+        "kaynak": "Football-Data",
+        "dosya": "RUS.csv",
+        "saat_dilimi": "Europe/Moscow",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false
+      }
+    ]
+  },
+  "kaynak_onceligi": {
+    "fikstur": [
+      "OpenLigaDB",
+      "OpenFootball"
+    ],
+    "gecmis": [
+      "Football-Data",
+      "OpenLigaDB",
+      "OpenFootball"
+    ]
+  },
   "dogrulama": {
     "durum": "BEKLIYOR",
     "gecmis_skor_zorunlu": true,
     "fikstur_zorunlu": true,
     "lig_kimligi_zorunlu": true,
+    "takim_kimligi_zorunlu": true,
     "cift_kayit_engelle": true,
-    "hatali_veriyi_reddet": true
+    "hatali_veriyi_reddet": true,
+    "eski_fiksturu_reddet": true,
+    "skor_cakismasi_karantina": true,
+    "saat_uydurma": false,
+    "kaynak_dogrulama_zorunlu": true,
+    "yayin_izni_dogrulama_zorunlu": true
   }
 }
