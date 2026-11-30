@@ -118,11 +118,19 @@ def mac_dogrula(mac):
 
 
 def mac_anahtari(mac):
-    tarih = tarih_dogrula(mac.get("tarih"))
+    tarih = tarih_dogrula(
+        mac.get("tarih"),
+        sadece_tarih=True
+    )
+
+    if isinstance(tarih, datetime):
+        tarih = tarih.date()
+
+    gun = tarih.isoformat() if tarih else ""
 
     return "|".join([
         normalize(mac.get("lig_kodu")),
-        tarih.date().isoformat() if tarih else "",
+        gun,
         normalize(mac.get("ev_sahibi")),
         normalize(mac.get("deplasman"))
     ])
@@ -167,11 +175,19 @@ def kayitlari_dogrula(maclar):
                 mac.get("dep_gol")
             )
 
+            eski_tarih = tarih_dogrula(eski["tarih"])
+            yeni_tarih = tarih_dogrula(mac["tarih"])
+
+            tarih_cakismasi = (
+                eski_tarih is not None
+                and yeni_tarih is not None
+                and eski_tarih != yeni_tarih
+            )
+
             if (
                 eski_skor != yeni_skor
                 or eski["durum"] != mac["durum"]
-                or tarih_dogrula(eski["tarih"])
-                != tarih_dogrula(mac["tarih"])
+                or tarih_cakismasi
             ):
                 cakismalar.append({
                     "anahtar": anahtar,
