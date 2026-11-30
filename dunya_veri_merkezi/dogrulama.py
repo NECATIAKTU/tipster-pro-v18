@@ -17,10 +17,19 @@ def normalize(deger):
     return re.sub(r"[^a-z0-9]+", " ", metin).strip()
 
 
-def tarih_dogrula(deger):
+def tarih_dogrula(deger, sadece_tarih=False):
     try:
+        metin = str(deger).strip()
+
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", metin):
+            if sadece_tarih:
+                return datetime.strptime(
+                    metin, "%Y-%m-%d"
+                ).date()
+            return None
+
         tarih = datetime.fromisoformat(
-            str(deger).replace("Z", "+00:00")
+            metin.replace("Z", "+00:00")
         )
 
         if tarih.tzinfo is None:
@@ -67,20 +76,27 @@ def mac_dogrula(mac):
     if ev and ev == dep:
         hatalar.append("AYNI_TAKIM")
 
-    tarih = tarih_dogrula(mac.get("tarih"))
+    durum = str(mac.get("durum", "")).upper()
     now = datetime.now(timezone.utc)
+
+    tarih = tarih_dogrula(
+        mac.get("tarih"),
+        sadece_tarih=(durum == "FINISHED")
+    )
 
     if tarih is None:
         hatalar.append("GECERSIZ_TARIH")
-
-    durum = str(mac.get("durum", "")).upper()
 
     if durum not in ("FINISHED", "SCHEDULED"):
         hatalar.append("GECERSIZ_DURUM")
 
     if durum == "FINISHED":
-        if tarih and tarih > now:
-            hatalar.append("GELECEK_TARIHLI_SONUC")
+        if isinstance(tarih, datetime):
+            if tarih > now:
+                hatalar.append("GELECEK_TARIHLI_SONUC")
+        elif tarih is not None:
+            if tarih >= now.date():
+                hatalar.append("GELECEK_TARIHLI_SONUC")
 
         if not skor_dogrula(mac.get("ev_gol")):
             hatalar.append("GECERSIZ_EV_SKORU")
