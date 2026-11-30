@@ -39,7 +39,7 @@ jobs:
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
       - name: Onceki veri bankasini geri yukle
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v5
         with:
           path: dunya_veri_merkezi/veri_bankasi.json
           key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
@@ -86,7 +86,7 @@ jobs:
           PY
       - name: Veri bankasini onbellege kaydet
         if: success()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v5
         with:
           path: dunya_veri_merkezi/veri_bankasi.json
           key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }} 
