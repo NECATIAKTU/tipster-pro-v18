@@ -1,4 +1,4 @@
-# DUNYA VERI MERKEZI V1.1
+# DUNYA VERI MERKEZI V1.2
 # Bagimsiz veri merkezi yonetim motoru
 
 import json
@@ -129,12 +129,13 @@ def kaynak_maclarini_al(kod, kaynak):
             kod
         )
 
-    if ad == "OpenFootball":
+    if ad in ("OpenFootball", "OpenFootball-Europe"):
         return openfootball_maclari(
             kaynak["sezon"],
             kaynak["dosya"],
             kod,
-            kaynak["saat_dilimi"]
+            kaynak["saat_dilimi"],
+            avrupa=(ad == "OpenFootball-Europe")
         )
 
     if ad == "Football-Data":
