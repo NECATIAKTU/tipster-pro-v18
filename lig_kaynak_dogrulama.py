@@ -68,12 +68,12 @@ def veri_al(kod, baslangic, bitis):
 
     url = BASE.format(kod) + "?" + urlencode({
         "dates": tarih,
-        "limit": 100
+        "limit": 500
     })
 
     req = Request(
         url,
-        headers={"User-Agent": "TIPSTER-PRO"}
+        headers={"User-Agent": "Mozilla/5.0"}
     )
 
     with urlopen(req, timeout=15) as response:
