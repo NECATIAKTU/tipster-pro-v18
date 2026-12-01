@@ -46,6 +46,12 @@ jobs:
           key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             dvm-banka-
+      - name: DVM dal guvenligi
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/dunya-veri-merkezi" ]; then
+            echo "Yanlis dal"
+            exit 1
+          fi
       - name: Pilot veri toplama ve banka testi
         env:
           DVM_FOOTBALL_DATA_IZIN: '0'
