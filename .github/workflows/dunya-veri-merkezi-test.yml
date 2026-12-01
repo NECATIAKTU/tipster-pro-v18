@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: dunya-veri-merkezi-test
@@ -16,14 +16,21 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: DVM dal guvenligi
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/dunya-veri-merkezi" ]; then
+            echo "Yanlis dal"
+            exit 1
+          fi
+
       - name: Gelistirme dalini al
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: dunya-veri-merkezi
-          persist-credentials: false
+          persist-credentials: true
 
       - name: Python kurulumu
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -34,27 +41,131 @@ jobs:
       - name: JSON kontrolu
         run: |
           python -m json.tool dunya_veri_merkezi/lig_haritasi.json > /dev/null
+          python -m json.tool dunya_veri_merkezi/indirme_gecmisi.json > /dev/null
 
-      - name: 16 guvenlik testi
+      - name: 37 guvenlik testi
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
 
-      - name: Kaynak erisim kontrolu
-        run: |
-          python dunya_veri_merkezi/dunya_merkezi.py
-
-      - name: Gercek mac verisi testi
-        run: |
-          python dunya_veri_merkezi/veri_toplayici.py > dunya_veri_merkezi/kaynak_test_raporu.json
-          cat dunya_veri_merkezi/kaynak_test_raporu.json
-
-      - name: Test raporlarini sakla
-        if: always()
-        uses: actions/upload-artifact@v4
+      - name: Onceki veri bankasini geri yukle
+        if: ${{ hashFiles('dunya_veri_merkezi/veri_bankasi.json') == '' }}
+        uses: actions/cache/restore@v5
         with:
-          name: dunya-veri-merkezi-test-raporu
+          path: dunya_veri_merkezi/veri_bankasi.json
+          key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            dvm-banka-
+
+      - name: Football-Data haftalik kontrol
+        run: |
+          echo "DVM_FOOTBALL_DATA_IZIN=0" >> "$GITHUB_ENV"
+          cd dunya_veri_merkezi
+          python - <<'PY'
+          from indirme_kontrol import indirme_uygun
+
+          if indirme_uygun("football_data"):
+              print("Haftalik sure uygun")
+          else:
+              print("Haftalik indirme siniri aktif")
+
+          print("Football-Data indirmeleri kapali")
+          PY
+
+      - name: Pilot veri toplama ve banka testi
+        env:
+          DVM_FOOTBALL_DATA_IZIN: '0'
+        run: |
+          python dunya_veri_merkezi/dunya_merkezi.py --pilot
+
+      - name: Veri bankasi kontrolu
+        run: |
+          python dunya_veri_merkezi/veri_bankasi.py
+
+      - name: Pilot sonuc kontrolu
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          p = Path("dunya_veri_merkezi/rapor.json")
+          r = json.loads(p.read_text(encoding="utf-8"))
+
+          assert r["ana_sistem_baglantisi"] is False
+          assert r["otomatik_aktivasyon"] is False
+          assert r["tahmin_uretimi"] is False
+          assert r["lig_raporu"]["aktif_lig"] == 0
+
+          print("KAYNAK SAYISI:", r["kaynak_sayisi"])
+          print("ERISILEBILIR:", r["erisilebilir_kaynak"])
+
+          for k in r["pilot_raporu"]:
+              print(
+                  k["lig_kodu"],
+                  k["kaynak"],
+                  k["durum"],
+                  "GECMIS:", k.get("gecmis", 0),
+                  "FIKSTUR:", k.get("fikstur", 0),
+                  "SAAT BEKLEYEN:", k.get("saat_bekleyen", 0)
+              )
+
+          print("BANKA:", r["banka_ozeti"])
+
+          assert r["mac_verisi"]["toplanan_kayit"] > 0, "Pilot veri alinamadi"
+          PY
+      - name: Veri bankasi kalite raporu
+        run: |
+          cd dunya_veri_merkezi
+          python - <<'PY'
+          import json
+          from veri_bankasi import banka_kalite_raporu
+          from pathlib import Path
+
+          rapor = banka_kalite_raporu()
+
+          assert rapor["ana_sistem_baglantisi"] is False
+          Path("kalite_raporu.json").write_text(json.dumps(
+              rapor,
+              ensure_ascii=False, indent=2
+          ), encoding="utf-8")
+
+          print(json.dumps(
+              rapor,
+              ensure_ascii=False,
+              indent=2
+          ))
+          PY
+      - name: Veri bankasini onbellege kaydet
+        if: success()
+        uses: actions/cache/save@v5
+        with:
+          path: dunya_veri_merkezi/veri_bankasi.json
+          key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Test raporlarini ve bankayi sakla
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: dunya-veri-merkezi-yedek
           path: |
             dunya_veri_merkezi/rapor.json
-            dunya_veri_merkezi/kaynak_test_raporu.json
+            dunya_veri_merkezi/kalite_raporu.json
+            dunya_veri_merkezi/veri_bankasi.json
+            dunya_veri_merkezi/indirme_gecmisi.json
           retention-days: 7
           if-no-files-found: warn
+
+      - name: Veri bankasini kalici kaydet
+        if: success() && github.ref == 'refs/heads/dunya-veri-merkezi'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -f dunya_veri_merkezi/veri_bankasi.json
+          git add -f dunya_veri_merkezi/indirme_gecmisi.json
+
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "DVM veri bankasi guncellemesi"
+            git push origin HEAD:refs/heads/dunya-veri-merkezi
+          fi
