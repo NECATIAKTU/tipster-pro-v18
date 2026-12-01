@@ -297,6 +297,40 @@ class IndirmeGuvenlikTestleri(unittest.TestCase):
 
         self.assertEqual(sonuc["cakisma"], 1)
         self.assertEqual(sonuc["gecerli"], 0)
+    def test_27_kalite_raporu(self):
+        banka = veri_bankasi.bos_banka()
+        mac = ornek_mac()
+        mac["sezon"] = "2026-27"
+        banka["gecmis"]["test"] = mac
+
+        with patch.object(veri_bankasi, "banka_oku", return_value=banka):
+            rapor = veri_bankasi.banka_kalite_raporu()
+
+        self.assertEqual(rapor["sezon_eksik"], 0)
+        self.assertEqual(rapor["sezonlar"]["2026-27"]["gecmis"], 1)
+        self.assertEqual(rapor["ligler"][mac["lig_kodu"]]["gecmis"], 1)
+
+    def test_28_eksik_sezon(self):
+        banka = veri_bankasi.bos_banka()
+        mac = ornek_mac()
+        mac.pop("sezon", None)
+        banka["gecmis"]["test"] = mac
+
+        with patch.object(veri_bankasi, "banka_oku", return_value=banka):
+            rapor = veri_bankasi.banka_kalite_raporu()
+
+        self.assertEqual(rapor["sezon_eksik"], 1)
+
+    def test_29_karantina_kalite_kontrolu(self):
+        banka = veri_bankasi.bos_banka()
+        banka["gecmis"]["test"] = ornek_mac()
+        banka["karantina"]["test"] = []
+
+        with patch.object(veri_bankasi, "banka_oku", return_value=banka):
+            rapor = veri_bankasi.banka_kalite_raporu()
+
+        self.assertEqual(rapor["karantina"], 1)
+        self.assertEqual(rapor["ligler"], {})
     def test_25_sezon_uyumlulugu(self):
         eski = ornek_mac()
         yeni = dict(eski)
