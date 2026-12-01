@@ -6,7 +6,7 @@ import io
 import json
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 from zoneinfo import ZoneInfo
 
 from dogrulama import kayitlari_dogrula
@@ -28,6 +28,9 @@ OPENFOOTBALL_EUROPE = (
 )
 
 def veri_getir(url):
+    alan = (urlparse(url).hostname or "").lower()
+    if alan == "football-data.co.uk" or alan.endswith(".football-data.co.uk"):
+        raise PermissionError("Football-Data indirmeleri kapali")
     istek = Request(
         url,
         headers={
