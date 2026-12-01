@@ -273,5 +273,59 @@ class IndirmeGuvenlikTestleri(unittest.TestCase):
                         "https://www.football-data.co.uk/new/ROU.csv"
                     )
                 ag.assert_not_called()
+    def test_22_gecerli_sezon(self):
+        from dogrulama import sezon_dogrula
+
+        self.assertTrue(sezon_dogrula("2026"))
+        self.assertTrue(sezon_dogrula("2026-27"))
+
+    def test_23_gecersiz_sezon(self):
+        from dogrulama import sezon_dogrula
+
+        self.assertFalse(sezon_dogrula("2026-29"))
+        self.assertFalse(sezon_dogrula("BOZUK"))
+        self.assertFalse(sezon_dogrula(None))
+
+    def test_24_sezon_cakismasi(self):
+        eski = ornek_mac()
+        yeni = dict(eski)
+
+        eski["sezon"] = "2025-26"
+        yeni["sezon"] = "2026-27"
+
+        sonuc = kayitlari_dogrula([eski, yeni])
+
+        self.assertEqual(sonuc["cakisma"], 1)
+        self.assertEqual(sonuc["gecerli"], 0)
+    def test_25_sezon_uyumlulugu(self):
+        eski = ornek_mac()
+        yeni = dict(eski)
+
+        eski["sezon"] = "2026"
+        yeni["sezon"] = "2026-27"
+
+        sonuc = kayitlari_dogrula([eski, yeni])
+
+        self.assertEqual(sonuc["cakisma"], 0)
+        self.assertEqual(sonuc["gecerli"], 1)
+
+    def test_26_kalici_banka_sezon_cakismasi(self):
+        eski = ornek_mac()
+        yeni = dict(eski)
+
+        eski["sezon"] = "2025-26"
+        yeni["sezon"] = "2026-27"
+
+        with tempfile.TemporaryDirectory() as klasor:
+            dosya = Path(klasor) / "veri_bankasi.json"
+
+            with patch.object(veri_bankasi, "BASE", Path(klasor)):
+                with patch.object(veri_bankasi, "BANKA", dosya):
+                    veri_bankasi.banka_guncelle([eski])
+                    sonuc = veri_bankasi.banka_guncelle([yeni])
+
+                    self.assertEqual(sonuc["cakisma"], 1)
+                    self.assertEqual(sonuc["toplam_gecmis"], 1)
+                    self.assertEqual(sonuc["toplam_karantina"], 1)
 if __name__ == "__main__":
     unittest.main(verbosity=2)
