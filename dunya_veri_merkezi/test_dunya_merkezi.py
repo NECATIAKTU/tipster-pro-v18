@@ -70,7 +70,7 @@ class DunyaMerkeziTest(unittest.TestCase):
         sonuc = dunya_merkezi.ligleri_kontrol()
 
         self.assertEqual(
-            sonuc["toplam_lig"], 51
+            sonuc["toplam_lig"], 52
         )
 
         self.assertEqual(
@@ -361,5 +361,83 @@ class IndirmeGuvenlikTestleri(unittest.TestCase):
                     self.assertEqual(sonuc["cakisma"], 1)
                     self.assertEqual(sonuc["toplam_gecmis"], 1)
                     self.assertEqual(sonuc["toplam_karantina"], 1)
+
+
+class PasifArsivTest(unittest.TestCase):
+    def test_30_harita(self):
+        r = dunya_merkezi.ligleri_kontrol()
+        self.assertEqual(len(r["aday_ligler"]), 49)
+        self.assertEqual(r["pilot_lig"], 19)
+        self.assertEqual(set(r["pasif_arsiv_ligleri"]), {"rou.1", "rus.1", "fin.1"})
+
+    def test_31_ag_kilidi(self):
+        with patch.object(veri_toplayici, "veri_getir") as ag:
+            for lig in ("rou.1", "rus.1", "fin.1"):
+                with self.assertRaises(PermissionError):
+                    veri_toplayici.football_data_maclari("X.csv", lig, "UTC")
+                with self.assertRaises(PermissionError):
+                    veri_toplayici.openfootball_maclari("2026-27", "x.json", lig, "UTC")
+                with self.assertRaises(PermissionError):
+                    veri_toplayici.openligadb_maclari("bl1", 2026, lig)
+            ag.assert_not_called()
+
+    def test_32_banka_koruma(self):
+        import copy
+        banka = veri_bankasi.bos_banka()
+        mac = dict(ornek_mac(), lig_kodu="rou.1")
+        banka["gecmis"][mac_anahtari(mac)] = mac
+        once = copy.deepcopy(banka)
+        yeni = dict(mac, ev_gol=99)
+        with patch.object(veri_bankasi, "banka_oku", return_value=banka):
+            with patch.object(veri_bankasi, "banka_kaydet"):
+                r = veri_bankasi.banka_guncelle([yeni])
+        self.assertEqual(banka, once)
+        self.assertEqual(r["pasif_arsiv_reddedilen"], 1)
+        self.assertEqual(r["kullanilabilir_gecmis"], 0)
+
+    def test_33_kalite_ayrimi(self):
+        banka = veri_bankasi.bos_banka()
+        banka["gecmis"]["a"] = dict(ornek_mac(), lig_kodu="fin.1")
+        with patch.object(veri_bankasi, "banka_oku", return_value=banka):
+            r = veri_bankasi.banka_kalite_raporu()
+        self.assertEqual(r["pasif_arsiv"]["fin.1"]["gecmis"], 1)
+        self.assertEqual(r["ligler"], {})
+        self.assertEqual(r["sezon_eksik"], 0)
+
+    def test_34_yonetim_kilidi(self):
+        with patch.object(dunya_merkezi, "football_data_maclari") as ag:
+            with self.assertRaises(PermissionError):
+                dunya_merkezi.kaynak_maclarini_al("rus.1", {"kaynak": "Football-Data"})
+            ag.assert_not_called()
+
+    def test_35_kaynak_indirme_kilidi(self):
+        with patch.dict("os.environ", {"DVM_FOOTBALL_DATA_IZIN": "1"}):
+            with patch.object(kaynaklar, "urlopen") as ag:
+                r = kaynaklar.kaynak_kontrol("football_data", kaynaklar.KAYNAKLAR["football_data"])
+                ag.assert_not_called()
+        self.assertEqual(r["durum"], "INDIRME_IZNI_BEKLIYOR")
+
+class GenislemeTest(unittest.TestCase):
+    def test_36_gecmis_kaynaklari(self):
+        h = dunya_merkezi.json_oku(dunya_merkezi.LIG_HARITASI)
+        for lig in ("eng.3", "eng.4", "sco.1", "esp.2", "ita.2", "fra.2"):
+            k = h["kaynak_eslestirmeleri"][lig][0]
+            self.assertTrue(k["sadece_gecmis"])
+            self.assertFalse(k["aktif"])
+            self.assertEqual(k["sezon"], "2025-26")
+
+    def test_37_gecmis_kaynagi_fikstur_engeli(self):
+        h = dunya_merkezi.json_oku(dunya_merkezi.LIG_HARITASI)
+        k = h["kaynak_eslestirmeleri"]["eng.3"][0]
+        h["kaynak_eslestirmeleri"] = {"eng.3": [k]}
+        mac = dict(ornek_mac(), lig_kodu="eng.3")
+        fikstur = dict(ornek_mac("SCHEDULED"), lig_kodu="eng.3")
+        with patch.object(dunya_merkezi, "json_oku", return_value=h):
+            with patch.object(dunya_merkezi, "kaynak_maclarini_al", return_value={"maclar": [mac, fikstur]}):
+                maclar, raporlar, _ = dunya_merkezi.pilot_verileri_topla()
+        self.assertEqual(len(maclar), 1)
+        self.assertEqual(maclar[0]["durum"], "FINISHED")
+        self.assertEqual(raporlar[0]["bankaya_aday_fikstur"], 0)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -6,6 +6,13 @@ import unicodedata
 from datetime import datetime, timezone
 
 
+PASIF_ARSIV_LIGLERI = frozenset({"rou.1", "rus.1", "fin.1"})
+
+
+def pasif_arsiv_ligi(kod):
+    return isinstance(kod, str) and kod.strip().lower() in PASIF_ARSIV_LIGLERI
+
+
 def normalize(deger):
     metin = str(deger or "").strip().casefold()
     metin = metin.replace("ı", "i")

@@ -1,64 +1,276 @@
 {
-  "surum": "DVM-1.2",
+  "surum": "DVM-2.1",
   "aktif": false,
   "ana_sistem_baglantisi": false,
   "otomatik_aktivasyon": false,
   "ucretli_kaynak": false,
   "ligler": [
-    {"kod":"eng.3","ulke":"İngiltere","lig":"League One"},
-    {"kod":"eng.4","ulke":"İngiltere","lig":"League Two"},
-    {"kod":"sco.1","ulke":"İskoçya","lig":"Premiership"},
-    {"kod":"esp.2","ulke":"İspanya","lig":"Segunda Division"},
-    {"kod":"ita.2","ulke":"İtalya","lig":"Serie B"},
-    {"kod":"fra.2","ulke":"Fransa","lig":"Ligue 2"},
-    {"kod":"eng.1","ulke":"İngiltere","lig":"Premier League"},
-    {"kod":"ger.1","ulke":"Almanya","lig":"Bundesliga"},
-    {"kod":"eng.2","ulke":"İngiltere","lig":"Championship"},
-    {"kod":"ger.2","ulke":"Almanya","lig":"2. Bundesliga"},
-    {"kod":"esp.1","ulke":"İspanya","lig":"La Liga"},
-    {"kod":"fra.1","ulke":"Fransa","lig":"Ligue 1"},
-    {"kod":"ita.1","ulke":"İtalya","lig":"Serie A"},
-    {"kod":"ned.1","ulke":"Hollanda","lig":"Eredivisie"},
-    {"kod":"por.1","ulke":"Portekiz","lig":"Primeira Liga"},
-    {"kod":"rou.1","ulke":"Romanya","lig":"SuperLiga"},
-    {"kod":"cze.1","ulke":"Çekya","lig":"First League"},
-    {"kod":"cro.1","ulke":"Hırvatistan","lig":"HNL"},
-    {"kod":"srb.1","ulke":"Sırbistan","lig":"SuperLiga"},
-    {"kod":"hun.1","ulke":"Macaristan","lig":"NB I"},
-    {"kod":"fin.1","ulke":"Finlandiya","lig":"Veikkausliiga"},
-    {"kod":"isl.1","ulke":"İzlanda","lig":"Premier League"},
-    {"kod":"bul.1","ulke":"Bulgaristan","lig":"First League"},
-    {"kod":"svk.1","ulke":"Slovakya","lig":"First League"},
-    {"kod":"svn.1","ulke":"Slovenya","lig":"PrvaLiga"},
-    {"kod":"ukr.1","ulke":"Ukrayna","lig":"Premier League"},
-    {"kod":"rus.1","ulke":"Rusya","lig":"Premier League"},
-    {"kod":"cyp.1","ulke":"Kıbrıs","lig":"First Division"},
-    {"kod":"isr.1","ulke":"İsrail","lig":"Premier League"},
-    {"kod":"alb.1","ulke":"Arnavutluk","lig":"Superliga"},
-    {"kod":"bih.1","ulke":"Bosna Hersek","lig":"Premier League"},
-    {"kod":"wal.1","ulke":"Galler","lig":"Cymru Premier"},
-    {"kod":"nir.1","ulke":"Kuzey İrlanda","lig":"Premiership"},
-    {"kod":"geo.1","ulke":"Gürcistan","lig":"Erovnuli Liga"},
-    {"kod":"arm.1","ulke":"Ermenistan","lig":"Premier League"},
-    {"kod":"aze.1","ulke":"Azerbaycan","lig":"Premier League"},
-    {"kod":"kaz.1","ulke":"Kazakistan","lig":"Premier League"},
-    {"kod":"blr.1","ulke":"Belarus","lig":"Premier League"},
-    {"kod":"est.1","ulke":"Estonya","lig":"Meistriliiga"},
-    {"kod":"lva.1","ulke":"Letonya","lig":"Virsliga"},
-    {"kod":"ltu.1","ulke":"Litvanya","lig":"A Lyga"},
-    {"kod":"lux.1","ulke":"Lüksemburg","lig":"National Division"},
-    {"kod":"mlt.1","ulke":"Malta","lig":"Premier League"},
-    {"kod":"mda.1","ulke":"Moldova","lig":"Super Liga"},
-    {"kod":"mne.1","ulke":"Karadağ","lig":"First League"},
-    {"kod":"mkd.1","ulke":"Kuzey Makedonya","lig":"First League"},
-    {"kod":"kos.1","ulke":"Kosova","lig":"Superleague"},
-    {"kod":"fro.1","ulke":"Faroe Adaları","lig":"Premier League"},
-    {"kod":"and.1","ulke":"Andorra","lig":"Primera Divisio"},
-    {"kod":"smr.1","ulke":"San Marino","lig":"Campionato"},
-    {"kod":"gib.1","ulke":"Cebelitarık","lig":"Football League"}
+    {
+      "kod": "eng.3",
+      "ulke": "İngiltere",
+      "lig": "League One"
+    },
+    {
+      "kod": "eng.4",
+      "ulke": "İngiltere",
+      "lig": "League Two"
+    },
+    {
+      "kod": "sco.1",
+      "ulke": "İskoçya",
+      "lig": "Premiership"
+    },
+    {
+      "kod": "esp.2",
+      "ulke": "İspanya",
+      "lig": "Segunda Division"
+    },
+    {
+      "kod": "ita.2",
+      "ulke": "İtalya",
+      "lig": "Serie B"
+    },
+    {
+      "kod": "fra.2",
+      "ulke": "Fransa",
+      "lig": "Ligue 2"
+    },
+    {
+      "kod": "eng.1",
+      "ulke": "İngiltere",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "ger.1",
+      "ulke": "Almanya",
+      "lig": "Bundesliga"
+    },
+    {
+      "kod": "eng.2",
+      "ulke": "İngiltere",
+      "lig": "Championship"
+    },
+    {
+      "kod": "ger.2",
+      "ulke": "Almanya",
+      "lig": "2. Bundesliga"
+    },
+    {
+      "kod": "esp.1",
+      "ulke": "İspanya",
+      "lig": "La Liga"
+    },
+    {
+      "kod": "fra.1",
+      "ulke": "Fransa",
+      "lig": "Ligue 1"
+    },
+    {
+      "kod": "ita.1",
+      "ulke": "İtalya",
+      "lig": "Serie A"
+    },
+    {
+      "kod": "ned.1",
+      "ulke": "Hollanda",
+      "lig": "Eredivisie"
+    },
+    {
+      "kod": "por.1",
+      "ulke": "Portekiz",
+      "lig": "Primeira Liga"
+    },
+    {
+      "kod": "rou.1",
+      "ulke": "Romanya",
+      "lig": "SuperLiga",
+      "durum": "PASIF_ARSIV"
+    },
+    {
+      "kod": "cze.1",
+      "ulke": "Çekya",
+      "lig": "First League"
+    },
+    {
+      "kod": "cro.1",
+      "ulke": "Hırvatistan",
+      "lig": "HNL"
+    },
+    {
+      "kod": "srb.1",
+      "ulke": "Sırbistan",
+      "lig": "SuperLiga"
+    },
+    {
+      "kod": "hun.1",
+      "ulke": "Macaristan",
+      "lig": "NB I"
+    },
+    {
+      "kod": "fin.1",
+      "ulke": "Finlandiya",
+      "lig": "Veikkausliiga",
+      "durum": "PASIF_ARSIV"
+    },
+    {
+      "kod": "isl.1",
+      "ulke": "İzlanda",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "bul.1",
+      "ulke": "Bulgaristan",
+      "lig": "First League"
+    },
+    {
+      "kod": "svk.1",
+      "ulke": "Slovakya",
+      "lig": "First League"
+    },
+    {
+      "kod": "svn.1",
+      "ulke": "Slovenya",
+      "lig": "PrvaLiga"
+    },
+    {
+      "kod": "ukr.1",
+      "ulke": "Ukrayna",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "rus.1",
+      "ulke": "Rusya",
+      "lig": "Premier League",
+      "durum": "PASIF_ARSIV"
+    },
+    {
+      "kod": "cyp.1",
+      "ulke": "Kıbrıs",
+      "lig": "First Division"
+    },
+    {
+      "kod": "isr.1",
+      "ulke": "İsrail",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "alb.1",
+      "ulke": "Arnavutluk",
+      "lig": "Superliga"
+    },
+    {
+      "kod": "bih.1",
+      "ulke": "Bosna Hersek",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "wal.1",
+      "ulke": "Galler",
+      "lig": "Cymru Premier"
+    },
+    {
+      "kod": "nir.1",
+      "ulke": "Kuzey İrlanda",
+      "lig": "Premiership"
+    },
+    {
+      "kod": "geo.1",
+      "ulke": "Gürcistan",
+      "lig": "Erovnuli Liga"
+    },
+    {
+      "kod": "arm.1",
+      "ulke": "Ermenistan",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "aze.1",
+      "ulke": "Azerbaycan",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "kaz.1",
+      "ulke": "Kazakistan",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "blr.1",
+      "ulke": "Belarus",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "est.1",
+      "ulke": "Estonya",
+      "lig": "Meistriliiga"
+    },
+    {
+      "kod": "lva.1",
+      "ulke": "Letonya",
+      "lig": "Virsliga"
+    },
+    {
+      "kod": "ltu.1",
+      "ulke": "Litvanya",
+      "lig": "A Lyga"
+    },
+    {
+      "kod": "lux.1",
+      "ulke": "Lüksemburg",
+      "lig": "National Division"
+    },
+    {
+      "kod": "mlt.1",
+      "ulke": "Malta",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "mda.1",
+      "ulke": "Moldova",
+      "lig": "Super Liga"
+    },
+    {
+      "kod": "mne.1",
+      "ulke": "Karadağ",
+      "lig": "First League"
+    },
+    {
+      "kod": "mkd.1",
+      "ulke": "Kuzey Makedonya",
+      "lig": "First League"
+    },
+    {
+      "kod": "kos.1",
+      "ulke": "Kosova",
+      "lig": "Superleague"
+    },
+    {
+      "kod": "fro.1",
+      "ulke": "Faroe Adaları",
+      "lig": "Premier League"
+    },
+    {
+      "kod": "and.1",
+      "ulke": "Andorra",
+      "lig": "Primera Divisio"
+    },
+    {
+      "kod": "smr.1",
+      "ulke": "San Marino",
+      "lig": "Campionato"
+    },
+    {
+      "kod": "gib.1",
+      "ulke": "Cebelitarık",
+      "lig": "Football League"
+    },
+    {
+      "kod": "ger.3",
+      "ulke": "Almanya",
+      "lig": "3. Liga"
+    }
   ],
   "kaynak_eslestirmeleri": {
-        "eng.2": [
+    "eng.2": [
       {
         "kaynak": "OpenFootball",
         "dosya": "en.2.json",
@@ -118,7 +330,7 @@
         "aktif": false
       }
     ],
-        "ger.2": [
+    "ger.2": [
       {
         "kaynak": "OpenLigaDB",
         "kaynak_kodu": "bl2",
@@ -128,7 +340,7 @@
         "aktif": false
       }
     ],
-        "cze.1": [
+    "cze.1": [
       {
         "kaynak": "OpenFootball-Europe",
         "dosya": "czech-republic_2024-25_cz1.json",
@@ -178,30 +390,79 @@
         "aktif": false
       }
     ],
-    "rou.1": [
+    "eng.3": [
       {
-        "kaynak": "Football-Data",
-        "dosya": "ROU.csv",
-        "saat_dilimi": "Europe/Bucharest",
-        "durum": "TEST_BEKLIYOR",
-        "aktif": false
-      }
-    ],
-    "fin.1": [
-      {
-        "kaynak": "Football-Data",
-        "dosya": "FIN.csv",
-        "saat_dilimi": "Europe/Helsinki",
-        "durum": "TEST_BEKLIYOR",
-        "aktif": false
-      }
-    ],
-    "rus.1": [
-      {
-        "kaynak": "Football-Data",
-        "dosya": "RUS.csv",
-        "saat_dilimi": "Europe/Moscow",
+        "kaynak": "OpenFootball",
+        "dosya": "en.3.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/London",
         "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "eng.4": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "en.4.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/London",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "sco.1": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "sco.1.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/London",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "esp.2": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "es.2.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/Madrid",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "ita.2": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "it.2.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/Rome",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "fra.2": [
+      {
+        "kaynak": "OpenFootball",
+        "dosya": "fr.2.json",
+        "sezon": "2025-26",
+        "saat_dilimi": "Europe/Paris",
+        "durum": "SAAT_DILIMI_DOGRULAMA_BEKLIYOR",
+        "aktif": false,
+        "sadece_gecmis": true
+      }
+    ],
+    "ger.3": [
+      {
+        "kaynak": "OpenLigaDB",
+        "kaynak_kodu": "bl3",
+        "sezon": 2026,
+        "saat_dilimi": "Europe/Berlin",
+        "durum": "GUNCELLIK_TESTI_BEKLIYOR",
         "aktif": false
       }
     ]
@@ -230,5 +491,10 @@
     "saat_uydurma": false,
     "kaynak_dogrulama_zorunlu": true,
     "yayin_izni_dogrulama_zorunlu": true
-  }
+  },
+  "pasif_arsiv_ligleri": [
+    "fin.1",
+    "rou.1",
+    "rus.1"
+  ]
 }

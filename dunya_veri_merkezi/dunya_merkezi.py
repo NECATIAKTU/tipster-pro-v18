@@ -1,4 +1,4 @@
-# DUNYA VERI MERKEZI V1.2
+# DUNYA VERI MERKEZI V2.1
 # Bagimsiz veri merkezi yonetim motoru
 
 import json
@@ -8,7 +8,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 
 from kaynaklar import tum_kaynaklari_kontrol
-from dogrulama import kayitlari_dogrula
+from dogrulama import kayitlari_dogrula, pasif_arsiv_ligi, PASIF_ARSIV_LIGLERI
 
 from veri_toplayici import (
     openligadb_maclari,
@@ -91,7 +91,14 @@ def ligleri_kontrol():
     if not isinstance(eslestirmeler, dict):
         raise ValueError("Gecersiz kaynak haritasi")
 
+    if set(harita.get("pasif_arsiv_ligleri", [])) != PASIF_ARSIV_LIGLERI:
+        raise ValueError("Pasif arsiv politikasi uyumsuz")
+
     for kod, kaynaklar in eslestirmeler.items():
+        if pasif_arsiv_ligi(kod):
+            raise ValueError("Pasif arsiv kaynak eslestirmesi: " + kod)
+        if kod not in kodlar:
+            raise ValueError("Haritada olmayan lig: " + kod)
         if not isinstance(kaynaklar, list):
             raise ValueError("Gecersiz kaynak listesi")
 
@@ -106,13 +113,14 @@ def ligleri_kontrol():
         "toplam_ulke": len({
             lig["ulke"] for lig in ligler
         }),
-        "aday_ligler": ligler,
+        "aday_ligler": [l for l in ligler if not pasif_arsiv_ligi(l["kod"])],
+        "pasif_arsiv_ligleri": sorted(PASIF_ARSIV_LIGLERI),
         "aktif_lig": 0,
         "eslestirilen_lig": len(
             kodlar.intersection(eslestirmeler)
         ),
         "eslestirme_bekleyen": sorted(
-            kodlar.difference(eslestirmeler)
+            kodlar.difference(eslestirmeler).difference(PASIF_ARSIV_LIGLERI)
         ),
         "pilot_lig": len(eslestirmeler),
         "durum": "BAGIMSIZ_TEST"
@@ -120,6 +128,8 @@ def ligleri_kontrol():
 
 
 def kaynak_maclarini_al(kod, kaynak):
+    if pasif_arsiv_ligi(kod):
+        raise PermissionError("Pasif arsiv ligi")
     ad = kaynak["kaynak"]
 
     if ad == "OpenLigaDB":
@@ -149,6 +159,7 @@ def kaynak_maclarini_al(kod, kaynak):
 
 
 def pilot_verileri_topla():
+    ligleri_kontrol()
     harita = json_oku(LIG_HARITASI)
     guvenlik_kontrol(harita)
 
@@ -219,23 +230,27 @@ def pilot_verileri_topla():
                     == "SAAT_DILIMI_DOGRULAMA_BEKLIYOR"
                 )
 
+                kabul_baslangic = len(maclar)
                 if saat_onayi_bekliyor:
                     for mac in kayitlar:
                         if mac["durum"] == "FINISHED":
                             gecmis_mac = dict(mac)
                             gecmis_mac["tarih"] = (
-                                str(mac["tarih"])[:10]
+                                mac.get("yerel_tarih") or str(mac["tarih"])[:10]
                             )
                             maclar.append(gecmis_mac)
                 else:
-                    maclar.extend(kayitlar)
+                    maclar.extend(m for m in kayitlar if not kaynak.get("sadece_gecmis") or m["durum"] == "FINISHED")
 
+                kabul = maclar[kabul_baslangic:]
                 raporlar.append({
                     "lig_kodu": kod,
                     "kaynak": ad,
                     "durum": durum,
                     "gecmis": gecmis,
                     "fikstur": fikstur,
+                    "bankaya_aday_gecmis": sum(m["durum"] == "FINISHED" for m in kabul),
+                    "bankaya_aday_fikstur": sum(m["durum"] == "SCHEDULED" for m in kabul),
                     "saat_bekleyen": sonuc.get(
                         "saat_bekleyen", 0
                     ),
@@ -267,7 +282,7 @@ def pilot_verileri_topla():
 
 
 def veri_merkezi_calistir(pilot=False):
-    print("DUNYA VERI MERKEZI V1.1")
+    print("DUNYA VERI MERKEZI V2.1")
     print("Ana sisteme baglanti yok")
 
     lig_raporu = ligleri_kontrol()
@@ -281,7 +296,7 @@ def veri_merkezi_calistir(pilot=False):
     )
 
     rapor = {
-        "surum": "DVM-1.1",
+        "surum": "DVM-2.1",
         "tarih_utc": datetime.now(
             timezone.utc
         ).isoformat(),

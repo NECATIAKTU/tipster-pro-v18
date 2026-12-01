@@ -42,9 +42,9 @@ def kaynak_kontrol(kod, kaynak):
         "hata": None,
     }
     if kod == "football_data":
-        if os.getenv("DVM_FOOTBALL_DATA_IZIN") != "1":
-            sonuc["durum"] = "INDIRME_IZNI_BEKLIYOR"
-            return sonuc
+        # Toplayici ile ayni kapali indirme politikasi.
+        sonuc["durum"] = "INDIRME_IZNI_BEKLIYOR"
+        return sonuc
     try:
         istek = Request(
             kaynak["url"],

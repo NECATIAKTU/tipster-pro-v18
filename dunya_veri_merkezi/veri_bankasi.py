@@ -10,7 +10,8 @@ from dogrulama import (
     mac_dogrula,
     mac_anahtari,
     tarih_dogrula,
-    kayitlari_dogrula
+    kayitlari_dogrula,
+    pasif_arsiv_ligi
 )
 
 BASE = Path(__file__).resolve().parent
@@ -85,9 +86,11 @@ def kaynak_ekle(eski, yeni):
 def banka_guncelle(maclar):
     banka = banka_oku()
 
-    kontrol = kayitlari_dogrula(maclar)
+    izinli = [m for m in maclar if not (isinstance(m, dict) and pasif_arsiv_ligi(m.get("lig_kodu")))]
+    kontrol = kayitlari_dogrula(izinli)
 
     rapor = {
+        "pasif_arsiv_reddedilen": len(maclar) - len(izinli),
         "yeni_gecmis": 0,
         "yeni_fikstur": 0,
         "tekrar": kontrol["tekrar"],
@@ -212,6 +215,8 @@ def banka_guncelle(maclar):
     for anahtar, mac in list(
         banka["fikstur"].items()
     ):
+        if pasif_arsiv_ligi(mac.get("lig_kodu")):
+            continue
         tarih = tarih_dogrula(mac["tarih"])
 
         if tarih is None or tarih <= now:
@@ -233,13 +238,13 @@ def banka_guncelle(maclar):
     )
 
     rapor["kullanilabilir_gecmis"] = sum(
-        k not in banka["karantina"]
-        for k in banka["gecmis"]
+        k not in banka["karantina"] and not pasif_arsiv_ligi(m.get("lig_kodu"))
+        for k, m in banka["gecmis"].items()
     )
 
     rapor["kullanilabilir_fikstur"] = sum(
-        k not in banka["karantina"]
-        for k in banka["fikstur"]
+        k not in banka["karantina"] and not pasif_arsiv_ligi(m.get("lig_kodu"))
+        for k, m in banka["fikstur"].items()
     )
 
     return rapor
@@ -261,7 +266,8 @@ def banka_kalite_raporu():
     banka = banka_oku()
 
     rapor = {
-        "surum": "DVM-1.9",
+        "surum": "DVM-2.1",
+        "pasif_arsiv": {},
         "ana_sistem_baglantisi": False,
         "guncelleme": banka.get("guncelleme"),
         "ligler": {},
@@ -278,6 +284,10 @@ def banka_kalite_raporu():
                 continue
 
             lig = mac.get("lig_kodu") or "BILINMIYOR"
+            if pasif_arsiv_ligi(lig):
+                arsiv = rapor["pasif_arsiv"].setdefault(lig, {"gecmis": 0, "fikstur": 0})
+                arsiv[alan] += 1
+                continue
             sezon = mac.get("sezon") or "BILINMIYOR"
             kaynak = mac.get("kaynak") or "BILINMIYOR"
 
@@ -326,6 +336,8 @@ def banka_kalite_raporu():
                 bilgi["en_yeni"] = gun
 
     return rapor
+
+
 if __name__ == "__main__":
     print(json.dumps(
         banka_ozet(),

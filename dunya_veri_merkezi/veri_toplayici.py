@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import quote, urlparse
 from zoneinfo import ZoneInfo
 
-from dogrulama import kayitlari_dogrula
+from dogrulama import kayitlari_dogrula, pasif_arsiv_ligi
 
 TIMEOUT = 25
 
@@ -63,6 +63,8 @@ def openligadb_ligleri():
 
 
 def openligadb_maclari(kod, sezon, lig_kodu):
+    if pasif_arsiv_ligi(lig_kodu):
+        raise PermissionError("Pasif arsiv ligi")
     url = (
         OPENLIGA + "/getmatchdata/"
         + quote(str(kod), safe="")
@@ -148,6 +150,8 @@ def openfootball_maclari(
     sezon, dosya, lig_kodu, saat_dilimi,
     avrupa=False
 ):
+    if pasif_arsiv_ligi(lig_kodu):
+        raise PermissionError("Pasif arsiv ligi")
     taban = (
         OPENFOOTBALL_EUROPE
         if avrupa else OPENFOOTBALL
@@ -232,6 +236,7 @@ def openfootball_maclari(
                 "ev_gol": ev_gol,
                 "dep_gol": dep_gol,
                 "durum": durum,
+                "yerel_tarih": m["date"],
                 "kaynak": "OpenFootball-Europe" if avrupa else "OpenFootball"
             })
 
@@ -268,6 +273,8 @@ def tarih_oku(metin):
 def football_data_maclari(
     dosya, lig_kodu, saat_dilimi
 ):
+    if pasif_arsiv_ligi(lig_kodu):
+        raise PermissionError("Pasif arsiv ligi")
     if dosya.startswith("mmz4281/"):
         url = "https://www.football-data.co.uk/" + dosya
     else:
@@ -380,33 +387,6 @@ def kaynak_testi():
                 "Europe/London"
             )
         ),
-        (
-            "Football-Data",
-            "rou.1",
-            lambda: football_data_maclari(
-                "ROU.csv",
-                "rou.1",
-                "Europe/Bucharest"
-            )
-        ),
-        (
-            "Football-Data",
-            "fin.1",
-            lambda: football_data_maclari(
-                "FIN.csv",
-                "fin.1",
-                "Europe/Helsinki"
-            )
-        ),
-        (
-            "Football-Data",
-            "rus.1",
-            lambda: football_data_maclari(
-                "RUS.csv",
-                "rus.1",
-                "Europe/Moscow"
-            )
-        )
     ]
 
     for ad, lig, fonksiyon in testler:
