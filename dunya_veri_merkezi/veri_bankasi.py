@@ -137,7 +137,8 @@ def banka_guncelle(maclar):
 
                 else:
                     kaynak_ekle(eski, mac)
-
+                    if not eski.get("sezon") and mac.get("sezon"):
+                        eski["sezon"] = mac["sezon"]
                     if (
                         tarih_dogrula(eski["tarih"]) is None
                         and tarih_dogrula(mac["tarih"]) is not None
@@ -180,6 +181,8 @@ def banka_guncelle(maclar):
 
                 else:
                     kaynak_ekle(eski, mac)
+                    if not eski.get("sezon") and mac.get("sezon"):
+                        eski["sezon"] = mac["sezon"]
                     rapor["tekrar"] += 1
 
             else:
