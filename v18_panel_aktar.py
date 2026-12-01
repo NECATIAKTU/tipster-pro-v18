@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 from v18_sonuc_takip import kimlik, utc
+from dvm_entegrasyon import PREFIX
 
 LINES = tuple(f'{i}.5_ust' for i in range(1, 7))
 CHOICES = {'RISKLI', *(f'{i}.5 UST' for i in range(1, 7))}
@@ -27,6 +28,8 @@ def convert(archive, now, fikstur=None):
         if not key or key in seen or kimlik(match) != key:
             raise ValueError(f'Geçersiz veya tekrarlı kimlik: {key}')
         seen.add(key)
+        if fikstur is not None and key.startswith(PREFIX) and key not in guncel_saatler:
+            continue
         start = guncel_saatler.get(key, utc(match.get('tarih')))
         if start is None:
             raise ValueError(f'Geçersiz maç tarihi: {key}')

@@ -64,6 +64,18 @@ for dosya in sorted(Path(".").glob("lig_kaynak_raporu_*.json")):
 
     except (OSError, ValueError, TypeError):
         continue
+# The bridge owns only ger.3, and only when no ESPN archive for it exists.
+# All other ESPN leagues are unchanged; outside the production opt-in no change.
+if os.environ.get("TIPSTER_DVM_KOPRU") == "1":
+    try:
+        _archive = Path(__file__).resolve().parent / "v18_tahmin_arsivi.json"
+        _records = json.loads(_archive.read_text(encoding="utf-8")) if _archive.exists() else []
+        if not isinstance(_records, list): raise ValueError("arsiv bicimi")
+        _espn_ger3 = any(isinstance(r, dict) and (r.get("mac") or {}).get("lig_kodu") == "ger.3" and not str(r.get("kimlik", "")).startswith("ger.3|dvm-ol-") for r in _records)
+        if not _espn_ger3:
+            LIGLER.pop("ger.3", None)
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass  # Preserve the existing ESPN configuration on archive error.
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer/{league}/scoreboard"
 OUTPUT = "gelecek_maclar.json"
 GUN_SAYISI = 30  # Maximum look-ahead; actual scan window configurable below

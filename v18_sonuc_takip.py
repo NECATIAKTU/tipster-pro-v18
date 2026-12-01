@@ -12,6 +12,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from gercek_tahmin_v18 import get_json
+import dvm_entegrasyon as dvm
 
 ARSIV = Path('v18_tahmin_arsivi.json')
 SONUCLAR = Path('v18_dogrulanan_sonuclar.json')
@@ -220,6 +221,8 @@ def espn_sonuclari(archive, fetch=None, now=None):
         if not isinstance(record, dict) or record.get('durum') == 'DOGRULANDI':
             continue
         match = record.get('mac') or {}
+        if str(record.get('kimlik','')).startswith(dvm.PREFIX):
+            continue
         start = utc(match.get('tarih'))
         league = match.get('lig_kodu')
         if start and isinstance(league, str) and league and start <= now:
@@ -277,6 +280,7 @@ def kontrol(fetch=None, now=None):
     if not isinstance(archive, list):
         raise ValueError('Arsiv JSON listesi olmali')
     found = espn_sonuclari(archive, fetch=fetch, now=now)
+    found.update(dvm.results(archive, now))
     output = []
     for record in archive:
         if not isinstance(record, dict):

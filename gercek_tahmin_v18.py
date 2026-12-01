@@ -13,6 +13,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from fikstur_yeni import LIGLER
+import dvm_entegrasyon as dvm
 from gol_modeli import mac_analizi, bos_takim, negatif_binom_ust
 from tahmin_motoru import otomatik_eslestir, indeks_olustur, tarih_utc
 from kalici_veri_bankasi_v2 import BANKA
@@ -66,7 +67,7 @@ def banka_lig_kayitlari(records, lig, now, days):
 
             key = record["id"]
 
-            if not key or key in seen:
+            if not key or key in seen or str(key).startswith(dvm.PREFIX):
                 continue
 
             hg = record["ev_gol"]
@@ -238,14 +239,24 @@ def produce(fixture, now, days=90, fetch=get_json):
         if kickoff is None or kickoff <= now:
             status['BASLAMIS_VEYA_TARIHSIZ'] += 1; continue
         league = match.get('lig_kodu')
-        if league not in LIGLER:
+        if league not in LIGLER and not (league == dvm.LIG and match.get('kaynak') == 'OpenLigaDB' and str(match.get('id','')).startswith(dvm.PREFIX) and os.environ.get('DVM_SNAPSHOT')):
             status['LIG_BILINMIYOR'] += 1; continue
         by_league[league].append(match)
     predictions = []
     audit = {}
     for league, fixtures in sorted(by_league.items()):
-        teams, provenance = historical_stats(league, now, days, fetch)
-        audit[league] = {'lig': LIGLER[league], **provenance, 'takim_sayisi': len(teams)}
+        is_dvm = league == dvm.LIG and league not in LIGLER
+        label = dvm.AD if is_dvm else LIGLER[league]
+        if is_dvm:
+            try:
+                teams, provenance = dvm.history(now, days)
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                status['DVM_VERI_EKSIK'] += len(fixtures)
+                audit[league] = {'lig': label, 'durum': 'DVM_VERI_EKSIK', 'hata': str(exc)}
+                continue
+        else:
+            teams, provenance = historical_stats(league, now, days, fetch)
+        audit[league] = {'lig': label, **provenance, 'takim_sayisi': len(teams)}
         # Partial source failures cannot be silently treated as complete history.
         if provenance['hata_gunu'] > max(2, days // 10) or provenance['tamamlanmis_mac'] < 10:
             status['GECMIS_VERI_EKSIK'] += len(fixtures)
@@ -282,16 +293,18 @@ def produce(fixture, now, days=90, fetch=get_json):
                 }
             predictions.append({
                 'id': match.get('id'), 'tarih': match['tarih'], 'lig_kodu': league,
-                'lig': LIGLER[league], 'ev_sahibi': match['ev_sahibi'],
+                'lig': label, 'ev_sahibi': match['ev_sahibi'],
                 'deplasman': match['deplasman'], 'istatistik_ev': home,
                 'istatistik_deplasman': away, 'tahmin': result,
                 'hesaplama_zamani_utc': now.isoformat(),
                 'veri_kaynagi': (
+                    'OpenLigaDB / DVM' if is_dvm else
                     'ESPN + Kalici Veri Bankasi V2'
                     if provenance['banka_eklenen'] > 0
                     else 'ESPN tamamlanmis mac skorlari'
                 ),
                 'banka_eklenen': provenance['banka_eklenen'],
+                'dvm_eklenen': provenance.get('dvm_eklenen', 0),
                 'gecmis_gun': days, 'kaynak_mac_sayisi': provenance['tamamlanmis_mac'],
                 'gol_gecmisi': {
                 'ev': teams[home]['son_maclar'],

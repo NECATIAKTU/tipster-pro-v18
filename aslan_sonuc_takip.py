@@ -299,7 +299,9 @@ def v18_skor_haritasi():
         if not mac_id:
             continue
 
-        if sonuc.get("kaynak") != "ESPN":
+        if sonuc.get("kaynak") not in ("ESPN", "OpenLigaDB"):
+            continue
+        if (sonuc.get("kaynak") == "OpenLigaDB") != mac_id.startswith("ger.3|dvm-ol-"):
             continue
 
         if sonuc.get("durum") != "TAMAMLANDI":
@@ -317,7 +319,7 @@ def v18_skor_haritasi():
         harita[mac_id] = {
             "skor": str(ev) + "-" + str(dep),
             "toplam_gol": ev + dep,
-            "kaynak": "ESPN"
+            "kaynak": sonuc["kaynak"]
         }
 
     return harita
