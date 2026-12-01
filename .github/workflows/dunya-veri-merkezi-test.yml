@@ -47,6 +47,8 @@ jobs:
           restore-keys: |
             dvm-banka-
       - name: Pilot veri toplama ve banka testi
+        env:
+          DVM_FOOTBALL_DATA_IZIN: '0'
         run: |
           python dunya_veri_merkezi/dunya_merkezi.py --pilot
 
