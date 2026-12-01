@@ -30,6 +30,11 @@ OPENFOOTBALL_EUROPE = (
 def veri_getir(url):
     alan = (urlparse(url).hostname or "").lower()
     if alan == "football-data.co.uk" or alan.endswith(".football-data.co.uk"):
+        from indirme_kontrol import indirme_uygun
+
+        if not indirme_uygun("football_data"):
+            raise PermissionError("Haftalik indirme siniri")
+
         raise PermissionError("Football-Data indirmeleri kapali")
     istek = Request(
         url,
