@@ -2,6 +2,7 @@
 # Bagimsiz kaynak kontrol modulu
 
 import json
+import os
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
 
@@ -40,7 +41,10 @@ def kaynak_kontrol(kod, kaynak):
         "veri_sayisi": 0,
         "hata": None,
     }
-
+    if kod == "football_data":
+        if os.getenv("DVM_FOOTBALL_DATA_IZIN") != "1":
+            sonuc["durum"] = "INDIRME_IZNI_BEKLIYOR"
+            return sonuc
     try:
         istek = Request(
             kaynak["url"],
