@@ -257,7 +257,75 @@ def banka_ozet():
         "guncelleme": banka["guncelleme"]
     }
 
+def banka_kalite_raporu():
+    banka = banka_oku()
 
+    rapor = {
+        "surum": "DVM-1.9",
+        "ana_sistem_baglantisi": False,
+        "guncelleme": banka.get("guncelleme"),
+        "ligler": {},
+        "sezonlar": {},
+        "kaynaklar": {},
+        "sezon_eksik": 0,
+        "tarih_hatali": 0,
+        "karantina": len(banka["karantina"])
+    }
+
+    for alan in ("gecmis", "fikstur"):
+        for anahtar, mac in banka[alan].items():
+            if anahtar in banka["karantina"]:
+                continue
+
+            lig = mac.get("lig_kodu") or "BILINMIYOR"
+            sezon = mac.get("sezon") or "BILINMIYOR"
+            kaynak = mac.get("kaynak") or "BILINMIYOR"
+
+            bilgi = rapor["ligler"].setdefault(lig, {
+                "gecmis": 0,
+                "fikstur": 0,
+                "sezon_eksik": 0,
+                "en_eski": None,
+                "en_yeni": None
+            })
+
+            bilgi[alan] += 1
+
+            if sezon == "BILINMIYOR":
+                rapor["sezon_eksik"] += 1
+                bilgi["sezon_eksik"] += 1
+
+            sezon_bilgi = rapor["sezonlar"].setdefault(
+                sezon, {"gecmis": 0, "fikstur": 0}
+            )
+            sezon_bilgi[alan] += 1
+
+            kaynak_bilgi = rapor["kaynaklar"].setdefault(
+                kaynak, {"gecmis": 0, "fikstur": 0}
+            )
+            kaynak_bilgi[alan] += 1
+
+            tarih = tarih_dogrula(
+                mac.get("tarih"),
+                sadece_tarih=(alan == "gecmis")
+            )
+
+            if tarih is None:
+                rapor["tarih_hatali"] += 1
+                continue
+
+            if isinstance(tarih, datetime):
+                tarih = tarih.date()
+
+            gun = tarih.isoformat()
+
+            if bilgi["en_eski"] is None or gun < bilgi["en_eski"]:
+                bilgi["en_eski"] = gun
+
+            if bilgi["en_yeni"] is None or gun > bilgi["en_yeni"]:
+                bilgi["en_yeni"] = gun
+
+    return rapor
 if __name__ == "__main__":
     print(json.dumps(
         banka_ozet(),
