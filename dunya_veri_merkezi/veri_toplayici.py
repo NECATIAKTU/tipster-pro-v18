@@ -124,6 +124,7 @@ def openligadb_maclari(kod, sezon, lig_kodu):
 
             maclar.append({
                 "kaynak_id": str(m["matchID"]),
+                "sezon": str(sezon),
                 "lig_kodu": lig_kodu,
                 "ev_sahibi": m["team1"]["teamName"],
                 "deplasman": m["team2"]["teamName"],
@@ -223,6 +224,7 @@ def openfootball_maclari(
                     continue
 
             maclar.append({
+                "sezon": str(sezon),
                 "lig_kodu": lig_kodu,
                 "ev_sahibi": m["team1"],
                 "deplasman": m["team2"],
@@ -230,7 +232,7 @@ def openfootball_maclari(
                 "ev_gol": ev_gol,
                 "dep_gol": dep_gol,
                 "durum": durum,
-                "kaynak": "OpenFootball"
+                "kaynak": "OpenFootball-Europe" if avrupa else "OpenFootball"
             })
 
         except (
