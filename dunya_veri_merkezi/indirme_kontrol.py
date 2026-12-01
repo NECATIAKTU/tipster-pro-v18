@@ -14,7 +14,8 @@ BEKLEME_GUNU = 7
 
 def gecmis_oku():
     if not KAYIT.exists():
-        return {}
+        raise FileNotFoundError("Indirme gecmisi bulunamadi")
+    
 
     with KAYIT.open("r", encoding="utf-8") as f:
         veri = json.load(f)
