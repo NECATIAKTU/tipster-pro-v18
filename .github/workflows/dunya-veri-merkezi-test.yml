@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-    contents: write
+  contents: write
 
 concurrency:
   group: dunya-veri-merkezi-test
@@ -16,6 +16,13 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: DVM dal guvenligi
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/dunya-veri-merkezi" ]; then
+            echo "Yanlis dal"
+            exit 1
+          fi
+
       - name: Gelistirme dalini al
         uses: actions/checkout@v6
         with:
@@ -34,10 +41,12 @@ jobs:
       - name: JSON kontrolu
         run: |
           python -m json.tool dunya_veri_merkezi/lig_haritasi.json > /dev/null
+          python -m json.tool dunya_veri_merkezi/indirme_gecmisi.json > /dev/null
 
       - name: 16 guvenlik testi
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
+
       - name: Onceki veri bankasini geri yukle
         if: ${{ hashFiles('dunya_veri_merkezi/veri_bankasi.json') == '' }}
         uses: actions/cache/restore@v5
@@ -46,16 +55,22 @@ jobs:
           key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             dvm-banka-
-      - name: DVM dal guvenligi
-        run: |
-          if [ "$GITHUB_REF" != "refs/heads/dunya-veri-merkezi" ]; then
-            echo "Yanlis dal"
-            exit 1
-          fi
-      - name: Football-Data indirme kilidi
+
+      - name: Football-Data haftalik kontrol
         run: |
           echo "DVM_FOOTBALL_DATA_IZIN=0" >> "$GITHUB_ENV"
-          echo "Football-Data indirmeleri kapali"
+          cd dunya_veri_merkezi
+          python - <<'PY'
+          from indirme_kontrol import indirme_uygun
+
+          if indirme_uygun("football_data"):
+              print("Haftalik sure uygun")
+          else:
+              print("Haftalik indirme siniri aktif")
+
+          print("Football-Data indirmeleri kapali")
+          PY
+
       - name: Pilot veri toplama ve banka testi
         env:
           DVM_FOOTBALL_DATA_IZIN: '0'
@@ -97,12 +112,14 @@ jobs:
 
           assert r["mac_verisi"]["toplanan_kayit"] > 0, "Pilot veri alinamadi"
           PY
+
       - name: Veri bankasini onbellege kaydet
         if: success()
         uses: actions/cache/save@v5
         with:
           path: dunya_veri_merkezi/veri_bankasi.json
-          key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }} 
+          key: dvm-banka-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Test raporlarini ve bankayi sakla
         if: always()
         uses: actions/upload-artifact@v6
@@ -111,8 +128,10 @@ jobs:
           path: |
             dunya_veri_merkezi/rapor.json
             dunya_veri_merkezi/veri_bankasi.json
+            dunya_veri_merkezi/indirme_gecmisi.json
           retention-days: 7
           if-no-files-found: warn
+
       - name: Veri bankasini kalici kaydet
         if: success() && github.ref == 'refs/heads/dunya-veri-merkezi'
         run: |
@@ -120,6 +139,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -f dunya_veri_merkezi/veri_bankasi.json
+          git add -f dunya_veri_merkezi/indirme_gecmisi.json
 
           if git diff --cached --quiet; then
             echo "Degisiklik yok"
