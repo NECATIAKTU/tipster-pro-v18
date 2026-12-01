@@ -213,5 +213,49 @@ class DunyaMerkeziTest(unittest.TestCase):
         )
 
 
+class IndirmeGuvenlikTestleri(unittest.TestCase):
+
+    def test_17_gecmis_dosyasi_yok(self):
+        import indirme_kontrol as ik
+
+        with tempfile.TemporaryDirectory() as klasor:
+            dosya = Path(klasor) / "gecmis.json"
+
+            with patch.object(ik, "KAYIT", dosya):
+                self.assertFalse(
+                    ik.indirme_uygun("football_data")
+                )
+
+    def test_18_haftalik_sinir(self):
+        import indirme_kontrol as ik
+
+        with tempfile.TemporaryDirectory() as klasor:
+            dosya = Path(klasor) / "gecmis.json"
+            dosya.write_text("{}", encoding="utf-8")
+
+            with patch.object(ik, "KAYIT", dosya):
+                self.assertTrue(
+                    ik.indirme_uygun("football_data")
+                )
+
+                ik.indirme_kaydet("football_data")
+
+                self.assertFalse(
+                    ik.indirme_uygun("football_data")
+                )
+
+    def test_19_bozuk_gecmis(self):
+        import indirme_kontrol as ik
+
+        with tempfile.TemporaryDirectory() as klasor:
+            dosya = Path(klasor) / "gecmis.json"
+            dosya.write_text("BOZUK", encoding="utf-8")
+
+            with patch.object(ik, "KAYIT", dosya):
+                self.assertFalse(
+                    ik.indirme_uygun("football_data")
+                )
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
