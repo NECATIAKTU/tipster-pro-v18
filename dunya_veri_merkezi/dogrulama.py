@@ -202,6 +202,11 @@ def kayitlari_dogrula(maclar):
                 eski_skor != yeni_skor
                 or eski["durum"] != mac["durum"]
                 or tarih_cakismasi
+                or (
+                    eski.get("sezon")
+                    and mac.get("sezon")
+                    and eski["sezon"][:4] != mac["sezon"][:4]
+                )
             ):
                 cakismalar.append({
                     "anahtar": anahtar,
