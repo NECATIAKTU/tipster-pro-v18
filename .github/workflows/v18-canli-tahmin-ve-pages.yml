@@ -18,6 +18,8 @@ jobs:
   predict-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 110
+    env:
+      TIPSTER_DVM_KOPRU: '1'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -34,7 +36,7 @@ jobs:
           python-version: '3.11'
 
       - name: V18 cevrimdisi testler
-        run: python -m unittest -v test_gercek_tahmin_v18.py test_v18_panel_aktar.py
+        run: python -m unittest -v test_gercek_tahmin_v18.py test_v18_panel_aktar.py test_dvm_entegrasyon.py
       - name: Yeni lig kaynaklarini dogrula
         continue-on-error: true
         run: python lig_kaynak_dogrulama.py --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
@@ -43,7 +45,14 @@ jobs:
           TIPSTER_FIKSTUR_GUN: '7'
         run: python fikstur_yeni.py
 
+      - name: DVM bagimsiz kaynak koprusu
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python dvm_entegrasyon.py gelecek_maclar.json "$RUNNER_TEMP/dvm_snapshot.json"
+
       - name: Gercek mac gecmisi ve V18 model tahminleri
+        env:
+          DVM_SNAPSHOT: ${{ runner.temp }}/dvm_snapshot.json
         run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
 
       - name: V18 tahminlerini arsivle
@@ -432,6 +441,10 @@ jobs:
             sleep 3
           done
           exit 1
+      - name: DVM veri kapasitesi raporu
+        continue-on-error: true
+        run: python dvm_entegrasyon.py --report gelecek_maclar.json v18_canli_cikti.json panel_tahminler.json site/dvm_raporu.json
+
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
 
