@@ -258,7 +258,12 @@ def tarih_oku(metin):
 def football_data_maclari(
     dosya, lig_kodu, saat_dilimi
 ):
-    ham = veri_getir(FOOTBALL_DATA + dosya)
+    if dosya.startswith("mmz4281/"):
+        url = "https://www.football-data.co.uk/" + dosya
+    else:
+        url = FOOTBALL_DATA + dosya
+
+    ham = veri_getir(url)
 
     try:
         metin = ham.decode("utf-8-sig")
@@ -269,13 +274,18 @@ def football_data_maclari(
         io.StringIO(metin)
     )
 
-    zorunlu = {
-        "Date", "Home", "Away", "HG", "AG"
-    }
+    alanlar = set(okuyucu.fieldnames or [])
 
-    if not zorunlu.issubset(
-        okuyucu.fieldnames or []
-    ):
+    eski_format = {"Date", "Home", "Away", "HG", "AG"}
+    yeni_format = {"Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG"}
+
+    if eski_format.issubset(alanlar):
+        ev_alan, dep_alan = "Home", "Away"
+        ev_gol_alan, dep_gol_alan = "HG", "AG"
+    elif yeni_format.issubset(alanlar):
+        ev_alan, dep_alan = "HomeTeam", "AwayTeam"
+        ev_gol_alan, dep_gol_alan = "FTHG", "FTAG"
+    else:
         raise ValueError("CSV sutunlari uyumsuz")
 
     maclar = []
@@ -287,11 +297,11 @@ def football_data_maclari(
     for m in okuyucu:
         try:
             tarih = tarih_oku(m["Date"].strip())
-            ev_gol = int(m["HG"])
-            dep_gol = int(m["AG"])
+            ev_gol = int(m[ev_gol_alan])
+            dep_gol = int(m[dep_gol_alan])
 
-            ev = m["Home"].strip()
-            dep = m["Away"].strip()
+            ev = m[ev_alan].strip()
+            dep = m[dep_alan].strip()
 
             if not ev or not dep or ev == dep:
                 raise ValueError("Gecersiz takim")
