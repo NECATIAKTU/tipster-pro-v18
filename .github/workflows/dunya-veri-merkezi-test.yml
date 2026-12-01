@@ -52,6 +52,10 @@ jobs:
             echo "Yanlis dal"
             exit 1
           fi
+      - name: Football-Data indirme kilidi
+        run: |
+          echo "DVM_FOOTBALL_DATA_IZIN=0" >> "$GITHUB_ENV"
+          echo "Football-Data indirmeleri kapali"
       - name: Pilot veri toplama ve banka testi
         env:
           DVM_FOOTBALL_DATA_IZIN: '0'
