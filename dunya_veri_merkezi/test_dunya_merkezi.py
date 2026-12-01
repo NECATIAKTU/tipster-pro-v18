@@ -70,7 +70,7 @@ class DunyaMerkeziTest(unittest.TestCase):
         sonuc = dunya_merkezi.ligleri_kontrol()
 
         self.assertEqual(
-            sonuc["toplam_lig"], 43
+            sonuc["toplam_lig"], 49
         )
 
         self.assertEqual(
