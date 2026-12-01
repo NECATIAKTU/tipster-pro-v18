@@ -47,13 +47,27 @@ def skor_dogrula(deger):
 
     return isinstance(deger, int) and 0 <= deger <= 99
 
+def sezon_dogrula(deger):
+    if not isinstance(deger, str):
+        return False
 
+    if re.fullmatch(r"[0-9]{4}", deger):
+        return True
+
+    if re.fullmatch(r"[0-9]{4}-[0-9]{2}", deger):
+        baslangic = int(deger[:4])
+        bitis = int(deger[-2:])
+        return (baslangic + 1) % 100 == bitis
+
+    return False
 def mac_dogrula(mac):
     hatalar = []
 
     if not isinstance(mac, dict):
         return False, ["GECERSIZ_KAYIT"]
-
+    if "sezon" in mac:
+        if not sezon_dogrula(mac["sezon"]):
+            hatalar.append("GECERSIZ_SEZON")
     zorunlu = [
         "lig_kodu",
         "ev_sahibi",
