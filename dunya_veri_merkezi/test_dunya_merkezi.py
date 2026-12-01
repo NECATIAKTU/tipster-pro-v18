@@ -256,6 +256,22 @@ class IndirmeGuvenlikTestleri(unittest.TestCase):
                     ik.indirme_uygun("football_data")
                 )
 
+    def test_20_indirme_siniri_kilidi(self):
+        with patch("indirme_kontrol.indirme_uygun", return_value=False):
+            with patch.object(veri_toplayici, "urlopen") as ag:
+                with self.assertRaisesRegex(PermissionError, "Haftalik"):
+                    veri_toplayici.veri_getir(
+                        "https://www.football-data.co.uk/new/ROU.csv"
+                    )
+                ag.assert_not_called()
 
+    def test_21_indirme_izni_kapali(self):
+        with patch("indirme_kontrol.indirme_uygun", return_value=True):
+            with patch.object(veri_toplayici, "urlopen") as ag:
+                with self.assertRaisesRegex(PermissionError, "kapali"):
+                    veri_toplayici.veri_getir(
+                        "https://www.football-data.co.uk/new/ROU.csv"
+                    )
+                ag.assert_not_called()
 if __name__ == "__main__":
     unittest.main(verbosity=2)
