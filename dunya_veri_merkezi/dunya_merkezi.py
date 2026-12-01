@@ -169,7 +169,17 @@ def pilot_verileri_topla():
                 )
 
             ad = kaynak["kaynak"]
-
+            if ad == "Football-Data":
+                if os.getenv("DVM_FOOTBALL_DATA_IZIN") != "1":
+                    raporlar.append({
+                        "lig_kodu": kod,
+                        "kaynak": ad,
+                        "durum": "INDIRME_IZNI_BEKLIYOR",
+                        "gecmis": 0,
+                        "fikstur": 0,
+                        "aktif": False
+                    })
+                    continue
             try:
                 sonuc = kaynak_maclarini_al(
                     kod, kaynak
