@@ -119,7 +119,25 @@ def banka_guncelle(maclar):
             continue
 
         durum = mac["durum"].upper()
+        eski_kayit = banka["gecmis"].get(anahtar)
+        if eski_kayit is None:
+            eski_kayit = banka["fikstur"].get(anahtar)
 
+        if (
+            eski_kayit
+            and eski_kayit.get("sezon")
+            and mac.get("sezon")
+            and str(eski_kayit["sezon"])[:4] != mac["sezon"][:4]
+        ):
+            banka["karantina"].setdefault(
+                anahtar, []
+            ).append({
+                "eski": eski_kayit,
+                "yeni": mac,
+                "neden": "SEZON_CAKISMASI"
+            })
+            rapor["cakisma"] += 1
+            continue
         if anahtar in banka["gecmis"]:
             eski = banka["gecmis"][anahtar]
 
