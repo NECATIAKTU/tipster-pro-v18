@@ -43,7 +43,7 @@ jobs:
           python -m json.tool dunya_veri_merkezi/lig_haritasi.json > /dev/null
           python -m json.tool dunya_veri_merkezi/indirme_gecmisi.json > /dev/null
 
-      - name: 26 guvenlik testi
+      - name: 29 guvenlik testi
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
 
@@ -112,7 +112,23 @@ jobs:
 
           assert r["mac_verisi"]["toplanan_kayit"] > 0, "Pilot veri alinamadi"
           PY
+      - name: Veri bankasi kalite raporu
+        run: |
+          cd dunya_veri_merkezi
+          python - <<'PY'
+          import json
+          from veri_bankasi import banka_kalite_raporu
 
+          rapor = banka_kalite_raporu()
+
+          assert rapor["ana_sistem_baglantisi"] is False
+
+          print(json.dumps(
+              rapor,
+              ensure_ascii=False,
+              indent=2
+          ))
+          PY
       - name: Veri bankasini onbellege kaydet
         if: success()
         uses: actions/cache/save@v5
