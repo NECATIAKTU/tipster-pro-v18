@@ -43,7 +43,7 @@ jobs:
           python -m json.tool dunya_veri_merkezi/lig_haritasi.json > /dev/null
           python -m json.tool dunya_veri_merkezi/indirme_gecmisi.json > /dev/null
 
-      - name: 16 guvenlik testi
+      - name: 19 guvenlik testi
         run: |
           python dunya_veri_merkezi/test_dunya_merkezi.py
 
