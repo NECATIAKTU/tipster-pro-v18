@@ -1,13 +1,13 @@
 {
   "model": "TIPSTER PRO V18",
-  "olusturulma_utc": "2026-12-02T22:25:44.878217+00:00",
+  "olusturulma_utc": "2026-12-02T22:55:31.446304+00:00",
   "toplam_arsiv": 964,
-  "dogrulanan_mac": 616,
-  "bekleyen_mac": 348,
-  "degerlendirilen_tahmin": 419,
-  "dogru": 303,
+  "dogrulanan_mac": 617,
+  "bekleyen_mac": 347,
+  "degerlendirilen_tahmin": 420,
+  "dogru": 304,
   "yanlis": 116,
-  "basari_yuzdesi": 72.32,
+  "basari_yuzdesi": 72.38,
   "not": "Yalnizca mac oncesi kilitli UST secimleri basari hesabina girer. Model olasiliklari basari orani degildir.",
   "kayitlar": [
     {
@@ -48940,8 +48940,15 @@
         "kaynak_mac_sayisi": 111
       },
       "kilit_zamani_utc": "2026-11-25T22:22:26.592033+00:00",
-      "durum": "BEKLIYOR",
-      "sonuc": null,
+      "durum": "DOGRULANDI",
+      "sonuc": {
+        "ev_gol": 2,
+        "dep_gol": 1,
+        "toplam_gol": 3,
+        "skor": "2-1",
+        "durum": "TAMAMLANDI",
+        "kaynak": "ESPN"
+      },
       "olasiliklar": {
         "1.5_ust": 90.1,
         "2.5_ust": 74.8,
@@ -48959,7 +48966,35 @@
         "4.5": 65.0,
         "5.5": 65.0,
         "6.5": 65.0
-      }
+      },
+      "sonuc_dogrulama_zamani_utc": "2026-12-02T22:55:26.628958+00:00",
+      "cizgi_sonuclari": {
+        "1.5_ust": {
+          "model_yuzdesi": 90.1,
+          "gerceklesti": true
+        },
+        "2.5_ust": {
+          "model_yuzdesi": 74.8,
+          "gerceklesti": true
+        },
+        "3.5_ust": {
+          "model_yuzdesi": 54.8,
+          "gerceklesti": false
+        },
+        "4.5_ust": {
+          "model_yuzdesi": 35.3,
+          "gerceklesti": false
+        },
+        "5.5_ust": {
+          "model_yuzdesi": 20.0,
+          "gerceklesti": false
+        },
+        "6.5_ust": {
+          "model_yuzdesi": 10.1,
+          "gerceklesti": false
+        }
+      },
+      "tahmin_sonucu": "DOGRU"
     },
     {
       "kimlik": "sco.1|401878326",
