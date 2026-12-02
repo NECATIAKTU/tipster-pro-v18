@@ -103,6 +103,40 @@ class SharedBridgeTests(unittest.TestCase):
             self.assertEqual(len(calls),15)
             self.assertTrue(all('KAYNAK_HATASI' in result[k] for k in d.DVM_LIGLER-{d.LIG}))
             self.assertTrue(out.exists())
+    def test_real_source_mixed_score_shapes(self):
+        day=NOW.date()-timedelta(days=2)
+        def getter(url):
+            if '/en.1.json' not in url: raise OSError('offline')
+            return {'matches':[
+                {'date':day.isoformat(),'team1':'Home City','team2':'Away United','score':{'ft':[2,1]}},
+                {'date':(day-timedelta(days=14)).isoformat(),'team1':'Home City','team2':'Away United','score':[0,0]},
+                {'date':(day-timedelta(days=28)).isoformat(),'team1':'Home City','team2':'Away United','score':{'ft':[3,1]}},
+                {'date':day.isoformat(),'team1':'A','team2':'B','score':[True,0]},
+                {'date':day.isoformat(),'team1':'A','team2':'B','score':{'ht':[1,0]}},
+                {'date':NOW.date().isoformat(),'team1':'A','team2':'B','score':{'ft':[1,0]}},
+                None]}
+        with tempfile.TemporaryDirectory() as td:
+            out=Path(td)/'shared.json'
+            result=d.prepare_shared(out,NOW,lambda:{'gecmis':{},'fikstur':{},'karantina':{}},getter)
+            self.assertEqual(result['eng.1'],'GUNCEL_GECMIS_VAR')
+            rows=json.loads(out.read_text())['history']['eng.1']
+            self.assertEqual(len(rows),3)
+            self.assertTrue(rows[1]['yalnizca_dogrulama'])
+            events={'espn':self.event(day)}
+            audit=d.reconcile_history(events,rows,'eng.1',NOW,90)
+            self.assertEqual((audit['dvm_eslesen'],audit['dvm_eklenen'],audit['dvm_belirsiz']),(1,1,1))
+    def test_404_preserves_bank_and_espn(self):
+        from urllib.error import HTTPError
+        day=NOW.date()-timedelta(days=2)
+        def getter(url): raise HTTPError(url,404,'Not Found',None,None)
+        bank={'gecmis':{'x':self.row(day)},'fikstur':{},'karantina':{}}
+        with tempfile.TemporaryDirectory() as td:
+            out=Path(td)/'shared.json'
+            result=d.prepare_shared(out,NOW,lambda:bank,getter)
+            self.assertIn('GUNCEL_DVM_DOSYASI_YOK_404',result['eng.1'])
+            self.assertEqual(len(json.loads(out.read_text())['history']['eng.1']),1)
+            self.assertEqual(len(bank['gecmis']),1)
+
     def test_deferred_no_injection(self):
         day=NOW.date()-timedelta(days=2)
         events={'espn':self.event(day)}

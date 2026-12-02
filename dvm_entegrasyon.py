@@ -5,6 +5,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from dunya_veri_merkezi.dogrulama import normalize, tarih_dogrula, skor_dogrula, pasif_arsiv_ligi, sezon_dogrula
 from gol_modeli import bos_takim
 
@@ -126,11 +127,15 @@ def reconcile_history(events, rows, league, now, days):
     for _,h,a,_,_ in reference:
         names[normalize(h)].add(h); names[normalize(a)].add(a)
     candidates=defaultdict(set)
+    explicit=set()
     for m in rows:
         r=_history_row(m,league,now,days)
         if not r: continue
         day,h,a,hg,ag=r
-        candidates[(day,normalize(h),normalize(a))].add((hg,ag))
+        signature=(day,normalize(h),normalize(a))
+        candidates[signature].add((hg,ag))
+        if not m.get("yalnizca_dogrulama"):
+            explicit.add((signature,(hg,ag)))
     audit['dvm_aday']=len(candidates)
     for (day,hn,an), scores in sorted(candidates.items()):
         if len(scores)!=1:
@@ -144,6 +149,8 @@ def reconcile_history(events, rows, league, now, days):
                 audit['dvm_eslesen']+=1
             else: audit['dvm_celiski']+=1
             continue
+        if ((day,hn,an),(hg,ag)) not in explicit:
+            audit['dvm_belirsiz']+=1; continue
         if any(abs((r[0]-day).days)<=1 and {normalize(r[1]),normalize(r[2])}&{hn,an} for r in reference):
             audit['dvm_belirsiz']+=1; continue
         key='dvm-history|'+league+'|'+day.isoformat()+'|'+hn+'|'+an
@@ -213,11 +220,21 @@ def prepare_shared(output, now=None, bank_reader=None, getter=None):
                 payload=load(url)
                 if not isinstance(payload,dict) or not isinstance(payload.get('matches'),list): raise ValueError('source list invalid')
                 for m in payload['matches']:
-                    ft=(m.get('score') or {}).get('ft')
+                    if not isinstance(m,dict): continue
+                    score=m.get('score')
+                    # Bare arrays exist in upstream JSON but are not explicitly FT.
+                    # Allow corroboration only; do not inject them as new results.
+                    ft=score.get('ft') if isinstance(score,dict) else score
                     if not isinstance(ft,list) or len(ft)!=2: continue
-                    rows.append(dict(lig_kodu=code,sezon=season,kaynak=name,durum='FINISHED',tarih=m.get('date'),ev_sahibi=m.get('team1'),deplasman=m.get('team2'),ev_gol=ft[0],dep_gol=ft[1]))
+                    if not all(skor_dogrula(x) for x in ft): continue
+                    rows.append(dict(lig_kodu=code,sezon=season,kaynak=name,durum='FINISHED',tarih=m.get('date'),ev_sahibi=m.get('team1'),deplasman=m.get('team2'),ev_gol=ft[0],dep_gol=ft[1],yalnizca_dogrulama=isinstance(score,list)))
             valid=[m for m in rows if _history_row(m,code,now,180)]
             return code,valid,('GUNCEL_GECMIS_VAR' if valid else 'GUNCEL_GECMIS_YOK')
+        except HTTPError as exc:
+            if exc.code == 404:
+                # A missing current-season file is not a completed season or a valid empty feed.
+                return code,[], 'GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU'
+            return code,[],f'KAYNAK_HATASI: HTTP {exc.code}'
         except (OSError,ValueError,TypeError,KeyError,AttributeError,IndexError) as exc:
             return code,[],f'KAYNAK_HATASI: {str(exc)[:180]}'
     statuses={}
