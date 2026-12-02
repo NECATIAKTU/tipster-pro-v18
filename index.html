@@ -310,7 +310,9 @@ window.addEventListener("DOMContentLoaded", async () => {
         return durum === "KESIF_ADAYI";
       }
       return durum !== "KESIF_ADAYI";
-    });
+    }).sort((a, b) =>
+  Date.parse(a.tarih) - Date.parse(b.tarih)
+);
 
     const toplamSayfa = Math.max(
       1, Math.ceil(liste.length / sayfaBoyutu)
