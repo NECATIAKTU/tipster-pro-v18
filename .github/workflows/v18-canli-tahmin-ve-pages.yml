@@ -454,6 +454,37 @@ jobs:
         continue-on-error: true
         run: python dvm_entegrasyon.py --report gelecek_maclar.json v18_canli_cikti.json panel_tahminler.json site/dvm_raporu.json
 
+      - name: TOP ELIT bagimsiz pilot ve Hazir Tahminler
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          ROOT="$PWD"
+          STAGE="$RUNNER_TEMP/top-elit-site"
+          mkdir -p "$STAGE"
+          NOW=$(date -u +%Y-%m-%dT%H:%M:%S.%NZ)
+          for attempt in 1 2 3; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/top-elit-worktree-$attempt"
+            git worktree add --detach "$WT" origin/main
+            cp site/index.html "$STAGE/index.html"
+            if python top_elit_motoru.py --now "$NOW" --archive "$WT/top_elit_arsiv.json" --site "$STAGE"; then
+              git -C "$WT" add top_elit_arsiv.json
+              if git -C "$WT" diff --cached --quiet || { git -C "$WT" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'TOP ELIT pilot yayin arsivi' && git -C "$WT" push origin HEAD:main; }; then
+                cp "$STAGE/top_elit_panel.json" site/
+                cp "$STAGE/index.html" site/index.html
+                git worktree remove --force "$WT"
+                echo 'TOP ELIT PILOT OK'
+                exit 0
+              fi
+            fi
+            git worktree remove --force "$WT"
+            sleep 2
+          done
+          echo 'TOP ELIT basarisiz; orijinal V18 paneli yayinlanacak.'
+          exit 1
+
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
 
