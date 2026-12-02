@@ -5561,7 +5561,17 @@ async function json(url){const c=new AbortController(),t=setTimeout(()=>c.abort(
 function collect(v,a,p,o,m,mp,d){const out=new Map();function add(r){if(!r.id||!Number.isFinite(r.t)||!Number.isFinite(r.lock)||r.lock>=r.t||date(r.t)!==d||(r.l==null&&!r.analysis))return;const k=[r.source,r.id,r.l].join('|');const old=out.get(k);if(!old||r.lock<old.lock)out.set(k,{...r,final:r.final||old?.final});else if(r.final&&!old.final)out.set(k,{...old,final:r.final})}
 for(const r of v?.kayitlar||[]){const m=r.mac||{};add({source:'v18',id:r.kimlik,t:Date.parse(m.tarih),lock:Date.parse(r.kilit_zamani_utc),h:m.ev_sahibi,a:m.deplasman,league:m.lig,l:line(r.kilitli_secim),p:r.olasiliklar?.[String(line(r.kilitli_secim))+'_ust'],final:r.durum==='DOGRULANDI'?score(r.sonuc?.skor):null})}
 for(const r of a?.kayitlar||[]){add({source:'aslan',id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani_utc),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:line(r.gol_cizgisi),p:r.model_yuzdesi,final:r.durum==='DOGRULANDI'?score(r.skor):null})}
-for(const pub of p?.yayinlar||[]){for(const [key,list] of Object.entries(pub.listeler||{})){const source=key.startsWith('star')?'star':key;if(!names[source])continue;for(const r of list){const [h,...rest]=String(r.mac||'').split(' - ');add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(pub.zaman),h,a:rest.join(' - '),league:r.lig,l:line(r.cizgi),p:r.model_yuzdesi,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null})}}}
+for(const pub of p?.yayinlar||[]){
+for(const [key,list] of Object.entries(pub.listeler||{})){
+const source=key.startsWith('star')?'star':key;
+if(!names[source])continue;
+for(const r of list){
+const [h,...rest]=String(r.mac||'').split(' - ');
+const aday=source==='star'&&!(r.cizgi>=2.5&&r.model_yuzdesi>=65&&r.kalibrasyon_tahmini>=65);
+add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(pub.zaman),h,a:rest.join(' - '),league:r.lig,l:line(r.cizgi),p:r.model_yuzdesi,analysis:aday?r.cizgi+' UST - %'+r.model_yuzdesi+' - Kesif adayi':undefined,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null});
+}
+}
+}
 for(const r of o?.kayitlar||[]){const source=r.bolum==='star'?'oldstar':r.bolum;if(!['oldstar','opp','discover'].includes(source))continue;const [h,...rest]=String(r.mac||'').split(' - ');add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit),h,a:rest.join(' - '),league:r.lig,l:line(r.cizgi),p:r.yuzde})}
 const modelKeys={'PUSULA X':'pusula','ATLAS X':'atlas','RADAR X':'radar','MATRIX X':'matrix','TEMPO X':'tempo','MERSIN':'mersin'};
 for(const [name,source] of Object.entries(modelKeys)){for(const r of mp?.modeller?.[name]?.kayitlar||[]){const l=line(r.secim);if(l==null)continue;add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l,p:r.yuzde,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null})}}
