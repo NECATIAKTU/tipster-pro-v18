@@ -68,4 +68,47 @@ class BridgeTests(unittest.TestCase):
             with patch.dict(os.environ,{'DVM_SNAPSHOT':str(s)}):
                 with self.assertRaises(ValueError): d.history(NOW,30)
 
+class SharedBridgeTests(unittest.TestCase):
+    def row(self, day, home='Home City', away='Away United', score=(2,1), league='eng.1'):
+        return dict(lig_kodu=league, sezon='2026-27', kaynak='OpenFootball', durum='FINISHED', tarih=day.isoformat(), ev_sahibi=home, deplasman=away, ev_gol=score[0], dep_gol=score[1])
+    def event(self, day, home='Home City', away='Away United'):
+        return {'date':day.isoformat(), 'competitions':[{'competitors':[{'homeAway':'home','team':{'displayName':home},'score':'2'},{'homeAway':'away','team':{'displayName':away},'score':'1'}]}]}
+    def test_scope(self):
+        self.assertEqual(len(d.DVM_LIGLER),16)
+        self.assertFalse(d.DVM_LIGLER & d.ADAY_LIGLER)
+        self.assertFalse(d.DVM_LIGLER & {'rus.1','rou.1','fin.1'})
+    def test_reconcile(self):
+        day=NOW.date()-timedelta(days=2)
+        events={'espn':self.event(day)}
+        rows=[self.row(day),self.row(day-timedelta(days=14)),self.row(day-timedelta(days=14)),self.row(day-timedelta(days=28),home='Unknown')]
+        audit=d.reconcile_history(events,rows,'eng.1',NOW,90)
+        self.assertEqual((audit['dvm_eslesen'],audit['dvm_eklenen'],audit['dvm_belirsiz']),(1,1,1))
+        self.assertEqual(len(events),2)
+    def test_conflict_and_window(self):
+        day=NOW.date()-timedelta(days=2)
+        events={'espn':self.event(day)}
+        rows=[self.row(day,score=(4,1)),self.row(day-timedelta(days=14)),self.row(day-timedelta(days=14),score=(3,1)),self.row(day-timedelta(days=100)),self.row(NOW.date())]
+        audit=d.reconcile_history(events,rows,'eng.1',NOW,90)
+        self.assertEqual(audit['dvm_celiski'],2)
+        self.assertEqual(len(events),1)
+    def test_all_sources_independent(self):
+        calls=[]
+        def getter(url):
+            calls.append(url)
+            raise OSError('offline')
+        with tempfile.TemporaryDirectory() as td:
+            out=Path(td)/'shared.json'
+            result=d.prepare_shared(out,NOW,lambda:{'gecmis':{},'fikstur':{},'karantina':{}},getter)
+            self.assertEqual(set(result),d.DVM_LIGLER)
+            self.assertEqual(len(calls),15)
+            self.assertTrue(all('KAYNAK_HATASI' in result[k] for k in d.DVM_LIGLER-{d.LIG}))
+            self.assertTrue(out.exists())
+    def test_deferred_no_injection(self):
+        day=NOW.date()-timedelta(days=2)
+        events={'espn':self.event(day)}
+        for league in d.ADAY_LIGLER:
+            audit=d.reconcile_history(events,[self.row(day,league=league)],league,NOW,90)
+            self.assertEqual(audit['dvm_eklenen'],0)
+        self.assertEqual(len(events),1)
+
 if __name__=='__main__': unittest.main()

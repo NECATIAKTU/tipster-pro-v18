@@ -61,6 +61,178 @@ def snapshot(now, getter=fetch):
     return [r for i,r in rows.items() if i not in conflicts]
 
 
+# 16 enabled leagues; three historical-only candidates are deferred.
+DVM_LIGLER = frozenset({
+    'eng.1','eng.2','eng.3','eng.4','ger.1','ger.2','ger.3',
+    'esp.1','esp.2','ita.1','ita.2','fra.1','fra.2','ned.1','por.1',
+    'sco.1',
+})
+ADAY_LIGLER = frozenset({'hun.1','cze.1','cro.1'})
+
+
+def _history_day(value):
+    dt = tarih_dogrula(value, sadece_tarih=True)
+    return dt.date() if isinstance(dt, datetime) else dt
+
+
+def _history_row(m, league, now, days):
+    """A date-only final score may support form, but never create a kickoff."""
+    if not isinstance(m, dict) or m.get('lig_kodu') != league or league not in DVM_LIGLER or pasif_arsiv_ligi(league):
+        return None
+    if m.get('durum') != 'FINISHED' or not sezon_dogrula(m.get('sezon')):
+        return None
+    if m.get('kaynak') not in ('OpenLigaDB','OpenFootball','OpenFootball-Europe'):
+        return None
+    day = _history_day(m.get('yerel_tarih') or m.get('tarih'))
+    if not day or not (now.date()-timedelta(days=days) <= day < now.date()):
+        return None
+    dt = tarih_dogrula(m.get('tarih'))
+    if dt and not now-timedelta(days=days)<=dt<now-timedelta(hours=3):
+        return None
+    year = day.year if day.month >= 7 else day.year-1
+    if int(m['sezon'][:4]) != year:
+        return None
+    h,a = m.get('ev_sahibi'),m.get('deplasman')
+    hg,ag = m.get('ev_gol'),m.get('dep_gol')
+    if not isinstance(h,str) or not isinstance(a,str) or not normalize(h) or not normalize(a) or normalize(h)==normalize(a) or not skor_dogrula(hg) or not skor_dogrula(ag):
+        return None
+    return (day,h,a,hg,ag)
+
+
+def _event_row(e):
+    try:
+        c=e['competitions'][0]['competitors']
+        h=next(x for x in c if x['homeAway']=='home'); a=next(x for x in c if x['homeAway']=='away')
+        day=_history_day(e.get('date'))
+        if not day: return None
+        return (day,h['team']['displayName'],a['team']['displayName'],int(h['score']),int(a['score']))
+    except (KeyError,TypeError,ValueError,IndexError,StopIteration): return None
+
+
+def reconcile_history(events, rows, league, now, days):
+    """Conservative cross-provider merge, preserving ESPN identities and chronology.
+
+    Unknown or ambiguous team aliases are rejected. Same pair within seven days
+    is never inserted twice; same-team dates within one day also block insertion.
+    Conflicts retain the existing ESPN record and are reported, not overwritten.
+    """
+    audit=dict(dvm_aday=0,dvm_eslesen=0,dvm_celiski=0,dvm_belirsiz=0,dvm_eklenen=0)
+    if league not in DVM_LIGLER or league==LIG: return audit
+    # If any existing event has no date, a safe cross-source comparison is impossible.
+    reference=[_event_row(e) for e in events.values()]
+    if not reference or any(r is None for r in reference):
+        audit['dvm_belirsiz']=len(rows); return audit
+    names=defaultdict(set)
+    for _,h,a,_,_ in reference:
+        names[normalize(h)].add(h); names[normalize(a)].add(a)
+    candidates=defaultdict(set)
+    for m in rows:
+        r=_history_row(m,league,now,days)
+        if not r: continue
+        day,h,a,hg,ag=r
+        candidates[(day,normalize(h),normalize(a))].add((hg,ag))
+    audit['dvm_aday']=len(candidates)
+    for (day,hn,an), scores in sorted(candidates.items()):
+        if len(scores)!=1:
+            audit['dvm_celiski']+=1; continue
+        if len(names.get(hn,()))!=1 or len(names.get(an,()))!=1:
+            audit['dvm_belirsiz']+=1; continue
+        h=next(iter(names[hn])); a=next(iter(names[an])); hg,ag=next(iter(scores))
+        near=[r for r in reference if abs((r[0]-day).days)<=7 and {normalize(r[1]),normalize(r[2])}=={hn,an}]
+        if near:
+            if len(near)==1 and near[0][1:]==(h,a,hg,ag) and abs((near[0][0]-day).days)<=1:
+                audit['dvm_eslesen']+=1
+            else: audit['dvm_celiski']+=1
+            continue
+        if any(abs((r[0]-day).days)<=1 and {normalize(r[1]),normalize(r[2])}&{hn,an} for r in reference):
+            audit['dvm_belirsiz']+=1; continue
+        key='dvm-history|'+league+'|'+day.isoformat()+'|'+hn+'|'+an
+        events[key]={'id':key,'date':day.isoformat(),'competitions':[{'competitors':[
+            {'homeAway':'home','team':{'displayName':h},'score':str(hg)},
+            {'homeAway':'away','team':{'displayName':a},'score':str(ag)}]}]}
+        reference.append((day,h,a,hg,ag)); audit['dvm_eklenen']+=1
+    return audit
+
+
+def shared_history(league, now, days, events):
+    audit=dict(dvm_aday=0,dvm_eslesen=0,dvm_celiski=0,dvm_belirsiz=0,dvm_eklenen=0)
+    if league not in DVM_LIGLER or league==LIG or os.getenv('TIPSTER_DVM_TUM_LIGLER')!='1': return audit
+    try:
+        data=json.loads(Path(os.environ['DVM_SHARED_SNAPSHOT']).read_text(encoding='utf-8'))
+        created=tarih_dogrula(data['created'])
+        if not created or not now-timedelta(hours=2)<=created<=now+timedelta(minutes=5): raise ValueError('stale shared snapshot')
+        return reconcile_history(events,data['history'].get(league,[]),league,now,days)
+    except (OSError,KeyError,TypeError,ValueError,AttributeError) as exc:
+        return {**audit,'dvm_hata':str(exc)}
+
+
+def prepare_shared(output, now=None, bank_reader=None, getter=None):
+    """Read-only snapshot: bank history + current free source scores, never stale fixtures.
+
+    Deferred leagues are not queried. No fixture times or scores are inferred.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    from urllib.parse import quote
+    now=now or datetime.now(timezone.utc)
+    bank=(bank_reader or read_bank)()
+    catalog=json.loads((BANK.parent/'lig_haritasi.json').read_text(encoding='utf-8'))
+    year=now.year if now.month>=7 else now.year-1
+    season=f'{year}-{(year+1)%100:02d}'
+    grouped={code:[] for code in sorted(DVM_LIGLER)}
+    # Quarantine is authoritative even when the live source repeats a record.
+    blocked=set()
+    for field in ('gecmis','fikstur'):
+        for k,m in bank[field].items():
+            if not isinstance(m,dict): continue
+            code=m.get('lig_kodu'); day=_history_day(m.get('yerel_tarih') or m.get('tarih'))
+            if code not in grouped or not day: continue
+            signature=(code,day,normalize(m.get('ev_sahibi')),normalize(m.get('deplasman')))
+            if k in bank['karantina']: blocked.add(signature)
+            elif field=='gecmis' and _history_row(m,code,now,180): grouped[code].append(m)
+    def load(url):
+        if getter: return getter(url)
+        with urlopen(Request(url,headers={'User-Agent':'TIPSTER-PRO-V18'}),timeout=12) as response:
+            return json.load(response)
+    def source(code):
+        cfg=catalog['kaynak_eslestirmeleri'][code][0]; name=cfg['kaynak']; rows=[]
+        try:
+            if name=='OpenLigaDB':
+                shortcut=cfg['kaynak_kodu']; payload=load(f'https://api.openligadb.de/getmatchdata/{shortcut}/{year}')
+                if not isinstance(payload,list): raise ValueError('source list invalid')
+                for m in payload:
+                    if m.get('leagueShortcut')!=shortcut or str(m.get('leagueSeason'))!=str(year) or m.get('matchIsFinished') is not True: continue
+                    scores=[x for x in m.get('matchResults',[]) if x.get('resultTypeID')==2]
+                    if len(scores)!=1: continue
+                    rows.append(dict(lig_kodu=code,sezon=str(year),kaynak=name,durum='FINISHED',tarih=m.get('matchDateTimeUTC','')[:10],ev_sahibi=m['team1']['teamName'],deplasman=m['team2']['teamName'],ev_gol=scores[0]['pointsTeam1'],dep_gol=scores[0]['pointsTeam2']))
+            else:
+                if name=='OpenFootball-Europe':
+                    filename=cfg['dosya'].replace(cfg['sezon'],season)
+                    url='https://openfootball.github.io/europe/'+quote(filename,safe='')
+                else:
+                    url='https://raw.githubusercontent.com/openfootball/football.json/master/'+season+'/'+quote(cfg['dosya'],safe='')
+                payload=load(url)
+                if not isinstance(payload,dict) or not isinstance(payload.get('matches'),list): raise ValueError('source list invalid')
+                for m in payload['matches']:
+                    ft=(m.get('score') or {}).get('ft')
+                    if not isinstance(ft,list) or len(ft)!=2: continue
+                    rows.append(dict(lig_kodu=code,sezon=season,kaynak=name,durum='FINISHED',tarih=m.get('date'),ev_sahibi=m.get('team1'),deplasman=m.get('team2'),ev_gol=ft[0],dep_gol=ft[1]))
+            valid=[m for m in rows if _history_row(m,code,now,180)]
+            return code,valid,('GUNCEL_GECMIS_VAR' if valid else 'GUNCEL_GECMIS_YOK')
+        except (OSError,ValueError,TypeError,KeyError,AttributeError,IndexError) as exc:
+            return code,[],f'KAYNAK_HATASI: {str(exc)[:180]}'
+    statuses={}
+    # ger.3 keeps its already tested live bridge; other feeds are queried independently.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for code,rows,status in pool.map(source,sorted(DVM_LIGLER-{LIG})):
+            grouped[code].extend(rows); statuses[code]=status
+    for code,rows in grouped.items():
+        grouped[code]=[m for m in rows if (code,_history_day(m.get('yerel_tarih') or m.get('tarih')),normalize(m.get('ev_sahibi')),normalize(m.get('deplasman'))) not in blocked]
+    statuses[LIG]='BAGIMSIZ_OPENLIGADB_KOPRUSU'
+    atomic(output,dict(created=now.isoformat(),history=grouped,statuses=statuses))
+    print('DVM 16 LIG:',json.dumps({code:{'gecmis_adayi':len(grouped[code]),'durum':statuses[code]} for code in sorted(grouped)},ensure_ascii=False))
+    return statuses
+
+
 def atomic(path, data):
     p=Path(path); tmp=p.with_suffix(p.suffix+'.dvm.tmp')
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); os.replace(tmp,p)
@@ -177,7 +349,13 @@ def report(fixture_path, model_path, panel_path, output, now=None, bank_reader=r
                 if t and now<t<=now+timedelta(days=7):entry['haftalik_fikstur']+=1
     catalog=json.loads((BANK.parent/'lig_haritasi.json').read_text(encoding='utf-8'))
     labels={r['kod']:r['ulke']+' '+r['lig'] for r in catalog['ligler']}
+    for code in sorted(DVM_LIGLER): grouped.setdefault(code,dict(gecmis=0,fikstur=0,haftalik_fikstur=0))
     for code,entry in grouped.items(): entry['ad']=labels.get(code,code)
+    try:
+        shared=json.loads(Path(os.environ['DVM_SHARED_SNAPSHOT']).read_text(encoding='utf-8'))
+    except (OSError,KeyError,ValueError,TypeError): shared={}
+    for code,entry in grouped.items():
+        entry['kaynak_durumu']='BEKLEMEDE' if code in ADAY_LIGLER else shared.get('statuses',{}).get(code,'KAYNAK_DENETIMI_YOK')
     f=json.loads(Path(fixture_path).read_text(encoding='utf-8'));m=json.loads(Path(model_path).read_text(encoding='utf-8'));p=json.loads(Path(panel_path).read_text(encoding='utf-8'))
     for rows,name in ((f['maclar'],'fikstur'),(m['tahminler'],'model'),(p['tahminler'],'panel')):
         for row in rows:
@@ -186,10 +364,15 @@ def report(fixture_path, model_path, panel_path, output, now=None, bank_reader=r
             entry=grouped[code]
             field=('canli_' if str(row.get('id','')).startswith(PREFIX) else 'espn_')+name
             entry[field]=entry.get(field,0)+1
-    atomic(output,dict(surum='DVM-KOPRU-1',rapor_utc=now.isoformat(),banka_utc=b.get('guncelleme'),pasif_gecmis=passive,karantina=quarantined,ligler=grouped,notlar='Banka kayitlari arsiv kapasitesidir; canli model ve panel sayilari yalniz OpenLigaDB ger.3 koprusudur. Diger ligler mevcut ESPN akisinda kalir.'))
+    for code,entry in grouped.items():
+        audit=m.get('lig_denetimi',{}).get(code,{})
+        for key in ('dvm_aday','dvm_eslesen','dvm_celiski','dvm_belirsiz','dvm_eklenen','dvm_hata'):
+            if key in audit: entry[key]=audit[key]
+    atomic(output,dict(surum='DVM-KOPRU-1',rapor_utc=now.isoformat(),banka_utc=b.get('guncelleme'),pasif_gecmis=passive,karantina=quarantined,ligler=grouped,notlar='16 lig kaynak denetimindedir. Macaristan, Cekya ve Hirvatistan beklemede. ger.3 bagimsiz fikstur, diger liglerde ESPN kimligi ve dogrulanmis DVM gecmis verisi kullanilir. Kaynak yoksa tahmin uydurulmaz.'))
 
 
 if __name__=='__main__':
     import sys
-    if sys.argv[1]=='--report': report(*sys.argv[2:])
+    if sys.argv[1]=='--shared': prepare_shared(sys.argv[2])
+    elif sys.argv[1]=='--report': report(*sys.argv[2:])
     else: prepare(sys.argv[1],sys.argv[2])

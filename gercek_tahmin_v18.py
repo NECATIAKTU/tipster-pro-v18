@@ -187,6 +187,7 @@ def historical_stats(lig, now, days, fetch=get_json):
         }
 
         banka_eklenen += 1      
+    dvm_audit = dvm.shared_history(lig, now, days, events)
     teams = defaultdict(bos_takim)
     valid = 0
     for event in sorted(events.values(), key=lambda e: e.get('date') or ''):
@@ -219,7 +220,8 @@ def historical_stats(lig, now, days, fetch=get_json):
         "banka_eslesmeyen": banka_eslesmeyen,
         "banka_toplam": len(banka_records),
         "banka_hata": banka_hata,
-        "banka_eklenen": banka_eklenen
+        "banka_eklenen": banka_eklenen,
+        **dvm_audit
     }
 
 
@@ -299,6 +301,7 @@ def produce(fixture, now, days=90, fetch=get_json):
                 'hesaplama_zamani_utc': now.isoformat(),
                 'veri_kaynagi': (
                     'OpenLigaDB / DVM' if is_dvm else
+                    'ESPN + DVM' if provenance.get('dvm_eklenen', 0) > 0 else
                     'ESPN + Kalici Veri Bankasi V2'
                     if provenance['banka_eklenen'] > 0
                     else 'ESPN tamamlanmis mac skorlari'
