@@ -40,8 +40,11 @@
         Date.parse(r.tarih) >
         Date.parse(publication.zaman)
       )
-      .sort((a, b) => b.yuzde - a.yuzde)
-      .slice(0, limit);
+.sort((a, b) => b.yuzde - a.yuzde)
+.slice(0, limit)
+.sort((a, b) =>
+  Date.parse(a.tarih) - Date.parse(b.tarih)
+);
   }
 
   function grade(row) {
