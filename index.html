@@ -5584,7 +5584,16 @@ body.replaceChildren();
 const list=rows.filter(r=>filter.value==='all'||r.source===filter.value||(filter.value==='aslanGroup'&&r.source.startsWith('aslan')));
 const groups=new Map();for(const r of list){if(!groups.has(r.id))groups.set(r.id,[]);groups.get(r.id).push(r)}
 let good=0,bad=0,live=0,wait=0,analysisCount=0;const totals=new Map();
-for(const [id,rr] of groups){
+const priority=(id,rr)=>{
+const finals=rows.filter(r=>r.id===id&&r.final).map(r=>r.final);
+if(new Set(finals.map(x=>x.join('-'))).size>1)return 3;
+const state=finals.length?'post':view(rr[0]).state;
+return ({in:0,pre:1,post:2})[state]??3;
+};
+const sortedGroups=[...groups.entries()].sort((a,b)=>
+priority(a[0],a[1])-priority(b[0],b[1])
+||a[1][0].t-b[1][0].t);
+for(const [id,rr] of sortedGroups){
 const finals=rows.filter(r=>r.id===id&&r.final).map(r=>r.final);const conflict=new Set(finals.map(x=>x.join('-'))).size>1;
 const v=conflict?{state:'unknown',clock:'?'}:finals.length?{state:'post',sc:finals[0],verified:true,clock:'MS'}:view(rr[0]);
 const settled=v.state==='post'&&v.sc, active=v.state==='in';if(active)live++;
