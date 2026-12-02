@@ -137,6 +137,28 @@ class SharedBridgeTests(unittest.TestCase):
             self.assertEqual(len(json.loads(out.read_text())['history']['eng.1']),1)
             self.assertEqual(len(bank['gecmis']),1)
 
+    def test_club_aliases_preserve_espn_names_and_deduplicate(self):
+        day=NOW.date()-timedelta(days=2)
+        pairs=[('eng.1','Arsenal FC','Arsenal','Brighton & Hove Albion FC','Brighton and Hove Albion'),('esp.1','Club Atlético de Madrid','Atlético Madrid','Real Betis Balompié','Real Betis'),('fra.1','Olympique Lyonnais','Lyon','Olympique de Marseille','Marseille'),('ita.1','FC Internazionale Milano','Inter Milan','SSC Napoli','Napoli'),('ned.1','PSV','PSV Eindhoven','AFC Ajax','Ajax'),('por.1','Sport Lisboa e Benfica','Benfica','Sporting Clube de Portugal','Sporting CP'),('ger.1','FC Bayern München','Bayern Munich','1. FC Köln','FC Cologne')]
+        for league,h,eh,a,ea in pairs:
+            with self.subTest(league=league):
+                events={'espn':self.event(day,eh,ea)}
+                rows=[self.row(day,h,a,league=league),self.row(day-timedelta(days=14),h,a,league=league),self.row(day-timedelta(days=14),eh,ea,league=league)]
+                audit=d.reconcile_history(events,rows,league,NOW,90)
+                self.assertEqual((audit['dvm_eslesen'],audit['dvm_eklenen'],audit['dvm_belirsiz']),(1,1,0))
+                self.assertEqual(len(events),2)
+                self.assertEqual(d._event_row(list(events.values())[1])[1:3],(eh,ea))
+    def test_alias_collision_and_conflict_blocked(self):
+        day=NOW.date()-timedelta(days=2)
+        events={'a':self.event(day,'Arsenal','Chelsea'),'b':self.event(day-timedelta(days=14),'Arsenal FC','Everton')}
+        audit=d.reconcile_history(events,[self.row(day,'Arsenal FC','Chelsea FC')],'eng.1',NOW,90)
+        self.assertEqual(audit['dvm_belirsiz'],1)
+        self.assertEqual(len(events),2)
+        events={'a':self.event(day,'Arsenal','Chelsea')}
+        audit=d.reconcile_history(events,[self.row(day,'Arsenal FC','Chelsea FC',score=(9,1))],'eng.1',NOW,90)
+        self.assertEqual(audit['dvm_celiski'],1)
+        self.assertEqual(len(events),1)
+
     def test_deferred_no_injection(self):
         day=NOW.date()-timedelta(days=2)
         events={'espn':self.event(day)}

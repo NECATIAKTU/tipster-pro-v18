@@ -110,6 +110,31 @@ def _event_row(e):
     except (KeyError,TypeError,ValueError,IndexError,StopIteration): return None
 
 
+# Only explicit club aliases and conventional club-affix variants; no fuzzy guesses.
+_CLUB_ALIASES = {
+ 'eng.1': [('Brighton & Hove Albion','Brighton and Hove Albion','Brighton'),('Wolverhampton Wanderers','Wolves'),('Tottenham Hotspur','Tottenham'),('Newcastle United','Newcastle'),('Manchester United','Man United'),('Manchester City','Man City')],
+ 'eng.2': [('Queens Park Rangers','QPR'),('West Bromwich Albion','West Brom'),('Sheffield United','Sheffield Utd'),('Wolverhampton Wanderers','Wolves')],
+ 'esp.1': [('Club Atlético de Madrid','Atlético Madrid','Atlético de Madrid'),('RC Celta de Vigo','Celta Vigo'),('RCD Espanyol de Barcelona','Espanyol'),('Rayo Vallecano de Madrid','Rayo Vallecano'),('Real Betis Balompié','Real Betis'),('Real Sociedad de Fútbol','Real Sociedad'),('CA Osasuna','Osasuna'),('Real Racing Club de Santander','Racing Santander'),('RC Deportivo La Coruña','Deportivo La Coruña'),('Athletic Club','Athletic Bilbao')],
+ 'fra.1': [('Olympique Lyonnais','Lyon'),('Olympique de Marseille','Marseille'),('Paris Saint-Germain','PSG'),('RC Strasbourg Alsace','Strasbourg'),('Racing Club de Lens','Lens','RC Lens'),('Stade Brestois 29','Brest'),('Stade Rennais FC 1901','Rennes','Stade Rennais'),('Lille OSC','Lille'),('Angers SCO','Angers'),('ES Troyes AC','Troyes'),('OGC Nice','Nice'),('AJ Auxerre','Auxerre')],
+ 'ger.1': [('FC Bayern München','Bayern Munich'),('1. FC Köln','FC Cologne','Cologne'),('1. FSV Mainz 05','Mainz','Mainz 05'),('Bayer 04 Leverkusen','Bayer Leverkusen'),('Borussia Mönchengladbach','Borussia Monchengladbach','Gladbach'),('SV Werder Bremen','Werder Bremen'),('TSG Hoffenheim','Hoffenheim'),('SV 07 Elversberg','Elversberg'),('SC Paderborn 07','Paderborn'),('Hamburger SV','Hamburg')],
+ 'ger.2': [('1. FC Heidenheim 1846','Heidenheim'),('1. FC Nürnberg','Nurnberg'),('DSC Arminia Bielefeld','Arminia Bielefeld'),('SV Darmstadt 98','Darmstadt'),('SpVgg Greuther Fürth','Greuther Furth'),('Hertha BSC','Hertha Berlin'),('Karlsruher SC','Karlsruher'),('VfL Bochum','Bochum'),('VfL Osnabrück','Osnabruck'),('VfL Wolfsburg','Wolfsburg')],
+ 'ita.1': [('FC Internazionale Milano','Internazionale','Inter Milan','Inter'),('ACF Fiorentina','Fiorentina'),('Atalanta BC','Atalanta'),('Bologna FC 1909','Bologna'),('Cagliari Calcio','Cagliari'),('Como 1907','Como'),('Genoa CFC','Genoa'),('Parma Calcio 1913','Parma'),('SS Lazio','Lazio'),('SSC Napoli','Napoli'),('US Lecce','Lecce'),('US Sassuolo Calcio','Sassuolo'),('Udinese Calcio','Udinese'),('Frosinone Calcio','Frosinone'),('AC Milan','Milan')],
+ 'ned.1': [('Feyenoord Rotterdam','Feyenoord'),('FC Twente 65','Twente'),('NEC','NEC Nijmegen'),('AZ','AZ Alkmaar'),('PSV','PSV Eindhoven'),('SBV Excelsior','Excelsior'),('SC Cambuur-Leeuwarden','Cambuur'),('Telstar 1963','Telstar'),('Willem II Tilburg','Willem II')],
+ 'por.1': [('Sport Lisboa e Benfica','Benfica','SL Benfica'),('Sporting Clube de Portugal','Sporting CP','Sporting Lisbon'),('Sporting Clube de Braga','Braga','SC Braga'),('CF Estrela da Amadora','Estrela Amadora','Estrela'),('Vitória Guimarães','Vitoria de Guimaraes'),('GD Estoril Praia','Estoril'),('Casa Pia AC','Casa Pia'),('CD Santa Clara','Santa Clara'),('CD Nacional','Nacional')],
+}
+
+def _club_key(name):
+    words=normalize(name).split()
+    affixes={'fc','afc','cf','sc','ac','sv','vfb','vfl','us','as','rc','cd','ud','bc','cfc'}
+    while len(words)>1 and words[0] in affixes: words.pop(0)
+    while len(words)>1 and words[-1] in affixes: words.pop()
+    return ' '.join(words)
+
+def _club_identity(league,name):
+    key=_club_key(name)
+    hits={i for i,group in enumerate(_CLUB_ALIASES.get(league,())) if key in {_club_key(x) for x in group}}
+    return ('alias',next(iter(hits))) if len(hits)==1 else ('name',key)
+
 def reconcile_history(events, rows, league, now, days):
     """Conservative cross-provider merge, preserving ESPN identities and chronology.
 
@@ -125,14 +150,14 @@ def reconcile_history(events, rows, league, now, days):
         audit['dvm_belirsiz']=len(rows); return audit
     names=defaultdict(set)
     for _,h,a,_,_ in reference:
-        names[normalize(h)].add(h); names[normalize(a)].add(a)
+        names[_club_identity(league,h)].add(h); names[_club_identity(league,a)].add(a)
     candidates=defaultdict(set)
     explicit=set()
     for m in rows:
         r=_history_row(m,league,now,days)
         if not r: continue
         day,h,a,hg,ag=r
-        signature=(day,normalize(h),normalize(a))
+        signature=(day,_club_identity(league,h),_club_identity(league,a))
         candidates[signature].add((hg,ag))
         if not m.get("yalnizca_dogrulama"):
             explicit.add((signature,(hg,ag)))
@@ -140,10 +165,10 @@ def reconcile_history(events, rows, league, now, days):
     for (day,hn,an), scores in sorted(candidates.items()):
         if len(scores)!=1:
             audit['dvm_celiski']+=1; continue
-        if len(names.get(hn,()))!=1 or len(names.get(an,()))!=1:
+        if hn==an or len(names.get(hn,()))!=1 or len(names.get(an,()))!=1:
             audit['dvm_belirsiz']+=1; continue
         h=next(iter(names[hn])); a=next(iter(names[an])); hg,ag=next(iter(scores))
-        near=[r for r in reference if abs((r[0]-day).days)<=7 and {normalize(r[1]),normalize(r[2])}=={hn,an}]
+        near=[r for r in reference if abs((r[0]-day).days)<=7 and {_club_identity(league,r[1]),_club_identity(league,r[2])}=={hn,an}]
         if near:
             if len(near)==1 and near[0][1:]==(h,a,hg,ag) and abs((near[0][0]-day).days)<=1:
                 audit['dvm_eslesen']+=1
@@ -151,9 +176,9 @@ def reconcile_history(events, rows, league, now, days):
             continue
         if ((day,hn,an),(hg,ag)) not in explicit:
             audit['dvm_belirsiz']+=1; continue
-        if any(abs((r[0]-day).days)<=1 and {normalize(r[1]),normalize(r[2])}&{hn,an} for r in reference):
+        if any(abs((r[0]-day).days)<=1 and {_club_identity(league,r[1]),_club_identity(league,r[2])}&{hn,an} for r in reference):
             audit['dvm_belirsiz']+=1; continue
-        key='dvm-history|'+league+'|'+day.isoformat()+'|'+hn+'|'+an
+        key='dvm-history|'+league+'|'+day.isoformat()+'|'+normalize(h)+'|'+normalize(a)
         events[key]={'id':key,'date':day.isoformat(),'competitions':[{'competitors':[
             {'homeAway':'home','team':{'displayName':h},'score':str(hg)},
             {'homeAway':'away','team':{'displayName':a},'score':str(ag)}]}]}
