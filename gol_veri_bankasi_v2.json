@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 599,
-  "yeni_mac": 27,
-  "tekrar_mac": 572,
+  "toplam_mac": 600,
+  "yeni_mac": 1,
+  "tekrar_mac": 599,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 343
+    "unverified_result": 342
   },
   "maclar": [
     {
@@ -5994,6 +5994,16 @@
       "lig_kodu": "bol.1",
       "ev_sahibi": "Real Potosí",
       "deplasman": "Universitario de Vinto",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "col.1|401936046",
+      "tarih": "2026-12-02T01:30:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "América de Cali",
+      "deplasman": "Millonarios",
       "ev_gol": 0,
       "dep_gol": 1,
       "toplam_gol": 1
