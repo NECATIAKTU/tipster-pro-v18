@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 616,
-  "yeni_mac": 16,
-  "tekrar_mac": 600,
+  "toplam_mac": 617,
+  "yeni_mac": 1,
+  "tekrar_mac": 616,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 348
+    "unverified_result": 347
   },
   "maclar": [
     {
@@ -6167,6 +6167,16 @@
       "ev_gol": 0,
       "dep_gol": 0,
       "toplam_gol": 0
+    },
+    {
+      "id": "esp.1|401882700",
+      "tarih": "2026-12-02T20:30:00+00:00",
+      "lig_kodu": "esp.1",
+      "ev_sahibi": "Barcelona",
+      "deplasman": "Atlético Madrid",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
     }
   ]
 }
