@@ -102,7 +102,13 @@ def create(panel,records,now):
     for n,days in ((4,2),(8,3),(12,7),(15,7)):
         groups['hazir'+str(n)]=choose(lambda r:utc(r['tarih'])<=now+timedelta(days=days),LINES[1:],n)
     # Each high-goal line remains discoverable; no invented 7.5 probability.
-    for l in LINES[1:]: groups['star'+str(l)]=choose(week,(l,),20)
+    for l in LINES[1:]:
+        groups['star'+str(l)] = choose(
+            lambda r: week(r)
+            and r['model_yuzdesi'] >= 65
+            and r['kalibrasyon_tahmini'] >= 65,
+            (l,), 20
+        )
     return {'surum':VERSION,'zaman':now.isoformat(),'aday_mac':len(pool),'listeler':groups}
 
 def aslan_groups(panel, now, report):
