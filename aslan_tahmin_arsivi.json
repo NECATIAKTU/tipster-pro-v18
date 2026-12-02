@@ -5572,10 +5572,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-26T17:03:48.685794+00:00",
     "kilit_zamani_utc": "2026-11-26T17:03:50.692009+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "0-1",
+    "toplam_gol": 1,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-02T12:14:05.866430+00:00"
   },
   {
     "id": "col.1|401936043",
