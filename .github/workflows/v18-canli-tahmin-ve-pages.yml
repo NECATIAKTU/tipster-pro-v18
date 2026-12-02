@@ -50,9 +50,16 @@ jobs:
         timeout-minutes: 2
         run: python dvm_entegrasyon.py gelecek_maclar.json "$RUNNER_TEMP/dvm_snapshot.json"
 
+      - name: DVM 16 lig gecmis veri denetimi
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python dvm_entegrasyon.py --shared "$RUNNER_TEMP/dvm_shared_snapshot.json"
+
       - name: Gercek mac gecmisi ve V18 model tahminleri
         env:
           DVM_SNAPSHOT: ${{ runner.temp }}/dvm_snapshot.json
+          DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
+          TIPSTER_DVM_TUM_LIGLER: '1'
         run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
 
       - name: V18 tahminlerini arsivle
@@ -442,6 +449,8 @@ jobs:
           done
           exit 1
       - name: DVM veri kapasitesi raporu
+        env:
+          DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
         continue-on-error: true
         run: python dvm_entegrasyon.py --report gelecek_maclar.json v18_canli_cikti.json panel_tahminler.json site/dvm_raporu.json
 
