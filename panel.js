@@ -1675,9 +1675,11 @@ async function mersinPanelKur() {
       throw new Error("Maç listesi bulunamadı");
     }
 
-    const guncel = maclar.filter(m =>
-      Date.parse(m.tarih) > Date.now()
-    );
+const guncel = maclar
+  .filter(m => Date.parse(m.tarih) > Date.now())
+  .sort((a, b) =>
+    Date.parse(a.tarih) - Date.parse(b.tarih)
+  );
 
     const aktif = guncel.filter(m =>
       m.durum === "DENEYSEL" && m.olasiliklar
