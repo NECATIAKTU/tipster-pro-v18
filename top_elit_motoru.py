@@ -176,7 +176,54 @@ let target=['star','aslanall'].includes(currentKey)?null:Number(currentKey.repla
 const filtered=rows.filter(r=>status.value==='all'||r.sonuc===status.value);if(!filtered.length){body.append(el('p','Bu tarih ve sonuç filtresinde kayıt yok.'));return}const table=el('table',undefined,'te-table'),head=el('thead'),hr=el('tr');for(const h of ['','Maçlar / skor','Seçim','Model'])hr.append(el('th',h));head.append(hr);table.append(head);let tb=el('tbody');for(const r of filtered){let tr=el('tr'),state=el('td'),symbol=el('span',r.sonuc==='DOGRU'?'✓':r.sonuc==='YANLIS'?'×':'◷','te-dot '+(r.sonuc==='DOGRU'?'te-good':r.sonuc==='YANLIS'?'te-bad':'te-wait'));symbol.setAttribute('aria-label',r.sonuc);symbol.title=r.sonuc;state.append(symbol);let match=el('td'),names=r.mac.split(' - '),score=String(r.skor||'').match(/^\s*(\d+)\s*[-:–]\s*(\d+)\s*$/);match.append(el('small',r.lig+' · '+stamp(r.tarih)+' UTC','te-meta'));for(let i=0;i<2;i++){let row=el('div',undefined,'te-team');row.append(el('span',i===0?names[0]:names.slice(1).join(' - ')),el('b',score?score[i+1]:'—'));match.append(row)}if(r.skor&&!score)match.append(el('small','Skor: '+r.skor));let pick=el('td',r.cizgi+' ÜST','te-pick'),model=el('td','%'+r.model_yuzdesi);if(r.elit_puani!=null)model.append(el('small','ELİT '+r.elit_puani));let d=el('details');d.append(el('summary','Analiz'));if(r.kaynak)d.append(el('p',r.kaynak+' · V18 olasılığı; bağımsız seçim, yeni olasılık modeli değil.'));else d.append(el('p','Kalibrasyon örneklem: '+r.kalibrasyon_n+' / lig: '+r.lig_n),el('p','Kör noktalar: '+(r.kor_noktalar||[]).join(', ')),el('p','Eksik: '+(r.eksik_veri||[]).join(', ')),el('p','Form: '+JSON.stringify(r.form)));match.append(d);tr.append(state,match,pick,model);tb.append(tr)}table.append(tb);body.append(table)}
 function open(k){currentKey=k;box.querySelector('h2').textContent=labels[k];line.hidden=k!=='star';line.value='all';status.value='all';period.value=['top5','top10','aslantop10'].includes(k)?'day':'week';aslanNav.hidden=!k.startsWith('aslan');range();refreshVersions();if(!box.open)box.showModal();box.scrollTop=0}
 async function init(){try{let res=await fetch('./top_elit_panel.json',{cache:'no-store'});if(!res.ok)return;data=await res.json();if(!data.yayinlar?.length)return;let home=document.getElementById('tp-home');if(!home)return;let css=el('style');css.textContent=`#te-dialog{box-sizing:border-box;background:#100d0e;color:#fff;border:1px solid #a52a38;border-radius:12px;width:min(96vw,760px);max-height:90vh;overflow:auto;padding:10px;z-index:99999;font-size:14px;line-height:1.35}#te-dialog h2{font-size:18px;margin:8px 0}#te-dialog article{border:1px solid #76232e;background:#211416;padding:8px;margin:5px 0;border-radius:8px}#te-dialog strong,#te-dialog .te-win{color:#39ed20}#te-dialog .te-loss{color:#ff626a}#te-dialog .te-pending{color:#f4cc57}#te-dialog .te-meta,#te-dialog small,#te-dialog .te-muted{font-size:11px;color:#c7bfc0}#te-dialog .te-name{font-weight:700;font-size:14px;overflow-wrap:anywhere;margin:3px 0}#te-dialog .te-row{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px}#te-dialog details{font-size:11px;margin-top:3px;color:#c7bfc0}#te-dialog details p{overflow-wrap:anywhere}#te-dialog .te-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#te-dialog .te-stats>div{text-align:center;background:#251517;border-radius:6px;padding:6px 2px}#te-dialog .te-stats b,#te-dialog .te-stats small{display:block}#te-dialog .te-stats b{font-size:19px}#te-dialog .te-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-bottom:8px}#te-dialog button,#te-dialog select,#te-dialog input{box-sizing:border-box;min-width:0;max-width:100%;font-size:12px;padding:6px;margin:0;color:#fff;background:#251517;border:1px solid #76232e;border-radius:5px}#te-dialog label{display:grid;gap:2px;font-size:11px}#te-dialog [hidden]{display:none!important}#te-dialog .te-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:12px}#te-dialog .te-table th,#te-dialog .te-table td{padding:5px 3px;border-bottom:1px solid #68303a;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}#te-dialog .te-table th:first-child{width:30px}#te-dialog .te-table th:nth-child(3){width:57px}#te-dialog .te-table th:nth-child(4){width:54px}#te-dialog .te-team{display:flex;justify-content:space-between;gap:3px;line-height:1.3}#te-dialog .te-team b{flex:none}#te-dialog .te-dot{display:inline-flex;width:25px;height:25px;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:22px;font-weight:900}#te-dialog .te-good{background:#459c00}#te-dialog .te-bad{background:#dc3545}#te-dialog .te-wait{background:#a46b00}#te-dialog .te-pick{color:#39ed20;font-weight:700}#te-dialog .te-table small{display:block;font-size:10px}#te-dialog .te-aslan-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:7px 0}#te-dialog::backdrop{background:#000b}`;document.head.append(css);box=el('dialog');box.id='te-dialog';let close=el('button','← Ana menü');close.onclick=()=>box.close();let old=el('button','Eski V18');old.onclick=()=>{let b=document.querySelector('[data-tp="'+(currentKey.startsWith('aslan')?'aslan':currentKey)+'"]');if(b){box.close();legacy=true;try{b.click()}finally{legacy=false}}};box.append(close,old,el('h2','TOP ELİT'),el('p','ELİT puanı başarı yüzdesi değildir. Tarih filtresi yayın tarihine göre (UTC).','te-muted'));let controls=el('div',undefined,'te-controls');const field=(t,n)=>{let l=el('label',t);l.append(n);controls.append(l)};period=el('select');for(const [v,t] of [['day','Günlük'],['week','Haftalık'],['month','Aylık'],['all','Tüm arşiv'],['custom','Özel tarih']])addOption(period,v,t);field('Dönem',period);status=el('select');for(const [v,t] of [['all','Tüm sonuçlar'],['DOGRU','Doğru'],['YANLIS','Yanlış'],['BEKLIYOR','Bekleyen']])addOption(status,v,t);field('Sonuç',status);from=el('input');from.type='date';to=el('input');to.type='date';field('Başlangıç',from);field('Bitiş',to);version=el('select');field('Yayın / sürüm',version);line=el('select');addOption(line,'all','Tüm gol çizgileri');for(const l of [2.5,3.5,4.5,5.5,6.5])addOption(line,'star'+l,l+' ÜST');field('Yıldız çizgisi',line);period.onchange=()=>{range();refreshVersions()};from.onchange=to.onchange=()=>{period.value='custom';refreshVersions()};version.onchange=status.onchange=line.onchange=render;aslanNav=el('div',undefined,'te-aslan-nav');for(const k of Object.keys(labels).filter(k=>k.startsWith('aslan'))){let b=el('button',labels[k]);b.type='button';b.onclick=()=>open(k);aslanNav.append(b)}box.append(aslanNav,controls);body=el('div');box.append(body);document.body.append(box);let menu=el('section');menu.className='tp-group';menu.append(el('h2','HAZIR TAHMİNLER MERKEZİ'));let grid=el('div');grid.className='tp-grid';for(const k of ['hazir4','hazir8','hazir12','hazir15']){let b=el('button',labels[k]);b.type='button';b.className='tp-tile';b.onclick=()=>open(k);grid.append(b)}menu.append(grid);home.append(menu);document.addEventListener('click',e=>{let b=e.target.closest('[data-tp]');let k=b?.dataset.tp;if(!legacy&&['star','top5','top10','top20','aslan'].includes(k)){e.preventDefault();e.stopImmediatePropagation();open(k==='aslan'?'aslanall':k)}},true)}catch(e){console.warn('Elit panel yüklenemedi; V18 devam ediyor',e)}}document.addEventListener('DOMContentLoaded',init);})();
-</script>'''
+</script>
+<style>
+#te-dialog {
+  width: 98vw !important;
+  max-width: 98vw !important;
+  overflow-x: hidden !important;
+  padding: 6px !important;
+}
+#te-dialog .te-table {
+  width: 100% !important;
+  min-width: 0 !important;
+  table-layout: fixed !important;
+  display: table !important;
+}
+#te-dialog .te-table th,
+#te-dialog .te-table td {
+  min-width: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  font-size: 11px !important;
+  padding: 4px 2px !important;
+}
+#te-dialog .te-table th:first-child {
+  width: 28px !important;
+}
+#te-dialog .te-table th:nth-child(3) {
+  width: 55px !important;
+}
+#te-dialog .te-table th:nth-child(4) {
+  width: 48px !important;
+}
+#te-dialog .te-team span {
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+}
+#te-dialog .te-meta,
+#te-dialog details,
+#te-dialog summary,
+#te-dialog .te-table small {
+  font-size: 9px !important;
+  white-space: normal !important;
+}
+#te-dialog .te-dot {
+  width: 22px !important;
+  height: 22px !important;
+  font-size: 17px !important;
+}
+</style>'''
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--panel',default='panel_tahminler.json');p.add_argument('--results',default='v18_dogrulanan_sonuclar.json');p.add_argument('--archive',default='top_elit_arsiv.json');p.add_argument('--site',default='site');p.add_argument('--now');p.add_argument('--replay',action='store_true');a=p.parse_args()
