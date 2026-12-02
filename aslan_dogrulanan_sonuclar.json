@@ -1,12 +1,12 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-02T22:25:47.080078+00:00",
+  "olusturulma_utc": "2026-12-02T22:55:34.036222+00:00",
   "toplam_kilitli_tahmin": 640,
-  "degerlendirilen": 296,
+  "degerlendirilen": 297,
   "dogru": 186,
-  "yanlis": 110,
-  "bekleyen": 344,
-  "basari_yuzdesi": 62.84,
+  "yanlis": 111,
+  "bekleyen": 343,
+  "basari_yuzdesi": 62.63,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -22,9 +22,9 @@
     },
     "NORMAL": {
       "dogru": 155,
-      "yanlis": 94,
-      "degerlendirilen": 249,
-      "basari_yuzdesi": 62.25
+      "yanlis": 95,
+      "degerlendirilen": 250,
+      "basari_yuzdesi": 62.0
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -2640,10 +2640,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-26T12:27:15.357901+00:00",
       "kilit_zamani_utc": "2026-11-26T12:27:15.408594+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-1",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-02T22:55:34.036222+00:00"
     },
     {
       "id": "esp.2|401883102",
