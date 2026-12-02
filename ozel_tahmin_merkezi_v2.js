@@ -253,8 +253,9 @@
 
     shown = [...shown].sort(
       (a, b) =>
-        Date.parse(b.tarih) -
-        Date.parse(a.tarih)
+        view === "current"
+          ? Date.parse(a.tarih) - Date.parse(b.tarih)
+          : Date.parse(b.tarih) - Date.parse(a.tarih)
     );
 
     for (const row of shown) {
