@@ -1,7 +1,7 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 600,
-  "yeni_mac": 0,
+  "toplam_mac": 616,
+  "yeni_mac": 16,
   "tekrar_mac": 600,
   "celiskili_mac": 0,
   "atlanan": {
@@ -6007,6 +6007,166 @@
       "ev_gol": 0,
       "dep_gol": 1,
       "toplam_gol": 1
+    },
+    {
+      "id": "esp.1|401882698",
+      "tarih": "2026-12-02T18:00:00+00:00",
+      "lig_kodu": "esp.1",
+      "ev_sahibi": "Real Sociedad",
+      "deplasman": "Real Madrid",
+      "ev_gol": 0,
+      "dep_gol": 4,
+      "toplam_gol": 4
+    },
+    {
+      "id": "bol.1|401930033",
+      "tarih": "2026-12-02T19:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "Always Ready",
+      "deplasman": "Blooming",
+      "ev_gol": 6,
+      "dep_gol": 0,
+      "toplam_gol": 6
+    },
+    {
+      "id": "eng.1|401879218",
+      "tarih": "2026-12-02T19:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Manchester City",
+      "deplasman": "Leeds United",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.1|401879219",
+      "tarih": "2026-12-02T19:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Liverpool",
+      "deplasman": "Sunderland",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.1|401879220",
+      "tarih": "2026-12-02T19:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Hull City",
+      "deplasman": "Nottingham Forest",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.1|401879222",
+      "tarih": "2026-12-02T19:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Chelsea",
+      "deplasman": "Crystal Palace",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "sco.1|401878321",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "St Johnstone",
+      "deplasman": "St Mirren",
+      "ev_gol": 1,
+      "dep_gol": 4,
+      "toplam_gol": 5
+    },
+    {
+      "id": "sco.1|401878322",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Rangers",
+      "deplasman": "Dundee United",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "sco.1|401878323",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Kilmarnock",
+      "deplasman": "Hibernian",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "sco.1|401878324",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Heart of Midlothian",
+      "deplasman": "Aberdeen",
+      "ev_gol": 4,
+      "dep_gol": 1,
+      "toplam_gol": 5
+    },
+    {
+      "id": "sco.1|401878325",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Falkirk",
+      "deplasman": "Motherwell",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "sco.1|401878326",
+      "tarih": "2026-12-02T19:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Dundee",
+      "deplasman": "Celtic",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.1|401878750",
+      "tarih": "2026-12-02T20:15:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Brentford",
+      "deplasman": "Arsenal",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.1|401878751",
+      "tarih": "2026-12-02T20:15:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Everton",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.1|401879217",
+      "tarih": "2026-12-02T20:15:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Newcastle United",
+      "deplasman": "Manchester United",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.1|401879223",
+      "tarih": "2026-12-02T20:15:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "AFC Bournemouth",
+      "deplasman": "Brighton & Hove Albion",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
     }
   ]
 }
