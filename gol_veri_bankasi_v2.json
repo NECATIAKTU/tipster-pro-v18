@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 618,
-  "yeni_mac": 1,
-  "tekrar_mac": 617,
+  "toplam_mac": 638,
+  "yeni_mac": 20,
+  "tekrar_mac": 618,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 346
+    "unverified_result": 326
   },
   "maclar": [
     {
@@ -6129,6 +6129,36 @@
       "toplam_gol": 4
     },
     {
+      "id": "arg.2|401937337",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "lig_kodu": "arg.2",
+      "ev_sahibi": "Colón (Santa Fe)",
+      "deplasman": "Tristán Suárez",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "arg.2|401937355",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "lig_kodu": "arg.2",
+      "ev_sahibi": "Deportivo Madryn",
+      "deplasman": "Atlanta",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "mex.1|401931984",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "lig_kodu": "mex.1",
+      "ev_sahibi": "Toluca",
+      "deplasman": "Cruz Azul",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
       "id": "eng.1|401878750",
       "tarih": "2026-12-02T20:15:00+00:00",
       "lig_kodu": "eng.1",
@@ -6186,6 +6216,176 @@
       "deplasman": "Sportivo Luqueño",
       "ev_gol": 1,
       "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "bol.1|401930032",
+      "tarih": "2026-12-02T22:30:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "The Strongest",
+      "deplasman": "Nacional Potosí",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "col.1|401936043",
+      "tarih": "2026-12-02T23:20:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Once Caldas",
+      "deplasman": "Independiente Medellín",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "usa.1|401933719",
+      "tarih": "2026-12-03T00:00:00+00:00",
+      "lig_kodu": "usa.1",
+      "ev_sahibi": "New England Revolution",
+      "deplasman": "Philadelphia Union",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bol.1|401930043",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "Oriente Petrolero",
+      "deplasman": "Bolívar",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "bra.1|401841338",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Athletico-PR",
+      "deplasman": "São Paulo",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "bra.1|401841339",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Bahia",
+      "deplasman": "Atlético-MG",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bra.1|401841340",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Cruzeiro",
+      "deplasman": "Internacional",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "bra.1|401841341",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Flamengo",
+      "deplasman": "Chapecoense",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "bra.1|401841342",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Vasco da Gama",
+      "deplasman": "Vitória",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bra.1|401841343",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Palmeiras",
+      "deplasman": "Coritiba",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "bra.1|401841344",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Red Bull Bragantino",
+      "deplasman": "Fluminense",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bra.1|401841345",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Remo",
+      "deplasman": "Corinthians",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bra.1|401841346",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Santos",
+      "deplasman": "Botafogo",
+      "ev_gol": 4,
+      "dep_gol": 0,
+      "toplam_gol": 4
+    },
+    {
+      "id": "bra.1|401841347",
+      "tarih": "2026-12-03T00:30:00+00:00",
+      "lig_kodu": "bra.1",
+      "ev_sahibi": "Grêmio",
+      "deplasman": "Mirassol",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "usa.1|401933735",
+      "tarih": "2026-12-03T01:00:00+00:00",
+      "lig_kodu": "usa.1",
+      "ev_sahibi": "St. Louis CITY SC",
+      "deplasman": "LAFC",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "col.1|401936042",
+      "tarih": "2026-12-03T01:30:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Atlético Nacional",
+      "deplasman": "Independiente Santa Fe",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "usa.1|401933715",
+      "tarih": "2026-12-03T03:00:00+00:00",
+      "lig_kodu": "usa.1",
+      "ev_sahibi": "San Jose Earthquakes",
+      "deplasman": "Houston Dynamo FC",
+      "ev_gol": 3,
+      "dep_gol": 1,
       "toplam_gol": 4
     }
   ]
