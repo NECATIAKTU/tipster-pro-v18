@@ -5598,7 +5598,28 @@ for(const r of m?.maclar||[]){for(const [name,source] of Object.entries(modelKey
 return [...out.values()].sort((x,y)=>x.t-y.t||x.id.localeCompare(y.id));}
 function parseEvent(e){const s=e.status?.type||{},c=e.competitions?.[0]?.competitors||[],h=c.find(x=>x.homeAway==='home'),a=c.find(x=>x.homeAway==='away');const valid=x=>x!=null&&/^\d+$/.test(String(x));const sc=valid(h?.score)&&valid(a?.score)?[Number(h.score),Number(a.score)]:null;const name=String(s.name||'');const special=/POSTPON|CANCEL|ABANDON|SUSPEND|DELAY|FORFEIT|PENALT|EXTRA_TIME|SHOOTOUT/i.test(name);return {state:special?'special':s.completed===true&&/FINAL|FULL_TIME/i.test(name)&&sc?'post':s.state==='in'?'in':s.state==='pre'?'pre':'unknown',sc,clock:e.status?.displayClock||s.shortDetail||'',name,ts:Date.now()}}
 function view(r){if(r.final)return {state:'post',sc:r.final,clock:'MS',verified:true};const x=cache.get(r.id);if(x&&Date.now()-x.ts<150000)return x;if(Date.now()<r.t)return {state:'pre',clock:time(r.t)};return {state:'unknown',clock:'?'}}
-function matchView(id,rr){const all=rows.filter(r=>r.id===id),finals=all.filter(r=>r.final).map(r=>r.final);const conflict=all.some(r=>r.conflict)||new Set(all.map(r=>r.t)).size>1||new Set(finals.map(x=>x.join('-'))).size>1;if(conflict)return {state:'unknown',clock:'?',conflict:true};return finals.length?{state:'post',sc:finals[0],verified:true,clock:'MS'}:view(rr[0]);}
+
+function matchView(id,rr){
+  const all=rows.filter(r=>r.id===id);
+  const finals=all.filter(r=>r.final).map(r=>r.final);
+  const firstKickoff=Math.min(...all.map(r=>r.t));
+  const timeDiff=new Set(all.map(r=>r.t)).size>1;
+  const conflict=all.some(r=>r.conflict)
+    ||all.some(r=>r.lock>=firstKickoff)
+    ||new Set(finals.map(x=>x.join('-'))).size>1;
+  if(conflict)return {
+    state:'unknown',clock:'?',conflict:true
+  };
+  if(finals.length)return {
+    state:'post',sc:finals[0],
+    verified:true,clock:'MS',timeDiff
+  };
+  if(timeDiff)return {
+    state:'unknown',clock:'?',conflict:true
+  };
+  return view(rr[0]);
+}
+
 function render(){
 body.replaceChildren();
 const list=rows.filter(r=>filter.value==='all'||r.source===filter.value||(filter.value==='aslanGroup'&&r.source.startsWith('aslan')));
