@@ -3811,20 +3811,24 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
     return data.maclar;
   }
 
+  
   function key(r) {
+    const league = String(r.lig || "").trim();
+    const raw = String(r.id ?? "").trim();
+    const time = Date.parse(r.tarih);
 
-    if (
-      r.id == null ||
-      !r.lig ||
-      !Number.isFinite(Date.parse(r.tarih))
-    ) return null;
+    if (!league || !raw ||
+        !Number.isFinite(time)) return null;
 
-    return JSON.stringify([
-      String(r.id),
-      r.lig,
-      Date.parse(r.tarih)
-    ]);
+    const id = raw.startsWith(league + "|")
+      ? raw.slice(league.length + 1)
+      : raw;
+
+    if (!/^\d+$/.test(id)) return null;
+
+    return JSON.stringify([id, league, time]);
   }
+
 
   async function calibration() {
 
