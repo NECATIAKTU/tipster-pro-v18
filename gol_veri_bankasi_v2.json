@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 617,
-  "yeni_mac": 0,
+  "toplam_mac": 618,
+  "yeni_mac": 1,
   "tekrar_mac": 617,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 347
+    "unverified_result": 346
   },
   "maclar": [
     {
@@ -6177,6 +6177,16 @@
       "ev_gol": 2,
       "dep_gol": 1,
       "toplam_gol": 3
+    },
+    {
+      "id": "par.1|401888551",
+      "tarih": "2026-12-02T22:00:00+00:00",
+      "lig_kodu": "par.1",
+      "ev_sahibi": "Deportivo Recoleta",
+      "deplasman": "Sportivo Luqueño",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
     }
   ]
 }
