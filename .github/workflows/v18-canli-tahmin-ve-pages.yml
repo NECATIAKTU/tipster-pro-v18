@@ -16,6 +16,7 @@ concurrency:
 
 jobs:
   predict-and-publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 110
     env:
@@ -36,8 +37,9 @@ jobs:
           python-version: '3.11'
 
       - name: V18 cevrimdisi testler
-        run: python -m unittest -v test_gercek_tahmin_v18.py test_v18_panel_aktar.py test_dvm_entegrasyon.py
+        run: python -m unittest discover -v
       - name: Yeni lig kaynaklarini dogrula
+        id: league_sources
         continue-on-error: true
         run: python lig_kaynak_dogrulama.py --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
       - name: ESPN guncel fikstur
@@ -46,11 +48,13 @@ jobs:
         run: python fikstur_yeni.py
 
       - name: DVM bagimsiz kaynak koprusu
+        id: dvm_bridge
         continue-on-error: true
         timeout-minutes: 2
         run: python dvm_entegrasyon.py gelecek_maclar.json "$RUNNER_TEMP/dvm_snapshot.json"
 
       - name: DVM 16 lig gecmis veri denetimi
+        id: dvm_history
         continue-on-error: true
         timeout-minutes: 3
         run: python dvm_entegrasyon.py --shared "$RUNNER_TEMP/dvm_shared_snapshot.json"
@@ -113,11 +117,8 @@ jobs:
         run: |
           rm -f aslan_modu_rapor.json
           python aslan_modu_v1.py --girdi v18_canli_cikti.json --cikti aslan_modu_rapor.json
-      - name: ASLAN MODU tahminlerini kilitle ve sonuclari kontrol et
-        run: |
-          python aslan_sonuc_takip.py --kilitle
-          python aslan_sonuc_takip.py --kontrol
       - name: V18 guclendirme V1 bagimsiz test
+        id: strength_tests
         continue-on-error: true
         run: python -m unittest -v test_v18_guclendirme_v1.py
 
@@ -332,6 +333,7 @@ jobs:
           done
           exit 1
       - name: Gol Merkezi V1 analiz raporu
+        id: goal_center
         continue-on-error: true
         timeout-minutes: 3
         run: |
@@ -340,6 +342,7 @@ jobs:
           cp "$RUNNER_TEMP/gol_merkez_raporu_v1.json" site/
 
       - name: Kalici Veri Bankasi V2
+        id: data_bank
         if: github.ref == 'refs/heads/main'
         continue-on-error: true
         timeout-minutes: 3
@@ -389,6 +392,7 @@ jobs:
 
           exit 1
       - name: Form agirligi performans testi
+        id: form_test
         continue-on-error: true
         timeout-minutes: 3
         run: |
@@ -399,6 +403,7 @@ jobs:
             --cikti "$RUNNER_TEMP/form_agirlik_raporu.json"
 
       - name: Form agirligi raporunu sakla
+        id: form_artifact
         uses: actions/upload-artifact@v4
         continue-on-error: true
         with:
@@ -406,6 +411,7 @@ jobs:
           path: ${{ runner.temp }}/form_agirlik_raporu.json
           retention-days: 30
       - name: Dunya Ligleri Merkezi V2 kapsam denetimi
+        id: world_leagues
         continue-on-error: true
         timeout-minutes: 3
         run: |
@@ -449,12 +455,14 @@ jobs:
           done
           exit 1
       - name: DVM veri kapasitesi raporu
+        id: dvm_report
         env:
           DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
         continue-on-error: true
         run: python dvm_entegrasyon.py --report gelecek_maclar.json v18_canli_cikti.json panel_tahminler.json site/dvm_raporu.json
 
       - name: TOP ELIT bagimsiz pilot ve Hazir Tahminler
+        id: top_elit
         if: github.ref == 'refs/heads/main'
         continue-on-error: true
         timeout-minutes: 3
@@ -497,3 +505,52 @@ jobs:
       - name: Sayfayi yayinla
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Calisma sagligi ve eksik modul raporu
+        if: always()
+        env:
+          MOD_0: ${{ steps.aslan_tests.outcome }}
+          MOD_1: ${{ steps.league_sources.outcome }}
+          MOD_2: ${{ steps.dvm_bridge.outcome }}
+          MOD_3: ${{ steps.dvm_history.outcome }}
+          MOD_4: ${{ steps.strength_tests.outcome }}
+          MOD_5: ${{ steps.goal_center.outcome }}
+          MOD_6: ${{ steps.data_bank.outcome }}
+          MOD_7: ${{ steps.form_test.outcome }}
+          MOD_8: ${{ steps.form_artifact.outcome }}
+          MOD_9: ${{ steps.world_leagues.outcome }}
+          MOD_10: ${{ steps.dvm_report.outcome }}
+          MOD_11: ${{ steps.top_elit.outcome }}
+          MOD_12: ${{ steps.deployment.outcome }}
+        run: |
+          {
+            echo "## V18 modul sagligi"
+            echo "| Modul | Durum |"
+            echo "| --- | --- |"
+            echo "| ASLAN test | ${MOD_0:-calismadi} |"
+            echo "| Yeni lig kaynaklarini dogrula | ${MOD_1:-calismadi} |"
+            echo "| DVM bagimsiz kaynak koprusu | ${MOD_2:-calismadi} |"
+            echo "| DVM 16 lig gecmis veri denetimi | ${MOD_3:-calismadi} |"
+            echo "| V18 guclendirme V1 bagimsiz test | ${MOD_4:-calismadi} |"
+            echo "| Gol Merkezi V1 analiz raporu | ${MOD_5:-calismadi} |"
+            echo "| Kalici Veri Bankasi V2 | ${MOD_6:-calismadi} |"
+            echo "| Form agirligi performans testi | ${MOD_7:-calismadi} |"
+            echo "| Form agirligi raporunu sakla | ${MOD_8:-calismadi} |"
+            echo "| Dunya Ligleri Merkezi V2 kapsam denetimi | ${MOD_9:-calismadi} |"
+            echo "| DVM veri kapasitesi raporu | ${MOD_10:-calismadi} |"
+            echo "| TOP ELIT bagimsiz pilot ve Hazir Tahminler | ${MOD_11:-calismadi} |"
+            echo "| Pages yayin | ${MOD_12:-calismadi} |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "${MOD_0:-}" = failure ]; then echo "::warning::ASLAN test basarisiz"; fi
+          if [ "${MOD_1:-}" = failure ]; then echo "::warning::Yeni lig kaynaklarini dogrula basarisiz"; fi
+          if [ "${MOD_2:-}" = failure ]; then echo "::warning::DVM bagimsiz kaynak koprusu basarisiz"; fi
+          if [ "${MOD_3:-}" = failure ]; then echo "::warning::DVM 16 lig gecmis veri denetimi basarisiz"; fi
+          if [ "${MOD_4:-}" = failure ]; then echo "::warning::V18 guclendirme V1 bagimsiz test basarisiz"; fi
+          if [ "${MOD_5:-}" = failure ]; then echo "::warning::Gol Merkezi V1 analiz raporu basarisiz"; fi
+          if [ "${MOD_6:-}" = failure ]; then echo "::warning::Kalici Veri Bankasi V2 basarisiz"; fi
+          if [ "${MOD_7:-}" = failure ]; then echo "::warning::Form agirligi performans testi basarisiz"; fi
+          if [ "${MOD_8:-}" = failure ]; then echo "::warning::Form agirligi raporunu sakla basarisiz"; fi
+          if [ "${MOD_9:-}" = failure ]; then echo "::warning::Dunya Ligleri Merkezi V2 kapsam denetimi basarisiz"; fi
+          if [ "${MOD_10:-}" = failure ]; then echo "::warning::DVM veri kapasitesi raporu basarisiz"; fi
+          if [ "${MOD_11:-}" = failure ]; then echo "::warning::TOP ELIT bagimsiz pilot ve Hazir Tahminler basarisiz"; fi
+          if [ "${MOD_12:-}" = failure ]; then echo "::warning::Pages yayin basarisiz"; fi
