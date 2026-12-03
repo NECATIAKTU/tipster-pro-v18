@@ -1,19 +1,19 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-03T21:12:36.124511+00:00",
+  "olusturulma_utc": "2026-12-03T22:16:13.530088+00:00",
   "toplam_kilitli_tahmin": 649,
-  "degerlendirilen": 319,
-  "dogru": 203,
+  "degerlendirilen": 320,
+  "dogru": 204,
   "yanlis": 116,
-  "bekleyen": 328,
+  "bekleyen": 327,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 62,
+      "dogru": 63,
       "yanlis": 29,
-      "bekleyen": 102,
-      "degerlendirilen": 91,
-      "basari_yuzdesi": 68.13
+      "bekleyen": 101,
+      "degerlendirilen": 92,
+      "basari_yuzdesi": 68.48
     },
     "2.5": {
       "dogru": 125,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 63.64,
+  "basari_yuzdesi": 63.75,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -66,10 +66,10 @@
       "basari_yuzdesi": 68.63
     },
     "NORMAL": {
-      "dogru": 168,
+      "dogru": 169,
       "yanlis": 100,
-      "degerlendirilen": 268,
-      "basari_yuzdesi": 62.69
+      "degerlendirilen": 269,
+      "basari_yuzdesi": 62.83
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -5730,10 +5730,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-27T11:08:31.272529+00:00",
       "kilit_zamani_utc": "2026-11-27T11:08:33.772618+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-03T22:16:13.530088+00:00"
     },
     {
       "id": "jpn.1|401877522",
