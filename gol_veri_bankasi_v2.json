@@ -1,7 +1,7 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 638,
-  "yeni_mac": 0,
+  "toplam_mac": 642,
+  "yeni_mac": 4,
   "tekrar_mac": 638,
   "celiskili_mac": 0,
   "atlanan": {
@@ -6387,6 +6387,46 @@
       "ev_gol": 3,
       "dep_gol": 1,
       "toplam_gol": 4
+    },
+    {
+      "id": "ksa.1|401900440",
+      "tarih": "2026-12-03T14:40:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Shabab",
+      "deplasman": "Al Ettifaq",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900864",
+      "tarih": "2026-12-03T14:45:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Taawoun",
+      "deplasman": "Abha",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ksa.1|401900867",
+      "tarih": "2026-12-03T17:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Hilal",
+      "deplasman": "Al Diriyah",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bol.1|401930031",
+      "tarih": "2026-12-03T19:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "San Antonio Bulo Bulo",
+      "deplasman": "GV San José",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
     }
   ]
 }
