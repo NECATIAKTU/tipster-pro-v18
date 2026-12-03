@@ -89,6 +89,7 @@ def banka_lig_kayitlari(records, lig, now, days):
 def historical_stats(lig, now, days, fetch=get_json):
     events = {}
     errors = 0
+    tarih_reddedilen = 0
     banka_hata = None
 
     try:
@@ -106,8 +107,29 @@ def historical_stats(lig, now, days, fetch=get_json):
             if not isinstance(payload.get('events'), list):
                 raise ValueError('events listesi eksik')
             for e in payload['events']:
-                if e.get('status', {}).get('type', {}).get('completed'):
-                    events[str(e.get('id'))] = e
+                if not isinstance(e, dict) or not e.get('id') or not e.get('status', {}).get('type', {}).get('completed'):
+                    continue
+                raw_date = e.get('date')
+                # Explicit source dates must be inside the historical window.
+                # Missing timestamps retain the requested historical day as provenance.
+                if raw_date is None:
+                    event_day = day
+                    e = {**e, 'date': day.isoformat()}
+                else:
+                    dt = tarih_utc(raw_date)
+                    if dt is not None:
+                        if not now - timedelta(days=days) <= dt < now - timedelta(hours=3):
+                            tarih_reddedilen += 1; continue
+                        event_day = dt.date()
+                    else:
+                        try:
+                            event_day = datetime.strptime(str(raw_date), '%Y-%m-%d').date()
+                        except (ValueError, TypeError):
+                            tarih_reddedilen += 1; continue
+                if not now.date()-timedelta(days=days) <= event_day < now.date():
+                    tarih_reddedilen += 1; continue
+                # Keep the first occurrence of a repeated ID (latest queried day).
+                events.setdefault(str(e['id']), e)
         except (OSError, ValueError, KeyError, TypeError):
             errors += 1
     banka_eslesen = 0
@@ -190,7 +212,14 @@ def historical_stats(lig, now, days, fetch=get_json):
     dvm_audit = dvm.shared_history(lig, now, days, events)
     teams = defaultdict(bos_takim)
     valid = 0
-    for event in sorted(events.values(), key=lambda e: e.get('date') or ''):
+    def event_order(e):
+        raw = e.get('date')
+        dt = tarih_utc(raw)
+        if dt is None:
+            try: dt = datetime.strptime(str(raw), '%Y-%m-%d').replace(tzinfo=timezone.utc)
+            except (ValueError, TypeError): dt = datetime.min.replace(tzinfo=timezone.utc)
+        return dt, str(e.get('id',''))
+    for event in sorted(events.values(), key=event_order):
         try:
             competitors = event['competitions'][0]['competitors']
             home = next(c for c in competitors if c['homeAway'] == 'home')
@@ -215,6 +244,7 @@ def historical_stats(lig, now, days, fetch=get_json):
     return dict(teams), {
         "tamamlanmis_mac": valid,
         "hata_gunu": errors,
+        "tarih_reddedilen": tarih_reddedilen,
         "sorgu_gunu": days,
         "banka_eslesen": banka_eslesen,
         "banka_eslesmeyen": banka_eslesmeyen,
@@ -312,6 +342,12 @@ def produce(fixture, now, days=90, fetch=get_json):
                 'gol_gecmisi': {
                 'ev': teams[home]['son_maclar'],
                 'dep': teams[away]['son_maclar'],
+                },
+                'form_veri_denetimi': {
+                    'ev_mac_sayisi': len(teams[home]['son_maclar']),
+                    'dep_mac_sayisi': len(teams[away]['son_maclar']),
+                    'kesim_utc': now.isoformat(),
+                    'durum': 'YETERLI_10' if min(len(teams[home]['son_maclar']), len(teams[away]['son_maclar'])) >= 10 else 'SINIRLI_ORNEKLEM',
                 },
                 'alternatif_tahmin': alternatif,
             })

@@ -87,8 +87,15 @@ def _history_row(m, league, now, days):
     day = _history_day(m.get('yerel_tarih') or m.get('tarih'))
     if not day or not (now.date()-timedelta(days=days) <= day < now.date()):
         return None
-    dt = tarih_dogrula(m.get('tarih'))
+    # Reject malformed/naive timestamps even when a valid local date exists.
+    raw_date = m.get('tarih')
+    dt = tarih_dogrula(raw_date)
+    raw_day = _history_day(raw_date)
+    if raw_day is None or abs((day - raw_day).days) > 1:
+        return None
     if dt and not now-timedelta(days=days)<=dt<now-timedelta(hours=3):
+        return None
+    if not dt and raw_day != day:
         return None
     year = day.year if day.month >= 7 else day.year-1
     if int(m['sezon'][:4]) != year:
@@ -106,7 +113,11 @@ def _event_row(e):
         h=next(x for x in c if x['homeAway']=='home'); a=next(x for x in c if x['homeAway']=='away')
         day=_history_day(e.get('date'))
         if not day: return None
-        return (day,h['team']['displayName'],a['team']['displayName'],int(h['score']),int(a['score']))
+        hg, ag = int(h['score']), int(a['score'])
+        hn, an = h['team']['displayName'], a['team']['displayName']
+        if not isinstance(hn,str) or not isinstance(an,str) or not normalize(hn) or not normalize(an) or normalize(hn)==normalize(an) or not skor_dogrula(hg) or not skor_dogrula(ag):
+            return None
+        return (day,hn,an,hg,ag)
     except (KeyError,TypeError,ValueError,IndexError,StopIteration): return None
 
 
@@ -218,7 +229,7 @@ def prepare_shared(output, now=None, bank_reader=None, getter=None):
             if not isinstance(m,dict): continue
             code=m.get('lig_kodu'); day=_history_day(m.get('yerel_tarih') or m.get('tarih'))
             if code not in grouped or not day: continue
-            signature=(code,day,normalize(m.get('ev_sahibi')),normalize(m.get('deplasman')))
+            signature=(code,day,_club_identity(code,m.get('ev_sahibi')),_club_identity(code,m.get('deplasman')))
             if k in bank['karantina']: blocked.add(signature)
             elif field=='gecmis' and _history_row(m,code,now,180): grouped[code].append(m)
     def load(url):
@@ -268,7 +279,13 @@ def prepare_shared(output, now=None, bank_reader=None, getter=None):
         for code,rows,status in pool.map(source,sorted(DVM_LIGLER-{LIG})):
             grouped[code].extend(rows); statuses[code]=status
     for code,rows in grouped.items():
-        grouped[code]=[m for m in rows if (code,_history_day(m.get('yerel_tarih') or m.get('tarih')),normalize(m.get('ev_sahibi')),normalize(m.get('deplasman'))) not in blocked]
+        def quarantined(m):
+            day=_history_day(m.get('yerel_tarih') or m.get('tarih'))
+            if day is None: return True
+            h=_club_identity(code,m.get('ev_sahibi')); a=_club_identity(code,m.get('deplasman'))
+            return any((code,day+timedelta(days=offset),x,y) in blocked
+                       for offset in (-1,0,1) for x,y in ((h,a),(a,h)))
+        grouped[code]=[m for m in rows if not quarantined(m)]
     statuses[LIG]='BAGIMSIZ_OPENLIGADB_KOPRUSU'
     atomic(output,dict(created=now.isoformat(),history=grouped,statuses=statuses))
     print('DVM 16 LIG:',json.dumps({code:{'gecmis_adayi':len(grouped[code]),'durum':statuses[code]} for code in sorted(grouped)},ensure_ascii=False))

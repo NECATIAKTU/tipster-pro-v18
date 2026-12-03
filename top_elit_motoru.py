@@ -6,7 +6,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 LINES=(1.5,2.5,3.5,4.5,5.5,6.5)
-VERSION='TOP-ELIT-1.0-PILOT'
+VERSION='TOP-ELIT-1.1-DENETIM'
 
 def utc(v):
     try:
@@ -28,11 +28,16 @@ def valid_history(r):
 
 def calibration(records, cutoff):
     stats=defaultdict(lambda:[0,0,0.0])
+    seen=set()
     for r in records:
         if not valid_history(r) or utc(r['sonuc_dogrulama_zamani_utc'])>=cutoff: continue
         m=r['mac']; g=r['sonuc']['toplam_gol']
+        ident=r.get('kimlik') or m.get('id')
+        if not ident or ident in seen: continue
+        seen.add(ident)
         for l in LINES:
             p=prob(r,l)
+            if p is None: p=prob(m,l)
             if p is None: continue
             for key in [(l,int(p//10)),(l,int(p//10),m.get('lig_kodu'))]:
                 a=stats[key];a[0]+=1;a[1]+=g>l;a[2]+=p/100
@@ -44,14 +49,19 @@ def corrected(p,l,league,stats):
     return max(0,min(100,p+100*(global_delta+local_delta))),n,ln
 
 def form(m,l):
-    h=m.get('gol_gecmisi') or {}; detail={}; signals=[]; warnings=[]
+    h=m.get('gol_gecmisi'); detail={}; signals=[]; warnings=[]
+    if not isinstance(h,dict): h={}
     for side in ('ev','dep'):
-        raw=h.get(side) or []; seq=[(a[0],a[1]) for a in raw if isinstance(a,(list,tuple)) and len(a)==2 and all(type(x) is int and 0<=x<=30 for x in a)]
+        raw=h.get(side)
+        if not isinstance(raw,(list,tuple)):
+            warnings.append(side+': gol geçmişi yok veya biçimi geçersiz'); continue
+        seq=[(a[0],a[1]) for a in raw if isinstance(a,(list,tuple)) and len(a)==2 and all(type(x) is int and 0<=x<=30 for x in a)]
+        if len(seq)!=len(raw): warnings.append(side+': geçersiz form kaydı çıkarıldı')
         if not seq: warnings.append(side+': gol geçmişi yok'); continue
         d={}
         for n in (5,10,15):
             a=seq[-n:]; totals=[x+y for x,y in a]
-            d[str(n)]={'n':len(a),'attigi':round(st.mean(x for x,y in a),2),'yedigi':round(st.mean(y for x,y in a),2),'ust_frekansi':round(100*st.mean(t>l for t in totals),1),'gol_atamama':round(100*st.mean(x==0 for x,y in a),1),'gol_yememe':round(100*st.mean(y==0 for x,y in a),1),'puan_ort':round(st.mean(3 if x>y else 1 if x==y else 0 for x,y in a),2),'medyan_toplam':st.median(totals)}
+            d[str(n)]={'n':len(a),'attigi':round(st.mean(x for x,y in a),2),'yedigi':round(st.mean(y for x,y in a),2),'ust_frekansi':round(100*st.mean(t>l for t in totals),1),'gol_atamama':round(100*st.mean(x==0 for x,y in a),1),'gol_yememe':round(100*st.mean(y==0 for x,y in a),1),'puan_ort':round(st.mean(3 if x>y else 1 if x==y else 0 for x,y in a),2),'medyan_toplam':st.median(totals),'toplam_gol_std':round(st.pstdev(totals),2),'iki_takim_gol':round(100*st.mean(x>0 and y>0 for x,y in a),1),'golsuz_mac':round(100*st.mean(t==0 for t in totals),1)}
         detail[side]=d
         a=seq[-10:]; w=len(a)/(len(a)+8); signals.append((w,100*st.mean(x+y>l for x,y in a)))
         if len(a)<5: warnings.append(side+': küçük örneklem')
@@ -86,7 +96,7 @@ def create(panel,records,now):
         t=utc(m.get('tarih')); c=utc(m.get('hesaplama_zamani_utc')); k=utc(m.get('kilit_zamani_utc')); key=m.get('id')
         if not key or key in seen or not t or not c or not k or not c<=k<=now<t or not m.get('ev_sahibi') or not m.get('deplasman'): continue
         seen.add(key); rows=[x for l in LINES if (x:=rank(m,l,stats))]; pool.append(rows)
-    def choose(eligible,lines,n):
+    def choose(eligible,lines,n,high_first=False):
         rows=[]
         for opts in pool:
             c=[r for r in opts if r['cizgi'] in lines and eligible(r)]
@@ -94,6 +104,8 @@ def create(panel,records,now):
                 # Prefer a higher line only when both original and corrected evidence support it.
                 strong=[r for r in c if r['cizgi']>=2.5 and min(r['model_yuzdesi'],r['kalibrasyon_tahmini'])>=65]
                 rows.append(max(strong,key=lambda r:r['cizgi']) if strong else max(c,key=lambda r:(r['elit_puani'],r['cizgi'])))
+        if high_first:
+            return ordered(sorted(rows,key=lambda r:(-(r['cizgi']>=2.5),-r['elit_puani'],-r['cizgi'],utc(r['tarih']),r['id']))[:n])
         return strongest(rows,n)
     today=lambda r: utc(r['tarih']).date()==now.date()
     week=lambda r: utc(r['tarih'])<=now+timedelta(days=7)
@@ -109,7 +121,27 @@ def create(panel,records,now):
             and r['kalibrasyon_tahmini'] >= 65,
             (l,), 20
         )
-    return {'surum':VERSION,'zaman':now.isoformat(),'aday_mac':len(pool),'listeler':groups}
+    # Separate research lists; never included in published selections or live tracker.
+    shadow={'top'+str(n):[dict(r) for r in choose(today if n<20 else week,LINES,n,True)] for n in (5,10,20)}
+    for rows in shadow.values():
+        for row in rows:
+            row['deney_kilit_utc']=now.isoformat()
+    return {'surum':VERSION,'zaman':now.isoformat(),'aday_mac':len(pool),'listeler':groups,'deney_listeleri':shadow}
+
+def list_audit(groups):
+    return {k:{'adet':len(rows),'ust_1_5':sum(r['cizgi']==1.5 for r in rows),
+               'ust_2_5_ve_uzeri':sum(r['cizgi']>=2.5 for r in rows),
+               'iki_takim_formu_var':sum(all(r.get('form',{}).get(side,{}).get('10',{}).get('n',0)>=5 for side in ('ev','dep')) for r in rows),
+               'esik_destekli':sum(min(r.get('model_yuzdesi',0),r.get('kalibrasyon_tahmini',0)) >= (75 if r['cizgi']==1.5 else 65) for r in rows)}
+            for k,rows in groups.items() if not k.startswith('aslan')}
+
+def shadow_grade(rows,results):
+    valid=[]
+    for r in rows:
+        lock=utc(r.get('deney_kilit_utc')); start=utc(r.get('tarih'))
+        if lock and start and lock<start: valid.extend(grade([r],results))
+    return valid
+
 
 def aslan_groups(panel, now, report):
     # Separate ASLAN discovery policy; never uses ELIT ranking or changes V18.
@@ -140,7 +172,7 @@ def grade(rows, results):
     out=[]
     for row in rows:
         r=results.get(row['id'],{}); g=(r.get('sonuc') or {}).get('toplam_gol'); t=utc(row['tarih']); actual=utc((r.get('mac') or {}).get('tarih'))
-        verified=r.get('durum')=='DOGRULANDI' and type(g) is int and t==actual
+        verified=bool(valid_history(r) and t==actual and row.get('cizgi') in LINES)
         out.append({**row,'sonuc':('DOGRU' if g>row['cizgi'] else 'YANLIS') if verified else 'BEKLIYOR','skor':(r.get('sonuc') or {}).get('skor') if verified else None})
     return out
 
@@ -160,7 +192,7 @@ def baseline(records, publications):
             rows=sorted(rows,key=lambda a:-a['yuzde'])[:n]; grades=[]
             for a in rows:
                 r=results.get(a['id'],{}); g=(r.get('sonuc') or {}).get('toplam_gol')
-                if r.get('durum')=='DOGRULANDI' and type(g) is int and utc(r.get('mac',{}).get('tarih'))==utc(a['tarih']): grades.append(g>float(a['secim'].split()[0]))
+                if valid_history(r) and utc(r.get('mac',{}).get('tarih'))==utc(a['tarih']): grades.append(g>float(a['secim'].split()[0]))
             win+=sum(grades);loss+=len(grades)-sum(grades)
             if len(grades)==n: complete+=1;full+=all(grades)
         out['top'+str(n)]={'dogru':win,'yanlis':loss,'tamamlanan_tam_liste':complete,'tam_isabet':full}
@@ -261,9 +293,17 @@ def main():
     for key in ('top5','top10','aslantop10'):
         first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x['listeler'].get(key)),None)
         if first: pub['listeler'][key]=first['listeler'][key]
+    for key in ('top5','top10'):
+        first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x.get('deney_listeleri',{}).get(key)),None)
+        if first: pub['deney_listeleri'][key]=first['deney_listeleri'][key]
+    pub['liste_denetimi']=list_audit(pub['listeler'])
     if not any(x['zaman']==pub['zaman'] for x in pubs): pubs.append(pub)
     write(path,hist);resultmap={r.get('kimlik'):r for r in records};site=Path(a.site)
     out={'surum':VERSION,'yayinlar':[{**x,'listeler':{k:grade(v,resultmap) for k,v in x['listeler'].items()}} for x in pubs], 'eski_top_olcum':baseline(records,read('v18_top_arsivi.json')['yayinlar']) if Path('v18_top_arsivi.json').exists() else {}}
+    for x in out['yayinlar']:
+        x['liste_denetimi']=list_audit(x['listeler'])
+        if 'deney_listeleri' in x:
+            x['deney_listeleri']={k:shadow_grade(v,resultmap) for k,v in x['deney_listeleri'].items()}
     write(site/'top_elit_panel.json',out);index=site/'index.html';s=index.read_text(encoding='utf-8');marker='<!-- TOP-ELIT-PILOT -->';
     if marker not in s:
         if '</body>' not in s: raise ValueError('Panel body bulunamadı')

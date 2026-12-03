@@ -9,9 +9,15 @@ SURUM = "YUKSEK GOL RADARI V1"
 LINES = (1.5, 2.5, 3.5, 4.5, 5.5, 6.5)
 
 def gol_dagilimi(gecmis):
+    if not isinstance(gecmis, dict):
+        return None
     sonuc = {}
     for taraf in ("ev", "dep"):
         maclar = gecmis.get(taraf, [])
+        if not isinstance(maclar, (list, tuple)):
+            return None
+        maclar = [m for m in maclar if isinstance(m, (list, tuple)) and len(m) == 2
+                  and all(type(g) is int and 0 <= g <= 30 for g in m)]
         if len(maclar) < 5:
             return None
 

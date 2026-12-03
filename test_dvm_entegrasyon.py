@@ -159,6 +159,36 @@ class SharedBridgeTests(unittest.TestCase):
         self.assertEqual(audit['dvm_celiski'],1)
         self.assertEqual(len(events),1)
 
+    def test_bad_timestamp_cannot_hide_behind_local_date(self):
+        day=NOW.date()-timedelta(days=2)
+        row=self.row(day)
+        row['yerel_tarih']=day.isoformat()
+        for bad in ('invalid', day.isoformat()+'T12:00:00', (day-timedelta(days=30)).isoformat()):
+            row['tarih']=bad
+            self.assertIsNone(d._history_row(row,'eng.1',NOW,90))
+        row['tarih']=day.isoformat()
+        self.assertIsNotNone(d._history_row(row,'eng.1',NOW,90))
+
+    def test_quarantine_covers_alias_and_adjacent_day(self):
+        day=NOW.date()-timedelta(days=3)
+        bank={'gecmis':{'x':self.row(day,'Arsenal FC','Chelsea FC')},'fikstur':{},'karantina':{'x':[{}]}}
+        def getter(url):
+            if '/en.1.json' not in url: raise OSError('offline')
+            return {'matches':[{'date':(day+timedelta(days=1)).isoformat(),'team1':'Arsenal','team2':'Chelsea','score':{'ft':[2,1]}}]}
+        with tempfile.TemporaryDirectory() as td:
+            out=Path(td)/'shared.json'
+            d.prepare_shared(out,NOW,lambda:bank,getter)
+            self.assertEqual(json.loads(out.read_text())['history']['eng.1'],[])
+
+    def test_invalid_reference_blocks_injection(self):
+        day=NOW.date()-timedelta(days=2)
+        event=self.event(day)
+        event['competitions'][0]['competitors'][0]['score']='-1'
+        events={'bad':event}
+        audit=d.reconcile_history(events,[self.row(day-timedelta(days=14))],'eng.1',NOW,90)
+        self.assertEqual(audit['dvm_eklenen'],0)
+        self.assertEqual(len(events),1)
+
     def test_deferred_no_injection(self):
         day=NOW.date()-timedelta(days=2)
         events={'espn':self.event(day)}
