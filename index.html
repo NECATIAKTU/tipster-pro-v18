@@ -5678,5 +5678,28 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script>
 
+<script>
+(function () {
+  const home = document.getElementById('tp-home');
+  if (!home || document.getElementById('matematik-ligi-giris')) return;
+
+  const section = document.createElement('section');
+  section.className = 'tp-group';
+  section.id = 'matematik-ligi-giris';
+  section.innerHTML = `
+    <h2>MATEMATİK LİGİ</h2>
+    <div class="tp-grid">
+      <button class="tp-tile" type="button">
+        🏆 MATEMATİK LİGİ — CHAMPIONS
+      </button>
+    </div>
+  `;
+  section.querySelector('button').onclick = function () {
+    window.location.href = './matematik_ligi.html';
+  };
+  home.prepend(section);
+})();
+</script>
+
 </body>
 </html>
