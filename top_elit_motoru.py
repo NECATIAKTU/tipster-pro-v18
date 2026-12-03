@@ -329,11 +329,41 @@ def main():
     pub['liste_denetimi']=list_audit(pub['listeler'])
     if not any(x['zaman']==pub['zaman'] for x in pubs): pubs.append(pub)
     write(path,hist);resultmap={r.get('kimlik'):r for r in records};site=Path(a.site)
-    out={'surum':VERSION,'yayinlar':[{**x,'listeler':{k:grade(v,resultmap) for k,v in x['listeler'].items()}} for x in pubs], 'eski_top_olcum':baseline(records,read('v18_top_arsivi.json')['yayinlar']) if Path('v18_top_arsivi.json').exists() else {}}
-    for x in out['yayinlar']:
-        x['liste_denetimi']=list_audit(x['listeler'])
+    
+    ilk_yayin = {}
+
+    def checked(rows, key, yayin, deney=False):
+        out_rows = []
+        for row in rows:
+            t = utc(row.get('tarih'))
+            p = utc(yayin)
+            c = utc(row.get('hesaplama_zamani_utc'))
+            r = resultmap.get(row['id'], {})
+            actual = utc((r.get('mac') or {}).get('tarih'))
+
+            if p and key in ('top5', 'top10', 'aslantop10'):
+                token = (deney, key, p.date(),
+                         json.dumps(row, sort_keys=True))
+                p = ilk_yayin.setdefault(token, p)
+
+            if t and actual and c and p and c <= p < min(t, actual):
+                out_rows.extend(shadow_grade([row], resultmap)
+                                if deney else grade([row], resultmap))
+            else:
+                out_rows.append({**row, 'sonuc': 'BEKLIYOR', 'skor': None})
+        return out_rows
+
+    out = {'surum': VERSION, 'yayinlar': [],
+           'eski_top_olcum': baseline(records, read('v18_top_arsivi.json')['yayinlar']) if Path('v18_top_arsivi.json').exists() else {}}
+
+    for x in sorted(pubs, key=lambda v: utc(v['zaman'])):
+        y = {**x}
+        y['listeler'] = {k: checked(v, k, x['zaman']) for k, v in x['listeler'].items()}
+        y['liste_denetimi'] = list_audit(y['listeler'])
         if 'deney_listeleri' in x:
-            x['deney_listeleri']={k:shadow_grade(v,resultmap) for k,v in x['deney_listeleri'].items()}
+            y['deney_listeleri'] = {k: checked(v, k, x['zaman'], True) for k, v in x['deney_listeleri'].items()}
+        out['yayinlar'].append(y)
+
     write(site/'top_elit_panel.json',out);index=site/'index.html';s=index.read_text(encoding='utf-8');marker='<!-- TOP-ELIT-PILOT -->';
     if marker not in s:
         if '</body>' not in s: raise ValueError('Panel body bulunamadı')
