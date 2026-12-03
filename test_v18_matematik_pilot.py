@@ -26,8 +26,30 @@ class PilotTests(unittest.TestCase):
         self.assertEqual(audit['tarih_reddedilen'],5)
         self.assertEqual(audit['tamamlanmis_mac'],0)
     def test_grade_requires_valid_lock(self):
-        r={'kimlik':'x','durum':'DOGRULANDI','mac':{'tarih':NOW.isoformat(),'hesaplama_zamani_utc':(NOW-timedelta(days=1)).isoformat(),'tahmin':{'2.5_ust':70}},'kilit_zamani_utc':(NOW+timedelta(hours=1)).isoformat(),'sonuc_dogrulama_zamani_utc':(NOW+timedelta(hours=3)).isoformat(),'sonuc':{'toplam_gol':3}}
-        row={'id':'x','tarih':NOW.isoformat(),'cizgi':2.5}
+        r = {
+            'kimlik': 'x',
+            'durum': 'DOGRULANDI',
+            'mac': {
+                'id': 'x',
+                'lig': 'eng.1',
+                'ev_sahibi': 'A',
+                'deplasman': 'B',
+                'tarih': NOW.isoformat(),
+                'hesaplama_zamani_utc': (NOW-timedelta(days=1)).isoformat(),
+                'tahmin': {'2.5_ust': 70}
+            },
+            'kilit_zamani_utc': (NOW+timedelta(hours=1)).isoformat(),
+            'sonuc_dogrulama_zamani_utc': (NOW+timedelta(hours=3)).isoformat(),
+            'sonuc': {'toplam_gol': 3}
+        }
+        row = {
+            'id': 'x',
+            'lig': 'eng.1',
+            'mac': 'A - B',
+            'tarih': NOW.isoformat(),
+            'hesaplama_zamani_utc': (NOW-timedelta(days=1)).isoformat(),
+            'cizgi': 2.5
+        }
         self.assertEqual(grade([row],{'x':r})[0]['sonuc'],'BEKLIYOR')
         r['kilit_zamani_utc']=(NOW-timedelta(hours=1)).isoformat()
         self.assertEqual(grade([row],{'x':r})[0]['sonuc'],'DOGRU')
