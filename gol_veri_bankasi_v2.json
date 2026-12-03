@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 642,
-  "yeni_mac": 4,
-  "tekrar_mac": 638,
+  "toplam_mac": 643,
+  "yeni_mac": 1,
+  "tekrar_mac": 642,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 331
+    "unverified_result": 330
   },
   "maclar": [
     {
@@ -6427,6 +6427,16 @@
       "ev_gol": 2,
       "dep_gol": 1,
       "toplam_gol": 3
+    },
+    {
+      "id": "eng.1|401878749",
+      "tarih": "2026-12-03T20:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Tottenham Hotspur",
+      "deplasman": "Fulham",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
     }
   ]
 }
