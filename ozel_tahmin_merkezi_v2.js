@@ -2,7 +2,7 @@
 
 (() => {
   const titles = {
-    star: "★ Yıldız Tahminler",
+    star: "★ Yıldız V2 – Eski Sistem",
     opp: "⚡ Fırsat Tahminleri",
     discover: "Gol Keşif"
   };
@@ -32,19 +32,25 @@
   }
 
   function grade(row) {
-    const result = results.get(row.id);
-
-    if (!result ||
-        result.durum !== "DOGRULANDI")
-      return "pending";
-
-    const goals = result.sonuc?.toplam_gol;
-
-    if (!Number.isFinite(goals))
+    const start = Date.parse(row.tarih);
+    const lock = Date.parse(row.kilit);
+    const line = String(row.cizgi);
+    if (!Number.isFinite(start) || !Number.isFinite(lock) || lock >= start ||
+        !lines.includes(line) || !Number.isFinite(row.yuzde) || row.yuzde < 0 || row.yuzde > 100)
       return "review";
-
-    return goals > Number(row.cizgi)
-      ? "win" : "loss";
+    const result = results.get(row.id);
+    if (!result) return "pending";
+    if (result.conflict || Date.parse(result.mac?.tarih) !== start) return "review";
+    if (result.durum !== "DOGRULANDI") return "pending";
+    const goals = result.sonuc?.toplam_gol;
+    const home = result.sonuc?.ev_gol;
+    const away = result.sonuc?.dep_gol;
+    const verified = Date.parse(result.sonuc_dogrulama_zamani_utc);
+    if (![goals, home, away].every(x => Number.isInteger(x) && x >= 0) ||
+        goals !== home + away || result.sonuc?.skor !== `${home}-${away}` ||
+        !Number.isFinite(verified) || verified < start)
+      return "review";
+    return goals > Number(line) ? "win" : "loss";
   }
 
   function stats(rows) {
@@ -316,11 +322,21 @@
           !Array.isArray(b.kayitlar))
         throw new Error("Arşiv biçimi");
 
-      archive = a.kayitlar;
-
-      results = new Map(
-        b.kayitlar.map(r => [r.kimlik, r])
-      );
+      const unique = new Map();
+      for (const r of a.kayitlar) {
+        const key = JSON.stringify([r.bolum, r.id]);
+        if (!unique.has(key)) unique.set(key, r);
+        else if (JSON.stringify(unique.get(key)) !== JSON.stringify(r))
+          unique.set(key, {...unique.get(key), kilit: null});
+      }
+      archive = [...unique.values()];
+      results = new Map();
+      for (const r of b.kayitlar) {
+        const old = results.get(r.kimlik);
+        if (!old) results.set(r.kimlik, r);
+        else if (JSON.stringify(old) !== JSON.stringify(r))
+          results.set(r.kimlik, {conflict: true});
+      }
 
       loaded = true;
       error = "";

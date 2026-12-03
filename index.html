@@ -16,6 +16,15 @@
 <script src="panel_neon_v19.js" defer></script>
 <script src="ozel_tahmin_merkezi_v2.js" defer></script>
 <script src="gunluk_top_v1.js" defer></script>
+<script>
+// MERSIN LAB freshness: archive data remains readable but must not appear current.
+function mersinFreshnessLabel(value, now = Date.now()) {
+  const time = typeof value === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/i.test(value) ? Date.parse(value) : NaN;
+  if (!Number.isFinite(time) || time > now + 360000) return 'GÜNCELLİK DOĞRULANAMADI';
+  const hours = Math.max(0, (now - time) / 3600000);
+  return (hours > 36 ? 'ESKİ VERİ — ' : 'Veri yaşı: ') + hours.toFixed(1) + ' saat | ' + new Date(time).toISOString();
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
@@ -552,6 +561,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
 
   let selected = "";
   let rows = [];
+  let mersinUpdated = null;
   let limit = 30;
   let generation = 0;
   let ready = false;
@@ -661,7 +671,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
     );
 
     $("mersin-info").textContent =
-      "DENEYSEL" +
+      "DENEYSEL | " + mersinFreshnessLabel(mersinUpdated) +
       " | Güncel maç: " + future.length +
       " | Aktif: " + active +
       " | Yetersiz veri: " +
@@ -803,8 +813,8 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
     $("mersin-more").hidden = true;
 
     const urls = [
-      "./mersin_panel.json",
-      "https://raw.githubusercontent.com/NECATIAKTU/mersin-lab/main/mersin_panel.json"
+      "https://raw.githubusercontent.com/NECATIAKTU/mersin-lab/main/mersin_panel.json",
+      "./mersin_panel.json"
     ];
 
     let error;
@@ -841,6 +851,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
 
         if (token !== generation) return;
 
+        mersinUpdated = data.guncelleme ?? null;
         rows = records;
         ready = true;
 
@@ -1426,7 +1437,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
     panel.append(
       node(
         "p",
-        "Son rapor: " + (updated || "—"),
+        "Son rapor: " + mersinFreshnessLabel(updated),
         "tp-note"
       )
     );
@@ -1938,7 +1949,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
         node(
           "p",
           "Son güncelleme: " +
-          (report.guncelleme || "—"),
+          mersinFreshnessLabel(report.guncelleme),
           "tp-note"
         )
       );
@@ -2569,7 +2580,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
         node(
           "p",
           "Son rapor: " +
-          (report.guncelleme || "—")
+          mersinFreshnessLabel(report.guncelleme)
         )
       );
 
@@ -2780,7 +2791,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
 
       status.textContent =
         "Son rapor: " +
-        (report.guncelleme || "—");
+        mersinFreshnessLabel(report.guncelleme);
 
       const select = node("select");
 
@@ -3165,7 +3176,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
       }
 
       status.textContent =
-        "Son rapor: " + (report.guncelleme || "—");
+        "Son rapor: " + mersinFreshnessLabel(report.guncelleme);
 
       const champion = selector("MERSIN");
       const opponent = selector("PUSULA X");
@@ -3611,6 +3622,10 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
             "ok",
             "JSON dosyasına erişildi."
           );
+        }
+
+        if (name.startsWith("MERSİN ")) {
+          freshness(name + " — güncellik", data.guncelleme);
         }
 
         if (name === "V18 tahmin dosyası") {
@@ -4303,7 +4318,7 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
 
       status.textContent =
         "Son rapor: " +
-        (report.guncelleme || "—");
+        mersinFreshnessLabel(report.guncelleme);
 
       const type = node("select");
 
@@ -5554,13 +5569,13 @@ $('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',
 const el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e};
 const date=n=>new Date(n).toISOString().slice(0,10),time=n=>new Date(n).toLocaleTimeString('en-GB',{timeZone:'UTC',hour:'2-digit',minute:'2-digit'});
 const line=v=>{const m=String(v??'').match(/^([1-6]\.5)\s*(?:UST|\u00dcST)?$/i);return m?Number(m[1]):null};
-const score=v=>{const m=String(v??'').match(/^(\d+)\s*[-:]\s*(\d+)$/);return m?[Number(m[1]),Number(m[2])]:null};
+const score=v=>{const m=String(v??'').match(/^(\d+)\s*[-:]\s*(\d+)$/);return m&&m.slice(1).every(x=>Number.isSafeInteger(Number(x))&&Number(x)<=99)?[Number(m[1]),Number(m[2])]:null};
 const names={v18:'V18',aslan:'ASLAN',aslanall:'ASLAN V3',aslantop10:'ASLAN TOP 10',aslantop15:'ASLAN TOP 15',aslanhazir4:'ASLAN 4',aslanhazir8:'ASLAN 8',aslanhazir12:'ASLAN 12',aslanhazir15:'ASLAN 15',top5:'TOP 5',top10:'TOP 10',top20:'TOP 20',hazir4:'HAZIR 4',hazir8:'HAZIR 8',hazir12:'HAZIR 12',hazir15:'HAZIR 15',star:'YILDIZ',opp:'FIRSAT',discover:'GOL KESIF',oldstar:'YILDIZ (eski)',pusula:'PUSULA X',atlas:'ATLAS X',radar:'RADAR X',matrix:'MATRIX X',tempo:'TEMPO X',mersin:'MERSIN'};
-let dlg,day,filter,status,body,note,summary,timer=null,busy=false,rows=[],cache=new Map(),missing=[],loadedDay='',epoch=0,opened=new Set(),sourceNotes=[];
+let dlg,day,filter,status,body,note,summary,timer=null,busy=false,rows=[],cache=new Map(),missing=[],loadedDay='',lastArchive=0,epoch=0,opened=new Set(),sourceNotes=[];
 async function json(url){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const r=await fetch(url,{cache:'no-store',signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-function collect(v,a,p,o,m,mp,d){const out=new Map();function add(r){if(!r.id||!Number.isFinite(r.t)||!Number.isFinite(r.lock)||r.lock>=r.t||date(r.t)!==d||(r.l==null&&!r.analysis))return;const k=[r.source,r.id,r.l].join('|');const old=out.get(k);if(!old||r.lock<old.lock)out.set(k,{...r,final:r.final||old?.final});else if(r.final&&!old.final)out.set(k,{...old,final:r.final})}
+function collect(v,a,p,o,m,mp,d){const out=new Map();function add(r){if(!r.id||!Number.isFinite(r.t)||!Number.isFinite(r.lock)||r.lock>=r.t||r.lock>Date.now()||date(r.t)!==d||(r.l==null&&!r.analysis))return;const k=[r.source,r.id,r.l].join('|');const old=out.get(k);const conflict=!!(r.conflict||old?.conflict||(old&&(old.t!==r.t||(old.final&&r.final&&old.final.join('-')!==r.final.join('-')))));const first=!old||r.lock<old.lock?r:old;out.set(k,{...first,conflict,final:conflict?null:(first.final||r.final||old?.final||null)})}
 for(const r of v?.kayitlar||[]){const m=r.mac||{};add({source:'v18',id:r.kimlik,t:Date.parse(m.tarih),lock:Date.parse(r.kilit_zamani_utc),h:m.ev_sahibi,a:m.deplasman,league:m.lig,l:line(r.kilitli_secim),p:r.olasiliklar?.[String(line(r.kilitli_secim))+'_ust'],final:r.durum==='DOGRULANDI'?score(r.sonuc?.skor):null})}
-for(const r of a?.kayitlar||[]){add({source:'aslan',id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani_utc),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:line(r.gol_cizgisi),p:r.model_yuzdesi,final:r.durum==='DOGRULANDI'?score(r.skor):null})}
+for(const r of a?.kayitlar||[]){add({source:'aslan',id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani_utc),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:line(r.gol_cizgisi),p:r.model_yuzdesi,conflict:r.durum==='INCELEME',final:r.durum==='DOGRULANDI'?score(r.skor):null})}
 for(const pub of p?.yayinlar||[]){
 for(const [key,list] of Object.entries(pub.listeler||{})){
 const source=key.startsWith('star')?'star':key;
@@ -5577,27 +5592,25 @@ const modelKeys={'PUSULA X':'pusula','ATLAS X':'atlas','RADAR X':'radar','MATRIX
 for(const [name,source] of Object.entries(modelKeys)){for(const r of mp?.modeller?.[name]?.kayitlar||[]){const l=line(r.secim);if(l==null)continue;add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l,p:r.yuzde,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null})}}
 for(const r of m?.maclar||[]){for(const [name,source] of Object.entries(modelKeys)){const data=r.motorlar?.[name];if(!data||typeof data!=='object')continue;const analysis=Object.entries(data).filter(([k,v])=>typeof v==='number'&&Number.isFinite(v)).map(([k,v])=>k+': '+v).join(' | ');if(analysis)add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:null,analysis})}}
 return [...out.values()].sort((x,y)=>x.t-y.t||x.id.localeCompare(y.id));}
-function parseEvent(e){const s=e.status?.type||{},c=e.competitions?.[0]?.competitors||[],h=c.find(x=>x.homeAway==='home'),a=c.find(x=>x.homeAway==='away');const valid=x=>x!=null&&/^\d+$/.test(String(x));const sc=valid(h?.score)&&valid(a?.score)?[Number(h.score),Number(a.score)]:null;const name=String(s.name||'');const special=/POSTPON|CANCEL|ABANDON|SUSPEND|DELAY|FORFEIT|PENALT/i.test(name);return {state:special?'special':s.completed===true&&/FINAL|FULL_TIME/i.test(name)&&sc?'post':s.state==='in'?'in':s.state==='pre'?'pre':'unknown',sc,clock:e.status?.displayClock||s.shortDetail||'',name,ts:Date.now()}}
+function parseEvent(e){const s=e.status?.type||{},c=e.competitions?.[0]?.competitors||[],h=c.find(x=>x.homeAway==='home'),a=c.find(x=>x.homeAway==='away');const valid=x=>x!=null&&/^\d+$/.test(String(x));const sc=valid(h?.score)&&valid(a?.score)?[Number(h.score),Number(a.score)]:null;const name=String(s.name||'');const special=/POSTPON|CANCEL|ABANDON|SUSPEND|DELAY|FORFEIT|PENALT|EXTRA_TIME|SHOOTOUT/i.test(name);return {state:special?'special':s.completed===true&&/FINAL|FULL_TIME/i.test(name)&&sc?'post':s.state==='in'?'in':s.state==='pre'?'pre':'unknown',sc,clock:e.status?.displayClock||s.shortDetail||'',name,ts:Date.now()}}
 function view(r){if(r.final)return {state:'post',sc:r.final,clock:'MS',verified:true};const x=cache.get(r.id);if(x&&Date.now()-x.ts<150000)return x;if(Date.now()<r.t)return {state:'pre',clock:time(r.t)};return {state:'unknown',clock:'?'}}
+function matchView(id,rr){const all=rows.filter(r=>r.id===id),finals=all.filter(r=>r.final).map(r=>r.final);const conflict=all.some(r=>r.conflict)||new Set(all.map(r=>r.t)).size>1||new Set(finals.map(x=>x.join('-'))).size>1;if(conflict)return {state:'unknown',clock:'?',conflict:true};return finals.length?{state:'post',sc:finals[0],verified:true,clock:'MS'}:view(rr[0]);}
 function render(){
 body.replaceChildren();
 const list=rows.filter(r=>filter.value==='all'||r.source===filter.value||(filter.value==='aslanGroup'&&r.source.startsWith('aslan')));
 const groups=new Map();for(const r of list){if(!groups.has(r.id))groups.set(r.id,[]);groups.get(r.id).push(r)}
 let good=0,bad=0,live=0,wait=0,analysisCount=0;const totals=new Map();
 const priority=(id,rr)=>{
-const finals=rows.filter(r=>r.id===id&&r.final).map(r=>r.final);
-if(new Set(finals.map(x=>x.join('-'))).size>1)return 3;
-const state=finals.length?'post':view(rr[0]).state;
+const state=matchView(id,rr).state;
 return ({in:0,pre:1,post:2})[state]??3;
 };
 const sortedGroups=[...groups.entries()].sort((a,b)=>
 priority(a[0],a[1])-priority(b[0],b[1])
 ||a[1][0].t-b[1][0].t);
 for(const [id,rr] of sortedGroups){
-const finals=rows.filter(r=>r.id===id&&r.final).map(r=>r.final);const conflict=new Set(finals.map(x=>x.join('-'))).size>1;
-const v=conflict?{state:'unknown',clock:'?'}:finals.length?{state:'post',sc:finals[0],verified:true,clock:'MS'}:view(rr[0]);
+const v=matchView(id,rr),conflict=v.conflict;
 const settled=v.state==='post'&&v.sc, active=v.state==='in';if(active)live++;
-const entries=rr.map(r=>{if(r.analysis){analysisCount++;return {r,win:false,kind:'analysis'}}const win=!!v.sc&&v.sc[0]+v.sc[1]>r.l;const kind=settled?(win?'win':'loss'):active?'live':v.state==='pre'?'pre':'unknown';const t=totals.get(r.source)||[0,0,0];if(settled&&v.verified){if(win){good++;t[0]++}else{bad++;t[1]++}}else{wait++;t[2]++}totals.set(r.source,t);return {r,win,kind}});
+const entries=rr.map(r=>{if(r.analysis){analysisCount++;return {r,win:false,kind:'analysis'}}const win=!!v.sc&&v.sc[0]+v.sc[1]>r.l;const kind=settled?(v.verified?(win?'win':'loss'):'pendingFinal'):active?'live':v.state==='pre'?'pre':'unknown';const t=totals.get(r.source)||[0,0,0];if(settled&&v.verified){if(win){good++;t[0]++}else{bad++;t[1]++}}else{wait++;t[2]++}totals.set(r.source,t);return {r,win,kind}});
 const shown=entries.filter(x=>status.value==='all'||x.kind===status.value);if(!shown.length)continue;
 const r=rr.find(x=>x.source==='v18')||rr[0],card=el('div',null,'lt-match'),meta=el('div',null,'lt-match-meta');meta.append(el('span',v.state==='post'?'MS':active?(v.clock||'CANLI'):v.state==='pre'?time(r.t):'?',active?'lt-live':''),el('small',r.league||''));card.append(meta);
 for(const [i,n] of [[0,r.h],[1,r.a]]){const t=el('div',null,'lt-team');t.append(el('span',n||'?'),el('b',v.sc&&(active||settled)?v.sc[i]:'-'));card.append(t)}
@@ -5610,11 +5623,11 @@ summary.textContent=`${groups.size} mac | ${list.length} sistem kaydi | ${live} 
 if(!body.children.length)body.append(el('p','Bu filtrede kayit yok.'));
 const detail=el('details');detail.append(el('summary','Sistem bazinda performans'));for(const [k,t] of totals){detail.append(el('p',`${names[k]}: ${t[0]} dogru / ${t[1]} yanlis / ${t[2]} bekleyen | ${t[0]+t[1]?(100*t[0]/(t[0]+t[1])).toFixed(1)+'%':'-'}`))}body.prepend(detail);
 }
-async function refresh(force=false){if(busy||!dlg.open||document.hidden)return;busy=true;const token=epoch,d=day.value;try{if(force||loadedDay!==d){note.textContent='Arsivler okunuyor...';const base='https://raw.githubusercontent.com/NECATIAKTU/mersin-lab/main/';const files=['./v18_dogrulanan_sonuclar.json','./aslan_dogrulanan_sonuclar.json','./top_elit_panel.json','./ozel_tahmin_arsivi_v2.json',base+'mersin_tahmin_arsivi.json',base+'mersin_performans.json'];const values=await Promise.allSettled(files.map(f=>json(f)));sourceNotes=values.slice(4).map((x,i)=>x.status==='fulfilled'?'MERSIN '+(i?'performans':'arsiv')+': '+(x.value.guncelleme||'tarih yok'):'MERSIN veri yok');if(token!==epoch)return;missing=files.filter((f,i)=>values[i].status==='rejected');rows=collect(...values.map(x=>x.status==='fulfilled'?x.value:null),d);loadedDay=d;cache.clear();render()}
+async function refresh(force=false){if(busy||!dlg.open||document.hidden)return;busy=true;const token=epoch,d=day.value;try{if(force||loadedDay!==d||Date.now()-lastArchive>=300000){note.textContent='Arsivler okunuyor...';const base='https://raw.githubusercontent.com/NECATIAKTU/mersin-lab/main/';const files=['./v18_dogrulanan_sonuclar.json','./aslan_dogrulanan_sonuclar.json','./top_elit_panel.json','./ozel_tahmin_arsivi_v2.json',base+'mersin_tahmin_arsivi.json',base+'mersin_performans.json'];const values=await Promise.allSettled(files.map(f=>json(f)));sourceNotes=values.slice(4).map((x,i)=>x.status==='fulfilled'?'MERSIN '+(i?'performans':'arsiv')+': '+mersinFreshnessLabel(x.value.guncelleme):'MERSIN veri yok');if(token!==epoch)return;missing=files.filter((f,i)=>values[i].status==='rejected');rows=collect(...values.map(x=>x.status==='fulfilled'?x.value:null),d);loadedDay=d;lastArchive=Date.now();cache.clear();render()}
 const finishedIds=new Set(rows.filter(r=>r.final).map(r=>r.id));const groups=new Map();for(const r of rows){if(finishedIds.has(r.id)||Date.now()<r.t-15*60000)continue;const [league,id]=r.id.split('|');if(!/^[a-z0-9.]+$/i.test(league)||!/^\d+$/.test(id||''))continue;const key=league+'|'+date(r.t);if(!groups.has(key))groups.set(key,new Set());groups.get(key).add(r.id)}
-let failures=0;const jobs=[...groups.entries()];for(let i=0;i<jobs.length;i+=4){await Promise.all(jobs.slice(i,i+4).map(async ([k,ids])=>{const [league,d]=k.split('|');try{const payload=await json('https://site.api.espn.com/apis/site/v2/sports/soccer/'+encodeURIComponent(league)+'/scoreboard?dates='+d.replace(/-/g,'')+'&limit=1000');if(token!==epoch)return;if(!Array.isArray(payload.events))throw Error('events');const seen=new Set();for(const e of payload.events){const id=league+'|'+e.id;if(ids.has(id)){cache.set(id,parseEvent(e));seen.add(id)}}for(const id of ids)if(!seen.has(id))cache.delete(id)}catch(e){failures++;if(token===epoch)for(const id of ids)cache.delete(id)}}));if(token!==epoch)return}render();note.textContent='Son sorgu UTC '+time(Date.now())+' | ESPN '+(failures?failures+' lig sorgusu hatali':'sorgu tamam')+(missing.length?' | Eksik arsiv: '+missing.join(', '):'')+' | '+sourceNotes.join(' | ')+' | Desteklenmeyen maclarda veri yok.';
+let failures=0;const jobs=[...groups.entries()];for(let i=0;i<jobs.length;i+=4){await Promise.all(jobs.slice(i,i+4).map(async ([k,ids])=>{const [league,d]=k.split('|');try{const payload=await json('https://site.api.espn.com/apis/site/v2/sports/soccer/'+encodeURIComponent(league)+'/scoreboard?dates='+d.replace(/-/g,'')+'&limit=1000');if(token!==epoch)return;if(!Array.isArray(payload.events))throw Error('events');const seen=new Set();for(const e of payload.events){const id=league+'|'+e.id;if(ids.has(id)){const eventTime=Date.parse(e.date);if(Number.isFinite(eventTime)&&rows.some(r=>r.id===id&&r.t===eventTime)){cache.set(id,parseEvent(e));seen.add(id)}}}for(const id of ids)if(!seen.has(id))cache.delete(id)}catch(e){failures++;if(token===epoch)for(const id of ids)cache.delete(id)}}));if(token!==epoch)return}render();note.textContent='Son sorgu UTC '+time(Date.now())+' | ESPN '+(failures?failures+' lig sorgusu hatali':'sorgu tamam')+(missing.length?' | Eksik arsiv: '+missing.join(', '):'')+' | '+sourceNotes.join(' | ')+' | Desteklenmeyen maclarda veri yok.';
 }catch(e){if(token===epoch)note.textContent='Veri okunamadi: '+e.message}finally{busy=false;if(token!==epoch&&dlg.open)refresh(true)}}
-function init(){const home=document.getElementById('tp-home');if(!home||document.getElementById('lt-dialog'))return;dlg=el('dialog');dlg.id='lt-dialog';const close=el('button','< Ana menu');close.onclick=()=>dlg.close();const reload=el('button','Yenile');reload.onclick=()=>refresh(true);dlg.append(close,reload,el('h2','CANLI TAHMIN MERKEZI'));const controls=el('div',null,'lt-controls');day=el('input');day.type='date';day.value=date(Date.now());filter=el('select');status=el('select');function option(s,v,t){const o=el('option',t);o.value=v;s.append(o)}option(filter,'all','Tum sistemler');option(filter,'aslanGroup','Tum ASLAN');for(const [k,v] of Object.entries(names))option(filter,k,v);for(const [k,v] of [['all','Tum durumlar'],['live','Canli'],['win','Dogru'],['loss','Yanlis'],['pre','Baslamadi'],['unknown','Veri yok'],['analysis','Analiz']])option(status,k,v);for(const [t,e] of [['Mac tarihi (UTC)',day],['Sistem',filter],['Durum',status]]){const l=el('label',t);l.append(e);controls.append(l)}dlg.append(controls);note=el('p');summary=el('div',null,'lt-summary');body=el('div');dlg.append(note,summary,body,el('p','Canli skor gecici olabilir. ESPN sonuc etiketi arsiv dogrulamasi degildir.'));document.body.append(dlg);const menu=el('section',null,'tp-group');menu.append(el('h2','CANLI TAKIP'));const grid=el('div',null,'tp-grid'),btn=el('button','\u25cf CANLI TAHMIN MERKEZI','tp-tile');btn.type='button';grid.append(btn);menu.append(grid);home.prepend(menu);btn.onclick=()=>{dlg.showModal();epoch++;loadedDay='';refresh(true);clearInterval(timer);timer=setInterval(()=>refresh(),60000)};dlg.addEventListener('close',()=>{epoch++;clearInterval(timer);timer=null});day.onchange=()=>{epoch++;rows=[];cache.clear();render();refresh(true)};filter.onchange=status.onchange=render;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dlg.open)refresh()});}
+function init(){const home=document.getElementById('tp-home');if(!home||document.getElementById('lt-dialog'))return;dlg=el('dialog');dlg.id='lt-dialog';const close=el('button','< Ana menu');close.onclick=()=>dlg.close();const reload=el('button','Yenile');reload.onclick=()=>refresh(true);dlg.append(close,reload,el('h2','CANLI TAHMIN MERKEZI'));const controls=el('div',null,'lt-controls');day=el('input');day.type='date';day.value=date(Date.now());filter=el('select');status=el('select');function option(s,v,t){const o=el('option',t);o.value=v;s.append(o)}option(filter,'all','Tum sistemler');option(filter,'aslanGroup','Tum ASLAN');for(const [k,v] of Object.entries(names))option(filter,k,v);for(const [k,v] of [['all','Tum durumlar'],['live','Canli'],['win','Dogru'],['loss','Yanlis'],['pre','Baslamadi'],['pendingFinal','MS - dogrulama bekliyor'],['unknown','Veri yok'],['analysis','Analiz']])option(status,k,v);for(const [t,e] of [['Mac tarihi (UTC)',day],['Sistem',filter],['Durum',status]]){const l=el('label',t);l.append(e);controls.append(l)}dlg.append(controls);note=el('p');summary=el('div',null,'lt-summary');body=el('div');dlg.append(note,summary,body,el('p','Canli skor gecici olabilir. ESPN sonuc etiketi arsiv dogrulamasi degildir.'));document.body.append(dlg);const menu=el('section',null,'tp-group');menu.append(el('h2','CANLI TAKIP'));const grid=el('div',null,'tp-grid'),btn=el('button','\u25cf CANLI TAHMIN MERKEZI','tp-tile');btn.type='button';grid.append(btn);menu.append(grid);home.prepend(menu);btn.onclick=()=>{dlg.showModal();epoch++;loadedDay='';refresh(true);clearInterval(timer);timer=setInterval(()=>refresh(),60000)};dlg.addEventListener('close',()=>{epoch++;clearInterval(timer);timer=null});day.onchange=()=>{epoch++;rows=[];cache.clear();render();refresh(true)};filter.onchange=status.onchange=render;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dlg.open)refresh()});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
 </script>
 </body>

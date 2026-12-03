@@ -54,6 +54,21 @@ class TestOzelTahminArsivi(unittest.TestCase):
             NOW
         )
 
+    def test_duplicate_does_not_consume_limit(self):
+        rows = [mac()] * 25 + [mac(kimlik="other")]
+        result, added = self.run_panel(rows)
+        self.assertEqual(added, 6)
+
+    def test_conflicting_identity_excluded(self):
+        row = mac()
+        other = mac(tarih="2026-11-28T16:00:00+00:00")
+        self.assertEqual(self.run_panel([row, other])[1], 0)
+
+    def test_bad_date_and_missing_team(self):
+        row = mac(); row["tarih"] = 123
+        other = mac(); del other["ev_sahibi"]
+        self.assertEqual(self.run_panel([row, other])[1], 0)
+
     def test_uc_bolum(self):
         result, added = self.run_panel(
             [mac()]

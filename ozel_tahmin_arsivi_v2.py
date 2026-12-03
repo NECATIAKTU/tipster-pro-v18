@@ -49,6 +49,8 @@ def produce(panel, archive, now):
         raise ValueError("Arsiv surumu")
 
     rows = []
+    identities = {}
+    conflicts = set()
 
     for row in panel["tahminler"]:
         if str(row.get(
@@ -68,13 +70,20 @@ def produce(panel, archive, now):
             if not made <= locked <= now < start:
                 continue
 
-            if not row.get("id"):
+            if not isinstance(row.get("id"), str) or not row["id"].strip():
+                continue
+            if not all(isinstance(row.get(k), str) and row[k].strip() for k in ("ev_sahibi", "deplasman")):
                 continue
 
-        except (ValueError, KeyError, TypeError):
+        except (ValueError, KeyError, TypeError, AttributeError):
             continue
 
-        rows.append(row)
+        key = row["id"]
+        if key in identities and identities[key] != row:
+            conflicts.add(key)
+        identities.setdefault(key, row)
+
+    rows = [row for key, row in identities.items() if key not in conflicts]
 
     stars = []
     opportunities = []
@@ -105,17 +114,17 @@ def produce(panel, archive, now):
     sections = {
         "star": sorted(
             stars,
-            key=lambda x: -x[2]
+            key=lambda x: (-x[2], utc(x[0]["tarih"]), x[0]["id"])
         )[:20],
 
         "opp": sorted(
             opportunities,
-            key=lambda x: -x[2]
+            key=lambda x: (-x[2], utc(x[0]["tarih"]), x[0]["id"])
         )[:20],
 
         "discover": sorted(
             discoveries,
-            key=lambda x: -x[2]
+            key=lambda x: (-x[2], utc(x[0]["tarih"]), x[0]["id"])
         )[:30]
     }
 

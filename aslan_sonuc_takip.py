@@ -275,6 +275,7 @@ def v18_skor_haritasi():
         raise ValueError("V18 sonuc kayitlari gecersiz")
 
     harita = {}
+    celiskiler = set()
 
     for kayit in kayitlar:
         if not isinstance(kayit, dict):
@@ -316,12 +317,28 @@ def v18_skor_haritasi():
         if ev < 0 or dep < 0:
             continue
 
-        harita[mac_id] = {
+        baslangic = tarih_oku(mac.get("tarih"))
+        dogrulama = tarih_oku(kayit.get("sonuc_dogrulama_zamani_utc"))
+        if not baslangic or not dogrulama or not baslangic <= dogrulama <= simdi():
+            continue
+        if kayit.get("kimlik") != mac_id or sonuc.get("toplam_gol") != ev + dep:
+            continue
+        if sonuc.get("skor") != f"{ev}-{dep}":
+            continue
+        aday = {
+            "tarih": baslangic,
+
             "skor": str(ev) + "-" + str(dep),
             "toplam_gol": ev + dep,
             "kaynak": sonuc["kaynak"]
         }
 
+        if mac_id in harita and harita[mac_id] != aday:
+            celiskiler.add(mac_id)
+        harita[mac_id] = aday
+
+    for mac_id in celiskiler:
+        harita[mac_id] = {"celiski": True}
     return harita
 
 
@@ -338,6 +355,13 @@ def kontrol():
     dogru = 0
     yanlis = 0
     bekleyen = 0
+    inceleme = 0
+    cizgi_raporu = {c: {"dogru": 0, "yanlis": 0, "bekleyen": 0} for c in CIZGILER}
+    id_sayilari = {}
+    for kayit in arsiv:
+        if isinstance(kayit, dict):
+            key = str(kayit.get("id") or "").strip()
+            id_sayilari[key] = id_sayilari.get(key, 0) + 1
 
     guven_raporu = {
         "YESIL": {"dogru": 0, "yanlis": 0},
@@ -345,6 +369,7 @@ def kontrol():
         "NORMAL": {"dogru": 0, "yanlis": 0}
     }
 
+    inceleme_ids = set()
     for kayit in arsiv:
         if not isinstance(kayit, dict):
             raise ValueError("Gecersiz ASLAN arsiv kaydi")
@@ -360,55 +385,36 @@ def kontrol():
             kayit.get("kilit_zamani_utc")
         )
 
-        # Sonradan tahmin eklenmesini engelle.
-        if not (
-            baslangic
-            and rapor_zamani
-            and kilit_zamani
-            and rapor_zamani < baslangic
-            and kilit_zamani < baslangic
-        ):
-            kayit["durum"] = "INCELEME"
-            kayit["tahmin_sonucu"] = None
+        cizgi_adi = str(kayit.get("gol_cizgisi"))
+        if not (mac_id and id_sayilari[mac_id] == 1 and baslangic and rapor_zamani
+                and kilit_zamani and rapor_zamani <= kilit_zamani < baslangic
+                and kilit_zamani <= now and cizgi_adi in CIZGILER):
+            inceleme += 1
+            inceleme_ids.add(mac_id)
             continue
-
+        cizgi = float(cizgi_adi)
         skor = skorlar.get(mac_id)
-
+        if skor is not None and (skor.get("celiski") or skor.get("tarih") != baslangic):
+            inceleme += 1
+            inceleme_ids.add(mac_id)
+            continue
         if skor is None:
-            if kayit.get("durum") != "DOGRULANDI":
-                kayit["durum"] = "BEKLIYOR"
-                kayit["tahmin_sonucu"] = None
-                bekleyen += 1
-                continue
-
-            # Onceden dogrulanmis sonucu
-            # gecici API eksikligi yuzunden silme.
-            if (
-                kayit.get("tahmin_sonucu")
-                in ("DOGRU", "YANLIS")
-                and type(kayit.get("toplam_gol")) is int
-            ):
-                skor = {
-                    "skor": kayit.get("skor"),
-                    "toplam_gol": kayit["toplam_gol"]
-                }
+            if kayit.get("durum") == "DOGRULANDI":
+                eski_skor = re.fullmatch(r"(\d+)-(\d+)", str(kayit.get("skor")))
+                eski_gol = kayit.get("toplam_gol")
+                dogrulama = tarih_oku(kayit.get("dogrulama_zamani_utc"))
+                if not (eski_skor and type(eski_gol) is int and
+                        sum(map(int, eski_skor.groups())) == eski_gol and dogrulama
+                        and baslangic <= dogrulama <= now and
+                        kayit.get("tahmin_sonucu") == ("DOGRU" if eski_gol > cizgi else "YANLIS")):
+                    inceleme += 1
+                    inceleme_ids.add(mac_id)
+                    continue
+                skor = {"skor": kayit["skor"], "toplam_gol": eski_gol}
             else:
-                kayit["durum"] = "BEKLIYOR"
-                kayit["tahmin_sonucu"] = None
                 bekleyen += 1
+                cizgi_raporu[cizgi_adi]["bekleyen"] += 1
                 continue
-
-        try:
-            cizgi = float(kayit["gol_cizgisi"])
-        except (ValueError, TypeError, KeyError):
-            kayit["durum"] = "INCELEME"
-            kayit["tahmin_sonucu"] = None
-            continue
-
-        if str(kayit.get("gol_cizgisi")) not in CIZGILER:
-            kayit["durum"] = "INCELEME"
-            kayit["tahmin_sonucu"] = None
-            continue
 
         toplam = skor["toplam_gol"]
 
@@ -418,11 +424,14 @@ def kontrol():
         # sessizce degistirme.
         eski = kayit.get("tahmin_sonucu")
 
-        if eski in ("DOGRU", "YANLIS") and eski != sonuc:
-            kayit["skor_uyarisi"] = (
-                "ONCEKI_SONUC_ILE_CELISKI"
-            )
-            sonuc = eski
+        if eski in ("DOGRU", "YANLIS") and (
+            eski != sonuc or kayit.get("skor") != skor["skor"]
+            or kayit.get("toplam_gol") != toplam
+        ):
+            inceleme += 1
+            inceleme_ids.add(mac_id)
+            continue
+        cizgi_raporu[cizgi_adi]["dogru" if sonuc == "DOGRU" else "yanlis"] += 1
 
         kayit["durum"] = "DOGRULANDI"
         kayit["tahmin_sonucu"] = sonuc
@@ -455,6 +464,11 @@ def kontrol():
             if adet else None
         )
 
+    for sayilar in cizgi_raporu.values():
+        adet = sayilar["dogru"] + sayilar["yanlis"]
+        sayilar["degerlendirilen"] = adet
+        sayilar["basari_yuzdesi"] = round(100 * sayilar["dogru"] / adet, 2) if adet else None
+
     rapor = {
         "modul": "ASLAN MODU V1 SONUC TAKIP",
         "olusturulma_utc": now.isoformat(),
@@ -465,6 +479,8 @@ def kontrol():
         "dogru": dogru,
         "yanlis": yanlis,
         "bekleyen": bekleyen,
+        "inceleme": inceleme,
+        "gol_cizgileri": cizgi_raporu,
 
         "basari_yuzdesi": (
             round(100 * dogru / toplam, 2)
@@ -481,7 +497,7 @@ def kontrol():
             "oranlari degildir."
         ),
 
-        "kayitlar": arsiv
+        "kayitlar": [{**r, "durum": "INCELEME", "tahmin_sonucu": None} if str(r.get("id") or "").strip() in inceleme_ids else r for r in arsiv]
     }
 
     yaz(ARSIV, arsiv)
