@@ -168,13 +168,43 @@ def aslan_groups(panel, now, report):
         groups[key]=ordered(sorted(eligible,key=lambda r:(-r['model_yuzdesi'],-r['cizgi'],utc(r['tarih']),r['id']))[:n])
     return groups
 
+
 def grade(rows, results):
-    out=[]
+    out = []
     for row in rows:
-        r=results.get(row['id'],{}); g=(r.get('sonuc') or {}).get('toplam_gol'); t=utc(row['tarih']); actual=utc((r.get('mac') or {}).get('tarih'))
-        verified=bool(valid_history(r) and t==actual and row.get('cizgi') in LINES)
-        out.append({**row,'sonuc':('DOGRU' if g>row['cizgi'] else 'YANLIS') if verified else 'BEKLIYOR','skor':(r.get('sonuc') or {}).get('skor') if verified else None})
+        r = results.get(row['id'], {})
+        m = r.get('mac') or {}
+        s = r.get('sonuc') or {}
+        g = s.get('toplam_gol')
+        t = utc(row.get('tarih'))
+        actual = utc(m.get('tarih'))
+        c = utc(row.get('hesaplama_zamani_utc'))
+        same_match = (
+            r.get('kimlik') == row['id']
+            and m.get('id') == row['id']
+            and row.get('lig') == m.get('lig')
+            and row.get('mac') ==
+            (m.get('ev_sahibi', '') + ' - ' +
+             m.get('deplasman', ''))
+        )
+        verified = bool(
+            valid_history(r)
+            and same_match
+            and t and actual and c
+            and c < min(t, actual)
+            and t == actual
+            and row.get('cizgi') in LINES
+        )
+        out.append({
+            **row,
+            'sonuc': (
+                'DOGRU' if g > row['cizgi']
+                else 'YANLIS'
+            ) if verified else 'BEKLIYOR',
+            'skor': s.get('skor') if verified else None
+        })
     return out
+
 
 def baseline(records, publications):
     results={r.get('kimlik'):r for r in records}; days={}
