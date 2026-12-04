@@ -8,9 +8,9 @@ from zoneinfo import ZoneInfo
 from urllib.request import urlopen
 from collections import defaultdict, Counter
 
-from top_elit_motoru import form, valid_history
+from top_elit_motoru import form, valid_history, calibration as build_calibration, rank
 
-VERSION = "FOR-YOU-V1.0"
+VERSION = "FOR-YOU-V1.1"
 LONDON = ZoneInfo("Europe/London")
 
 SYSTEMS = [
@@ -82,7 +82,7 @@ def periods(now):
     return output
 
 
-def collect(site, now):
+def collect(site, now, math_data=None):
     site = Path(site)
     pools = defaultdict(list)
     health = []
@@ -90,13 +90,20 @@ def collect(site, now):
     panel = read(site / "panel_tahminler.json")
     results = read(site / "v18_dogrulanan_sonuclar.json")
 
-    matches = {
-        str(r["id"]): r
-        for r in panel.get("tahminler", [])
-        if r.get("id")
-    }
+    matches = {}
+    conflicts = set()
+    for r in panel.get("tahminler", []):
+        if not isinstance(r, dict) or not r.get("id"):
+            continue
+        ident = str(r["id"])
+        if ident in matches and matches[ident] != r:
+            conflicts.add(ident)
+        matches.setdefault(ident, r)
+    for ident in conflicts:
+        matches.pop(ident, None)
+        health.append("Celiskili panel kimligi: " + ident)
 
-    def add(system, ident, line, probability, locked):
+    def add(system, ident, line, probability, locked, source_date=None, source_label=None):
         ident = str(ident)
         m = matches.get(ident)
 
@@ -105,6 +112,12 @@ def collect(site, now):
 
         t = utc(m.get("tarih"))
         lock = utc(locked)
+        made = utc(m.get("hesaplama_zamani_utc"))
+        panel_lock = utc(m.get("kilit_zamani_utc"))
+        if not t or not made or not panel_lock or not made <= panel_lock <= now < t:
+            return
+        if source_date is not None and utc(source_date) != t:
+            return
 
         try:
             line = float(line)
@@ -143,11 +156,12 @@ def collect(site, now):
             "cizgi": line,
             "yuzde": probability,
             "kaynak_kilit": lock.isoformat(),
+            "kaynak": source_label or system,
         })
 
     for ident, m in matches.items():
         for line in LINES:
-            p = m.get("olasiliklar", {}).get(
+            p = (m.get("olasiliklar") or {}).get(
                 f"{line:.1f}_ust"
             )
             add(
@@ -170,7 +184,7 @@ def collect(site, now):
             r.get("id"),
             r.get("gol_cizgisi"),
             r.get("model_yuzdesi"),
-            r.get("kilit_zamani_utc")
+            r.get("kilit_zamani_utc"), r.get("tarih") or ""
         )
 
     try:
@@ -180,10 +194,15 @@ def collect(site, now):
             "mersin_tahmin_arsivi.json"
         )
 
-        with urlopen(url, timeout=20) as response:
-            data = json.load(response)
+        if math_data is None:
+            with urlopen(url, timeout=20) as response:
+                data = json.load(response)
+        else:
+            data = math_data
+        if not isinstance(data, dict):
+            raise ValueError("MERSIN kaynak bicimi gecersiz")
 
-        rows = data.get("maclar", [])
+        rows = data.get("maclar") or []
 
         if isinstance(rows, dict):
             rows = list(rows.values())
@@ -196,7 +215,11 @@ def collect(site, now):
             ("MERSIN", SYSTEMS[6]),
         ]
 
+        if not isinstance(rows, list):
+            raise ValueError("MERSIN maclar bicimi gecersiz")
         for r in rows:
+            if not isinstance(r, dict):
+                continue
             ident = str(r.get("id", ""))
 
             if "|" not in ident:
@@ -210,8 +233,11 @@ def collect(site, now):
             ):
                 continue
 
+            motors = r.get("motorlar")
+            if not isinstance(motors, dict):
+                continue
             for source, system in math_names:
-                values = (r.get("motorlar") or {}).get(source) or {}
+                values = motors.get(source) or {}
                 if not isinstance(values, dict):
                     continue
 
@@ -219,7 +245,7 @@ def collect(site, now):
                     add(
                         system, ident, line,
                         values.get(str(line)),
-                        r.get("kilit_zamani")
+                        r.get("kilit_zamani"), r.get("tarih") or ""
                     )
 
     except Exception as exc:
@@ -242,7 +268,7 @@ def collect(site, now):
                     r.get("id"),
                     r.get("cizgi"),
                     r.get("model_yuzdesi"),
-                    locked
+                    locked, r.get("tarih") or ""
                 )
 
         for line in LINES[1:]:
@@ -258,7 +284,7 @@ def collect(site, now):
                         r.get("id"),
                         r.get("cizgi"),
                         r.get("model_yuzdesi"),
-                        locked
+                        locked, r.get("tarih") or ""
                     )
 
     special = optional("ozel_tahmin_arsivi_v2.json")
@@ -275,8 +301,31 @@ def collect(site, now):
                 r.get("id"),
                 r.get("cizgi"),
                 r.get("yuzde"),
-                r.get("kilit")
+                r.get("kilit"), r.get("tarih") or ""
             )
+
+    # FOR YOU-only expanded candidate pool; identical source policies, no TOP quota.
+    stats = build_calibration(results.get("kayitlar", []), now)
+    for ident, m in matches.items():
+        t = utc(m.get("tarih"))
+        made = utc(m.get("hesaplama_zamani_utc"))
+        lock = utc(m.get("kilit_zamani_utc"))
+        if not t or not made or not lock or not made <= lock <= now < t:
+            continue
+        if not m.get("ev_sahibi") or not m.get("deplasman"):
+            continue
+        probs = m.get("olasiliklar") or {}
+        if not isinstance(probs, dict):
+            continue
+        for line in LINES[1:]:
+            candidate = rank(m, line, stats)
+            if candidate and min(candidate["model_yuzdesi"], candidate["kalibrasyon_tahmini"]) >= 65:
+                add(SYSTEMS[8], ident, line, candidate["model_yuzdesi"], lock.isoformat(), m["tarih"], "TOP ELIT kurali / tam havuz")
+        if str(m.get("lig_kodu", "")).startswith("uefa."):
+            continue
+        if m.get("kilitli_secim") != "2.5 UST":
+            add(SYSTEMS[9], ident, 2.5, probs.get("2.5_ust"), lock.isoformat(), m["tarih"], "FIRSAT kurali / tam havuz")
+        add(SYSTEMS[10], ident, 3.5, probs.get("3.5_ust"), lock.isoformat(), m["tarih"], "GOL KESIF kurali / tam havuz")
 
     return pools, matches, results, health
 
@@ -343,7 +392,8 @@ def select(rows, matches, first, last, now):
     for row in rows:
         t = utc(row["tarih"])
 
-        if not t or t <= now:
+        source_lock = utc(row.get("kaynak_kilit"))
+        if not t or not source_lock or not source_lock <= now < t:
             continue
 
         local_date = t.astimezone(LONDON).date()
@@ -414,9 +464,8 @@ def update_results(archive, results, now):
         scores[key].add((home, away))
 
     for pub in archive["yayinlar"]:
-        locked = utc(pub.get("kilit"))
-
         for row in pub["rows"]:
+            locked = utc(row.get("secim_kilit") or pub.get("kilit"))
             t = utc(row["tarih"])
 
             if not locked or not t or not locked < t <= now:
@@ -445,6 +494,33 @@ def update_results(archive, results, now):
             row["sonuc_kayit"] = now.isoformat()
 
 
+def publish(archive, pools, matches, now, health):
+    existing = {p["key"]: p for p in archive["yayinlar"]}
+    for name, first, last in periods(now):
+        for system in SYSTEMS:
+            key = f"{first}|{name}|{system}"
+            old = existing.get(key)
+            used = {r["id"] for r in old["rows"]} if old else set()
+            remaining = 2 - len(used)
+            if remaining <= 0:
+                continue
+            rows = select([r for r in pools[system] if r["id"] not in used], matches, first, last, now)
+            rows = sorted(rows, key=lambda r: (-r["secim_puani"], utc(r["tarih"]), r["id"]))[:remaining]
+            for row in rows:
+                row["secim_kilit"] = now.isoformat()
+                row["secim_surum"] = VERSION
+            if rows:
+                if old is None:
+                    old = {"key": key, "sistem": system, "donem": name, "baslangic": str(first), "bitis": str(last), "kilit": now.isoformat(), "surum": VERSION, "rows": []}
+                    archive["yayinlar"].append(old)
+                    existing[key] = old
+                old["rows"].extend(rows)
+                old["rows"].sort(key=lambda r: (utc(r["tarih"]), r["id"]))
+            total = len(used) + len(rows)
+            if total < 2:
+                health.append(f"{key}: {total}/2 uygun aday (esik korunuyor)")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", default="site")
@@ -466,46 +542,11 @@ def main():
         args.site, now
     )
 
-    existing = {
-        r["key"] for r in archive["yayinlar"]
-    }
-
-    for name, first, last in periods(now):
-        for system in SYSTEMS:
-            key = f"{first}|{name}|{system}"
-
-            if key in existing:
-                continue
-
-            rows = select(
-                pools[system],
-                matches,
-                first,
-                last,
-                now
-            )
-
-            if len(rows) != 2:
-                health.append(
-                    f"{key}: {len(rows)}/2 uygun aday"
-                )
-                continue
-
-            archive["yayinlar"].append({
-                "key": key,
-                "sistem": system,
-                "donem": name,
-                "baslangic": str(first),
-                "bitis": str(last),
-                "kilit": now.isoformat(),
-                "surum": VERSION,
-                "rows": rows
-            })
-
-            existing.add(key)
+    publish(archive, pools, matches, now, health)
 
     update_results(archive, results, now)
 
+    archive["motor_surum"] = VERSION
     archive["guncelleme"] = now.isoformat()
     archive["saglik"] = health
 

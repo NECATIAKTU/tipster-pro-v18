@@ -235,5 +235,59 @@ class TestForYou(unittest.TestCase):
         self.assertEqual(row["sonuc"], "BEKLIYOR")
 
 
+
+class TestForYouRepair(unittest.TestCase):
+    setUp = TestForYou.setUp
+    row = TestForYou.row
+
+    def test_partial_preserved_and_completed(self):
+        from for_you_motoru import publish
+        from collections import defaultdict
+        from copy import deepcopy
+        from datetime import timedelta
+        pools = defaultdict(list)
+        pools[SYSTEMS[0]] = [self.row("a", 14)]
+        archive = {"yayinlar": []}
+        matches = {"a": {}, "b": {}}
+        publish(archive, pools, matches, self.now, [])
+        self.assertEqual(len(archive["yayinlar"]), 1)
+        old = deepcopy(archive["yayinlar"][0]["rows"][0])
+        later = self.now + timedelta(hours=1)
+        pools[SYSTEMS[0]].append(self.row("b", 16))
+        publish(archive, pools, matches, later, [])
+        rows = archive["yayinlar"][0]["rows"]
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0], old)
+        self.assertEqual(rows[1]["secim_kilit"], later.isoformat())
+        snapshot = deepcopy(archive)
+        publish(archive, pools, matches, later, [])
+        self.assertEqual(archive, snapshot)
+
+    def test_null_math_and_date_validation(self):
+        from for_you_motoru import collect, write
+        from tempfile import TemporaryDirectory
+        from pathlib import Path
+        m = {"id":"test|a", "tarih":"2026-12-05T14:00:00Z", "lig_kodu":"test", "lig":"test", "ev_sahibi":"a", "deplasman":"b", "hesaplama_zamani_utc":self.now.isoformat(), "kilit_zamani_utc":self.now.isoformat(), "olasiliklar":{"1.5_ust":85, "2.5_ust":70}, "kilitli_secim":"1.5 UST"}
+        record = {"id":m["id"], "tarih":m["tarih"], "kilit_zamani":self.now.isoformat(), "motorlar":{"PUSULA X":None,"ATLAS X":{"1.5":85}}}
+        with TemporaryDirectory() as folder:
+            p=Path(folder)
+            write(p/"panel_tahminler.json", {"tahminler":[m]})
+            write(p/"v18_dogrulanan_sonuclar.json", {"kayitlar":[]})
+            write(p/"aslan_dogrulanan_sonuclar.json", {"kayitlar":[{"id":m["id"],"tarih":"2026-12-05T15:00:00Z","gol_cizgisi":2.5,"model_yuzdesi":80,"kilit_zamani_utc":self.now.isoformat()}]})
+            write(p/"top_elit_panel.json", {"yayinlar":[]})
+            write(p/"ozel_tahmin_arsivi_v2.json", {"kayitlar":[]})
+            pools, _, _, health = collect(p, self.now, {"maclar":[None,{**record,"motorlar":None},record]})
+            self.assertEqual(len(pools["ATLAS X"]),1)
+            self.assertEqual(pools["ASLAN MODU"],[])
+            self.assertEqual(len(pools["FIRSAT TAHMIN"]),1)
+            self.assertFalse(any("MERSIN veri kaynagi" in x for x in health))
+
+    def test_future_source_lock_rejected(self):
+        from datetime import timedelta
+        row=self.row("a",14)
+        row["kaynak_kilit"]=(self.now+timedelta(hours=1)).isoformat()
+        self.assertEqual(select([row],{"a":{}},self.first,self.last,self.now),[])
+
+
 if __name__ == "__main__":
     unittest.main()

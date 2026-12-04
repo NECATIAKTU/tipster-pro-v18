@@ -220,7 +220,7 @@ function flatten(pubs=data.yayinlar){
       ...r,
       sistem:p.sistem,
       donem:p.donem,
-      kilit:p.kilit
+      kilit:r.secim_kilit||p.kilit
     }))
   );
 }
@@ -281,6 +281,7 @@ function table(c,rows){
       "Kayıt: "+dateLabel(r.kilit)
     ));
 
+    if(r.kaynak)detail.append(el("p","Kaynak: "+r.kaynak));
     detail.append(el("p",
       "Seçim puanı: "+(r.secim_puani??"—")+
       " (başarı olasılığı değildir)"
@@ -334,13 +335,12 @@ function table(c,rows){
 
 function latest(key){
   const pubs=data.yayinlar.filter(p=>p.donem===key);
-  const dates=pubs.map(p=>p.baslangic).sort();
-
+  const parts=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+  const today=parts.year+"-"+parts.month+"-"+parts.day;
+  const active=pubs.filter(p=>p.bitis>=today);
+  const dates=active.map(p=>p.baslangic).sort();
   if(!dates.length)return [];
-
-  return pubs.filter(p=>
-    p.baslangic===dates[dates.length-1]
-  );
+  return active.filter(p=>p.baslangic===dates[0]);
 }
 
 function showPeriod(key,label){
@@ -367,12 +367,12 @@ function showPeriod(key,label){
   table(c,rows);
 
   const missing=systems.filter(s=>
-    !pubs.some(p=>p.sistem===s)
+    !pubs.some(p=>p.sistem===s&&(p.rows||[]).length===2)
   );
 
   if(missing.length){
     c.append(el("p",
-      "Eksik sistemler: "+missing.join(", ")
+      "2 seçim tamamlanmayan sistemler: "+missing.join(", ")
     ));
   }
 }
