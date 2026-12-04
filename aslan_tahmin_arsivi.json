@@ -5673,10 +5673,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-27T11:08:31.272529+00:00",
     "kilit_zamani_utc": "2026-11-27T11:08:33.772618+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "1-0",
+    "toplam_gol": 1,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "aus.1|401892130",
@@ -8911,10 +8912,11 @@
     "guven_sinifi": "SARI",
     "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
     "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "1-1",
+    "toplam_gol": 2,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "bol.1|401936946",
@@ -9426,10 +9428,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
     "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "1-3",
+    "toplam_gol": 4,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "ksa.1|401900866",
@@ -9443,10 +9446,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
     "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "2-2",
+    "toplam_gol": 4,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "ksa.1|401900869",
@@ -9699,10 +9703,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
     "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "2-3",
+    "toplam_gol": 5,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "par.1|401888552",
@@ -9801,10 +9806,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
     "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "1-1",
+    "toplam_gol": 2,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "uru.1|401936534",
@@ -9971,10 +9977,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-11-30T19:37:08.320124+00:00",
     "kilit_zamani_utc": "2026-11-30T19:37:10.637346+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "0-0",
+    "toplam_gol": 0,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
   },
   {
     "id": "mex.1|401931984",
@@ -11349,6 +11356,74 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-03T21:12:33.290460+00:00",
     "kilit_zamani_utc": "2026-12-03T21:12:36.063268+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "aus.1|401892127",
+    "tarih": "2026-12-11T10:45:00+00:00",
+    "lig": "Avustralya A-League",
+    "ev_sahibi": "Perth Glory FC",
+    "deplasman": "Melbourne City FC",
+    "tahmin": "1.5 UST",
+    "gol_cizgisi": "1.5",
+    "model_yuzdesi": 72.8,
+    "guven_sinifi": "SARI",
+    "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+    "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "aus.w.1|401913225",
+    "tarih": "2026-12-11T05:50:00+00:00",
+    "lig": "Avustralya A-League Women",
+    "ev_sahibi": "Adelaide United",
+    "deplasman": "Sydney FC",
+    "tahmin": "2.5 UST",
+    "gol_cizgisi": "2.5",
+    "model_yuzdesi": 52.5,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+    "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "ksa.1|401900857",
+    "tarih": "2026-12-11T11:40:00+00:00",
+    "lig": "Suudi Arabistan Pro League",
+    "ev_sahibi": "Al Qadsiah",
+    "deplasman": "Al Fateh",
+    "tahmin": "2.5 UST",
+    "gol_cizgisi": "2.5",
+    "model_yuzdesi": 69.3,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+    "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "ksa.1|401900859",
+    "tarih": "2026-12-11T14:50:00+00:00",
+    "lig": "Suudi Arabistan Pro League",
+    "ev_sahibi": "Al Kholood",
+    "deplasman": "Al Hilal",
+    "tahmin": "3.5 UST",
+    "gol_cizgisi": "3.5",
+    "model_yuzdesi": 60.1,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+    "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
     "durum": "BEKLIYOR",
     "skor": null,
     "toplam_gol": null,

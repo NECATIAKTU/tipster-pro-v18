@@ -1,33 +1,33 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-03T22:48:54.191759+00:00",
-  "toplam_kilitli_tahmin": 649,
-  "degerlendirilen": 320,
-  "dogru": 204,
-  "yanlis": 116,
-  "bekleyen": 327,
+  "olusturulma_utc": "2026-12-04T15:06:58.329442+00:00",
+  "toplam_kilitli_tahmin": 653,
+  "degerlendirilen": 327,
+  "dogru": 209,
+  "yanlis": 118,
+  "bekleyen": 324,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 63,
-      "yanlis": 29,
-      "bekleyen": 101,
-      "degerlendirilen": 92,
-      "basari_yuzdesi": 68.48
+      "dogru": 65,
+      "yanlis": 30,
+      "bekleyen": 99,
+      "degerlendirilen": 95,
+      "basari_yuzdesi": 68.42
     },
     "2.5": {
-      "dogru": 125,
-      "yanlis": 73,
-      "bekleyen": 186,
-      "degerlendirilen": 198,
-      "basari_yuzdesi": 63.13
+      "dogru": 127,
+      "yanlis": 74,
+      "bekleyen": 185,
+      "degerlendirilen": 201,
+      "basari_yuzdesi": 63.18
     },
     "3.5": {
-      "dogru": 16,
+      "dogru": 17,
       "yanlis": 13,
       "bekleyen": 38,
-      "degerlendirilen": 29,
-      "basari_yuzdesi": 55.17
+      "degerlendirilen": 30,
+      "basari_yuzdesi": 56.67
     },
     "4.5": {
       "dogru": 0,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 63.75,
+  "basari_yuzdesi": 63.91,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -60,16 +60,16 @@
       "basari_yuzdesi": null
     },
     "SARI": {
-      "dogru": 35,
+      "dogru": 36,
       "yanlis": 16,
-      "degerlendirilen": 51,
-      "basari_yuzdesi": 68.63
+      "degerlendirilen": 52,
+      "basari_yuzdesi": 69.23
     },
     "NORMAL": {
-      "dogru": 169,
-      "yanlis": 100,
-      "degerlendirilen": 269,
-      "basari_yuzdesi": 62.83
+      "dogru": 173,
+      "yanlis": 102,
+      "degerlendirilen": 275,
+      "basari_yuzdesi": 62.91
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -5748,10 +5748,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-27T11:08:31.272529+00:00",
       "kilit_zamani_utc": "2026-11-27T11:08:33.772618+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "aus.1|401892130",
@@ -8986,10 +8987,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "bol.1|401936946",
@@ -9501,10 +9503,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-3",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "ksa.1|401900866",
@@ -9518,10 +9521,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-2",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "ksa.1|401900869",
@@ -9774,10 +9778,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-3",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "par.1|401888552",
@@ -9876,10 +9881,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "uru.1|401936534",
@@ -10046,10 +10052,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T19:37:08.320124+00:00",
       "kilit_zamani_utc": "2026-11-30T19:37:10.637346+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-0",
+      "toplam_gol": 0,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-04T15:06:58.329442+00:00"
     },
     {
       "id": "mex.1|401931984",
@@ -11424,6 +11431,74 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-03T21:12:33.290460+00:00",
       "kilit_zamani_utc": "2026-12-03T21:12:36.063268+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.1|401892127",
+      "tarih": "2026-12-11T10:45:00+00:00",
+      "lig": "Avustralya A-League",
+      "ev_sahibi": "Perth Glory FC",
+      "deplasman": "Melbourne City FC",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 72.8,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+      "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.w.1|401913225",
+      "tarih": "2026-12-11T05:50:00+00:00",
+      "lig": "Avustralya A-League Women",
+      "ev_sahibi": "Adelaide United",
+      "deplasman": "Sydney FC",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 52.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+      "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ksa.1|401900857",
+      "tarih": "2026-12-11T11:40:00+00:00",
+      "lig": "Suudi Arabistan Pro League",
+      "ev_sahibi": "Al Qadsiah",
+      "deplasman": "Al Fateh",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 69.3,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+      "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ksa.1|401900859",
+      "tarih": "2026-12-11T14:50:00+00:00",
+      "lig": "Suudi Arabistan Pro League",
+      "ev_sahibi": "Al Kholood",
+      "deplasman": "Al Hilal",
+      "tahmin": "3.5 UST",
+      "gol_cizgisi": "3.5",
+      "model_yuzdesi": 60.1,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
+      "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
