@@ -493,6 +493,60 @@ jobs:
           echo 'TOP ELIT basarisiz; orijinal V18 paneli yayinlanacak.'
           exit 1
 
+      - name: FOR YOU kalici arsiv ve yayin
+        id: for_you
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          set -euo pipefail
+
+          ROOT="$PWD"
+          cp for_you.html site/
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/for-you-$attempt"
+            git worktree add --detach "$WT" origin/main
+
+            if [ -f "$WT/for_you_arsiv.json" ]; then
+              cp "$WT/for_you_arsiv.json" site/
+            fi
+
+            if python "$ROOT/for_you_motoru.py" \
+              --site "$ROOT/site" \
+              --archive "$WT/for_you_arsiv.json"; then
+
+              git -C "$WT" add for_you_arsiv.json
+
+              if git -C "$WT" diff --cached --quiet || {
+                git -C "$WT" \
+                  -c user.name='github-actions[bot]' \
+                  -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                  commit -m 'FOR YOU kalici arsiv guncellemesi' &&
+                git -C "$WT" push origin HEAD:main;
+              }; then
+                cp "$WT/for_you_arsiv.json" site/
+                git worktree remove --force "$WT"
+                echo 'FOR YOU ARSIV OK'
+                exit 0
+              fi
+            fi
+
+            git worktree remove --force "$WT"
+            sleep 2
+          done
+
+          rm -f site/for_you_arsiv.json
+          if git show origin/main:for_you_arsiv.json > site/for_you_arsiv.json; then
+            echo 'Onceki FOR YOU arsivi korundu'
+          else
+            rm -f site/for_you_arsiv.json
+          fi
+
+          echo 'FOR YOU guncelleme basarisiz'
+          exit 1
+
+
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
 
