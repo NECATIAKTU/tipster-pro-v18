@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-04T15:07:05.256447+00:00",
+  "guncelleme_utc": "2026-12-04T23:31:30.145110+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -1221,6 +1221,146 @@
       "cizgi": "3.5",
       "yuzde": 60.1,
       "kilit": "2026-12-04T15:07:05.256447+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ita.1|401874775",
+      "lig": "Italya Serie A",
+      "mac": "Udinese - Frosinone",
+      "tarih": "2026-12-11T19:45:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.1,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "fra.2|401876672",
+      "lig": "Fransa Ligue 2",
+      "mac": "Guingamp - Dijon FCO",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.7,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ned.2|401876070",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Roda JC Kerkrade - FC Den Bosch",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 82.9,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ger.1|401884704",
+      "lig": "Almanya Bundesliga",
+      "mac": "Hamburg SV - Schalke 04",
+      "tarih": "2026-12-11T19:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 82.8,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ita.1|401874775",
+      "lig": "Italya Serie A",
+      "mac": "Udinese - Frosinone",
+      "tarih": "2026-12-11T19:45:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.0,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "fra.2|401876672",
+      "lig": "Fransa Ligue 2",
+      "mac": "Guingamp - Dijon FCO",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.3,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "tur.1|401888233",
+      "lig": "Turkiye Super Lig",
+      "mac": "Genclerbirligi - Eyupspor",
+      "tarih": "2026-12-06T13:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.4,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ned.2|401876070",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Roda JC Kerkrade - FC Den Bosch",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.0,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ger.1|401884704",
+      "lig": "Almanya Bundesliga",
+      "mac": "Hamburg SV - Schalke 04",
+      "tarih": "2026-12-11T19:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 61.8,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401876072",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Vitesse - Helmond Sport",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 55.8,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ger.3|dvm-ol-84910",
+      "lig": "Almanya 3. Liga",
+      "mac": "Viktoria Köln - Fortuna Düsseldorf",
+      "tarih": "2026-12-11T18:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 55.5,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401875482",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Jong AZ - NAC Breda",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 54.6,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "bol.1|401936943",
+      "lig": "Bolivya Primera Division",
+      "mac": "Guabirá - ABB",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 52.2,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "eng.5|401889156",
+      "lig": "Ingiltere National League",
+      "mac": "Harrogate Town - Woking",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 52.0,
+      "kilit": "2026-12-04T23:31:30.145110+00:00"
     }
   ]
 }
