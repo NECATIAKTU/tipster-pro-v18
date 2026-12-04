@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 643,
-  "yeni_mac": 0,
+  "toplam_mac": 650,
+  "yeni_mac": 7,
   "tekrar_mac": 643,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 330
+    "unverified_result": 327
   },
   "maclar": [
     {
@@ -6159,6 +6159,16 @@
       "toplam_gol": 3
     },
     {
+      "id": "mex.1|401931999",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "lig_kodu": "mex.1",
+      "ev_sahibi": "Monterrey",
+      "deplasman": "Guadalajara",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
       "id": "eng.1|401878750",
       "tarih": "2026-12-02T20:15:00+00:00",
       "lig_kodu": "eng.1",
@@ -6437,6 +6447,66 @@
       "ev_gol": 1,
       "dep_gol": 1,
       "toplam_gol": 2
+    },
+    {
+      "id": "par.1|401888642",
+      "tarih": "2026-12-03T22:00:00+00:00",
+      "lig_kodu": "par.1",
+      "ev_sahibi": "Rubio Ñú",
+      "deplasman": "Cerro Porteño",
+      "ev_gol": 2,
+      "dep_gol": 3,
+      "toplam_gol": 5
+    },
+    {
+      "id": "uru.1|401936535",
+      "tarih": "2026-12-03T23:00:00+00:00",
+      "lig_kodu": "uru.1",
+      "ev_sahibi": "Liverpool",
+      "deplasman": "Peñarol",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "bol.1|401930042",
+      "tarih": "2026-12-04T00:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "Aurora",
+      "deplasman": "Independiente Petrolero",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "jpn.1|401877522",
+      "tarih": "2026-12-04T09:30:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "FC Tokyo",
+      "deplasman": "Kawasaki Frontale",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900863",
+      "tarih": "2026-12-04T12:40:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Neom SC",
+      "deplasman": "Al Kholood",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ksa.1|401900866",
+      "tarih": "2026-12-04T12:55:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Khaleej",
+      "deplasman": "Al Ittihad",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
     }
   ]
 }
