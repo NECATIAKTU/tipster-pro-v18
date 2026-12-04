@@ -5701,5 +5701,32 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 })();
 </script>
 
+<script>
+(function () {
+  const home = document.getElementById('tp-home');
+  if (!home || document.getElementById('for-you-giris')) return;
+
+  const section = document.createElement('section');
+  section.className = 'tp-group';
+  section.id = 'for-you-giris';
+
+  section.innerHTML = `
+    <h2>FOR YOU</h2>
+    <div class="tp-grid">
+      <button class="tp-tile" type="button"
+        style="color:#e9c16b;border:1px solid #e9c16b;">
+        ✦ FOR YOU — ELİT 22 ✦
+      </button>
+    </div>
+  `;
+
+  section.querySelector('button').onclick = function () {
+    window.location.href = './for_you.html';
+  };
+
+  home.prepend(section);
+})();
+</script>
+
 </body>
 </html>
