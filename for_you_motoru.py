@@ -211,9 +211,9 @@ def collect(site, now):
                 continue
 
             for source, system in math_names:
-                values = r.get("motorlar", {}).get(
-                    source, {}
-                )
+                values = (r.get("motorlar") or {}).get(source) or {}
+                if not isinstance(values, dict):
+                    continue
 
                 for line in LINES:
                     add(
