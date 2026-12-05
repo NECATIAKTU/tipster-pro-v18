@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 682,
-  "yeni_mac": 0,
+  "toplam_mac": 689,
+  "yeni_mac": 7,
   "tekrar_mac": 682,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 327
+    "unverified_result": 328
   },
   "maclar": [
     {
@@ -6817,6 +6817,76 @@
       "ev_gol": 3,
       "dep_gol": 1,
       "toplam_gol": 4
+    },
+    {
+      "id": "par.1|401888550",
+      "tarih": "2026-12-04T23:00:00+00:00",
+      "lig_kodu": "par.1",
+      "ev_sahibi": "Guaraní",
+      "deplasman": "Sportivo Trinidense",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "per.1|401936434",
+      "tarih": "2026-12-05T01:30:00+00:00",
+      "lig_kodu": "per.1",
+      "ev_sahibi": "Universitario",
+      "deplasman": "Sport Huancayo",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "jpn.1|401877514",
+      "tarih": "2026-12-05T04:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "JEF United Ichihara-Chiba",
+      "deplasman": "Kashima Antlers",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "jpn.1|401877513",
+      "tarih": "2026-12-05T05:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Tokyo Verdy 1969",
+      "deplasman": "Kyoto Sanga",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "jpn.1|401877515",
+      "tarih": "2026-12-05T05:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Urawa Red Diamonds",
+      "deplasman": "Nagoya Grampus",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "jpn.1|401877509",
+      "tarih": "2026-12-05T06:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "V-Varen Nagasaki",
+      "deplasman": "Shimizu S-Pulse",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "jpn.1|401877520",
+      "tarih": "2026-12-05T06:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Cerezo Osaka",
+      "deplasman": "Mito Hollyhock",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
     },
     {
       "id": "fra.2|401876676",
