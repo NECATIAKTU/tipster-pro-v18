@@ -1,0 +1,25 @@
+name: DERIN VERI V3 - Guclendirme Golge Pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Cevrimdisi testler
+        run: python -m unittest -v test_derin_veri_v3
+      - name: Veri birlestirme ve golge karsilastirma
+        run: python derin_veri_v3.py --espn-limit 20
+      - uses: actions/upload-artifact@v5
+        with:
+          name: derin-veri-v3-raporu
+          path: derin_veri_v3_raporu.json
+          if-no-files-found: error
