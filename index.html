@@ -5677,7 +5677,39 @@ new MutationObserver(sync).observe(title,{childList:true,subtree:true,characterD
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
+<style>
+#ma-new .ma-pick .ma-meta {
+  font-weight: 800;
+}
+</style>
+<script>
+(function () {
+  function paintResults() {
+    document.querySelectorAll(
+      '#ma-new .ma-pick .ma-meta'
+    ).forEach(function (el) {
+      const t = el.textContent.trim();
+      const color = t.startsWith('✓')
+        ? '#39ff14'
+        : /^[✗✕×]/.test(t)
+        ? '#ff3030'
+        : '#eab308';
 
+      if (el.dataset.resultColor !== color) {
+        el.dataset.resultColor = color;
+        el.style.color = color;
+      }
+    });
+  }
+
+  new MutationObserver(paintResults).observe(
+    document.body,
+    {childList:true, subtree:true, characterData:true}
+  );
+
+  paintResults();
+})();
+</script>
 <script>
 (function () {
   const home = document.getElementById('tp-home');
