@@ -1,0 +1,25 @@
+name: DERIN VERI V2 - xG Bagimsiz Pilot
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Cevrimdisi testler
+        run: python -m unittest -v test_derin_veri_xg_v2
+      - name: xG kaynak ve kapsam kontrolu
+        run: python derin_veri_xg_v2.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: xg-v2-pilot-raporu
+          path: xg_v2_pilot_raporu.json
+          if-no-files-found: error
