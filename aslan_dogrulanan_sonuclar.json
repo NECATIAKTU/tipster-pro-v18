@@ -1,31 +1,31 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-05T00:08:58.480382+00:00",
-  "toplam_kilitli_tahmin": 685,
-  "degerlendirilen": 358,
-  "dogru": 226,
-  "yanlis": 132,
-  "bekleyen": 325,
+  "olusturulma_utc": "2026-12-05T09:42:48.526653+00:00",
+  "toplam_kilitli_tahmin": 693,
+  "degerlendirilen": 365,
+  "dogru": 230,
+  "yanlis": 135,
+  "bekleyen": 326,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 69,
-      "yanlis": 31,
-      "bekleyen": 100,
-      "degerlendirilen": 100,
-      "basari_yuzdesi": 69.0
+      "dogru": 71,
+      "yanlis": 32,
+      "bekleyen": 101,
+      "degerlendirilen": 103,
+      "basari_yuzdesi": 68.93
     },
     "2.5": {
-      "dogru": 137,
-      "yanlis": 84,
-      "bekleyen": 186,
-      "degerlendirilen": 221,
-      "basari_yuzdesi": 61.99
+      "dogru": 139,
+      "yanlis": 86,
+      "bekleyen": 185,
+      "degerlendirilen": 225,
+      "basari_yuzdesi": 61.78
     },
     "3.5": {
       "dogru": 20,
       "yanlis": 15,
-      "bekleyen": 38,
+      "bekleyen": 39,
       "degerlendirilen": 35,
       "basari_yuzdesi": 57.14
     },
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 63.13,
+  "basari_yuzdesi": 63.01,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -60,16 +60,16 @@
       "basari_yuzdesi": null
     },
     "SARI": {
-      "dogru": 40,
+      "dogru": 41,
       "yanlis": 19,
-      "degerlendirilen": 59,
-      "basari_yuzdesi": 67.8
+      "degerlendirilen": 60,
+      "basari_yuzdesi": 68.33
     },
     "NORMAL": {
-      "dogru": 186,
-      "yanlis": 113,
-      "degerlendirilen": 299,
-      "basari_yuzdesi": 62.21
+      "dogru": 189,
+      "yanlis": 116,
+      "degerlendirilen": 305,
+      "basari_yuzdesi": 61.97
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -6053,10 +6053,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-28T10:34:06.315637+00:00",
       "kilit_zamani_utc": "2026-11-28T10:34:08.836719+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-2",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "jpn.1|401877513",
@@ -6070,10 +6071,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-28T10:34:06.315637+00:00",
       "kilit_zamani_utc": "2026-11-28T10:34:08.836719+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "jpn.1|401877515",
@@ -6087,10 +6089,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-28T10:34:06.315637+00:00",
       "kilit_zamani_utc": "2026-11-28T10:34:08.836719+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-0",
+      "toplam_gol": 0,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "jpn.1|401877520",
@@ -6104,10 +6107,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-28T10:34:06.315637+00:00",
       "kilit_zamani_utc": "2026-11-28T10:34:08.836719+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "jpn.1|401877509",
@@ -6121,10 +6125,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-11-28T10:34:06.315637+00:00",
       "kilit_zamani_utc": "2026-11-28T10:34:08.836719+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-2",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "ned.1|401875522",
@@ -9843,10 +9848,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "par.1|401888554",
@@ -9894,10 +9900,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-11-30T03:09:55.717587+00:00",
       "kilit_zamani_utc": "2026-11-30T03:09:58.157262+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-1",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-05T09:42:48.526653+00:00"
     },
     {
       "id": "uru.1|401936535",
@@ -12074,6 +12081,142 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.1|401892126",
+      "tarih": "2026-12-12T04:00:00+00:00",
+      "lig": "Avustralya A-League",
+      "ev_sahibi": "Auckland FC",
+      "deplasman": "Sydney FC",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 65.3,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.w.1|401913223",
+      "tarih": "2026-12-12T06:00:00+00:00",
+      "lig": "Avustralya A-League Women",
+      "ev_sahibi": "Canberra United",
+      "deplasman": "Wellington Phoenix",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 69.7,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "bol.1|401938063",
+      "tarih": "2026-12-12T00:30:00+00:00",
+      "lig": "Bolivya Primera Division",
+      "ev_sahibi": "Oriente Petrolero",
+      "deplasman": "Real Oruro",
+      "tahmin": "3.5 UST",
+      "gol_cizgisi": "3.5",
+      "model_yuzdesi": 54.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ind.1|401925395",
+      "tarih": "2026-12-09T11:30:00+00:00",
+      "lig": "Hindistan Super League",
+      "ev_sahibi": "Odisha FC",
+      "deplasman": "FC GOA",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 50.8,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "jpn.1|401877495",
+      "tarih": "2026-12-12T05:00:00+00:00",
+      "lig": "Japonya J1 League",
+      "ev_sahibi": "Cerezo Osaka",
+      "deplasman": "Machida Zelvia",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 70.8,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "jpn.1|401877519",
+      "tarih": "2026-12-12T05:00:00+00:00",
+      "lig": "Japonya J1 League",
+      "ev_sahibi": "Shimizu S-Pulse",
+      "deplasman": "Vissel Kobe",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 52.6,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "jpn.1|401877496",
+      "tarih": "2026-12-12T07:00:00+00:00",
+      "lig": "Japonya J1 League",
+      "ev_sahibi": "Gamba Osaka",
+      "deplasman": "Tokyo Verdy 1969",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 72.1,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "per.1|401936454",
+      "tarih": "2026-12-08T23:00:00+00:00",
+      "lig": "Peru Liga 1",
+      "ev_sahibi": "Universitario",
+      "deplasman": "Alianza Lima",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 60.7,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-05T09:42:45.502200+00:00",
+      "kilit_zamani_utc": "2026-12-05T09:42:48.442936+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
