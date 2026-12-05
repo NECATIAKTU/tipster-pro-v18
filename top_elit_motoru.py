@@ -24,6 +24,9 @@ def prob(r,l):
 
 def valid_history(r):
     m=r.get('mac') or {}; t=utc(m.get('tarih')); c=utc(m.get('hesaplama_zamani_utc')); k=utc(r.get('kilit_zamani_utc')); v=utc(r.get('sonuc_dogrulama_zamani_utc')); g=(r.get('sonuc') or {}).get('toplam_gol')
+    score=r.get('sonuc') or {}; h=score.get('ev_gol'); a=score.get('dep_gol')
+    if not (type(h) is int and type(a) is int and min(h,a)>=0 and g==h+a and score.get('skor')==f'{h}-{a}') or r.get('skor_uyarisi'):
+        return False
     return r.get('durum')=='DOGRULANDI' and t and c and k and v and c<=k<t<=v and type(g) is int and g>=0
 
 def calibration(records, cutoff):
@@ -230,31 +233,32 @@ def baseline(records, publications):
 
 UI=r'''<script>
 (()=>{'use strict';
-const labels={top5:'TOP 5 ELİT',top10:'TOP 10 ELİT',top20:'TOP 20 ELİT',hazir4:'4’LÜ · 48 saat',hazir8:'8’Lİ · 72 saat',hazir12:'12’Lİ · 7 gün',hazir15:'15’Lİ · 7 gün',star:'YILDIZ TAHMİNLER',aslanall:'ASLAN MODU · TAHMİNLER',aslantop10:'ASLAN TOP 10 · Günlük',aslantop15:'ASLAN TOP 15 · 7 gün',aslanhazir4:'ASLAN 4’LÜ · 48 saat',aslanhazir8:'ASLAN 8’Lİ · 72 saat',aslanhazir12:'ASLAN 12’Lİ · 7 gün',aslanhazir15:'ASLAN 15’Lİ · 7 gün'};
+const labels={top5:'TOP 5 ELİT',top10:'TOP 10 ELİT',top20:'TOP 20 ELİT',hazir4:'4’LÜ · 48 saat',hazir8:'8’Lİ · 72 saat',hazir12:'12’Lİ · 7 gün',hazir15:'15’Lİ · 7 gün',star:'★ YILDIZ PERFORMANS MERKEZİ',aslanall:'ASLAN MODU · TAHMİNLER',aslantop10:'ASLAN TOP 10 · Günlük',aslantop15:'ASLAN TOP 15 · 7 gün',aslanhazir4:'ASLAN 4’LÜ · 48 saat',aslanhazir8:'ASLAN 8’Lİ · 72 saat',aslanhazir12:'ASLAN 12’Lİ · 7 gün',aslanhazir15:'ASLAN 15’Lİ · 7 gün'};
 let data,box,body,version,period,from,to,status,line,currentKey,aslanNav,legacy=false;
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
 const day=v=>new Date(v).toISOString().slice(0,10), stamp=v=>new Date(v).toLocaleString('tr-TR',{timeZone:'UTC',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}), keys=()=>currentKey==='star'?(line.value==='all'?['star2.5','star3.5','star4.5','star5.5','star6.5']:[line.value]):[currentKey];
 const addOption=(s,v,t)=>{let o=el('option',t);o.value=v;s.append(o)};
 function range(){let d=new Date();let a=new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())),b=new Date(a);if(period.value==='week'){a.setUTCDate(a.getUTCDate()-(a.getUTCDay()+6)%7);b=new Date(a);b.setUTCDate(b.getUTCDate()+6)}else if(period.value==='month'){a.setUTCDate(1);b=new Date(Date.UTC(a.getUTCFullYear(),a.getUTCMonth()+1,0))}else if(period.value==='all'){from.value='';to.value='';return}else if(period.value==='custom')return;from.value=day(a);to.value=day(b)}
-function publications(){return (data.yayinlar||[]).filter(p=>(!from.value||day(p.zaman)>=from.value)&&(!to.value||day(p.zaman)<=to.value)).sort((a,b)=>Date.parse(b.zaman)-Date.parse(a.zaman))}
+function publications(){return (data.yayinlar||[]).filter(p=>currentKey==='star'?(keys().some(k=>(p.listeler?.[k]||[]).some(r=>(!from.value||day(r.tarih)>=from.value)&&(!to.value||day(r.tarih)<=to.value)))):((!from.value||day(p.zaman)>=from.value)&&(!to.value||day(p.zaman)<=to.value))).sort((a,b)=>Date.parse(b.zaman)-Date.parse(a.zaman))}
 function refreshVersions(){version.replaceChildren();addOption(version,'all','Dönem toplamı · tekil tahminler');for(const p of publications())addOption(version,p.zaman,stamp(p.zaman)+' UTC · '+day(p.zaman));if(publications().length===1)version.value=publications()[0].zaman;render()}
 function collect(pubs){
 const map=new Map();
 for(const p of [...pubs].reverse())
 for(const k of keys())
 for(const r of p.listeler[k]||[]){
-if(currentKey==='star'&&!(r.cizgi>=2.5&&r.model_yuzdesi>=65&&r.kalibrasyon_tahmini>=65))continue;
+if(currentKey==='star'&&(!(r.cizgi>=2.5&&r.model_yuzdesi>=65&&r.kalibrasyon_tahmini>=65)|| (from.value&&day(r.tarih)<from.value)||(to.value&&day(r.tarih)>to.value)))continue;
 const id=JSON.stringify([r.id,r.cizgi]);
 if(!map.has(id))map.set(id,r);
 else if(r.sonuc!=='BEKLIYOR')map.set(id,{...map.get(id),sonuc:r.sonuc,skor:r.skor});
 }
 return [...map.values()].sort((a,b)=>Date.parse(a.tarih)-Date.parse(b.tarih)||a.cizgi-b.cizgi);
 }
-function render(){body.replaceChildren();if(from.value&&to.value&&from.value>to.value){body.append(el('p','Başlangıç tarihi bitişten sonra olamaz.'));return}const pubs=publications(),chosen=version.value==='all'?pubs:pubs.filter(p=>p.zaman===version.value),rows=collect(chosen);const w=rows.filter(r=>r.sonuc==='DOGRU').length,l=rows.filter(r=>r.sonuc==='YANLIS').length,p=rows.length-w-l;let summary=el('div',undefined,'te-stats');for(const [name,num,cls] of [['Tahmin',rows.length,''],['Doğru',w,'te-win'],['Yanlış',l,'te-loss'],['Bekleyen',p,'te-pending']]){let c=el('div');c.append(el('b',String(num),cls),el('small',name));summary.append(c)}body.append(summary,el('p',`Başarı: ${w+l?(100*w/(w+l)).toFixed(1)+'%':'—'} · ${w+l} sonuçlanan · ${chosen.length} yayın`,'te-muted'));
+function render(){body.replaceChildren();if(data.kurtarma_modu)body.append(el('p','Son yeni yayın başarısız; önceki yayınlar korunuyor.','te-muted'));if(currentKey==='star')body.append(el('p','Yıldız tarih aralığı maç tarihine göre (UTC).','te-muted'));if(from.value&&to.value&&from.value>to.value){body.append(el('p','Başlangıç tarihi bitişten sonra olamaz.'));return}const pubs=publications(),chosen=version.value==='all'?pubs:pubs.filter(p=>p.zaman===version.value),rows=collect(chosen);const w=rows.filter(r=>r.sonuc==='DOGRU').length,l=rows.filter(r=>r.sonuc==='YANLIS').length,p=rows.length-w-l;let summary=el('div',undefined,'te-stats');for(const [name,num,cls] of [['Tahmin',rows.length,''],['Doğru',w,'te-win'],['Yanlış',l,'te-loss'],['Bekleyen',p,'te-pending']]){let c=el('div');c.append(el('b',String(num),cls),el('small',name));summary.append(c)}body.append(summary,el('p',`Başarı: ${w+l?(100*w/(w+l)).toFixed(1)+'%':'—'} · ${w+l} sonuçlanan · ${chosen.length} yayın`,'te-muted'));
+if(currentKey==='star'){const heading=el('h3','Gol çizgisi performansı');body.append(heading);for(const n of [2.5,3.5,4.5,5.5,6.5]){const rr=rows.filter(r=>r.cizgi===n),ww=rr.filter(r=>r.sonuc==='DOGRU').length,ll=rr.filter(r=>r.sonuc==='YANLIS').length;let c=el('article');c.append(el('strong',n+' ÜST'+(n===6.5?' / 7+ gol':'')),el('p',`${ww} doğru · ${ll} yanlış · ${rr.length-ww-ll} bekleyen · Başarı: ${ww+ll?(100*ww/(ww+ll)).toFixed(1)+'%':'—'}`));body.append(c)}}
 let target=['star','aslanall'].includes(currentKey)?null:Number(currentKey.replace(/\D/g,''));if(target){let complete=0,full=0;const seen=new Set();for(const pub of chosen){let rr=pub.listeler[currentKey]||[];let sig=JSON.stringify(rr.map(r=>[r.id,r.cizgi]).sort());if(seen.has(sig))continue;seen.add(sig);if(rr.length===target&&rr.every(r=>['DOGRU','YANLIS'].includes(r.sonuc))){complete++;if(rr.every(r=>r.sonuc==='DOGRU'))full++}}body.append(el('p',`Tam isabet: ${full}/${complete} tamamlanmış tam liste`,'te-muted'))}
 const filtered=rows.filter(r=>status.value==='all'||r.sonuc===status.value);if(!filtered.length){body.append(el('p','Bu tarih ve sonuç filtresinde kayıt yok.'));return}const table=el('table',undefined,'te-table'),head=el('thead'),hr=el('tr');for(const h of ['','Maçlar / skor','Seçim','Model'])hr.append(el('th',h));head.append(hr);table.append(head);let tb=el('tbody');for(const r of filtered){let tr=el('tr'),state=el('td'),symbol=el('span',r.sonuc==='DOGRU'?'✓':r.sonuc==='YANLIS'?'×':'◷','te-dot '+(r.sonuc==='DOGRU'?'te-good':r.sonuc==='YANLIS'?'te-bad':'te-wait'));symbol.setAttribute('aria-label',r.sonuc);symbol.title=r.sonuc;state.append(symbol);let match=el('td'),names=r.mac.split(' - '),score=String(r.skor||'').match(/^\s*(\d+)\s*[-:–]\s*(\d+)\s*$/);match.append(el('small',r.lig+' · '+stamp(r.tarih)+' UTC','te-meta'));for(let i=0;i<2;i++){let row=el('div',undefined,'te-team');row.append(el('span',i===0?names[0]:names.slice(1).join(' - ')),el('b',score?score[i+1]:'—'));match.append(row)}if(r.skor&&!score)match.append(el('small','Skor: '+r.skor));let pick=el('td',r.cizgi+' ÜST','te-pick'),model=el('td','%'+r.model_yuzdesi);if(r.elit_puani!=null)model.append(el('small','ELİT '+r.elit_puani));let d=el('details');d.append(el('summary','Analiz'));if(r.kaynak)d.append(el('p',r.kaynak+' · V18 olasılığı; bağımsız seçim, yeni olasılık modeli değil.'));else d.append(el('p','Kalibrasyon örneklem: '+r.kalibrasyon_n+' / lig: '+r.lig_n),el('p','Kör noktalar: '+(r.kor_noktalar||[]).join(', ')),el('p','Eksik: '+(r.eksik_veri||[]).join(', ')),el('p','Form: '+JSON.stringify(r.form)));match.append(d);tr.append(state,match,pick,model);tb.append(tr)}table.append(tb);body.append(table)}
 function open(k){currentKey=k;box.querySelector('h2').textContent=labels[k];line.hidden=k!=='star';line.value='all';status.value='all';period.value=['top5','top10','aslantop10'].includes(k)?'day':'week';aslanNav.hidden=!k.startsWith('aslan');range();refreshVersions();if(!box.open)box.showModal();box.scrollTop=0}
-async function init(){try{let res=await fetch('./top_elit_panel.json',{cache:'no-store'});if(!res.ok)return;data=await res.json();if(!data.yayinlar?.length)return;let home=document.getElementById('tp-home');if(!home)return;let css=el('style');css.textContent=`#te-dialog{box-sizing:border-box;background:#100d0e;color:#fff;border:1px solid #a52a38;border-radius:12px;width:min(96vw,760px);max-height:90vh;overflow:auto;padding:10px;z-index:99999;font-size:14px;line-height:1.35}#te-dialog h2{font-size:18px;margin:8px 0}#te-dialog article{border:1px solid #76232e;background:#211416;padding:8px;margin:5px 0;border-radius:8px}#te-dialog strong,#te-dialog .te-win{color:#39ed20}#te-dialog .te-loss{color:#ff626a}#te-dialog .te-pending{color:#f4cc57}#te-dialog .te-meta,#te-dialog small,#te-dialog .te-muted{font-size:11px;color:#c7bfc0}#te-dialog .te-name{font-weight:700;font-size:14px;overflow-wrap:anywhere;margin:3px 0}#te-dialog .te-row{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px}#te-dialog details{font-size:11px;margin-top:3px;color:#c7bfc0}#te-dialog details p{overflow-wrap:anywhere}#te-dialog .te-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#te-dialog .te-stats>div{text-align:center;background:#251517;border-radius:6px;padding:6px 2px}#te-dialog .te-stats b,#te-dialog .te-stats small{display:block}#te-dialog .te-stats b{font-size:19px}#te-dialog .te-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-bottom:8px}#te-dialog button,#te-dialog select,#te-dialog input{box-sizing:border-box;min-width:0;max-width:100%;font-size:12px;padding:6px;margin:0;color:#fff;background:#251517;border:1px solid #76232e;border-radius:5px}#te-dialog label{display:grid;gap:2px;font-size:11px}#te-dialog [hidden]{display:none!important}#te-dialog .te-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:12px}#te-dialog .te-table th,#te-dialog .te-table td{padding:5px 3px;border-bottom:1px solid #68303a;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}#te-dialog .te-table th:first-child{width:30px}#te-dialog .te-table th:nth-child(3){width:57px}#te-dialog .te-table th:nth-child(4){width:54px}#te-dialog .te-team{display:flex;justify-content:space-between;gap:3px;line-height:1.3}#te-dialog .te-team b{flex:none}#te-dialog .te-dot{display:inline-flex;width:25px;height:25px;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:22px;font-weight:900}#te-dialog .te-good{background:#459c00}#te-dialog .te-bad{background:#dc3545}#te-dialog .te-wait{background:#a46b00}#te-dialog .te-pick{color:#39ed20;font-weight:700}#te-dialog .te-table small{display:block;font-size:10px}#te-dialog .te-aslan-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:7px 0}#te-dialog::backdrop{background:#000b}`;document.head.append(css);box=el('dialog');box.id='te-dialog';let close=el('button','← Ana menü');close.onclick=()=>box.close();let old=el('button','Eski V18');old.onclick=()=>{let b=document.querySelector('[data-tp="'+(currentKey.startsWith('aslan')?'aslan':currentKey)+'"]');if(b){box.close();legacy=true;try{b.click()}finally{legacy=false}}};box.append(close,old,el('h2','TOP ELİT'),el('p','ELİT puanı başarı yüzdesi değildir. Tarih filtresi yayın tarihine göre (UTC).','te-muted'));let controls=el('div',undefined,'te-controls');const field=(t,n)=>{let l=el('label',t);l.append(n);controls.append(l)};period=el('select');for(const [v,t] of [['day','Günlük'],['week','Haftalık'],['month','Aylık'],['all','Tüm arşiv'],['custom','Özel tarih']])addOption(period,v,t);field('Dönem',period);status=el('select');for(const [v,t] of [['all','Tüm sonuçlar'],['DOGRU','Doğru'],['YANLIS','Yanlış'],['BEKLIYOR','Bekleyen']])addOption(status,v,t);field('Sonuç',status);from=el('input');from.type='date';to=el('input');to.type='date';field('Başlangıç',from);field('Bitiş',to);version=el('select');field('Yayın / sürüm',version);line=el('select');addOption(line,'all','Tüm gol çizgileri');for(const l of [2.5,3.5,4.5,5.5,6.5])addOption(line,'star'+l,l+' ÜST');field('Yıldız çizgisi',line);period.onchange=()=>{range();refreshVersions()};from.onchange=to.onchange=()=>{period.value='custom';refreshVersions()};version.onchange=status.onchange=line.onchange=render;aslanNav=el('div',undefined,'te-aslan-nav');for(const k of Object.keys(labels).filter(k=>k.startsWith('aslan'))){let b=el('button',labels[k]);b.type='button';b.onclick=()=>open(k);aslanNav.append(b)}box.append(aslanNav,controls);body=el('div');box.append(body);document.body.append(box);let menu=el('section');menu.className='tp-group';menu.append(el('h2','HAZIR TAHMİNLER MERKEZİ'));let grid=el('div');grid.className='tp-grid';for(const k of ['hazir4','hazir8','hazir12','hazir15']){let b=el('button',labels[k]);b.type='button';b.className='tp-tile';b.onclick=()=>open(k);grid.append(b)}menu.append(grid);home.append(menu);document.addEventListener('click',e=>{let b=e.target.closest('[data-tp]');let k=b?.dataset.tp;if(!legacy&&['star','top5','top10','top20','aslan'].includes(k)){e.preventDefault();e.stopImmediatePropagation();open(k==='aslan'?'aslanall':k)}},true)}catch(e){console.warn('Elit panel yüklenemedi; V18 devam ediyor',e)}}document.addEventListener('DOMContentLoaded',init);})();
+async function init(){try{let res=await fetch('./top_elit_panel.json',{cache:'no-store'});if(!res.ok)return;data=await res.json();if(!data.yayinlar?.length)return;let home=document.getElementById('tp-home');if(!home)return;let css=el('style');css.textContent=`#te-dialog{box-sizing:border-box;background:#100d0e;color:#fff;border:1px solid #a52a38;border-radius:12px;width:min(96vw,760px);max-height:90vh;overflow:auto;padding:10px;z-index:99999;font-size:14px;line-height:1.35}#te-dialog h2{font-size:18px;margin:8px 0}#te-dialog article{border:1px solid #76232e;background:#211416;padding:8px;margin:5px 0;border-radius:8px}#te-dialog strong,#te-dialog .te-win{color:#39ed20}#te-dialog .te-loss{color:#ff626a}#te-dialog .te-pending{color:#f4cc57}#te-dialog .te-meta,#te-dialog small,#te-dialog .te-muted{font-size:11px;color:#c7bfc0}#te-dialog .te-name{font-weight:700;font-size:14px;overflow-wrap:anywhere;margin:3px 0}#te-dialog .te-row{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:12px}#te-dialog details{font-size:11px;margin-top:3px;color:#c7bfc0}#te-dialog details p{overflow-wrap:anywhere}#te-dialog .te-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#te-dialog .te-stats>div{text-align:center;background:#251517;border-radius:6px;padding:6px 2px}#te-dialog .te-stats b,#te-dialog .te-stats small{display:block}#te-dialog .te-stats b{font-size:19px}#te-dialog .te-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-bottom:8px}#te-dialog button,#te-dialog select,#te-dialog input{box-sizing:border-box;min-width:0;max-width:100%;font-size:12px;padding:6px;margin:0;color:#fff;background:#251517;border:1px solid #76232e;border-radius:5px}#te-dialog label{display:grid;gap:2px;font-size:11px}#te-dialog [hidden]{display:none!important}#te-dialog .te-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:12px}#te-dialog .te-table th,#te-dialog .te-table td{padding:5px 3px;border-bottom:1px solid #68303a;vertical-align:middle;white-space:normal;overflow-wrap:anywhere}#te-dialog .te-table th:first-child{width:30px}#te-dialog .te-table th:nth-child(3){width:57px}#te-dialog .te-table th:nth-child(4){width:54px}#te-dialog .te-team{display:flex;justify-content:space-between;gap:3px;line-height:1.3}#te-dialog .te-team b{flex:none}#te-dialog .te-dot{display:inline-flex;width:25px;height:25px;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-size:22px;font-weight:900}#te-dialog .te-good{background:#459c00}#te-dialog .te-bad{background:#dc3545}#te-dialog .te-wait{background:#a46b00}#te-dialog .te-pick{color:#39ed20;font-weight:700}#te-dialog .te-table small{display:block;font-size:10px}#te-dialog .te-aslan-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:7px 0}#te-dialog::backdrop{background:#000b}`;document.head.append(css);box=el('dialog');box.id='te-dialog';let close=el('button','← Ana menü');close.onclick=()=>box.close();let old=el('button','Eski V18');old.onclick=()=>{let b=document.querySelector('[data-tp="'+(currentKey.startsWith('aslan')?'aslan':currentKey)+'"]');if(b){box.close();legacy=true;try{b.click()}finally{legacy=false}}};box.append(close,old,el('h2','TOP ELİT'),el('p','ELİT puanı başarı yüzdesi değildir. Tarih filtresi: Yıldız maç tarihi, diğer listeler yayın tarihi (UTC).','te-muted'));let controls=el('div',undefined,'te-controls');const field=(t,n)=>{let l=el('label',t);l.append(n);controls.append(l)};period=el('select');for(const [v,t] of [['day','Günlük'],['week','Haftalık'],['month','Aylık'],['all','Tüm arşiv'],['custom','Özel tarih']])addOption(period,v,t);field('Dönem',period);status=el('select');for(const [v,t] of [['all','Tüm sonuçlar'],['DOGRU','Doğru'],['YANLIS','Yanlış'],['BEKLIYOR','Bekleyen']])addOption(status,v,t);field('Sonuç',status);from=el('input');from.type='date';to=el('input');to.type='date';field('Başlangıç',from);field('Bitiş',to);version=el('select');field('Yayın / sürüm',version);line=el('select');addOption(line,'all','Tüm gol çizgileri');for(const l of [2.5,3.5,4.5,5.5,6.5])addOption(line,'star'+l,l+' ÜST');field('Yıldız çizgisi',line);period.onchange=()=>{range();refreshVersions()};from.onchange=to.onchange=()=>{period.value='custom';refreshVersions()};version.onchange=status.onchange=line.onchange=render;aslanNav=el('div',undefined,'te-aslan-nav');for(const k of Object.keys(labels).filter(k=>k.startsWith('aslan'))){let b=el('button',labels[k]);b.type='button';b.onclick=()=>open(k);aslanNav.append(b)}box.append(aslanNav,controls);body=el('div');box.append(body);document.body.append(box);let menu=el('section');menu.className='tp-group';menu.append(el('h2','HAZIR TAHMİNLER MERKEZİ'));let grid=el('div');grid.className='tp-grid';for(const k of ['hazir4','hazir8','hazir12','hazir15']){let b=el('button',labels[k]);b.type='button';b.className='tp-tile';b.onclick=()=>open(k);grid.append(b)}menu.append(grid);home.append(menu);document.addEventListener('click',e=>{let b=e.target.closest('[data-tp]');let k=b?.dataset.tp;if(!legacy&&['star','top5','top10','top20','aslan'].includes(k)){e.preventDefault();e.stopImmediatePropagation();open(k==='aslan'?'aslanall':k)}},true)}catch(e){console.warn('Elit panel yüklenemedi; V18 devam ediyor',e)}}document.addEventListener('DOMContentLoaded',init);})();
 </script>
 <style>
 #te-dialog {
@@ -305,30 +309,36 @@ async function init(){try{let res=await fetch('./top_elit_panel.json',{cache:'no
 </style>'''
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--panel',default='panel_tahminler.json');p.add_argument('--results',default='v18_dogrulanan_sonuclar.json');p.add_argument('--archive',default='top_elit_arsiv.json');p.add_argument('--site',default='site');p.add_argument('--now');p.add_argument('--replay',action='store_true');a=p.parse_args()
-    now=utc(a.now) if a.now else datetime.now(timezone.utc);records=read(a.results)['kayitlar'];panel=read(a.panel)['tahminler']
-    if a.replay:
-        # Explicit offline replay only; never used in production.
-        from v18_panel_aktar import convert
-        panel=convert(read('v18_tahmin_arsivi.json'),now)['tahminler']
-    pub=create(panel,records,now);
-    try:
-        report=read('aslan_modu_rapor.json') if Path('aslan_modu_rapor.json').exists() else {}
-        pub['listeler'].update(aslan_groups(panel,now,report))
-    except (ValueError,TypeError,KeyError,OSError) as exc:
-        print('ASLAN liste üretimi atlandı; ELİT ve V18 korunuyor:',exc)
-    path=Path(a.archive);hist=read(path) if path.exists() else {'surum':VERSION,'yayinlar':[]}; pubs=hist['yayinlar'];
-    if not pub['aday_mac']: print('Güncel ELİT adayı yok; eski arşiv sonuçları güncelleniyor')
-    # Daily TOP5/10 fixed to first nonempty publication of same UTC day.
-    for key in ('top5','top10','aslantop10'):
-        first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x['listeler'].get(key)),None)
-        if first: pub['listeler'][key]=first['listeler'][key]
-    for key in ('top5','top10'):
-        first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x.get('deney_listeleri',{}).get(key)),None)
-        if first: pub['deney_listeleri'][key]=first['deney_listeleri'][key]
-    pub['liste_denetimi']=list_audit(pub['listeler'])
-    if not any(x['zaman']==pub['zaman'] for x in pubs): pubs.append(pub)
-    write(path,hist);resultmap={r.get('kimlik'):r for r in records};site=Path(a.site)
+    p=argparse.ArgumentParser();p.add_argument('--panel',default='panel_tahminler.json');p.add_argument('--results',default='v18_dogrulanan_sonuclar.json');p.add_argument('--archive',default='top_elit_arsiv.json');p.add_argument('--site',default='site');p.add_argument('--now');p.add_argument('--replay',action='store_true');p.add_argument('--archive-only',action='store_true');a=p.parse_args()
+    if a.archive_only:
+        if a.replay: p.error('--archive-only ve --replay birlikte kullanilamaz')
+        records=read(a.results)['kayitlar']; pubs=read(a.archive)['yayinlar']; site=Path(a.site)
+        if not pubs: raise ValueError('Yayin arsivi bos')
+        resultmap={r.get('kimlik'):r for r in records}
+    else:
+        now=utc(a.now) if a.now else datetime.now(timezone.utc);records=read(a.results)['kayitlar'];panel=read(a.panel)['tahminler']
+        if a.replay:
+            # Explicit offline replay only; never used in production.
+            from v18_panel_aktar import convert
+            panel=convert(read('v18_tahmin_arsivi.json'),now)['tahminler']
+        pub=create(panel,records,now);
+        try:
+            report=read('aslan_modu_rapor.json') if Path('aslan_modu_rapor.json').exists() else {}
+            pub['listeler'].update(aslan_groups(panel,now,report))
+        except (ValueError,TypeError,KeyError,OSError) as exc:
+            print('ASLAN liste üretimi atlandı; ELİT ve V18 korunuyor:',exc)
+        path=Path(a.archive);hist=read(path) if path.exists() else {'surum':VERSION,'yayinlar':[]}; pubs=hist['yayinlar'];
+        if not pub['aday_mac']: print('Güncel ELİT adayı yok; eski arşiv sonuçları güncelleniyor')
+        # Daily TOP5/10 fixed to first nonempty publication of same UTC day.
+        for key in ('top5','top10','aslantop10'):
+            first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x['listeler'].get(key)),None)
+            if first: pub['listeler'][key]=first['listeler'][key]
+        for key in ('top5','top10'):
+            first=next((x for x in pubs if utc(x['zaman']).date()==now.date() and x.get('deney_listeleri',{}).get(key)),None)
+            if first: pub['deney_listeleri'][key]=first['deney_listeleri'][key]
+        pub['liste_denetimi']=list_audit(pub['listeler'])
+        if not any(x['zaman']==pub['zaman'] for x in pubs): pubs.append(pub)
+        write(path,hist);resultmap={r.get('kimlik'):r for r in records};site=Path(a.site)
     
     ilk_yayin = {}
 
@@ -353,7 +363,7 @@ def main():
                 out_rows.append({**row, 'sonuc': 'BEKLIYOR', 'skor': None})
         return out_rows
 
-    out = {'surum': VERSION, 'yayinlar': [],
+    out = {'surum': VERSION, 'yayinlar': [], 'kurtarma_modu': a.archive_only,
            'eski_top_olcum': baseline(records, read('v18_top_arsivi.json')['yayinlar']) if Path('v18_top_arsivi.json').exists() else {}}
 
     for x in sorted(pubs, key=lambda v: utc(v['zaman'])):
@@ -368,6 +378,8 @@ def main():
     if marker not in s:
         if '</body>' not in s: raise ValueError('Panel body bulunamadı')
         index.write_text(s.replace('</body>',marker+UI+'\n</body>',1),encoding='utf-8')
+    if a.archive_only:
+        print('ELIT: onceki yayinlar korundu'); return
     print('ELIT',pub['aday_mac'],{k:len(v) for k,v in pub['listeler'].items()},'Eski TOP:',out['eski_top_olcum'])
 
 if __name__=='__main__': main()

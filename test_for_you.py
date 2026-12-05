@@ -201,7 +201,8 @@ class TestForYou(unittest.TestCase):
                 "sonuc": {
                     "ev_gol": home,
                     "dep_gol": away,
-                    "toplam_gol": home + away
+                    "toplam_gol": home + away,
+                    "skor": f"{home}-{away}"
                 }
             })
 

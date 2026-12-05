@@ -192,7 +192,8 @@ def _completed_event(event):
         return None
     status = event.get('status') or {}
     category = status.get('type') or {}
-    if category.get('completed') is not True:
+    if (category.get('completed') is not True
+            or category.get('name') not in ('STATUS_FULL_TIME', 'STATUS_FINAL')):
         return None
     try:
         competitors = event['competitions'][0]['competitors']
@@ -228,7 +229,7 @@ def espn_sonuclari(archive, fetch=None, now=None):
         if start and isinstance(league, str) and league and start <= now:
             for offset in (-1, 0, 1):
                 dates.add((league, (start + timedelta(days=offset)).date()))
-    results, failed = {}, []
+    results, failed, conflicts = {}, [], set()
     for league, day in sorted(dates):
         try:
             payload = fetch(league, day)
@@ -246,10 +247,13 @@ def espn_sonuclari(archive, fetch=None, now=None):
                     identifier = event_id
                 else:
                     identifier = f'{league}|{event_id}'
+                if identifier in conflicts:
+                    continue
                 old = results.get(identifier)
                 if old is not None and old['skor'] != score['skor']:
                     print('UYARI: API skor celiskisi:', identifier)
                     results.pop(identifier, None)
+                    conflicts.add(identifier)
                     continue
                 results[identifier] = score
         except (OSError, ValueError, KeyError, TypeError, TimeoutError) as e:
