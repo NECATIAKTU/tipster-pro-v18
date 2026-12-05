@@ -15,7 +15,10 @@ def index(rows):
             out[league,key(r[s])].append((dt.date.fromisoformat(r['date']),s,r[s+'_xg'],r[o+'_xg'],r[s+'_goals']))
     return out
 def profile(idx,league,team,cutoff,venue=None):
-    rows=sorted((r for r in idx.get((league,key(team)),[]) if r[0]<cutoff and (venue is None or r[1]==venue)),reverse=True)
+    aliases = {'ned.1': {'ajax amsterdam': 'ajax', 'fc utrecht': 'utrecht'}}
+    team_key = aliases.get(league, {}).get(key(team), key(team))
+    rows=sorted((r for r in idx.get((league,team_key),[]) if r[0]<cutoff and (venue is None or r[1]==venue)),reverse=True)
+
     def avg(n):
         a=rows[:n]
         return {'n':len(a),'xg':statistics.mean(r[2] for r in a),'xga':statistics.mean(r[3] for r in a),'finishing_delta':statistics.mean(r[4]-r[2] for r in a)} if a else None
