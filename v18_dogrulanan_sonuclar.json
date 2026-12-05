@@ -1,9 +1,9 @@
 {
   "model": "TIPSTER PRO V18",
-  "olusturulma_utc": "2026-12-05T22:31:12.235477+00:00",
+  "olusturulma_utc": "2026-12-05T23:23:56.665783+00:00",
   "toplam_arsiv": 1126,
-  "dogrulanan_mac": 790,
-  "bekleyen_mac": 336,
+  "dogrulanan_mac": 792,
+  "bekleyen_mac": 334,
   "degerlendirilen_tahmin": 539,
   "dogru": 393,
   "yanlis": 146,
@@ -91707,8 +91707,15 @@
         }
       },
       "kilit_zamani_utc": "2026-11-30T03:09:50.547837+00:00",
-      "durum": "BEKLIYOR",
-      "sonuc": null,
+      "durum": "DOGRULANDI",
+      "sonuc": {
+        "ev_gol": 1,
+        "dep_gol": 2,
+        "toplam_gol": 3,
+        "skor": "1-2",
+        "durum": "TAMAMLANDI",
+        "kaynak": "ESPN"
+      },
       "olasiliklar": {
         "1.5_ust": 62.6,
         "2.5_ust": 35.6,
@@ -91726,6 +91733,33 @@
         "4.5": 65.0,
         "5.5": 65.0,
         "6.5": 65.0
+      },
+      "sonuc_dogrulama_zamani_utc": "2026-12-05T23:23:52.489093+00:00",
+      "cizgi_sonuclari": {
+        "1.5_ust": {
+          "model_yuzdesi": 62.6,
+          "gerceklesti": true
+        },
+        "2.5_ust": {
+          "model_yuzdesi": 35.6,
+          "gerceklesti": true
+        },
+        "3.5_ust": {
+          "model_yuzdesi": 16.5,
+          "gerceklesti": false
+        },
+        "4.5_ust": {
+          "model_yuzdesi": 6.4,
+          "gerceklesti": false
+        },
+        "5.5_ust": {
+          "model_yuzdesi": 2.1,
+          "gerceklesti": false
+        },
+        "6.5_ust": {
+          "model_yuzdesi": 0.6,
+          "gerceklesti": false
+        }
       }
     },
     {
@@ -91881,8 +91915,15 @@
         }
       },
       "kilit_zamani_utc": "2026-11-30T03:09:50.547837+00:00",
-      "durum": "BEKLIYOR",
-      "sonuc": null,
+      "durum": "DOGRULANDI",
+      "sonuc": {
+        "ev_gol": 1,
+        "dep_gol": 1,
+        "toplam_gol": 2,
+        "skor": "1-1",
+        "durum": "TAMAMLANDI",
+        "kaynak": "ESPN"
+      },
       "olasiliklar": {
         "1.5_ust": 72.4,
         "2.5_ust": 47.0,
@@ -91900,6 +91941,33 @@
         "4.5": 65.0,
         "5.5": 65.0,
         "6.5": 65.0
+      },
+      "sonuc_dogrulama_zamani_utc": "2026-12-05T23:23:52.489093+00:00",
+      "cizgi_sonuclari": {
+        "1.5_ust": {
+          "model_yuzdesi": 72.4,
+          "gerceklesti": true
+        },
+        "2.5_ust": {
+          "model_yuzdesi": 47.0,
+          "gerceklesti": false
+        },
+        "3.5_ust": {
+          "model_yuzdesi": 25.4,
+          "gerceklesti": false
+        },
+        "4.5_ust": {
+          "model_yuzdesi": 11.6,
+          "gerceklesti": false
+        },
+        "5.5_ust": {
+          "model_yuzdesi": 4.6,
+          "gerceklesti": false
+        },
+        "6.5_ust": {
+          "model_yuzdesi": 1.6,
+          "gerceklesti": false
+        }
       }
     },
     {
