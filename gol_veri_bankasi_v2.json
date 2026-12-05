@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 790,
-  "yeni_mac": 95,
-  "tekrar_mac": 695,
+  "toplam_mac": 792,
+  "yeni_mac": 2,
+  "tekrar_mac": 790,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 336
+    "unverified_result": 334
   },
   "maclar": [
     {
@@ -7907,6 +7907,26 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "toplam_gol": 5
+    },
+    {
+      "id": "par.1|401888553",
+      "tarih": "2026-12-05T21:00:00+00:00",
+      "lig_kodu": "par.1",
+      "ev_sahibi": "Sportivo Ameliano",
+      "deplasman": "Libertad",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "par.1|401888554",
+      "tarih": "2026-12-05T21:00:00+00:00",
+      "lig_kodu": "par.1",
+      "ev_sahibi": "2 de Mayo",
+      "deplasman": "Nacional Asunción",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
     }
   ]
 }
