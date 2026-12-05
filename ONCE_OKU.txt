@@ -1,0 +1,31 @@
+TIPSTER PRO V18 — MASTER ONARIM 1
+
+Bu tek ZIP, 52 maddelik planın ilk güvenli birleşik uygulamasıdır; tüm maddelerin tamamlandığı anlamına gelmez. Orijinal ZIP 5 Aralık 2026 sürümüdür.
+
+İÇERİK
+payload/ : 6 mevcut dosyanın onarılmış sürümü, 2 yeni Python dosyası.
+manifest.json : kaynak ve hedef SHA-256 değerleri.
+kur.py : yalnız yerel onarım şubesinde çalışan, ön kontrolü olan yükleyici.
+ANA_ONARIM_PLANI.md : 52 maddenin gerçek durumu.
+DENETIM_RAPORU.json : 1.017 arşiv kaydının salt okunur analizi.
+
+KURULUM (GitHub'a doğrudan ZIP yüklemek yeterli değildir.)
+1. Güncel depo kopyasını alın; mevcut MAIN arşivlerine dokunmayın.
+2. Yerel onarım şubesi açın: git switch -c master-onarim-1
+3. ZIP'i depo DIŞINA çıkarın.
+4. python /ZIP_KLASORU/kur.py /DEPO_KLASORU
+   Bu komut yalnız kontrol eder. Kaynak dosya farklıysa DURUR.
+5. python /ZIP_KLASORU/kur.py /DEPO_KLASORU --apply
+6. Depo içinde: python -m unittest discover -q
+   python -m unittest discover -s v19_motor/tests -q
+7. git diff ve git status ile inceleyin. GitHub'a onarım şubesi olarak gönderin.
+8. Birleştirmeden önce paneli tarayıcıda kontrol edin. GitHub Actions'a henüz basmayın.
+9. Onaydan sonra MAIN ile birleştirin; manuel ana Action'u bir kez çalıştırın.
+
+Telefon/GitHub web kullanıyorsanız ZIP'i köke olduğu gibi yüklemeyin; payload içindeki dosyalar kendi yollarına yerleştirilmelidir. Özellikle .github/workflows altındaki dosya köke atılmamalıdır. Güncel GitHub dosyaları kaynak SHA değerleriyle karşılaştırılmadan yükleme yapılmamalıdır.
+
+KORUMA
+Hiçbir tahmin veya sonuç JSON'u payload içinde bulunmaz. Ana matematik, seçim eşikleri, Fırsat paneli ve mevcut tahmin arşivleri değiştirilmez. Eski tahminler için yeni başarı iddia edilmez.
+
+TESTLER
+258 genel Python + 13 V19 = 271 test başarılı. Üretilen HTML'de 25 inline JS bloğu Node sözdizimi denetiminden geçti. Workflow YAML ayrıştırıldı. TOP ELİT archive-only kurtarma çalıştı ve TOP ELİT arşivi SHA-256 değişmedi. Orijinal ZIP'teki tüm JSON dosyaları çalışma kopyasında bayt düzeyinde aynı kaldı. Canlı ESPN/DVM, GitHub Actions, mobil tarayıcı ve MERSİN LAB kaynakları doğrulanmadı. ESPN açık final durumları dışında kalan sonuçlar yanlış sayılmak yerine beklemede kalabilir.

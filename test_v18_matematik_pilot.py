@@ -40,7 +40,7 @@ class PilotTests(unittest.TestCase):
             },
             'kilit_zamani_utc': (NOW+timedelta(hours=1)).isoformat(),
             'sonuc_dogrulama_zamani_utc': (NOW+timedelta(hours=3)).isoformat(),
-            'sonuc': {'toplam_gol': 3}
+            'sonuc': {'toplam_gol': 3, 'ev_gol': 2, 'dep_gol': 1, 'skor': '2-1'}
         }
         row = {
             'id': 'x',

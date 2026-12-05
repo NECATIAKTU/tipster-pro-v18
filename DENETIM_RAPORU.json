@@ -1,0 +1,1844 @@
+{
+  "not": "Geriye dönük betimsel denetim; yeni model başarısı değildir. Riskli maçların gerçekleşen sonuçları tahmin sayılmaz.",
+  "arsiv": 1017,
+  "gol_cizgileri": {
+    "1.5": {
+      "dogru": 250,
+      "yanlis": 75
+    },
+    "2.5": {
+      "dogru": 84,
+      "yanlis": 52
+    },
+    "3.5": {
+      "dogru": 5,
+      "yanlis": 3
+    }
+  },
+  "riskli_gerceklesen": {
+    "1.5": 157,
+    "2.5": 109,
+    "3.5": 64,
+    "4.5": 27,
+    "5.5": 11,
+    "6.5": 5
+  },
+  "kalibrasyon": {
+    "1.5|all": {
+      "n": 688,
+      "model_ort": 78.203,
+      "gercek_oran": 76.308,
+      "brier": 0.182962
+    },
+    "1.5|arg.1": {
+      "n": 12,
+      "model_ort": 69.908,
+      "gercek_oran": 75.0,
+      "brier": 0.207485
+    },
+    "2.5|all": {
+      "n": 688,
+      "model_ort": 55.876,
+      "gercek_oran": 56.977,
+      "brier": 0.24616
+    },
+    "2.5|arg.1": {
+      "n": 12,
+      "model_ort": 44.367,
+      "gercek_oran": 58.333,
+      "brier": 0.303404
+    },
+    "3.5|all": {
+      "n": 688,
+      "model_ort": 34.433,
+      "gercek_oran": 34.448,
+      "brier": 0.224963
+    },
+    "3.5|arg.1": {
+      "n": 12,
+      "model_ort": 23.55,
+      "gercek_oran": 41.667,
+      "brier": 0.294005
+    },
+    "4.5|all": {
+      "n": 688,
+      "model_ort": 18.55,
+      "gercek_oran": 16.279,
+      "brier": 0.138518
+    },
+    "4.5|arg.1": {
+      "n": 12,
+      "model_ort": 10.667,
+      "gercek_oran": 8.333,
+      "brier": 0.082554
+    },
+    "5.5|all": {
+      "n": 688,
+      "model_ort": 8.874,
+      "gercek_oran": 6.395,
+      "brier": 0.060089
+    },
+    "5.5|arg.1": {
+      "n": 12,
+      "model_ort": 4.2,
+      "gercek_oran": 8.333,
+      "brier": 0.080599
+    },
+    "6.5|all": {
+      "n": 688,
+      "model_ort": 3.827,
+      "gercek_oran": 2.471,
+      "brier": 0.024629
+    },
+    "6.5|arg.1": {
+      "n": 12,
+      "model_ort": 1.458,
+      "gercek_oran": 0.0,
+      "brier": 0.000276
+    },
+    "1.5|aut.1": {
+      "n": 13,
+      "model_ort": 85.054,
+      "gercek_oran": 69.231,
+      "brier": 0.250362
+    },
+    "2.5|aut.1": {
+      "n": 13,
+      "model_ort": 66.108,
+      "gercek_oran": 61.538,
+      "brier": 0.273928
+    },
+    "3.5|aut.1": {
+      "n": 13,
+      "model_ort": 44.862,
+      "gercek_oran": 30.769,
+      "brier": 0.275836
+    },
+    "4.5|aut.1": {
+      "n": 13,
+      "model_ort": 26.692,
+      "gercek_oran": 30.769,
+      "brier": 0.24757
+    },
+    "5.5|aut.1": {
+      "n": 13,
+      "model_ort": 14.054,
+      "gercek_oran": 7.692,
+      "brier": 0.089451
+    },
+    "6.5|aut.1": {
+      "n": 13,
+      "model_ort": 6.662,
+      "gercek_oran": 7.692,
+      "brier": 0.078559
+    },
+    "1.5|bel.1": {
+      "n": 18,
+      "model_ort": 81.4,
+      "gercek_oran": 61.111,
+      "brier": 0.280122
+    },
+    "2.5|bel.1": {
+      "n": 18,
+      "model_ort": 60.422,
+      "gercek_oran": 55.556,
+      "brier": 0.274308
+    },
+    "3.5|bel.1": {
+      "n": 18,
+      "model_ort": 38.889,
+      "gercek_oran": 44.444,
+      "brier": 0.266726
+    },
+    "4.5|bel.1": {
+      "n": 18,
+      "model_ort": 21.878,
+      "gercek_oran": 11.111,
+      "brier": 0.122355
+    },
+    "5.5|bel.1": {
+      "n": 18,
+      "model_ort": 10.939,
+      "gercek_oran": 11.111,
+      "brier": 0.105803
+    },
+    "6.5|bel.1": {
+      "n": 18,
+      "model_ort": 4.9,
+      "gercek_oran": 0.0,
+      "brier": 0.003488
+    },
+    "1.5|bra.1": {
+      "n": 33,
+      "model_ort": 75.882,
+      "gercek_oran": 75.758,
+      "brier": 0.189977
+    },
+    "2.5|bra.1": {
+      "n": 33,
+      "model_ort": 51.985,
+      "gercek_oran": 54.545,
+      "brier": 0.240427
+    },
+    "3.5|bra.1": {
+      "n": 33,
+      "model_ort": 30.112,
+      "gercek_oran": 24.242,
+      "brier": 0.187649
+    },
+    "4.5|bra.1": {
+      "n": 33,
+      "model_ort": 14.973,
+      "gercek_oran": 12.121,
+      "brier": 0.100005
+    },
+    "5.5|bra.1": {
+      "n": 33,
+      "model_ort": 6.482,
+      "gercek_oran": 6.061,
+      "brier": 0.055031
+    },
+    "6.5|bra.1": {
+      "n": 33,
+      "model_ort": 2.476,
+      "gercek_oran": 3.03,
+      "brier": 0.02996
+    },
+    "1.5|col.1": {
+      "n": 16,
+      "model_ort": 70.25,
+      "gercek_oran": 62.5,
+      "brier": 0.236505
+    },
+    "2.5|col.1": {
+      "n": 16,
+      "model_ort": 44.5,
+      "gercek_oran": 43.75,
+      "brier": 0.258061
+    },
+    "3.5|col.1": {
+      "n": 16,
+      "model_ort": 23.469,
+      "gercek_oran": 25.0,
+      "brier": 0.179974
+    },
+    "4.5|col.1": {
+      "n": 16,
+      "model_ort": 10.481,
+      "gercek_oran": 12.5,
+      "brier": 0.110596
+    },
+    "5.5|col.1": {
+      "n": 16,
+      "model_ort": 4.062,
+      "gercek_oran": 0.0,
+      "brier": 0.001813
+    },
+    "6.5|col.1": {
+      "n": 16,
+      "model_ort": 1.394,
+      "gercek_oran": 0.0,
+      "brier": 0.000224
+    },
+    "1.5|den.1": {
+      "n": 12,
+      "model_ort": 83.817,
+      "gercek_oran": 75.0,
+      "brier": 0.189957
+    },
+    "2.5|den.1": {
+      "n": 12,
+      "model_ort": 63.692,
+      "gercek_oran": 58.333,
+      "brier": 0.254744
+    },
+    "3.5|den.1": {
+      "n": 12,
+      "model_ort": 41.733,
+      "gercek_oran": 25.0,
+      "brier": 0.221388
+    },
+    "4.5|den.1": {
+      "n": 12,
+      "model_ort": 23.7,
+      "gercek_oran": 16.667,
+      "brier": 0.154957
+    },
+    "5.5|den.1": {
+      "n": 12,
+      "model_ort": 11.775,
+      "gercek_oran": 8.333,
+      "brier": 0.080501
+    },
+    "6.5|den.1": {
+      "n": 12,
+      "model_ort": 5.183,
+      "gercek_oran": 0.0,
+      "brier": 0.002938
+    },
+    "1.5|eng.1": {
+      "n": 30,
+      "model_ort": 74.81,
+      "gercek_oran": 90.0,
+      "brier": 0.126812
+    },
+    "2.5|eng.1": {
+      "n": 30,
+      "model_ort": 50.847,
+      "gercek_oran": 53.333,
+      "brier": 0.235605
+    },
+    "3.5|eng.1": {
+      "n": 30,
+      "model_ort": 29.343,
+      "gercek_oran": 33.333,
+      "brier": 0.21386
+    },
+    "4.5|eng.1": {
+      "n": 30,
+      "model_ort": 14.597,
+      "gercek_oran": 13.333,
+      "brier": 0.112594
+    },
+    "5.5|eng.1": {
+      "n": 30,
+      "model_ort": 6.373,
+      "gercek_oran": 0.0,
+      "brier": 0.005096
+    },
+    "6.5|eng.1": {
+      "n": 30,
+      "model_ort": 2.477,
+      "gercek_oran": 0.0,
+      "brier": 0.000856
+    },
+    "1.5|eng.2": {
+      "n": 37,
+      "model_ort": 79.178,
+      "gercek_oran": 67.568,
+      "brier": 0.222496
+    },
+    "2.5|eng.2": {
+      "n": 37,
+      "model_ort": 56.695,
+      "gercek_oran": 35.135,
+      "brier": 0.276366
+    },
+    "3.5|eng.2": {
+      "n": 37,
+      "model_ort": 34.689,
+      "gercek_oran": 18.919,
+      "brier": 0.188769
+    },
+    "4.5|eng.2": {
+      "n": 37,
+      "model_ort": 18.314,
+      "gercek_oran": 2.703,
+      "brier": 0.051179
+    },
+    "5.5|eng.2": {
+      "n": 37,
+      "model_ort": 8.457,
+      "gercek_oran": 2.703,
+      "brier": 0.029321
+    },
+    "6.5|eng.2": {
+      "n": 37,
+      "model_ort": 3.465,
+      "gercek_oran": 0.0,
+      "brier": 0.001474
+    },
+    "1.5|eng.3": {
+      "n": 40,
+      "model_ort": 76.933,
+      "gercek_oran": 80.0,
+      "brier": 0.165579
+    },
+    "2.5|eng.3": {
+      "n": 40,
+      "model_ort": 53.608,
+      "gercek_oran": 52.5,
+      "brier": 0.260525
+    },
+    "3.5|eng.3": {
+      "n": 40,
+      "model_ort": 31.793,
+      "gercek_oran": 22.5,
+      "brier": 0.194219
+    },
+    "4.5|eng.3": {
+      "n": 40,
+      "model_ort": 16.26,
+      "gercek_oran": 10.0,
+      "brier": 0.100327
+    },
+    "5.5|eng.3": {
+      "n": 40,
+      "model_ort": 7.285,
+      "gercek_oran": 2.5,
+      "brier": 0.027371
+    },
+    "6.5|eng.3": {
+      "n": 40,
+      "model_ort": 2.893,
+      "gercek_oran": 2.5,
+      "brier": 0.024554
+    },
+    "1.5|eng.4": {
+      "n": 37,
+      "model_ort": 74.714,
+      "gercek_oran": 78.378,
+      "brier": 0.171934
+    },
+    "2.5|eng.4": {
+      "n": 37,
+      "model_ort": 50.676,
+      "gercek_oran": 59.459,
+      "brier": 0.243582
+    },
+    "3.5|eng.4": {
+      "n": 37,
+      "model_ort": 29.149,
+      "gercek_oran": 27.027,
+      "brier": 0.205902
+    },
+    "4.5|eng.4": {
+      "n": 37,
+      "model_ort": 14.422,
+      "gercek_oran": 18.919,
+      "brier": 0.157069
+    },
+    "5.5|eng.4": {
+      "n": 37,
+      "model_ort": 6.235,
+      "gercek_oran": 2.703,
+      "brier": 0.0287
+    },
+    "6.5|eng.4": {
+      "n": 37,
+      "model_ort": 2.392,
+      "gercek_oran": 0.0,
+      "brier": 0.000732
+    },
+    "1.5|eng.5": {
+      "n": 36,
+      "model_ort": 82.011,
+      "gercek_oran": 86.111,
+      "brier": 0.114795
+    },
+    "2.5|eng.5": {
+      "n": 36,
+      "model_ort": 60.978,
+      "gercek_oran": 69.444,
+      "brier": 0.209777
+    },
+    "3.5|eng.5": {
+      "n": 36,
+      "model_ort": 39.003,
+      "gercek_oran": 41.667,
+      "brier": 0.2477
+    },
+    "4.5|eng.5": {
+      "n": 36,
+      "model_ort": 21.636,
+      "gercek_oran": 16.667,
+      "brier": 0.135355
+    },
+    "5.5|eng.5": {
+      "n": 36,
+      "model_ort": 10.539,
+      "gercek_oran": 2.778,
+      "brier": 0.034029
+    },
+    "6.5|eng.5": {
+      "n": 36,
+      "model_ort": 4.564,
+      "gercek_oran": 2.778,
+      "brier": 0.027596
+    },
+    "1.5|esp.1": {
+      "n": 23,
+      "model_ort": 78.043,
+      "gercek_oran": 78.261,
+      "brier": 0.158091
+    },
+    "2.5|esp.1": {
+      "n": 23,
+      "model_ort": 55.726,
+      "gercek_oran": 65.217,
+      "brier": 0.220306
+    },
+    "3.5|esp.1": {
+      "n": 23,
+      "model_ort": 34.374,
+      "gercek_oran": 43.478,
+      "brier": 0.223917
+    },
+    "4.5|esp.1": {
+      "n": 23,
+      "model_ort": 18.57,
+      "gercek_oran": 26.087,
+      "brier": 0.17594
+    },
+    "5.5|esp.1": {
+      "n": 23,
+      "model_ort": 8.909,
+      "gercek_oran": 13.043,
+      "brier": 0.112271
+    },
+    "6.5|esp.1": {
+      "n": 23,
+      "model_ort": 3.843,
+      "gercek_oran": 4.348,
+      "brier": 0.044765
+    },
+    "1.5|esp.2": {
+      "n": 22,
+      "model_ort": 75.355,
+      "gercek_oran": 77.273,
+      "brier": 0.154095
+    },
+    "2.5|esp.2": {
+      "n": 22,
+      "model_ort": 51.323,
+      "gercek_oran": 59.091,
+      "brier": 0.216385
+    },
+    "3.5|esp.2": {
+      "n": 22,
+      "model_ort": 29.591,
+      "gercek_oran": 40.909,
+      "brier": 0.236139
+    },
+    "4.5|esp.2": {
+      "n": 22,
+      "model_ort": 14.636,
+      "gercek_oran": 13.636,
+      "brier": 0.120856
+    },
+    "5.5|esp.2": {
+      "n": 22,
+      "model_ort": 6.318,
+      "gercek_oran": 0.0,
+      "brier": 0.004672
+    },
+    "6.5|esp.2": {
+      "n": 22,
+      "model_ort": 2.414,
+      "gercek_oran": 0.0,
+      "brier": 0.000734
+    },
+    "1.5|fra.1": {
+      "n": 19,
+      "model_ort": 78.774,
+      "gercek_oran": 84.211,
+      "brier": 0.132527
+    },
+    "2.5|fra.1": {
+      "n": 19,
+      "model_ort": 56.326,
+      "gercek_oran": 52.632,
+      "brier": 0.259013
+    },
+    "3.5|fra.1": {
+      "n": 19,
+      "model_ort": 34.453,
+      "gercek_oran": 47.368,
+      "brier": 0.264227
+    },
+    "4.5|fra.1": {
+      "n": 19,
+      "model_ort": 18.253,
+      "gercek_oran": 26.316,
+      "brier": 0.192101
+    },
+    "5.5|fra.1": {
+      "n": 19,
+      "model_ort": 8.489,
+      "gercek_oran": 5.263,
+      "brier": 0.054515
+    },
+    "6.5|fra.1": {
+      "n": 19,
+      "model_ort": 3.511,
+      "gercek_oran": 5.263,
+      "brier": 0.051706
+    },
+    "1.5|fra.2": {
+      "n": 14,
+      "model_ort": 77.329,
+      "gercek_oran": 64.286,
+      "brier": 0.264446
+    },
+    "2.5|fra.2": {
+      "n": 14,
+      "model_ort": 54.107,
+      "gercek_oran": 64.286,
+      "brier": 0.264463
+    },
+    "3.5|fra.2": {
+      "n": 14,
+      "model_ort": 32.179,
+      "gercek_oran": 35.714,
+      "brier": 0.24913
+    },
+    "4.5|fra.2": {
+      "n": 14,
+      "model_ort": 16.457,
+      "gercek_oran": 28.571,
+      "brier": 0.236202
+    },
+    "5.5|fra.2": {
+      "n": 14,
+      "model_ort": 7.343,
+      "gercek_oran": 21.429,
+      "brier": 0.189064
+    },
+    "6.5|fra.2": {
+      "n": 14,
+      "model_ort": 2.914,
+      "gercek_oran": 7.143,
+      "brier": 0.069859
+    },
+    "1.5|ger.1": {
+      "n": 19,
+      "model_ort": 84.958,
+      "gercek_oran": 68.421,
+      "brier": 0.249213
+    },
+    "2.5|ger.1": {
+      "n": 19,
+      "model_ort": 66.405,
+      "gercek_oran": 63.158,
+      "brier": 0.243567
+    },
+    "3.5|ger.1": {
+      "n": 19,
+      "model_ort": 45.537,
+      "gercek_oran": 52.632,
+      "brier": 0.25915
+    },
+    "4.5|ger.1": {
+      "n": 19,
+      "model_ort": 27.437,
+      "gercek_oran": 21.053,
+      "brier": 0.193703
+    },
+    "5.5|ger.1": {
+      "n": 19,
+      "model_ort": 14.616,
+      "gercek_oran": 15.789,
+      "brier": 0.141716
+    },
+    "6.5|ger.1": {
+      "n": 19,
+      "model_ort": 6.958,
+      "gercek_oran": 5.263,
+      "brier": 0.058007
+    },
+    "1.5|ger.2": {
+      "n": 20,
+      "model_ort": 78.255,
+      "gercek_oran": 80.0,
+      "brier": 0.172912
+    },
+    "2.5|ger.2": {
+      "n": 20,
+      "model_ort": 55.84,
+      "gercek_oran": 65.0,
+      "brier": 0.251224
+    },
+    "3.5|ger.2": {
+      "n": 20,
+      "model_ort": 34.22,
+      "gercek_oran": 25.0,
+      "brier": 0.18739
+    },
+    "4.5|ger.2": {
+      "n": 20,
+      "model_ort": 18.185,
+      "gercek_oran": 0.0,
+      "brier": 0.037582
+    },
+    "5.5|ger.2": {
+      "n": 20,
+      "model_ort": 8.52,
+      "gercek_oran": 0.0,
+      "brier": 0.008795
+    },
+    "6.5|ger.2": {
+      "n": 20,
+      "model_ort": 3.545,
+      "gercek_oran": 0.0,
+      "brier": 0.001638
+    },
+    "1.5|gre.1": {
+      "n": 14,
+      "model_ort": 74.229,
+      "gercek_oran": 64.286,
+      "brier": 0.249581
+    },
+    "2.5|gre.1": {
+      "n": 14,
+      "model_ort": 50.1,
+      "gercek_oran": 42.857,
+      "brier": 0.240037
+    },
+    "3.5|gre.1": {
+      "n": 14,
+      "model_ort": 28.693,
+      "gercek_oran": 35.714,
+      "brier": 0.221469
+    },
+    "4.5|gre.1": {
+      "n": 14,
+      "model_ort": 14.15,
+      "gercek_oran": 14.286,
+      "brier": 0.127312
+    },
+    "5.5|gre.1": {
+      "n": 14,
+      "model_ort": 6.107,
+      "gercek_oran": 7.143,
+      "brier": 0.071716
+    },
+    "6.5|gre.1": {
+      "n": 14,
+      "model_ort": 2.343,
+      "gercek_oran": 7.143,
+      "brier": 0.070876
+    },
+    "1.5|ita.1": {
+      "n": 21,
+      "model_ort": 81.652,
+      "gercek_oran": 71.429,
+      "brier": 0.222482
+    },
+    "2.5|ita.1": {
+      "n": 21,
+      "model_ort": 60.643,
+      "gercek_oran": 57.143,
+      "brier": 0.244905
+    },
+    "3.5|ita.1": {
+      "n": 21,
+      "model_ort": 38.876,
+      "gercek_oran": 28.571,
+      "brier": 0.213946
+    },
+    "4.5|ita.1": {
+      "n": 21,
+      "model_ort": 21.695,
+      "gercek_oran": 14.286,
+      "brier": 0.125052
+    },
+    "5.5|ita.1": {
+      "n": 21,
+      "model_ort": 10.662,
+      "gercek_oran": 14.286,
+      "brier": 0.121193
+    },
+    "6.5|ita.1": {
+      "n": 21,
+      "model_ort": 4.681,
+      "gercek_oran": 4.762,
+      "brier": 0.04383
+    },
+    "1.5|ita.2": {
+      "n": 31,
+      "model_ort": 73.29,
+      "gercek_oran": 80.645,
+      "brier": 0.163791
+    },
+    "2.5|ita.2": {
+      "n": 31,
+      "model_ort": 48.603,
+      "gercek_oran": 54.839,
+      "brier": 0.257307
+    },
+    "3.5|ita.2": {
+      "n": 31,
+      "model_ort": 27.142,
+      "gercek_oran": 32.258,
+      "brier": 0.225178
+    },
+    "4.5|ita.2": {
+      "n": 31,
+      "model_ort": 12.987,
+      "gercek_oran": 12.903,
+      "brier": 0.118044
+    },
+    "5.5|ita.2": {
+      "n": 31,
+      "model_ort": 5.413,
+      "gercek_oran": 3.226,
+      "brier": 0.033882
+    },
+    "6.5|ita.2": {
+      "n": 31,
+      "model_ort": 2.0,
+      "gercek_oran": 0.0,
+      "brier": 0.000517
+    },
+    "1.5|jpn.1": {
+      "n": 33,
+      "model_ort": 77.058,
+      "gercek_oran": 63.636,
+      "brier": 0.247722
+    },
+    "2.5|jpn.1": {
+      "n": 33,
+      "model_ort": 53.621,
+      "gercek_oran": 48.485,
+      "brier": 0.254284
+    },
+    "3.5|jpn.1": {
+      "n": 33,
+      "model_ort": 31.642,
+      "gercek_oran": 27.273,
+      "brier": 0.209545
+    },
+    "4.5|jpn.1": {
+      "n": 33,
+      "model_ort": 16.033,
+      "gercek_oran": 9.091,
+      "brier": 0.092114
+    },
+    "5.5|jpn.1": {
+      "n": 33,
+      "model_ort": 7.085,
+      "gercek_oran": 0.0,
+      "brier": 0.005681
+    },
+    "6.5|jpn.1": {
+      "n": 33,
+      "model_ort": 2.773,
+      "gercek_oran": 0.0,
+      "brier": 0.000927
+    },
+    "1.5|mex.1": {
+      "n": 19,
+      "model_ort": 81.779,
+      "gercek_oran": 73.684,
+      "brier": 0.195757
+    },
+    "2.5|mex.1": {
+      "n": 19,
+      "model_ort": 61.037,
+      "gercek_oran": 47.368,
+      "brier": 0.279547
+    },
+    "3.5|mex.1": {
+      "n": 19,
+      "model_ort": 39.474,
+      "gercek_oran": 31.579,
+      "brier": 0.225727
+    },
+    "4.5|mex.1": {
+      "n": 19,
+      "model_ort": 22.295,
+      "gercek_oran": 10.526,
+      "brier": 0.122101
+    },
+    "5.5|mex.1": {
+      "n": 19,
+      "model_ort": 11.132,
+      "gercek_oran": 5.263,
+      "brier": 0.056026
+    },
+    "6.5|mex.1": {
+      "n": 19,
+      "model_ort": 4.979,
+      "gercek_oran": 0.0,
+      "brier": 0.003299
+    },
+    "1.5|ned.1": {
+      "n": 19,
+      "model_ort": 90.479,
+      "gercek_oran": 84.211,
+      "brier": 0.130009
+    },
+    "2.5|ned.1": {
+      "n": 19,
+      "model_ort": 75.779,
+      "gercek_oran": 63.158,
+      "brier": 0.247532
+    },
+    "3.5|ned.1": {
+      "n": 19,
+      "model_ort": 56.516,
+      "gercek_oran": 47.368,
+      "brier": 0.241341
+    },
+    "4.5|ned.1": {
+      "n": 19,
+      "model_ort": 37.374,
+      "gercek_oran": 26.316,
+      "brier": 0.197964
+    },
+    "5.5|ned.1": {
+      "n": 19,
+      "model_ort": 22.005,
+      "gercek_oran": 10.526,
+      "brier": 0.114621
+    },
+    "6.5|ned.1": {
+      "n": 19,
+      "model_ort": 11.632,
+      "gercek_oran": 5.263,
+      "brier": 0.056712
+    },
+    "1.5|nor.1": {
+      "n": 17,
+      "model_ort": 88.924,
+      "gercek_oran": 94.118,
+      "brier": 0.059832
+    },
+    "2.5|nor.1": {
+      "n": 17,
+      "model_ort": 72.812,
+      "gercek_oran": 76.471,
+      "brier": 0.170156
+    },
+    "3.5|nor.1": {
+      "n": 17,
+      "model_ort": 52.741,
+      "gercek_oran": 58.824,
+      "brier": 0.235596
+    },
+    "4.5|nor.1": {
+      "n": 17,
+      "model_ort": 33.782,
+      "gercek_oran": 41.176,
+      "brier": 0.242006
+    },
+    "5.5|nor.1": {
+      "n": 17,
+      "model_ort": 19.253,
+      "gercek_oran": 35.294,
+      "brier": 0.247687
+    },
+    "6.5|nor.1": {
+      "n": 17,
+      "model_ort": 9.882,
+      "gercek_oran": 23.529,
+      "brier": 0.199646
+    },
+    "1.5|rsa.1": {
+      "n": 8,
+      "model_ort": 66.3,
+      "gercek_oran": 37.5,
+      "brier": 0.347794
+    },
+    "2.5|rsa.1": {
+      "n": 8,
+      "model_ort": 41.9,
+      "gercek_oran": 25.0,
+      "brier": 0.239852
+    },
+    "3.5|rsa.1": {
+      "n": 8,
+      "model_ort": 23.175,
+      "gercek_oran": 25.0,
+      "brier": 0.208263
+    },
+    "4.5|rsa.1": {
+      "n": 8,
+      "model_ort": 11.537,
+      "gercek_oran": 12.5,
+      "brier": 0.102288
+    },
+    "5.5|rsa.1": {
+      "n": 8,
+      "model_ort": 5.25,
+      "gercek_oran": 12.5,
+      "brier": 0.110293
+    },
+    "6.5|rsa.1": {
+      "n": 8,
+      "model_ort": 2.237,
+      "gercek_oran": 0.0,
+      "brier": 0.001507
+    },
+    "1.5|sco.1": {
+      "n": 20,
+      "model_ort": 78.345,
+      "gercek_oran": 100.0,
+      "brier": 0.049133
+    },
+    "2.5|sco.1": {
+      "n": 20,
+      "model_ort": 55.51,
+      "gercek_oran": 90.0,
+      "brier": 0.213181
+    },
+    "3.5|sco.1": {
+      "n": 20,
+      "model_ort": 33.55,
+      "gercek_oran": 55.0,
+      "brier": 0.276805
+    },
+    "4.5|sco.1": {
+      "n": 20,
+      "model_ort": 17.525,
+      "gercek_oran": 40.0,
+      "brier": 0.291346
+    },
+    "5.5|sco.1": {
+      "n": 20,
+      "model_ort": 8.05,
+      "gercek_oran": 15.0,
+      "brier": 0.132168
+    },
+    "6.5|sco.1": {
+      "n": 20,
+      "model_ort": 3.285,
+      "gercek_oran": 10.0,
+      "brier": 0.092307
+    },
+    "1.5|sco.2": {
+      "n": 6,
+      "model_ort": 68.4,
+      "gercek_oran": 66.667,
+      "brier": 0.240968
+    },
+    "2.5|sco.2": {
+      "n": 6,
+      "model_ort": 42.483,
+      "gercek_oran": 50.0,
+      "brier": 0.257431
+    },
+    "3.5|sco.2": {
+      "n": 6,
+      "model_ort": 22.0,
+      "gercek_oran": 33.333,
+      "brier": 0.244553
+    },
+    "4.5|sco.2": {
+      "n": 6,
+      "model_ort": 9.7,
+      "gercek_oran": 16.667,
+      "brier": 0.153296
+    },
+    "5.5|sco.2": {
+      "n": 6,
+      "model_ort": 3.733,
+      "gercek_oran": 0.0,
+      "brier": 0.001704
+    },
+    "6.5|sco.2": {
+      "n": 6,
+      "model_ort": 1.25,
+      "gercek_oran": 0.0,
+      "brier": 0.000209
+    },
+    "1.5|swe.1": {
+      "n": 16,
+      "model_ort": 69.65,
+      "gercek_oran": 68.75,
+      "brier": 0.222796
+    },
+    "2.5|swe.1": {
+      "n": 16,
+      "model_ort": 44.131,
+      "gercek_oran": 43.75,
+      "brier": 0.25493
+    },
+    "3.5|swe.1": {
+      "n": 16,
+      "model_ort": 23.431,
+      "gercek_oran": 25.0,
+      "brier": 0.203383
+    },
+    "4.5|swe.1": {
+      "n": 16,
+      "model_ort": 10.65,
+      "gercek_oran": 12.5,
+      "brier": 0.111268
+    },
+    "5.5|swe.1": {
+      "n": 16,
+      "model_ort": 4.231,
+      "gercek_oran": 0.0,
+      "brier": 0.002337
+    },
+    "6.5|swe.1": {
+      "n": 16,
+      "model_ort": 1.481,
+      "gercek_oran": 0.0,
+      "brier": 0.00033
+    },
+    "1.5|tur.1": {
+      "n": 19,
+      "model_ort": 80.226,
+      "gercek_oran": 73.684,
+      "brier": 0.205556
+    },
+    "2.5|tur.1": {
+      "n": 19,
+      "model_ort": 58.474,
+      "gercek_oran": 63.158,
+      "brier": 0.269029
+    },
+    "3.5|tur.1": {
+      "n": 19,
+      "model_ort": 36.642,
+      "gercek_oran": 36.842,
+      "brier": 0.243371
+    },
+    "4.5|tur.1": {
+      "n": 19,
+      "model_ort": 19.9,
+      "gercek_oran": 26.316,
+      "brier": 0.198872
+    },
+    "5.5|tur.1": {
+      "n": 19,
+      "model_ort": 9.5,
+      "gercek_oran": 15.789,
+      "brier": 0.132318
+    },
+    "6.5|tur.1": {
+      "n": 19,
+      "model_ort": 4.053,
+      "gercek_oran": 0.0,
+      "brier": 0.002088
+    },
+    "1.5|usa.1": {
+      "n": 21,
+      "model_ort": 83.238,
+      "gercek_oran": 71.429,
+      "brier": 0.225543
+    },
+    "2.5|usa.1": {
+      "n": 21,
+      "model_ort": 63.081,
+      "gercek_oran": 57.143,
+      "brier": 0.251107
+    },
+    "3.5|usa.1": {
+      "n": 21,
+      "model_ort": 41.39,
+      "gercek_oran": 28.571,
+      "brier": 0.24257
+    },
+    "4.5|usa.1": {
+      "n": 21,
+      "model_ort": 23.652,
+      "gercek_oran": 14.286,
+      "brier": 0.146688
+    },
+    "5.5|usa.1": {
+      "n": 21,
+      "model_ort": 11.89,
+      "gercek_oran": 0.0,
+      "brier": 0.015908
+    },
+    "6.5|usa.1": {
+      "n": 21,
+      "model_ort": 5.324,
+      "gercek_oran": 0.0,
+      "brier": 0.003359
+    },
+    "1.5|por.1": {
+      "n": 10,
+      "model_ort": 72.73,
+      "gercek_oran": 90.0,
+      "brier": 0.127732
+    },
+    "2.5|por.1": {
+      "n": 10,
+      "model_ort": 48.13,
+      "gercek_oran": 50.0,
+      "brier": 0.237871
+    },
+    "3.5|por.1": {
+      "n": 10,
+      "model_ort": 26.93,
+      "gercek_oran": 30.0,
+      "brier": 0.202586
+    },
+    "4.5|por.1": {
+      "n": 10,
+      "model_ort": 12.97,
+      "gercek_oran": 20.0,
+      "brier": 0.169928
+    },
+    "5.5|por.1": {
+      "n": 10,
+      "model_ort": 5.46,
+      "gercek_oran": 0.0,
+      "brier": 0.003667
+    },
+    "6.5|por.1": {
+      "n": 10,
+      "model_ort": 2.02,
+      "gercek_oran": 0.0,
+      "brier": 0.00054
+    },
+    "1.5|aus.1": {
+      "n": 1,
+      "model_ort": 76.9,
+      "gercek_oran": 100.0,
+      "brier": 0.053361
+    },
+    "2.5|aus.1": {
+      "n": 1,
+      "model_ort": 53.1,
+      "gercek_oran": 100.0,
+      "brier": 0.219961
+    },
+    "3.5|aus.1": {
+      "n": 1,
+      "model_ort": 30.8,
+      "gercek_oran": 100.0,
+      "brier": 0.478864
+    },
+    "4.5|aus.1": {
+      "n": 1,
+      "model_ort": 15.2,
+      "gercek_oran": 100.0,
+      "brier": 0.719104
+    },
+    "5.5|aus.1": {
+      "n": 1,
+      "model_ort": 6.5,
+      "gercek_oran": 0.0,
+      "brier": 0.004225
+    },
+    "6.5|aus.1": {
+      "n": 1,
+      "model_ort": 2.4,
+      "gercek_oran": 0.0,
+      "brier": 0.000576
+    },
+    "1.5|arg.2": {
+      "n": 2,
+      "model_ort": 55.15,
+      "gercek_oran": 50.0,
+      "brier": 0.139923
+    },
+    "2.5|arg.2": {
+      "n": 2,
+      "model_ort": 29.75,
+      "gercek_oran": 50.0,
+      "brier": 0.185027
+    },
+    "3.5|arg.2": {
+      "n": 2,
+      "model_ort": 13.55,
+      "gercek_oran": 0.0,
+      "brier": 0.024212
+    },
+    "4.5|arg.2": {
+      "n": 2,
+      "model_ort": 5.3,
+      "gercek_oran": 0.0,
+      "brier": 0.004178
+    },
+    "5.5|arg.2": {
+      "n": 2,
+      "model_ort": 1.85,
+      "gercek_oran": 0.0,
+      "brier": 0.000553
+    },
+    "6.5|arg.2": {
+      "n": 2,
+      "model_ort": 0.6,
+      "gercek_oran": 0.0,
+      "brier": 6.1e-05
+    },
+    "1.5|bol.1": {
+      "n": 8,
+      "model_ort": 80.5,
+      "gercek_oran": 75.0,
+      "brier": 0.169756
+    },
+    "2.5|bol.1": {
+      "n": 8,
+      "model_ort": 59.525,
+      "gercek_oran": 62.5,
+      "brier": 0.189271
+    },
+    "3.5|bol.1": {
+      "n": 8,
+      "model_ort": 38.325,
+      "gercek_oran": 50.0,
+      "brier": 0.219708
+    },
+    "4.5|bol.1": {
+      "n": 8,
+      "model_ort": 21.688,
+      "gercek_oran": 25.0,
+      "brier": 0.165163
+    },
+    "5.5|bol.1": {
+      "n": 8,
+      "model_ort": 10.912,
+      "gercek_oran": 25.0,
+      "brier": 0.191554
+    },
+    "6.5|bol.1": {
+      "n": 8,
+      "model_ort": 4.95,
+      "gercek_oran": 0.0,
+      "brier": 0.003515
+    },
+    "1.5|ecu.1": {
+      "n": 1,
+      "model_ort": 71.9,
+      "gercek_oran": 100.0,
+      "brier": 0.078961
+    },
+    "2.5|ecu.1": {
+      "n": 1,
+      "model_ort": 46.5,
+      "gercek_oran": 100.0,
+      "brier": 0.286225
+    },
+    "3.5|ecu.1": {
+      "n": 1,
+      "model_ort": 25.0,
+      "gercek_oran": 100.0,
+      "brier": 0.5625
+    },
+    "4.5|ecu.1": {
+      "n": 1,
+      "model_ort": 11.3,
+      "gercek_oran": 0.0,
+      "brier": 0.012769
+    },
+    "5.5|ecu.1": {
+      "n": 1,
+      "model_ort": 4.4,
+      "gercek_oran": 0.0,
+      "brier": 0.001936
+    },
+    "6.5|ecu.1": {
+      "n": 1,
+      "model_ort": 1.5,
+      "gercek_oran": 0.0,
+      "brier": 0.000225
+    },
+    "1.5|ind.1": {
+      "n": 2,
+      "model_ort": 81.9,
+      "gercek_oran": 50.0,
+      "brier": 0.435845
+    },
+    "2.5|ind.1": {
+      "n": 2,
+      "model_ort": 61.55,
+      "gercek_oran": 50.0,
+      "brier": 0.402093
+    },
+    "3.5|ind.1": {
+      "n": 2,
+      "model_ort": 40.5,
+      "gercek_oran": 0.0,
+      "brier": 0.181449
+    },
+    "4.5|ind.1": {
+      "n": 2,
+      "model_ort": 23.55,
+      "gercek_oran": 0.0,
+      "brier": 0.066803
+    },
+    "5.5|ind.1": {
+      "n": 2,
+      "model_ort": 12.2,
+      "gercek_oran": 0.0,
+      "brier": 0.019784
+    },
+    "6.5|ind.1": {
+      "n": 2,
+      "model_ort": 5.75,
+      "gercek_oran": 0.0,
+      "brier": 0.004789
+    },
+    "1.5|ksa.1": {
+      "n": 7,
+      "model_ort": 81.314,
+      "gercek_oran": 71.429,
+      "brier": 0.237181
+    },
+    "2.5|ksa.1": {
+      "n": 7,
+      "model_ort": 60.686,
+      "gercek_oran": 71.429,
+      "brier": 0.250488
+    },
+    "3.5|ksa.1": {
+      "n": 7,
+      "model_ort": 39.386,
+      "gercek_oran": 28.571,
+      "brier": 0.190296
+    },
+    "4.5|ksa.1": {
+      "n": 7,
+      "model_ort": 22.386,
+      "gercek_oran": 0.0,
+      "brier": 0.05725
+    },
+    "5.5|ksa.1": {
+      "n": 7,
+      "model_ort": 11.243,
+      "gercek_oran": 0.0,
+      "brier": 0.015294
+    },
+    "6.5|ksa.1": {
+      "n": 7,
+      "model_ort": 5.043,
+      "gercek_oran": 0.0,
+      "brier": 0.003272
+    },
+    "1.5|ned.2": {
+      "n": 5,
+      "model_ort": 88.6,
+      "gercek_oran": 100.0,
+      "brier": 0.014976
+    },
+    "2.5|ned.2": {
+      "n": 5,
+      "model_ort": 72.38,
+      "gercek_oran": 60.0,
+      "brier": 0.238018
+    },
+    "3.5|ned.2": {
+      "n": 5,
+      "model_ort": 52.44,
+      "gercek_oran": 60.0,
+      "brier": 0.221343
+    },
+    "4.5|ned.2": {
+      "n": 5,
+      "model_ort": 33.72,
+      "gercek_oran": 20.0,
+      "brier": 0.242162
+    },
+    "5.5|ned.2": {
+      "n": 5,
+      "model_ort": 19.36,
+      "gercek_oran": 0.0,
+      "brier": 0.043824
+    },
+    "6.5|ned.2": {
+      "n": 5,
+      "model_ort": 10.02,
+      "gercek_oran": 0.0,
+      "brier": 0.012826
+    },
+    "1.5|par.1": {
+      "n": 4,
+      "model_ort": 76.375,
+      "gercek_oran": 100.0,
+      "brier": 0.058957
+    },
+    "2.5|par.1": {
+      "n": 4,
+      "model_ort": 52.75,
+      "gercek_oran": 75.0,
+      "brier": 0.18289
+    },
+    "3.5|par.1": {
+      "n": 4,
+      "model_ort": 30.925,
+      "gercek_oran": 75.0,
+      "brier": 0.333677
+    },
+    "4.5|par.1": {
+      "n": 4,
+      "model_ort": 15.6,
+      "gercek_oran": 25.0,
+      "brier": 0.202422
+    },
+    "5.5|par.1": {
+      "n": 4,
+      "model_ort": 6.825,
+      "gercek_oran": 0.0,
+      "brier": 0.005283
+    },
+    "6.5|par.1": {
+      "n": 4,
+      "model_ort": 2.675,
+      "gercek_oran": 0.0,
+      "brier": 0.00085
+    },
+    "1.5|per.1": {
+      "n": 1,
+      "model_ort": 75.8,
+      "gercek_oran": 100.0,
+      "brier": 0.058564
+    },
+    "2.5|per.1": {
+      "n": 1,
+      "model_ort": 51.6,
+      "gercek_oran": 100.0,
+      "brier": 0.234256
+    },
+    "3.5|per.1": {
+      "n": 1,
+      "model_ort": 29.5,
+      "gercek_oran": 100.0,
+      "brier": 0.497025
+    },
+    "4.5|per.1": {
+      "n": 1,
+      "model_ort": 14.3,
+      "gercek_oran": 0.0,
+      "brier": 0.020449
+    },
+    "5.5|per.1": {
+      "n": 1,
+      "model_ort": 6.0,
+      "gercek_oran": 0.0,
+      "brier": 0.0036
+    },
+    "6.5|per.1": {
+      "n": 1,
+      "model_ort": 2.2,
+      "gercek_oran": 0.0,
+      "brier": 0.000484
+    },
+    "1.5|uru.1": {
+      "n": 1,
+      "model_ort": 62.0,
+      "gercek_oran": 100.0,
+      "brier": 0.1444
+    },
+    "2.5|uru.1": {
+      "n": 1,
+      "model_ort": 35.0,
+      "gercek_oran": 0.0,
+      "brier": 0.1225
+    },
+    "3.5|uru.1": {
+      "n": 1,
+      "model_ort": 16.1,
+      "gercek_oran": 0.0,
+      "brier": 0.025921
+    },
+    "4.5|uru.1": {
+      "n": 1,
+      "model_ort": 6.2,
+      "gercek_oran": 0.0,
+      "brier": 0.003844
+    },
+    "5.5|uru.1": {
+      "n": 1,
+      "model_ort": 2.0,
+      "gercek_oran": 0.0,
+      "brier": 0.0004
+    },
+    "6.5|uru.1": {
+      "n": 1,
+      "model_ort": 0.6,
+      "gercek_oran": 0.0,
+      "brier": 3.6e-05
+    },
+    "1.5|ger.3": {
+      "n": 1,
+      "model_ort": 83.1,
+      "gercek_oran": 100.0,
+      "brier": 0.028561
+    },
+    "2.5|ger.3": {
+      "n": 1,
+      "model_ort": 62.4,
+      "gercek_oran": 100.0,
+      "brier": 0.141376
+    },
+    "3.5|ger.3": {
+      "n": 1,
+      "model_ort": 40.1,
+      "gercek_oran": 100.0,
+      "brier": 0.358801
+    },
+    "4.5|ger.3": {
+      "n": 1,
+      "model_ort": 22.2,
+      "gercek_oran": 0.0,
+      "brier": 0.049284
+    },
+    "5.5|ger.3": {
+      "n": 1,
+      "model_ort": 10.7,
+      "gercek_oran": 0.0,
+      "brier": 0.011449
+    },
+    "6.5|ger.3": {
+      "n": 1,
+      "model_ort": 4.6,
+      "gercek_oran": 0.0,
+      "brier": 0.002116
+    }
+  },
+  "ligler": {
+    "arg.1": {
+      "arsiv": 14,
+      "dogrulanan": 12,
+      "bekleyen": 2
+    },
+    "aut.1": {
+      "arsiv": 19,
+      "dogrulanan": 13,
+      "bekleyen": 6
+    },
+    "bel.1": {
+      "arsiv": 19,
+      "dogrulanan": 18,
+      "bekleyen": 1
+    },
+    "bra.1": {
+      "arsiv": 33,
+      "dogrulanan": 33
+    },
+    "col.1": {
+      "arsiv": 20,
+      "dogrulanan": 16,
+      "bekleyen": 4
+    },
+    "den.1": {
+      "arsiv": 18,
+      "dogrulanan": 12,
+      "bekleyen": 6
+    },
+    "eng.1": {
+      "arsiv": 40,
+      "dogrulanan": 30,
+      "bekleyen": 10
+    },
+    "eng.2": {
+      "arsiv": 61,
+      "dogrulanan": 37,
+      "bekleyen": 24
+    },
+    "eng.3": {
+      "arsiv": 42,
+      "dogrulanan": 40,
+      "bekleyen": 2
+    },
+    "eng.4": {
+      "arsiv": 39,
+      "dogrulanan": 37,
+      "bekleyen": 2
+    },
+    "eng.5": {
+      "arsiv": 56,
+      "dogrulanan": 36,
+      "bekleyen": 20
+    },
+    "esp.1": {
+      "arsiv": 34,
+      "dogrulanan": 23,
+      "bekleyen": 11
+    },
+    "esp.2": {
+      "arsiv": 37,
+      "dogrulanan": 22,
+      "bekleyen": 15
+    },
+    "fra.1": {
+      "arsiv": 28,
+      "dogrulanan": 19,
+      "bekleyen": 9
+    },
+    "fra.2": {
+      "arsiv": 23,
+      "dogrulanan": 14,
+      "bekleyen": 8
+    },
+    "ger.1": {
+      "arsiv": 28,
+      "dogrulanan": 19,
+      "bekleyen": 9
+    },
+    "ger.2": {
+      "arsiv": 29,
+      "dogrulanan": 20,
+      "bekleyen": 9
+    },
+    "gre.1": {
+      "arsiv": 20,
+      "dogrulanan": 14,
+      "bekleyen": 6
+    },
+    "ita.1": {
+      "arsiv": 31,
+      "dogrulanan": 21,
+      "bekleyen": 10
+    },
+    "ita.2": {
+      "arsiv": 50,
+      "dogrulanan": 31,
+      "bekleyen": 19
+    },
+    "jpn.1": {
+      "arsiv": 40,
+      "dogrulanan": 33,
+      "bekleyen": 7
+    },
+    "mex.1": {
+      "arsiv": 21,
+      "dogrulanan": 19,
+      "bekleyen": 2
+    },
+    "ned.1": {
+      "arsiv": 27,
+      "dogrulanan": 19,
+      "bekleyen": 8
+    },
+    "nor.1": {
+      "arsiv": 24,
+      "dogrulanan": 17,
+      "bekleyen": 7
+    },
+    "rsa.1": {
+      "arsiv": 15,
+      "dogrulanan": 8,
+      "bekleyen": 7
+    },
+    "sco.1": {
+      "arsiv": 26,
+      "dogrulanan": 20,
+      "bekleyen": 6
+    },
+    "sco.2": {
+      "arsiv": 13,
+      "dogrulanan": 6,
+      "bekleyen": 7
+    },
+    "swe.1": {
+      "arsiv": 16,
+      "dogrulanan": 16
+    },
+    "tur.1": {
+      "arsiv": 28,
+      "dogrulanan": 19,
+      "bekleyen": 9
+    },
+    "usa.1": {
+      "arsiv": 30,
+      "dogrulanan": 21,
+      "bekleyen": 9
+    },
+    "por.1": {
+      "arsiv": 19,
+      "dogrulanan": 10,
+      "bekleyen": 9
+    },
+    "aus.1": {
+      "arsiv": 5,
+      "dogrulanan": 1,
+      "bekleyen": 4
+    },
+    "arg.2": {
+      "arsiv": 4,
+      "dogrulanan": 2,
+      "bekleyen": 2
+    },
+    "bol.1": {
+      "arsiv": 19,
+      "dogrulanan": 8,
+      "bekleyen": 11
+    },
+    "chi.1": {
+      "arsiv": 8,
+      "bekleyen": 8
+    },
+    "ecu.1": {
+      "arsiv": 7,
+      "dogrulanan": 1,
+      "bekleyen": 6
+    },
+    "ind.1": {
+      "arsiv": 10,
+      "dogrulanan": 2,
+      "bekleyen": 8
+    },
+    "ksa.1": {
+      "arsiv": 16,
+      "dogrulanan": 7,
+      "bekleyen": 9
+    },
+    "ned.2": {
+      "arsiv": 24,
+      "dogrulanan": 5,
+      "bekleyen": 19
+    },
+    "par.1": {
+      "arsiv": 6,
+      "dogrulanan": 4,
+      "bekleyen": 2
+    },
+    "per.1": {
+      "arsiv": 2,
+      "dogrulanan": 1,
+      "bekleyen": 1
+    },
+    "uru.1": {
+      "arsiv": 2,
+      "dogrulanan": 1,
+      "bekleyen": 1
+    },
+    "ger.3": {
+      "arsiv": 11,
+      "dogrulanan": 1,
+      "bekleyen": 10
+    },
+    "ven.1": {
+      "arsiv": 1,
+      "bekleyen": 1
+    },
+    "aus.w.1": {
+      "arsiv": 2,
+      "bekleyen": 2
+    }
+  },
+  "inceleme": [
+    {
+      "id": "sco.2|401878520",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "rsa.1|401902006",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "eng.5|401889170",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "sco.2|401878541",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "usa.1|401933720",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "usa.1|401933718",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "usa.1|401933716",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "usa.1|401933736",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "usa.1|401933717",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "aus.1|401892130",
+      "neden": "GECMIS_BEKLEYEN"
+    },
+    {
+      "id": "fra.2|401876676",
+      "neden": "SONUC_VEYA_ZAMAN"
+    }
+  ]
+}

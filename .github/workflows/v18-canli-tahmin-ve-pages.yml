@@ -2,8 +2,6 @@ name: TIPSTER PRO V18 - Gercek Tahmin ve Pages
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 6 * * *'
 
 permissions:
   contents: write
@@ -31,6 +29,7 @@ jobs:
         with:
           persist-credentials: true
       - name: MERSIN LAB otomatik guncelleme
+        continue-on-error: true
         timeout-minutes: 40
         env:
           GH_TOKEN: ${{ secrets.MERSIN_ACTION_TOKEN }}
@@ -525,8 +524,18 @@ jobs:
             git worktree remove --force "$WT"
             sleep 2
           done
-          echo 'TOP ELIT basarisiz; orijinal V18 paneli yayinlanacak.'
+          echo 'TOP ELIT basarisiz; kalici arsivden kurtarma denenecek.'
           exit 1
+
+      - name: TOP ELIT onceki yayinlari koru
+        if: steps.top_elit.outcome == 'failure'
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git show origin/main:top_elit_arsiv.json > "$RUNNER_TEMP/top-elit-fallback.json"
+          python top_elit_motoru.py --archive-only --archive "$RUNNER_TEMP/top-elit-fallback.json" --site site
+          echo 'TOP ELIT: yeni tahmin yerine onceki yayinlar korundu.'
 
       - name: FOR YOU kalici arsiv ve yayin
         id: for_you

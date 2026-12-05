@@ -22,7 +22,7 @@ def match(id='7', start=None, created=None, prob=None, league='eng.1'):
 
 
 def result_event(id='7', hg=2, ag=1, completed=True):
-    return {'id':id, 'status':{'type':{'completed':completed}},
+    return {'id':id, 'status':{'type':{'completed':completed,'name':'STATUS_FULL_TIME' if completed else 'STATUS_IN_PROGRESS'}},
             'competitions':[{'competitors':[
                 {'homeAway':'home','score':str(hg)},
                 {'homeAway':'away','score':str(ag)}]}]}
