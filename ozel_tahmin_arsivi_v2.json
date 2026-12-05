@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-05T14:01:29.150519+00:00",
+  "guncelleme_utc": "2026-12-05T22:31:22.971925+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -1391,6 +1391,286 @@
       "cizgi": "2.5",
       "yuzde": 62.4,
       "kilit": "2026-12-05T14:01:29.150519+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "eng.3|401880066",
+      "lig": "Ingiltere League One",
+      "mac": "Milton Keynes Dons - Cambridge United",
+      "tarih": "2026-12-12T15:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.5,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "fra.1|401876373",
+      "lig": "Fransa Ligue 1",
+      "mac": "Le Havre AC - Le Mans",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.4,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "esp.2|401882288",
+      "lig": "Ispanya La Liga 2",
+      "mac": "Real Oviedo - Real Sociedad II",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.9,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ger.1|401884705",
+      "lig": "Almanya Bundesliga",
+      "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.6,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "bol.1|401938062",
+      "lig": "Bolivya Primera Division",
+      "mac": "GV San José - Independiente Petrolero",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.6,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ned.1|401875515",
+      "lig": "Hollanda Eredivisie",
+      "mac": "PEC Zwolle - Excelsior",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.4,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ita.1|401874982",
+      "lig": "Italya Serie A",
+      "mac": "Lecce - Sassuolo",
+      "tarih": "2026-12-12T17:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.3,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "fra.2|401876670",
+      "lig": "Fransa Ligue 2",
+      "mac": "Metz - Stade de Reims",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.0,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "esp.1|401882770",
+      "lig": "Ispanya La Liga",
+      "mac": "Málaga - Barcelona",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 84.6,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "eng.3|401880066",
+      "lig": "Ingiltere League One",
+      "mac": "Milton Keynes Dons - Cambridge United",
+      "tarih": "2026-12-12T15:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.6,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "fra.1|401876373",
+      "lig": "Fransa Ligue 1",
+      "mac": "Le Havre AC - Le Mans",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.4,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "esp.2|401882288",
+      "lig": "Ispanya La Liga 2",
+      "mac": "Real Oviedo - Real Sociedad II",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.7,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ger.1|401884705",
+      "lig": "Almanya Bundesliga",
+      "mac": "Borussia Mönchengladbach - Eintracht Frankfurt",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.2,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "bol.1|401938062",
+      "lig": "Bolivya Primera Division",
+      "mac": "GV San José - Independiente Petrolero",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.2,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ned.1|401875515",
+      "lig": "Hollanda Eredivisie",
+      "mac": "PEC Zwolle - Excelsior",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.9,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ita.1|401874982",
+      "lig": "Italya Serie A",
+      "mac": "Lecce - Sassuolo",
+      "tarih": "2026-12-12T17:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.7,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "fra.2|401876670",
+      "lig": "Fransa Ligue 2",
+      "mac": "Metz - Stade de Reims",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.3,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "esp.1|401882770",
+      "lig": "Ispanya La Liga",
+      "mac": "Málaga - Barcelona",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 68.8,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "fra.1|401876371",
+      "lig": "Fransa Ligue 1",
+      "mac": "Nice - Lens",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 60.3,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "sco.1|401878313",
+      "lig": "Iskocya Premiership",
+      "mac": "Dundee United - St Mirren",
+      "tarih": "2026-12-12T15:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 57.4,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ger.1|401884709",
+      "lig": "Almanya Bundesliga",
+      "mac": "Borussia Dortmund - FC Augsburg",
+      "tarih": "2026-12-12T14:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.7,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "esp.1|401882775",
+      "lig": "Ispanya La Liga",
+      "mac": "Real Betis - Racing Santander",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 53.5,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "fra.1|401876376",
+      "lig": "Fransa Ligue 1",
+      "mac": "Angers - Strasbourg",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 52.8,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "aut.1|401881729",
+      "lig": "Avusturya Bundesliga",
+      "mac": "Rapid Vienna - SV Josko Ried",
+      "tarih": "2026-12-12T18:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.9,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401875831",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Jong FC Utrecht - Almere City",
+      "tarih": "2026-12-07T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.6,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "mex.1|401931985",
+      "lig": "Meksika Liga MX",
+      "mac": "Cruz Azul - Toluca",
+      "tarih": "2026-12-06T03:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.2,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401875484",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "Heracles Almelo - FC Volendam",
+      "tarih": "2026-12-11T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.8,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ksa.1|401900439",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Faisaly - Al Khaleej",
+      "tarih": "2026-12-10T14:45:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.4,
+      "kilit": "2026-12-05T22:31:22.971925+00:00"
     }
   ]
 }
