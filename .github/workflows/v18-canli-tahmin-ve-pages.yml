@@ -30,7 +30,42 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: true
+      - name: MERSIN LAB otomatik guncelleme
+        timeout-minutes: 40
+        env:
+          GH_TOKEN: ${{ secrets.MERSIN_ACTION_TOKEN }}
+        run: |
+          set -euo pipefail
+          REPO="NECATIAKTU/mersin-lab"
+          WORKFLOW="mersin-test.yml"
+          START=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 
+          gh workflow run "$WORKFLOW" \
+            --repo "$REPO" --ref main
+
+          RUN_ID=""
+          for attempt in $(seq 1 60); do
+            RUN_ID=$(gh run list \
+              --repo "$REPO" \
+              --workflow "$WORKFLOW" \
+              --branch main \
+              --event workflow_dispatch \
+              --created ">=$START" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId // empty')
+            if [ -n "$RUN_ID" ]; then
+              break
+            fi
+            sleep 5
+          done
+
+          test -n "$RUN_ID"
+          gh run watch "$RUN_ID" \
+            --repo "$REPO" \
+            --exit-status
+
+          echo "MERSIN LAB guncellemesi tamamlandi"
       - name: Python 3.11
         uses: actions/setup-python@v5
         with:
