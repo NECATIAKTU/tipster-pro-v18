@@ -1,0 +1,53 @@
+name: DERIN VERI V3 - Kalici Golge Kayit
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: derin-veri-kayit
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Cevrimdisi test
+        run: python -m unittest -v test_derin_veri_v3_kayit
+      - name: Kalici veri subesini hazirla
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/derin-bank"
+          branch=derin-veri-kayit
+          remote=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [ -n "$remote" ]; then
+            git fetch origin "refs/heads/$branch"
+            git worktree add --detach "$target" FETCH_HEAD
+          else
+            git worktree add --detach "$target" HEAD
+            git -C "$target" switch --orphan derin-veri-kayit-init
+          fi
+      - name: Veri bankasi ve golge kayit
+        run: python derin_veri_v3_kayit.py --bank "$RUNNER_TEMP/derin-bank"
+      - name: Sadece veri subesine kaydet
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/derin-bank"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ledger.json report.json snapshots/
+          if ! git diff --cached --quiet; then
+            git commit -m 'DERIN VERI V3 - prospective shadow record'
+            git push origin HEAD:refs/heads/derin-veri-kayit
+          fi
+      - uses: actions/upload-artifact@v5
+        with:
+          name: derin-veri-kayit-raporu
+          path: ${{ runner.temp }}/derin-bank/report.json
+          if-no-files-found: error
