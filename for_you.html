@@ -308,6 +308,66 @@ function table(c,rows){
       "Eksik veriler: "+
       ((r.eksik_veri||[]).join(", ")||"Belirtilmemiş")
     ));
+    const deep = el("div");
+    deep.append(el("p","DERİN VERİ V1 / V2 / V3","gold"));
+    detail.append(deep);
+
+    detail.addEventListener("toggle", async () => {
+      if (!detail.open || deep.dataset.loaded) return;
+      deep.dataset.loaded = "1";
+
+      try {
+        window.derinVeriPromise ??= fetch(
+          "derin_veri_ortak.json",
+          {cache:"no-store"}
+        ).then(res => {
+          if (!res.ok) throw new Error("Veri yok");
+          return res.json();
+        }).catch(() => null);
+
+        const dv = await window.derinVeriPromise;
+        const m = dv?.upcoming?.find(x =>
+          String(x.id) === String(r.id)
+        );
+
+        if (!m || !Array.isArray(m.profiles)) {
+          deep.append(el("p",
+            "Bu maç için güncel xG verisi yok."));
+          return;
+        }
+
+        m.profiles.forEach((p,i) => {
+          const f = p.last10;
+          const age = (Date.parse(dv.updated_at) -
+            Date.parse(p.latest)) / 86400000;
+
+          if (!f || f.n < 5 ||
+              !Number.isFinite(age) || age > 35) {
+            deep.append(el("p",
+              (i===0?"Ev sahibi":"Deplasman")+
+              ": Yeterli güncel xG verisi yok."));
+            return;
+          }
+
+          deep.append(el("p",
+            (i===0?"Ev sahibi":"Deplasman")+
+            " | xG: "+Number(f.xg).toFixed(2)+
+            " | xGA: "+Number(f.xga).toFixed(2)+
+            " | "+f.n+" maç"+
+            " | Son veri: "+p.latest
+          ));
+        });
+
+        deep.append(el("p",
+          "Güncel araştırma verisi; orijinal "+
+          "kilitli tahmin değiştirilmemiştir."
+        ));
+
+      } catch(e) {
+        deep.append(el("p","Derin veri kullanılamıyor."));
+      }
+    });
+
 
     match.append(detail);
     tr.append(match);

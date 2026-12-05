@@ -590,6 +590,19 @@ jobs:
           echo 'FOR YOU guncelleme basarisiz'
           exit 1
 
+      - name: DERIN VERI V1 V2 V3 ortak baglanti
+        id: derin_veri_koprusu
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          python derin_veri_v3.py \
+            --espn-limit 20 \
+            --output "$RUNNER_TEMP/derin_veri_v3_raporu.json"
+          python derin_veri_koprusu.py \
+            --input "$RUNNER_TEMP/derin_veri_v3_raporu.json" \
+            --output site/derin_veri_ortak.json
+
 
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
