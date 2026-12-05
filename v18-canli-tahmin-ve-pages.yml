@@ -1,0 +1,654 @@
+name: TIPSTER PRO V18 - Gercek Tahmin ve Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tipster-v18-live-pages
+  cancel-in-progress: false
+
+jobs:
+  predict-and-publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      TIPSTER_DVM_KOPRU: '1'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Kaynak kodu al
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: MERSIN LAB otomatik guncelleme
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          GH_TOKEN: ${{ secrets.MERSIN_ACTION_TOKEN }}
+        run: |
+          set -euo pipefail
+          REPO="NECATIAKTU/mersin-lab"
+          WORKFLOW="mersin-test.yml"
+          START=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+          gh workflow run "$WORKFLOW" \
+            --repo "$REPO" --ref main
+
+          RUN_ID=""
+          for attempt in $(seq 1 60); do
+            RUN_ID=$(gh run list \
+              --repo "$REPO" \
+              --workflow "$WORKFLOW" \
+              --branch main \
+              --event workflow_dispatch \
+              --created ">=$START" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId // empty')
+            if [ -n "$RUN_ID" ]; then
+              break
+            fi
+            sleep 5
+          done
+
+          test -n "$RUN_ID"
+          gh run watch "$RUN_ID" \
+            --repo "$REPO" \
+            --exit-status
+
+          echo "MERSIN LAB guncellemesi tamamlandi"
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: V18 cevrimdisi testler
+        run: python -m unittest discover -v
+      - name: Yeni lig kaynaklarini dogrula
+        id: league_sources
+        continue-on-error: true
+        run: python lig_kaynak_dogrulama.py --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
+      - name: ESPN guncel fikstur
+        env:
+          TIPSTER_FIKSTUR_GUN: '7'
+        run: python fikstur_yeni.py
+
+      - name: DVM bagimsiz kaynak koprusu
+        id: dvm_bridge
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python dvm_entegrasyon.py gelecek_maclar.json "$RUNNER_TEMP/dvm_snapshot.json"
+
+      - name: DVM 16 lig gecmis veri denetimi
+        id: dvm_history
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python dvm_entegrasyon.py --shared "$RUNNER_TEMP/dvm_shared_snapshot.json"
+
+      - name: Gercek mac gecmisi ve V18 model tahminleri
+        env:
+          DVM_SNAPSHOT: ${{ runner.temp }}/dvm_snapshot.json
+          DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
+          TIPSTER_DVM_TUM_LIGLER: '1'
+        run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
+
+      - name: V18 tahminlerini arsivle
+        run: python v18_sonuc_takip.py --arsivle v18_canli_cikti.json
+
+      - name: V18 gercek mac sonuclarini kontrol et
+        run: python v18_sonuc_takip.py --kontrol
+
+      - name: Denetim ve kurtarma dosyalarini sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v18-denetim-${{ github.run_id }}
+          path: |
+            gelecek_maclar.json
+            v18_canli_cikti.json
+            v18_tahmin_arsivi.json
+            v18_dogrulanan_sonuclar.json
+            lig_kaynak_raporu_*.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: ASLAN MODU V1 bagimsiz test
+        id: aslan_tests
+        continue-on-error: true
+        run: python -m unittest -v test_aslan_modu_v1
+
+      - name: ASLAN MODU test raporunu olustur
+        env:
+          ASLAN_TEST_STATUS: ${{ steps.aslan_tests.outcome }}
+        run: |
+          python - <<'PYCODE'
+          import json
+          import os
+          from datetime import datetime, timezone
+          from pathlib import Path
+          durum = os.environ.get('ASLAN_TEST_STATUS', 'unknown')
+          rapor = {
+              'modul': 'ASLAN MODU V1',
+              'tarih_utc': datetime.now(timezone.utc).isoformat(),
+              'durum': durum,
+              'aciklama': 'ASLAN MODU bagimsiz test durumu: ' + durum,
+          }
+          Path('aslan_modu_test_sonuclari.json').write_text(
+              json.dumps(rapor, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          print('ASLAN MODU TEST DURUMU:', durum)
+          PYCODE
+
+      - name: ASLAN MODU gercek mac kesif raporunu olustur
+        run: |
+          rm -f aslan_modu_rapor.json
+          python aslan_modu_v1.py --girdi v18_canli_cikti.json --cikti aslan_modu_rapor.json
+      - name: V18 guclendirme V1 bagimsiz test
+        id: strength_tests
+        continue-on-error: true
+        run: python -m unittest -v test_v18_guclendirme_v1.py
+
+      - name: V18 arsivini cakismasiz birlestir ve kalici kaydet
+        id: archive_save
+        env:
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mkdir -p "$RUNNER_TEMP/v18-save"
+          cp v18_tahmin_arsivi.json "$RUNNER_TEMP/v18-save/local-archive.json"
+          cp v18_dogrulanan_sonuclar.json "$RUNNER_TEMP/v18-save/local-results.json"
+          for attempt in 1 2 3 4 5; do
+            echo "ARSIV KAYIT DENEMESI: $attempt"
+            git fetch origin main
+            git worktree add --detach "$RUNNER_TEMP/v18-worktree" origin/main
+            python - "$RUNNER_TEMP/v18-save/local-archive.json" "$RUNNER_TEMP/v18-worktree" <<'PYCODE'
+          import json
+          import sys
+          from pathlib import Path
+
+          source = Path(sys.argv[1])
+          destination = Path(sys.argv[2]) / 'v18_tahmin_arsivi.json'
+          local = json.loads(source.read_text(encoding='utf-8'))
+          remote = json.loads(destination.read_text(encoding='utf-8')) if destination.exists() else []
+          if not isinstance(local, list) or not isinstance(remote, list):
+              raise SystemExit('Arsiv listesi gecersiz; kayit durduruldu')
+          merged = {}
+          order = []
+          for record in remote:
+              if not isinstance(record, dict) or not record.get('kimlik'):
+                  raise SystemExit('Uzak arsivde gecersiz kayit')
+              key = record['kimlik']
+              if key in merged:
+                  raise SystemExit('Uzak arsivde tekrar eden kimlik: ' + str(key))
+              merged[key] = record
+              order.append(key)
+          for record in local:
+              if not isinstance(record, dict) or not record.get('kimlik'):
+                  raise SystemExit('Yerel arsivde gecersiz kayit')
+              key = record['kimlik']
+              if key not in merged:
+                  merged[key] = record
+                  order.append(key)
+                  continue
+              old = merged[key]
+              new = dict(old)
+              # Existing remote lock is authoritative: never rewrite historical pick.
+              for field in ('kilitli_secim', 'kilit_zamani_utc', 'secim_politikasi', 'secim_esikleri'):
+                  if field not in new and field in record:
+                      new[field] = record[field]
+              # A verified score is never downgraded to pending.
+              old_done = old.get('durum') == 'DOGRULANDI' and isinstance(old.get('sonuc'), dict)
+              local_done = record.get('durum') == 'DOGRULANDI' and isinstance(record.get('sonuc'), dict)
+              lock_conflict = (
+                  old.get('kilitli_secim') is not None
+                  and record.get('kilitli_secim') is not None
+                  and old['kilitli_secim'] != record['kilitli_secim']
+              )
+              if lock_conflict:
+                  new['secim_cakisma_uyarisi'] = 'KILITLI_SECIM_FARKLI_MANUEL_KONTROL'
+              if local_done and not old_done and not lock_conflict:
+                  for field in ('durum', 'sonuc', 'sonuc_dogrulama_zamani_utc', 'cizgi_sonuclari', 'tahmin_sonucu'):
+                      if field in record:
+                          new[field] = record[field]
+              elif local_done and old_done and old['sonuc'].get('skor') != record['sonuc'].get('skor'):
+                  new['skor_uyarisi'] = 'ESPN_SKOR_CELISKISI_KONTROL_ET'
+              if 'skor_uyarisi' in record:
+                  new['skor_uyarisi'] = record['skor_uyarisi']
+              merged[key] = new
+          output = [merged[key] for key in order]
+          destination.write_text(json.dumps(output, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          # Rebuild results from merged archive, not stale local summary.
+          from datetime import datetime, timezone
+          wins = sum(x.get('tahmin_sonucu') == 'DOGRU' for x in output)
+          losses = sum(x.get('tahmin_sonucu') == 'YANLIS' for x in output)
+          confirmed = sum(x.get('durum') == 'DOGRULANDI' for x in output)
+          summary = {
+              'model': 'TIPSTER PRO V18',
+              'olusturulma_utc': datetime.now(timezone.utc).isoformat(),
+              'toplam_arsiv': len(output), 'dogrulanan_mac': confirmed,
+              'bekleyen_mac': len(output) - confirmed,
+              'degerlendirilen_tahmin': wins + losses,
+              'dogru': wins, 'yanlis': losses,
+              'basari_yuzdesi': round(100 * wins / (wins + losses), 2) if wins + losses else None,
+              'not': 'Yalnizca mac oncesi kilitli UST secimleri basari hesabina girer. Model olasiliklari basari orani degildir.',
+              'kayitlar': output,
+          }
+          (destination.parent / 'v18_dogrulanan_sonuclar.json').write_text(
+              json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          print('BIRLESEN ARSIV:', len(output), 'DOGRULANAN:', confirmed)
+          PYCODE
+            git -C "$RUNNER_TEMP/v18-worktree" add v18_tahmin_arsivi.json v18_dogrulanan_sonuclar.json
+            if git -C "$RUNNER_TEMP/v18-worktree" diff --cached --quiet; then
+              echo 'ARSIV DEGISECEK KAYIT YOK'
+              cp "$RUNNER_TEMP/v18-worktree/v18_tahmin_arsivi.json" v18_tahmin_arsivi.json
+              cp "$RUNNER_TEMP/v18-worktree/v18_dogrulanan_sonuclar.json" v18_dogrulanan_sonuclar.json
+              git worktree remove --force "$RUNNER_TEMP/v18-worktree"
+              exit 0
+            fi
+            git -C "$RUNNER_TEMP/v18-worktree" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'V18 tahmin ve sonuc arsivini guncelle'
+            if git -C "$RUNNER_TEMP/v18-worktree" push origin HEAD:main; then
+              echo 'ARSIV BASARIYLA KAYDEDILDI'
+              cp "$RUNNER_TEMP/v18-worktree/v18_tahmin_arsivi.json" v18_tahmin_arsivi.json
+              cp "$RUNNER_TEMP/v18-worktree/v18_dogrulanan_sonuclar.json" v18_dogrulanan_sonuclar.json
+              git worktree remove --force "$RUNNER_TEMP/v18-worktree"
+              exit 0
+            fi
+            git worktree remove --force "$RUNNER_TEMP/v18-worktree"
+            sleep 3
+          done
+          echo 'UYARI: Arsiv push basarisiz; kurtarma dosyalari artifact icinde saklandi.'
+          exit 1
+      - name: ASLAN MODU kalici arsiv kaydi
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/aslan-worktree"
+            git worktree add --detach "$WT" origin/main
+
+            if [ -f "$WT/aslan_tahmin_arsivi.json" ]; then
+              cp "$WT/aslan_tahmin_arsivi.json" .
+            fi
+
+            python aslan_sonuc_takip.py --kilitle
+            python aslan_sonuc_takip.py --kontrol
+
+            cp aslan_tahmin_arsivi.json "$WT/"
+            cp aslan_dogrulanan_sonuclar.json "$WT/"
+
+            git -C "$WT" add aslan_tahmin_arsivi.json aslan_dogrulanan_sonuclar.json
+
+            if git -C "$WT" diff --cached --quiet; then
+              git worktree remove --force "$WT"
+              exit 0
+            fi
+
+            git -C "$WT" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'ASLAN kalici arsiv kaydi'
+
+            if git -C "$WT" push origin HEAD:main; then
+              git worktree remove --force "$WT"
+              echo 'ASLAN ARSIVI KAYDEDILDI'
+              exit 0
+            fi
+
+            git worktree remove --force "$WT"
+            sleep 3
+          done
+          exit 1
+      - name: V18 panel verisini dogrula ve hazirla
+        run: |
+          python - <<'PYCODE'
+          import json
+          from pathlib import Path
+          d = json.loads(Path('v18_canli_cikti.json').read_text(encoding='utf-8'))
+          if d.get('model') != 'TIPSTER PRO V18' or not isinstance(d.get('tahminler'), list):
+              raise SystemExit('V18 cikti bicimi gecersiz.')
+          print('URETILEN TAHMIN:', len(d['tahminler']))
+          print('DURUM:', d.get('durum_sayilari', {}))
+          print('LIG DENETIMI:', d.get('lig_denetimi', {}))
+          if not d['tahminler']:
+              raise SystemExit('SIFIR TAHMIN: Bos veri yayinlanmiyor.')
+          PYCODE
+          python v18_panel_aktar.py v18_tahmin_arsivi.json --cikti panel_tahminler.json
+          python - <<'PYCODE'
+          import json
+          import shutil
+          from pathlib import Path
+          records = json.loads(Path('panel_tahminler.json').read_text(encoding='utf-8'))['tahminler']
+          if not records:
+              raise SystemExit('GUNCEL MAC ONCESI TAHMIN YOK: Panel yayinlanmadi.')
+          out = Path('site')
+          out.mkdir(exist_ok=True)
+          for name in (
+              'index.html', 'panel.css', 'panel.js', 'panel_tahminler.json',
+              'v18_dogrulanan_sonuclar.json', 'aslan_modu_test_sonuclari.json',
+              'aslan_modu_rapor.json',
+              'aslan_tahmin_arsivi.json',
+              'aslan_dogrulanan_sonuclar.json',
+              'panel_mobil_v1.css',
+              'panel_mobil_v1.js',
+              'panel_neon_v19.css',
+              'panel_neon_v19.js',
+              'kupa_v19.svg',
+              'gunluk_top_v1.js', 'matematik_ligi.html',
+          ):
+              shutil.copy2(name, out / name)
+          print('PANEL ICIN GUNCEL TAHMIN:', len(records))
+          PYCODE
+
+      - name: V18 TOP arsivini kalici kaydet
+        run: |
+          set -euo pipefail
+          python -m unittest -v test_v18_top_arsiv
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git worktree add --detach "$RUNNER_TEMP/top-worktree" origin/main
+            python v18_top_arsiv.py panel_tahminler.json "$RUNNER_TEMP/top-worktree/v18_top_arsivi.json" "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            git -C "$RUNNER_TEMP/top-worktree" add v18_top_arsivi.json
+            if git -C "$RUNNER_TEMP/top-worktree" diff --cached --quiet || { git -C "$RUNNER_TEMP/top-worktree" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'V18 TOP arsiv kaydi' && git -C "$RUNNER_TEMP/top-worktree" push origin HEAD:main; }; then
+              cp "$RUNNER_TEMP/top-worktree/v18_top_arsivi.json" site/
+              git worktree remove --force "$RUNNER_TEMP/top-worktree"
+              cp v18_top_arsiv.js site/
+              exit 0
+            fi
+            git worktree remove --force "$RUNNER_TEMP/top-worktree"
+            sleep 3
+          done
+          exit 1
+      - name: Gol Merkezi V1 analiz raporu
+        id: goal_center
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          python gol_merkez_entegrasyon_v1.py \
+            --cikti "$RUNNER_TEMP/gol_merkez_raporu_v1.json"
+          cp "$RUNNER_TEMP/gol_merkez_raporu_v1.json" site/
+
+      - name: Kalici Veri Bankasi V2
+        id: data_bank
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+
+          python -m unittest -v test_kalici_veri_bankasi_v2
+
+          ROOT="$PWD"
+          WT="$RUNNER_TEMP/banka-v2-worktree"
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git worktree add --detach "$WT" origin/main
+
+            if (
+              cd "$WT"
+              python "$ROOT/kalici_veri_bankasi_v2.py" \
+                --arsiv "$WT/v18_tahmin_arsivi.json"
+            ); then
+
+              git -C "$WT" add gol_veri_bankasi_v2.json
+
+              if git -C "$WT" diff --cached --quiet; then
+                git worktree remove --force "$WT"
+                exit 0
+              fi
+
+              git -C "$WT" \
+                -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Kalici Veri Bankasi V2 guncelleme'
+
+              if git -C "$WT" push origin HEAD:main; then
+                git worktree remove --force "$WT"
+                echo 'VERI BANKASI KAYDEDILDI'
+                exit 0
+              fi
+            else
+              git worktree remove --force "$WT"
+              exit 1
+            fi
+
+            git worktree remove --force "$WT"
+            sleep 3
+          done
+
+          exit 1
+      - name: Form agirligi performans testi
+        id: form_test
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          git fetch origin main
+          git show origin/main:gol_veri_bankasi_v2.json > "$RUNNER_TEMP/form_veri.json"
+          python form_agirlik_testi.py \
+            --girdi "$RUNNER_TEMP/form_veri.json" \
+            --cikti "$RUNNER_TEMP/form_agirlik_raporu.json"
+
+      - name: Form agirligi raporunu sakla
+        id: form_artifact
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: form-agirlik-raporu
+          path: ${{ runner.temp }}/form_agirlik_raporu.json
+          retention-days: 30
+      - name: Dunya Ligleri Merkezi V2 kapsam denetimi
+        id: world_leagues
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          python dunya_ligleri_merkezi_v2.py \
+            --fikstur gelecek_maclar.json \
+            --model v18_canli_cikti.json \
+            --panel panel_tahminler.json \
+            --cikti "$RUNNER_TEMP/dunya_ligleri_raporu_v2.json"
+          cp "$RUNNER_TEMP/dunya_ligleri_raporu_v2.json" site/
+
+      - name: Ozel Tahmin Merkezi V2
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          python -m unittest -v test_ozel_tahmin_arsivi_v2
+          node --check ozel_tahmin_merkezi_v2.js
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/ozel-v2-worktree"
+            git worktree add --detach "$WT" origin/main
+
+            python ozel_tahmin_arsivi_v2.py \
+              panel_tahminler.json \
+              "$WT/ozel_tahmin_arsivi_v2.json"
+
+            git -C "$WT" add ozel_tahmin_arsivi_v2.json
+
+            if git -C "$WT" diff --cached --quiet || { git -C "$WT" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Ozel tahmin V2 arsiv kaydi' && git -C "$WT" push origin HEAD:main; }; then
+              cp "$WT/ozel_tahmin_arsivi_v2.json" site/
+              cp ozel_tahmin_merkezi_v2.js site/
+              git worktree remove --force "$WT"
+              echo 'OZEL TAHMIN MERKEZI V2 OK'
+              exit 0
+            fi
+
+            git worktree remove --force "$WT"
+            sleep 3
+          done
+          exit 1
+      - name: DVM veri kapasitesi raporu
+        id: dvm_report
+        env:
+          DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
+        continue-on-error: true
+        run: python dvm_entegrasyon.py --report gelecek_maclar.json v18_canli_cikti.json panel_tahminler.json site/dvm_raporu.json
+
+      - name: TOP ELIT bagimsiz pilot ve Hazir Tahminler
+        id: top_elit
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          ROOT="$PWD"
+          STAGE="$RUNNER_TEMP/top-elit-site"
+          mkdir -p "$STAGE"
+          NOW=$(date -u +%Y-%m-%dT%H:%M:%S.%NZ)
+          for attempt in 1 2 3; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/top-elit-worktree-$attempt"
+            git worktree add --detach "$WT" origin/main
+            cp site/index.html "$STAGE/index.html"
+            if python top_elit_motoru.py --now "$NOW" --archive "$WT/top_elit_arsiv.json" --site "$STAGE"; then
+              git -C "$WT" add top_elit_arsiv.json
+              if git -C "$WT" diff --cached --quiet || { git -C "$WT" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'TOP ELIT pilot yayin arsivi' && git -C "$WT" push origin HEAD:main; }; then
+                cp "$STAGE/top_elit_panel.json" site/
+                cp "$STAGE/index.html" site/index.html
+                git worktree remove --force "$WT"
+                echo 'TOP ELIT PILOT OK'
+                exit 0
+              fi
+            fi
+            git worktree remove --force "$WT"
+            sleep 2
+          done
+          echo 'TOP ELIT basarisiz; kalici arsivden kurtarma denenecek.'
+          exit 1
+
+      - name: TOP ELIT onceki yayinlari koru
+        if: steps.top_elit.outcome == 'failure'
+        timeout-minutes: 3
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git show origin/main:top_elit_arsiv.json > "$RUNNER_TEMP/top-elit-fallback.json"
+          python top_elit_motoru.py --archive-only --archive "$RUNNER_TEMP/top-elit-fallback.json" --site site
+          echo 'TOP ELIT: yeni tahmin yerine onceki yayinlar korundu.'
+
+      - name: FOR YOU kalici arsiv ve yayin
+        id: for_you
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          set -euo pipefail
+
+          ROOT="$PWD"
+          cp for_you.html site/
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            WT="$RUNNER_TEMP/for-you-$attempt"
+            git worktree add --detach "$WT" origin/main
+
+            if [ -f "$WT/for_you_arsiv.json" ]; then
+              cp "$WT/for_you_arsiv.json" site/
+            fi
+
+            if python "$ROOT/for_you_motoru.py" \
+              --site "$ROOT/site" \
+              --archive "$WT/for_you_arsiv.json"; then
+
+              git -C "$WT" add for_you_arsiv.json
+
+              if git -C "$WT" diff --cached --quiet || {
+                git -C "$WT" \
+                  -c user.name='github-actions[bot]' \
+                  -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                  commit -m 'FOR YOU kalici arsiv guncellemesi' &&
+                git -C "$WT" push origin HEAD:main;
+              }; then
+                cp "$WT/for_you_arsiv.json" site/
+                git worktree remove --force "$WT"
+                echo 'FOR YOU ARSIV OK'
+                exit 0
+              fi
+            fi
+
+            git worktree remove --force "$WT"
+            sleep 2
+          done
+
+          rm -f site/for_you_arsiv.json
+          if git show origin/main:for_you_arsiv.json > site/for_you_arsiv.json; then
+            echo 'Onceki FOR YOU arsivi korundu'
+          else
+            rm -f site/for_you_arsiv.json
+          fi
+
+          echo 'FOR YOU guncelleme basarisiz'
+          exit 1
+
+
+      - name: GitHub Pages hazirla
+        uses: actions/configure-pages@v5
+
+      - name: Paneli ve gercek JSON verisini yukle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Pages paketinin hazir olmasini bekle
+        run: sleep 30
+      - name: Sayfayi yayinla
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Calisma sagligi ve eksik modul raporu
+        if: always()
+        env:
+          MOD_0: ${{ steps.aslan_tests.outcome }}
+          MOD_1: ${{ steps.league_sources.outcome }}
+          MOD_2: ${{ steps.dvm_bridge.outcome }}
+          MOD_3: ${{ steps.dvm_history.outcome }}
+          MOD_4: ${{ steps.strength_tests.outcome }}
+          MOD_5: ${{ steps.goal_center.outcome }}
+          MOD_6: ${{ steps.data_bank.outcome }}
+          MOD_7: ${{ steps.form_test.outcome }}
+          MOD_8: ${{ steps.form_artifact.outcome }}
+          MOD_9: ${{ steps.world_leagues.outcome }}
+          MOD_10: ${{ steps.dvm_report.outcome }}
+          MOD_11: ${{ steps.top_elit.outcome }}
+          MOD_12: ${{ steps.deployment.outcome }}
+        run: |
+          {
+            echo "## V18 modul sagligi"
+            echo "| Modul | Durum |"
+            echo "| --- | --- |"
+            echo "| ASLAN test | ${MOD_0:-calismadi} |"
+            echo "| Yeni lig kaynaklarini dogrula | ${MOD_1:-calismadi} |"
+            echo "| DVM bagimsiz kaynak koprusu | ${MOD_2:-calismadi} |"
+            echo "| DVM 16 lig gecmis veri denetimi | ${MOD_3:-calismadi} |"
+            echo "| V18 guclendirme V1 bagimsiz test | ${MOD_4:-calismadi} |"
+            echo "| Gol Merkezi V1 analiz raporu | ${MOD_5:-calismadi} |"
+            echo "| Kalici Veri Bankasi V2 | ${MOD_6:-calismadi} |"
+            echo "| Form agirligi performans testi | ${MOD_7:-calismadi} |"
+            echo "| Form agirligi raporunu sakla | ${MOD_8:-calismadi} |"
+            echo "| Dunya Ligleri Merkezi V2 kapsam denetimi | ${MOD_9:-calismadi} |"
+            echo "| DVM veri kapasitesi raporu | ${MOD_10:-calismadi} |"
+            echo "| TOP ELIT bagimsiz pilot ve Hazir Tahminler | ${MOD_11:-calismadi} |"
+            echo "| Pages yayin | ${MOD_12:-calismadi} |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "${MOD_0:-}" = failure ]; then echo "::warning::ASLAN test basarisiz"; fi
+          if [ "${MOD_1:-}" = failure ]; then echo "::warning::Yeni lig kaynaklarini dogrula basarisiz"; fi
+          if [ "${MOD_2:-}" = failure ]; then echo "::warning::DVM bagimsiz kaynak koprusu basarisiz"; fi
+          if [ "${MOD_3:-}" = failure ]; then echo "::warning::DVM 16 lig gecmis veri denetimi basarisiz"; fi
+          if [ "${MOD_4:-}" = failure ]; then echo "::warning::V18 guclendirme V1 bagimsiz test basarisiz"; fi
+          if [ "${MOD_5:-}" = failure ]; then echo "::warning::Gol Merkezi V1 analiz raporu basarisiz"; fi
+          if [ "${MOD_6:-}" = failure ]; then echo "::warning::Kalici Veri Bankasi V2 basarisiz"; fi
+          if [ "${MOD_7:-}" = failure ]; then echo "::warning::Form agirligi performans testi basarisiz"; fi
+          if [ "${MOD_8:-}" = failure ]; then echo "::warning::Form agirligi raporunu sakla basarisiz"; fi
+          if [ "${MOD_9:-}" = failure ]; then echo "::warning::Dunya Ligleri Merkezi V2 kapsam denetimi basarisiz"; fi
+          if [ "${MOD_10:-}" = failure ]; then echo "::warning::DVM veri kapasitesi raporu basarisiz"; fi
+          if [ "${MOD_11:-}" = failure ]; then echo "::warning::TOP ELIT bagimsiz pilot ve Hazir Tahminler basarisiz"; fi
+          if [ "${MOD_12:-}" = failure ]; then echo "::warning::Pages yayin basarisiz"; fi
