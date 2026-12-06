@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 792,
-  "yeni_mac": 2,
-  "tekrar_mac": 790,
+  "toplam_mac": 805,
+  "yeni_mac": 13,
+  "tekrar_mac": 792,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 334
+    "unverified_result": 332
   },
   "maclar": [
     {
@@ -7859,6 +7859,26 @@
       "toplam_gol": 1
     },
     {
+      "id": "col.1|401937615",
+      "tarih": "2026-12-05T20:00:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Deportivo Cali",
+      "deplasman": "América de Cali",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "col.1|401937616",
+      "tarih": "2026-12-05T20:00:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Atlético Bucaramanga",
+      "deplasman": "Millonarios",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
       "id": "eng.1|401879214",
       "tarih": "2026-12-05T20:00:00+00:00",
       "lig_kodu": "eng.1",
@@ -7886,6 +7906,16 @@
       "deplasman": "Eldense",
       "ev_gol": 1,
       "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "mex.1|401931985",
+      "tarih": "2026-12-05T20:00:00+00:00",
+      "lig_kodu": "mex.1",
+      "ev_sahibi": "Cruz Azul",
+      "deplasman": "Toluca",
+      "ev_gol": 2,
+      "dep_gol": 0,
       "toplam_gol": 2
     },
     {
@@ -7927,6 +7957,106 @@
       "ev_gol": 1,
       "dep_gol": 2,
       "toplam_gol": 3
+    },
+    {
+      "id": "chi.1|401850709",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "lig_kodu": "chi.1",
+      "ev_sahibi": "Deportes Limache",
+      "deplasman": "Deportes Concepcion",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "chi.1|401850710",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "lig_kodu": "chi.1",
+      "ev_sahibi": "Huachipato",
+      "deplasman": "Ñublense",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "chi.1|401850713",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "lig_kodu": "chi.1",
+      "ev_sahibi": "Palestino",
+      "deplasman": "Everton CD",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "usa.1|401937601",
+      "tarih": "2026-12-06T00:30:00+00:00",
+      "lig_kodu": "usa.1",
+      "ev_sahibi": "New England Revolution",
+      "deplasman": "Columbus Crew",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "jpn.1|401877510",
+      "tarih": "2026-12-06T05:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Sanfrecce Hiroshima",
+      "deplasman": "Vissel Kobe",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "aus.1|401892129",
+      "tarih": "2026-12-06T06:00:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Sydney FC",
+      "deplasman": "Melbourne Victory",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "jpn.1|401877511",
+      "tarih": "2026-12-06T06:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Gamba Osaka",
+      "deplasman": "Yokohama F. Marinos",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "jpn.1|401877512",
+      "tarih": "2026-12-06T07:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Machida Zelvia",
+      "deplasman": "Fagiano Okayama",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "jpn.1|401877521",
+      "tarih": "2026-12-06T07:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Kashiwa Reysol",
+      "deplasman": "Avispa Fukuoka",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "chi.1|401850715",
+      "tarih": "2026-12-06T21:00:00+00:00",
+      "lig_kodu": "chi.1",
+      "ev_sahibi": "La Serena",
+      "deplasman": "Audax Italiano",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
     }
   ]
 }
