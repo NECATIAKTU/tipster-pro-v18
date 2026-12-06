@@ -11519,14 +11519,511 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2026-12-13|PAZAR|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "donem": "PAZAR",
+      "baslangic": "2026-12-13",
+      "bitis": "2026-12-13",
+      "kilit": "2026-12-06T11:29:18.314296+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "jpn.1|401877505",
+          "mac": "Sanfrecce Hiroshima - Kashima Antlers",
+          "lig": "Japonya J1 League",
+          "tarih": "2026-12-13T05:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 90.9,
+          "kaynak_kilit": "2026-12-06T11:28:54.590886+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_puani": 92.61,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.55,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.8,
+                "yedigi": 1.1,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 60.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.37,
+                "iki_takim_gol": 30.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 2.18,
+                "yedigi": 1.09,
+                "ust_frekansi": 81.8,
+                "gol_atamama": 18.2,
+                "gol_yememe": 54.5,
+                "puan_ort": 1.91,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.76,
+                "iki_takim_gol": 36.4,
+                "golsuz_mac": 9.1
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.6,
+                "ust_frekansi": 100,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.47,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.9,
+                "yedigi": 1.6,
+                "ust_frekansi": 100,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.57,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.82,
+                "yedigi": 1.64,
+                "ust_frekansi": 100,
+                "gol_atamama": 9.1,
+                "gol_yememe": 18.2,
+                "puan_ort": 1.18,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.5,
+                "iki_takim_gol": 72.7,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-06T11:29:18.314296+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "ned.1|401875514",
+          "mac": "PSV Eindhoven - Telstar",
+          "lig": "Hollanda Eredivisie",
+          "tarih": "2026-12-13T11:15:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 82.1,
+          "kaynak_kilit": "2026-12-06T11:28:54.590886+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_puani": 85.16,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 4.4,
+                "yedigi": 0.8,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 40.0,
+                "puan_ort": 3,
+                "medyan_toplam": 5,
+                "toplam_gol_std": 1.6,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 3.2,
+                "yedigi": 1.1,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 30.0,
+                "puan_ort": 2.2,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.73,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 10,
+                "attigi": 3.2,
+                "yedigi": 1.1,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 30.0,
+                "puan_ort": 2.2,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.73,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.74,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 1.9,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 30.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 0.7,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 2.2,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.36,
+                "yedigi": 1.82,
+                "ust_frekansi": 63.6,
+                "gol_atamama": 36.4,
+                "gol_yememe": 9.1,
+                "puan_ort": 0.64,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 2.21,
+                "iki_takim_gol": 63.6,
+                "golsuz_mac": 9.1
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-06T11:29:18.314296+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-13|PAZAR|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "donem": "PAZAR",
+      "baslangic": "2026-12-13",
+      "bitis": "2026-12-13",
+      "kilit": "2026-12-06T11:29:18.314296+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "jpn.1|401877505",
+          "mac": "Sanfrecce Hiroshima - Kashima Antlers",
+          "lig": "Japonya J1 League",
+          "tarih": "2026-12-13T05:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 76.4,
+          "kaynak_kilit": "2026-12-06T11:29:14.299040+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_puani": 75.06,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.55,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.8,
+                "yedigi": 1.1,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 60.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.37,
+                "iki_takim_gol": 30.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 2.18,
+                "yedigi": 1.09,
+                "ust_frekansi": 72.7,
+                "gol_atamama": 18.2,
+                "gol_yememe": 54.5,
+                "puan_ort": 1.91,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.76,
+                "iki_takim_gol": 36.4,
+                "golsuz_mac": 9.1
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.6,
+                "ust_frekansi": 40.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.47,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.9,
+                "yedigi": 1.6,
+                "ust_frekansi": 50.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.57,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.82,
+                "yedigi": 1.64,
+                "ust_frekansi": 54.5,
+                "gol_atamama": 9.1,
+                "gol_yememe": 18.2,
+                "puan_ort": 1.18,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.5,
+                "iki_takim_gol": 72.7,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-06T11:29:18.314296+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-13|PAZAR|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "donem": "PAZAR",
+      "baslangic": "2026-12-13",
+      "bitis": "2026-12-13",
+      "kilit": "2026-12-06T11:29:18.314296+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "jpn.1|401877505",
+          "mac": "Sanfrecce Hiroshima - Kashima Antlers",
+          "lig": "Japonya J1 League",
+          "tarih": "2026-12-13T05:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 76.4,
+          "kaynak_kilit": "2026-12-06T11:29:14.299040+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_puani": 75.06,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.55,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.8,
+                "yedigi": 1.1,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 60.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.37,
+                "iki_takim_gol": 30.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 2.18,
+                "yedigi": 1.09,
+                "ust_frekansi": 72.7,
+                "gol_atamama": 18.2,
+                "gol_yememe": 54.5,
+                "puan_ort": 1.91,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.76,
+                "iki_takim_gol": 36.4,
+                "golsuz_mac": 9.1
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.6,
+                "ust_frekansi": 40.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.47,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.9,
+                "yedigi": 1.6,
+                "ust_frekansi": 50.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.57,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.82,
+                "yedigi": 1.64,
+                "ust_frekansi": 54.5,
+                "gol_atamama": 9.1,
+                "gol_yememe": 18.2,
+                "puan_ort": 1.18,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.5,
+                "iki_takim_gol": 72.7,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-06T11:29:18.314296+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2026-12-05T23:24:12.355289+00:00",
+  "guncelleme": "2026-12-06T11:29:18.314296+00:00",
   "saglik": [
     "2026-12-06|PAZAR|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-06|PAZAR|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|PUSULA X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|ATLAS X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|MATRIX X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|TEMPO X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|MERSIN LAB: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|TOP ELIT: 1/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|YILDIZ TAHMIN: 1/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-13|PAZAR|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-07|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-07|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-10|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
@@ -11535,7 +12032,7 @@
   "sayaclar": {
     "DOGRU": 16,
     "YANLIS": 6,
-    "BEKLIYOR": 76
+    "BEKLIYOR": 80
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
