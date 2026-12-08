@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-06T11:29:13.085131+00:00",
+  "guncelleme_utc": "2026-12-08T15:07:11.562282+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -1711,6 +1711,316 @@
       "cizgi": "3.5",
       "yuzde": 50.1,
       "kilit": "2026-12-06T11:29:13.085131+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ger.3|dvm-ol-84911",
+      "lig": "Almanya 3. Liga",
+      "mac": "FC Ingolstadt 04 - Fortuna Köln",
+      "tarih": "2026-12-13T15:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.1,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "bel.1|401878918",
+      "lig": "Belcika Pro League",
+      "mac": "Club Brugge - KVC Westerlo",
+      "tarih": "2026-12-13T15:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "por.1|401885370",
+      "lig": "Portekiz Primeira Liga",
+      "mac": "Moreirense - FC Famalicao",
+      "tarih": "2026-12-13T15:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ksa.1|401900851",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Hazem - Al Qadsiah",
+      "tarih": "2026-12-15T14:50:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ita.1|401874761",
+      "lig": "Italya Serie A",
+      "mac": "Parma - Fiorentina",
+      "tarih": "2026-12-13T17:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.6,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "esp.1|401882769",
+      "lig": "Ispanya La Liga",
+      "mac": "Real Madrid - Osasuna",
+      "tarih": "2026-12-13T20:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.2,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "per.1|401936453",
+      "lig": "Peru Liga 1",
+      "mac": "Alianza Lima - Universitario",
+      "tarih": "2026-12-13T22:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.1,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "nor.1|401843510",
+      "lig": "Norvec Eliteserien",
+      "mac": "Viking FK - Hamarkameratene",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 88.7,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "nor.1|401843509",
+      "lig": "Norvec Eliteserien",
+      "mac": "Fredrikstad - Molde",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 84.7,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "nor.1|401843511",
+      "lig": "Norvec Eliteserien",
+      "mac": "Rosenborg - KFUM Oslo",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 83.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ger.3|dvm-ol-84911",
+      "lig": "Almanya 3. Liga",
+      "mac": "FC Ingolstadt 04 - Fortuna Köln",
+      "tarih": "2026-12-13T15:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "bel.1|401878918",
+      "lig": "Belcika Pro League",
+      "mac": "Club Brugge - KVC Westerlo",
+      "tarih": "2026-12-13T15:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.8,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "por.1|401885370",
+      "lig": "Portekiz Primeira Liga",
+      "mac": "Moreirense - FC Famalicao",
+      "tarih": "2026-12-13T15:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.8,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ksa.1|401900851",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Hazem - Al Qadsiah",
+      "tarih": "2026-12-15T14:50:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.8,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ita.1|401874761",
+      "lig": "Italya Serie A",
+      "mac": "Parma - Fiorentina",
+      "tarih": "2026-12-13T17:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.2,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843510",
+      "lig": "Norvec Eliteserien",
+      "mac": "Viking FK - Hamarkameratene",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 75.5,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843509",
+      "lig": "Norvec Eliteserien",
+      "mac": "Fredrikstad - Molde",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 68.9,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843511",
+      "lig": "Norvec Eliteserien",
+      "mac": "Rosenborg - KFUM Oslo",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 66.3,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843512",
+      "lig": "Norvec Eliteserien",
+      "mac": "Sandefjord - Vålerenga",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 63.4,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875518",
+      "lig": "Hollanda Eredivisie",
+      "mac": "FC Groningen - Feyenoord Rotterdam",
+      "tarih": "2026-12-13T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 61.2,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401875828",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "FC Emmen - Helmond Sport",
+      "tarih": "2026-12-14T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 59.4,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "eng.1|401879208",
+      "lig": "Ingiltere Premier League",
+      "mac": "Coventry City - Aston Villa",
+      "tarih": "2026-12-13T16:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.7,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ger.1|401884702",
+      "lig": "Almanya Bundesliga",
+      "mac": "Werder Bremen - Bayer Leverkusen",
+      "tarih": "2026-12-13T18:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.7,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "sco.1|401878311",
+      "lig": "Iskocya Premiership",
+      "mac": "Heart of Midlothian - Motherwell",
+      "tarih": "2026-12-13T15:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.5,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843508",
+      "lig": "Norvec Eliteserien",
+      "mac": "SK Brann - Aalesund",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.5,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "tur.1|401888225",
+      "lig": "Turkiye Super Lig",
+      "mac": "Caykur Rizespor - Istanbul Basaksehir",
+      "tarih": "2026-12-13T13:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.4,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843507",
+      "lig": "Norvec Eliteserien",
+      "mac": "Bodo/Glimt - Sarpsborg FK",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.2,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "aut.1|401881731",
+      "lig": "Avusturya Bundesliga",
+      "mac": "RB Salzburg - Wolfsberger",
+      "tarih": "2026-12-13T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 56.1,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ita.1|401875032",
+      "lig": "Italya Serie A",
+      "mac": "Atalanta - Genoa",
+      "tarih": "2026-12-14T17:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 55.3,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843514",
+      "lig": "Norvec Eliteserien",
+      "mac": "Lillestrom - Tromso",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 54.8,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "nor.1|401843513",
+      "lig": "Norvec Eliteserien",
+      "mac": "IK Start - Kristiansund BK",
+      "tarih": "2026-12-13T16:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 53.0,
+      "kilit": "2026-12-08T15:07:11.562282+00:00"
     }
   ]
 }
