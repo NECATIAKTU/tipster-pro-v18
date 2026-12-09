@@ -286,16 +286,23 @@ def run(
         "coverage": deep_report["global"],
         "engines": deep_report["engines"],
     }
-    if backtest:
-        reports["backtest.json"] = (
-            run_backtest(history)
+     if backtest:
+        reports["backtest.json"] = run_backtest(
+            history,
+            parameters={},
         )
+
         reports["decision_backtest.json"] = (
             run_decision_backtest(history)
         )
+
     if optimize:
         reports["optimization.json"] = (
-            run_optimization(history)
+            run_optimization(
+                history,
+                active={},
+                baseline=reports.get("backtest.json"),
+            )
         )
 
     health["engines"] = results[
