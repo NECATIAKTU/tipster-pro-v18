@@ -909,6 +909,125 @@ async function openEngineReport(name) {
     }
 }
 
+function renderPerformanceCenter(data) {
+    const root = $("content");
+    root.replaceChildren();
+
+    const labels = {
+        daily: "GÜNLÜK",
+        weekly: "HAFTALIK",
+        monthly: "AYLIK",
+        all_time: "TÜM ZAMANLAR"
+    };
+
+    const menu = element("div");
+    root.appendChild(menu);
+
+    const body = element("div");
+    root.appendChild(body);
+
+    function draw(period) {
+        body.replaceChildren();
+
+        body.appendChild(
+            element("h3", labels[period])
+        );
+
+        for (const [engine] of ENGINES) {
+            const stats =
+                data.engines?.[engine]
+                ?.periods?.[period];
+
+            if (!stats) continue;
+
+            const card = element(
+                "div", null, "match-card"
+            );
+
+            card.style.padding = "15px";
+            card.style.marginTop = "12px";
+            card.style.border =
+                "1px solid #65532b";
+            card.style.borderRadius = "12px";
+
+            card.appendChild(
+                element("h3", engine)
+            );
+
+            function add(text) {
+                card.appendChild(
+                    element("p", text)
+                );
+            }
+
+            function percent(value) {
+                return value == null
+                    ? "—"
+                    : "%" + value;
+            }
+
+            function results(title, row) {
+                if (!row) return;
+
+                add(title);
+                add("Doğru: " + row.correct
+                    + " | Yanlış: " + row.wrong
+                    + " | Bekleyen: " + row.pending);
+
+                add("Başarı: "
+                    + percent(row.accuracy));
+            }
+
+            add("Toplam tahmin: "
+                + stats.prediction_count);
+
+            results("TAM SKOR", stats.score);
+
+            add("GOL GERÇEKLEŞME ORANLARI");
+
+            for (const line of LINES) {
+                const row =
+                    stats.goal_outcomes?.[
+                        String(line)
+                    ];
+
+                if (!row) continue;
+
+                add(line + " ÜST: "
+                    + percent(row.accuracy)
+                    + " | Sonuçlanan: "
+                    + row.completed);
+            }
+
+            add("TOP LİSTELERİ");
+
+            for (const [name, row] of
+                Object.entries(
+                    stats.top_lists || {}
+                )) {
+                results(name, row);
+            }
+
+            add("Brier hata puanı: "
+                + (stats.brier ?? "—"));
+
+            body.appendChild(card);
+        }
+    }
+
+    for (const [key, title] of
+        Object.entries(labels)) {
+        makeButton(
+            menu,
+            title,
+            () => draw(key)
+        );
+    }
+
+    draw("daily");
+}
+
+
 async function openAcademy(title, name) {
     currentEngine = null;
 
@@ -924,7 +1043,10 @@ async function openAcademy(title, name) {
         );
 
         if (id !== requestId) return;
-
+        if (name === "performance_center") {
+            renderPerformanceCenter(data);
+            return;
+        }
         if (name === "score_league") {
             showObject({
                 common_matches: data.common_matches,
