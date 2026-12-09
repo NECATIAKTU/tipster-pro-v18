@@ -1024,6 +1024,116 @@ function renderPerformanceCenter(data) {
         );
     }
 
+    const dateBox = element("div");
+    menu.appendChild(dateBox);
+
+    dateBox.style.margin = "16px 0";
+
+    function dateInput(title) {
+        const label = element("label", title);
+        const input = element("input");
+
+        input.type = "date";
+        input.style.width = "100%";
+        input.style.margin = "8px 0";
+        input.style.padding = "12px";
+        input.style.background = "#171717";
+        input.style.color = "#e4c04d";
+        input.style.border = "1px solid #65532b";
+        input.style.borderRadius = "8px";
+
+        label.appendChild(input);
+        dateBox.appendChild(label);
+
+        return input;
+    }
+
+    const startDate = dateInput(
+        "Başlangıç tarihi"
+    );
+
+    const endDate = dateInput(
+        "Bitiş tarihi"
+    );
+
+    makeButton(
+        dateBox,
+        "TARİH ARALIĞINI GÖSTER",
+        () => {
+            const start = startDate.value;
+            const end = endDate.value;
+
+            if (!start || !end || start > end) {
+                alert("Geçerli tarih aralığı seçiniz.");
+                return;
+            }
+
+            body.replaceChildren();
+
+            body.appendChild(
+                element("h3", start + " / " + end)
+            );
+
+            for (const [engine] of ENGINES) {
+                const history =
+                    data.engines?.[engine]
+                    ?.daily_history || {};
+
+                const days = Object.entries(history)
+                    .filter(([day]) =>
+                        day >= start && day <= end
+                    );
+
+                let correct = 0;
+                let wrong = 0;
+                let pending = 0;
+
+                for (const [, stats] of days) {
+                    correct += stats.score?.correct || 0;
+                    wrong += stats.score?.wrong || 0;
+                    pending += stats.score?.pending || 0;
+                }
+
+                const completed = correct + wrong;
+
+                const accuracy = completed
+                    ? "%" + (
+                        100 * correct / completed
+                    ).toFixed(2)
+                    : "—";
+
+                const card = element(
+                    "div", null, "match-card"
+                );
+
+                card.style.padding = "15px";
+                card.style.marginTop = "12px";
+                card.style.border =
+                    "1px solid #65532b";
+                card.style.borderRadius = "12px";
+
+                for (const text of [
+                    engine,
+                    "TAM SKOR PERFORMANSI",
+                    "Toplam: " + (
+                        completed + pending
+                    ),
+                    "Doğru: " + correct,
+                    "Yanlış: " + wrong,
+                    "Bekleyen: " + pending,
+                    "Başarı: " + accuracy
+                ]) {
+                    card.appendChild(
+                        element("p", text)
+                    );
+                }
+
+                body.appendChild(card);
+            }
+        }
+    );
+
+
     draw("daily");
 }
 
