@@ -603,6 +603,24 @@ jobs:
             --input "$RUNNER_TEMP/derin_veri_v3_raporu.json" \
             --output site/derin_veri_ortak.json
 
+      - name: OLYMPUS LAB panel aktarimi
+        run: |
+          set -euo pipefail
+
+          cp olympus.html site/
+
+          mkdir -p site/olympus_lab/reports
+
+          if [ -d olympus_lab/reports ]; then
+            find olympus_lab/reports \
+              -maxdepth 1 \
+              -type f \
+              -name '*.json' \
+              -exec cp {} site/olympus_lab/reports/ \;
+          else
+            echo "OLYMPUS raporlari henuz uretilmedi"
+          fi
+
 
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
