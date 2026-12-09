@@ -5,6 +5,10 @@ from collections import Counter
 from datetime import datetime, date, timezone
 
 from .config import DATA_BANK
+from .data_bridge import (
+    read_live_fixtures,
+    merge_fixtures,
+)
 from dunya_veri_merkezi.dogrulama import (
     normalize,
     tarih_dogrula,
@@ -161,7 +165,26 @@ def load_data(path=DATA_BANK, now=None):
             else:
                 fixtures.append(record)
                 counts["fixtures"] += 1
+    live_rows, bridge_report = read_live_fixtures(
+        now=now
+    )
 
+    fixtures, merge_report = merge_fixtures(
+        fixtures,
+        live_rows,
+        history,
+        blocked=blocked,
+    )
+
+    for counts in leagues.values():
+        counts["fixtures"] = 0
+
+    for row in fixtures:
+        counts = leagues.setdefault(
+            row["league"],
+            {"history": 0, "fixtures": 0},
+        )
+        counts["fixtures"] += 1
     history.sort(key=lambda m: (m["date"], m["id"]))
     fixtures.sort(key=lambda m: m["kickoff"])
 
@@ -175,6 +198,8 @@ def load_data(path=DATA_BANK, now=None):
             "leagues": leagues,
             "rejected": dict(rejected),
             "bank_updated": bank.get("guncelleme"),
+            "live_bridge": bridge_report,
+            "fixture_merge": merge_report,
             "read_only": True,
         },
     }
