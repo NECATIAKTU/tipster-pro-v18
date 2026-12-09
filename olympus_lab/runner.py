@@ -1,5 +1,6 @@
-"""OLYMPUS LAB - Independent main runner."""
+"""OLYMPUS LAB - Integrated main runner."""
 
+import argparse
 import json
 import os
 import tempfile
@@ -35,6 +36,17 @@ from .top_archive import (
 from .score_center import build_score_center
 from .arena import build_arena
 from .math_dna import build_math_dna
+from .consistency import build_consistency
+
+from .champions_archive import (
+    load_champions,
+    save_champions,
+    archive_champions,
+    build_champions_report,
+)
+
+from .backtest import run_backtest
+from .optimizer import run_optimization
 
 
 def save_report(name, data):
@@ -59,6 +71,9 @@ def save_report(name, data):
                 allow_nan=False,
             )
 
+            f.flush()
+            os.fsync(f.fileno())
+
         os.replace(
             temporary,
             REPORT_DIR / name,
@@ -69,11 +84,14 @@ def save_report(name, data):
             os.unlink(temporary)
 
 
-def run():
+def run(
+    backtest=False,
+    optimize=False,
+    dry_run=True,
+):
     now = datetime.now(timezone.utc)
 
     data = load_data(now=now)
-
     health = health_report(data)
 
     if health["status"] == "CRITICAL":
@@ -100,13 +118,41 @@ def run():
         learning_state=learning["state"],
     )
 
+    for result in results["matches"]:
+        chaos = result["predictions"].get(
+            "CHAOS X", {}
+        )
+
+        profile = chaos.get(
+            "diagnostics", {}
+        ).get("fixture_profile")
+
+        if profile:
+            for prediction in (
+                result["predictions"].values()
+            ):
+                prediction.setdefault(
+                    "diagnostics", {}
+                )["fixture_profile"] = profile
+
     locked = lock_predictions(
         archive,
         results["matches"],
     )
 
+    active_ids = {
+        fixture["id"]
+        for fixture in fixtures
+    }
+
+    active_archive = {
+        key: record
+        for key, record in archive.items()
+        if record["match_id"] in active_ids
+    }
+
     top_lists = build_top_lists(
-        archive,
+        active_archive,
         now=datetime.now(timezone.utc),
     )
 
@@ -122,12 +168,47 @@ def run():
         archive,
     )
 
+    mythology = build_mythology_league(
+        archive
+    )
+
+    champions = load_champions()
+
+    archive_champions(
+        champions,
+        mythology,
+    )
+
+    consistency = build_consistency(
+        archive
+    )
+
+    scores = build_score_center(
+        archive
+    )
+
+    active_scores = build_score_center(
+        active_archive
+    )
+
+    for engine, section in (
+        scores["engines"].items()
+    ):
+        section["daily_scores"] = (
+            active_scores["engines"][engine]
+            ["daily_scores"]
+        )
+
+        section.pop("weekly_scores", None)
+        section.pop("top5_scores", None)
+        section.pop("top10_scores", None)
+
     reports = {
         "performance.json":
             build_performance(archive),
 
         "mythology_league.json":
-            build_mythology_league(archive),
+            mythology,
 
         "calibration.json":
             build_calibration(archive),
@@ -142,7 +223,7 @@ def run():
             top_history,
 
         "score_center.json":
-            build_score_center(archive),
+            scores,
 
         "arena.json":
             build_arena(archive),
@@ -152,7 +233,25 @@ def run():
 
         "learning.json":
             learning,
+
+        "consistency.json":
+            consistency,
+
+        "champions.json":
+            build_champions_report(
+                champions
+            ),
     }
+
+    if backtest:
+        reports["backtest.json"] = (
+            run_backtest(history)
+        )
+
+    if optimize:
+        reports["optimization.json"] = (
+            run_optimization(history)
+        )
 
     health["engines"] = results[
         "engine_summary"
@@ -174,7 +273,36 @@ def run():
         "failed_matches"
     ]
 
+    health["match_errors"] = [
+        {
+            "match_id": r["match"]["id"],
+            "errors": r["errors"],
+        }
+        for r in results["matches"]
+        if r["errors"]
+    ]
+
+    health["consistency_errors"] = sum(
+        r["invalid"]
+        for r in consistency["engines"].values()
+    )
+
+    if (
+        health["failed_matches"]
+        or health["partial_matches"]
+        or health["consistency_errors"]
+        or learning["errors"]
+    ):
+        health["status"] = "WARNING"
+
+    elif (
+        fixtures
+        and health["status"] == "DATA_OK"
+    ):
+        health["status"] = "PILOT_OK"
+
     health["production_ready"] = False
+    health["dry_run"] = dry_run
 
     reports["health.json"] = health
 
@@ -190,23 +318,56 @@ def run():
         "engine_summary": results[
             "engine_summary"
         ],
+        "health_status": health["status"],
         "production_ready": False,
+        "dry_run": dry_run,
     }
 
     reports["summary.json"] = summary
 
-    save_archive(archive)
-    save_top_archive(top_history)
+    for report in reports.values():
+        json.dumps(
+            report,
+            allow_nan=False,
+        )
 
-    for name, report in reports.items():
-        save_report(name, report)
+    if not dry_run:
+        save_archive(archive)
+        save_top_archive(top_history)
+        save_champions(champions)
+
+        for name, report in reports.items():
+            save_report(name, report)
 
     return summary
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--backtest",
+        action="store_true",
+    )
+
+    parser.add_argument(
+        "--optimize",
+        action="store_true",
+    )
+
+    parser.add_argument(
+        "--write",
+        action="store_true",
+    )
+
+    args = parser.parse_args()
+
     print(json.dumps(
-        run(),
+        run(
+            backtest=args.backtest,
+            optimize=args.optimize,
+            dry_run=not args.write,
+        ),
         ensure_ascii=False,
         indent=2,
     ))
