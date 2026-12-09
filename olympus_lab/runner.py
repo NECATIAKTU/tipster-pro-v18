@@ -1,3 +1,4 @@
+
 """OLYMPUS LAB - Integrated main runner."""
 
 import argparse
@@ -41,6 +42,7 @@ from .consistency import build_consistency
 from .independence import build_independence
 from .deep_audit import build_deep_audit
 from .decision_engine import build_decision_report
+
 from .champions_archive import (
     load_champions,
     save_champions,
@@ -207,14 +209,18 @@ def run(
         section.pop("top5_scores", None)
         section.pop("top10_scores", None)
 
+    arena = build_arena(archive)
+
     reports = {
         "performance.json":
             build_performance(archive),
+
         "performance_center.json":
             build_performance_center(
                 archive,
                 top_history,
             ),
+
         "mythology_league.json":
             mythology,
 
@@ -234,16 +240,20 @@ def run(
             scores,
 
         "arena.json":
-            build_arena(archive),
+            arena,
+
         "independence.json":
             build_independence(
-                build_arena(archive),
+                arena,
                 top_lists,
             ),
+
         "deep_audit.json":
             build_deep_audit(results),
+
         "decision_engine.json":
             build_decision_report(results),
+
         "math_dna.json":
             build_math_dna(),
 
@@ -258,6 +268,7 @@ def run(
                 champions
             ),
     }
+
     deep_report = reports["deep_audit.json"]
 
     for engine in reports["math_dna.json"]["engines"]:
@@ -286,7 +297,8 @@ def run(
         "coverage": deep_report["global"],
         "engines": deep_report["engines"],
     }
-     if backtest:
+
+    if backtest:
         reports["backtest.json"] = run_backtest(
             history,
             parameters={},
@@ -301,7 +313,9 @@ def run(
             run_optimization(
                 history,
                 active={},
-                baseline=reports.get("backtest.json"),
+                baseline=reports.get(
+                    "backtest.json"
+                ),
             )
         )
 
