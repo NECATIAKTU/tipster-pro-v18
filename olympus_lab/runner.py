@@ -48,6 +48,7 @@ from .champions_archive import (
 )
 
 from .backtest import run_backtest
+from .decision_backtest import run_decision_backtest
 from .optimizer import run_optimization
 
 
@@ -284,7 +285,9 @@ def run(
         reports["backtest.json"] = (
             run_backtest(history)
         )
-
+        reports["decision_backtest.json"] = (
+            run_decision_backtest(history)
+        )
     if optimize:
         reports["optimization.json"] = (
             run_optimization(history)
