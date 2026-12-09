@@ -9,6 +9,7 @@ from .data_bridge import (
     read_live_fixtures,
     merge_fixtures,
 )
+from .history_bridge import merge_history
 from dunya_veri_merkezi.dogrulama import (
     normalize,
     tarih_dogrula,
@@ -168,7 +169,22 @@ def load_data(path=DATA_BANK, now=None):
     live_rows, bridge_report = read_live_fixtures(
         now=now
     )
+    history, history_report = merge_history(
+        history,
+        fixtures + live_rows,
+        blocked=blocked,
+        now=now,
+    )
 
+    for counts in leagues.values():
+        counts["history"] = 0
+
+    for row in history:
+        counts = leagues.setdefault(
+            row["league"],
+            {"history": 0, "fixtures": 0},
+        )
+        counts["history"] += 1
     fixtures, merge_report = merge_fixtures(
         fixtures,
         live_rows,
@@ -200,6 +216,7 @@ def load_data(path=DATA_BANK, now=None):
             "bank_updated": bank.get("guncelleme"),
             "live_bridge": bridge_report,
             "fixture_merge": merge_report,
+            "history_bridge": history_report,
             "read_only": True,
         },
     }
