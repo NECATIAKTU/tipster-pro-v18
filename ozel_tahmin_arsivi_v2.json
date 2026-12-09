@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-08T15:07:11.562282+00:00",
+  "guncelleme_utc": "2026-12-09T01:19:25.928183+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -2021,6 +2021,56 @@
       "cizgi": "3.5",
       "yuzde": 53.0,
       "kilit": "2026-12-08T15:07:11.562282+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ksa.1|401900854",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Ahli - Al Ettifaq",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.2,
+      "kilit": "2026-12-09T01:19:25.928183+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "eng.5|401889241",
+      "lig": "Ingiltere National League",
+      "mac": "Barrow - Forest Green Rovers",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.4,
+      "kilit": "2026-12-09T01:19:25.928183+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ksa.1|401900854",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Ahli - Al Ettifaq",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.2,
+      "kilit": "2026-12-09T01:19:25.928183+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "eng.5|401889241",
+      "lig": "Ingiltere National League",
+      "mac": "Barrow - Forest Green Rovers",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 62.9,
+      "kilit": "2026-12-09T01:19:25.928183+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401876062",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "FC Volendam - FC Eindhoven",
+      "tarih": "2026-12-14T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.8,
+      "kilit": "2026-12-09T01:19:25.928183+00:00"
     }
   ]
 }
