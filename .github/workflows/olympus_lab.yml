@@ -1,0 +1,130 @@
+name: OLYMPUS LAB
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: olympus-lab
+  cancel-in-progress: false
+
+jobs:
+  olympus:
+    name: OLYMPUS LAB System
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Python syntax control
+        run: python -m compileall -q olympus_lab
+
+      - name: OLYMPUS system integration test
+        run: |
+          python -m olympus_lab.system_test
+
+      - name: Generate OLYMPUS pilot predictions
+        run: |
+          python -m olympus_lab.runner --write
+
+      - name: Verify generated reports
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("olympus_lab/reports")
+
+          required = [
+              "summary.json",
+              "health.json",
+              "performance.json",
+              "mythology_league.json",
+              "calibration.json",
+              "error_lab.json",
+              "top_lists.json",
+              "top_archive.json",
+              "score_center.json",
+              "arena.json",
+              "math_dna.json",
+              "learning.json",
+              "consistency.json",
+              "champions.json",
+          ]
+
+          for name in required:
+              path = root / name
+
+              if not path.is_file():
+                  raise RuntimeError(
+                      f"Missing report: {name}"
+                  )
+
+              with path.open(
+                  encoding="utf-8"
+              ) as file:
+                  json.load(file)
+
+          health = json.loads(
+              (root / "health.json").read_text(
+                  encoding="utf-8"
+              )
+          )
+
+          if health.get("status") in (
+              "CRITICAL", "NOT_READY"
+          ):
+              raise RuntimeError(
+                  "OLYMPUS health failure"
+              )
+
+          if health.get("failed_matches", 0):
+              raise RuntimeError(
+                  "Failed matches detected"
+              )
+
+          if health.get("partial_matches", 0):
+              raise RuntimeError(
+                  "Incomplete engine predictions"
+              )
+
+          if health.get("consistency_errors", 0):
+              raise RuntimeError(
+                  "Mathematical consistency failure"
+              )
+
+          print("OLYMPUS reports verified")
+          PY
+
+      - name: Save OLYMPUS data only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for folder in archive state reports; do
+            if [ -d "olympus_lab/$folder" ]; then
+              git add -- "olympus_lab/$folder"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "No OLYMPUS changes"
+            exit 0
+          fi
+
+          git diff --cached --name-only
+
+          git commit -m "Update OLYMPUS LAB pilot reports"
+
+          git push
