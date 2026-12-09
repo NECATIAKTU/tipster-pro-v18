@@ -1,0 +1,124 @@
+{
+  "center": "MATEMATIK TUTARLILIK LIGI",
+  "engines": {
+    "ZEUS X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 669,
+        "3": 180,
+        "1": 41
+      },
+      "average_expected_goals": 3.1164,
+      "errors": [],
+      "status": "HEALTHY"
+    },
+    "ATHENA X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 601,
+        "3": 237,
+        "1": 46,
+        "4": 6
+      },
+      "average_expected_goals": 3.1805,
+      "errors": [],
+      "status": "HEALTHY"
+    },
+    "APOLLO X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 672,
+        "3": 145,
+        "1": 72,
+        "0": 1
+      },
+      "average_expected_goals": 3.1921,
+      "errors": [],
+      "status": "HEALTHY"
+    },
+    "ODIN X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 729,
+        "3": 137,
+        "1": 24
+      },
+      "average_expected_goals": 3.1921,
+      "errors": [],
+      "status": "HEALTHY"
+    },
+    "HADES X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 685,
+        "3": 129,
+        "1": 74,
+        "0": 2
+      },
+      "average_expected_goals": 3.133,
+      "errors": [],
+      "status": "HEALTHY"
+    },
+    "CHAOS X": {
+      "checked": 890,
+      "valid": 890,
+      "invalid": 0,
+      "consistency_rate": 100.0,
+      "score_goal_distribution": {
+        "2": 682,
+        "3": 160,
+        "1": 48
+      },
+      "average_expected_goals": 3.1628,
+      "errors": [],
+      "status": "HEALTHY"
+    }
+  },
+  "ranking": [
+    {
+      "engine": "ZEUS X",
+      "consistency": 100.0,
+      "checked": 890
+    },
+    {
+      "engine": "ATHENA X",
+      "consistency": 100.0,
+      "checked": 890
+    },
+    {
+      "engine": "APOLLO X",
+      "consistency": 100.0,
+      "checked": 890
+    },
+    {
+      "engine": "ODIN X",
+      "consistency": 100.0,
+      "checked": 890
+    },
+    {
+      "engine": "HADES X",
+      "consistency": 100.0,
+      "checked": 890
+    },
+    {
+      "engine": "CHAOS X",
+      "consistency": 100.0,
+      "checked": 890
+    }
+  ]
+}

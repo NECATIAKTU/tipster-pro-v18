@@ -1,0 +1,185 @@
+{
+  "laboratory": "OLYMPUS LAB",
+  "center": "MATEMATIK DNA",
+  "engine_count": 6,
+  "engines": [
+    {
+      "engine": "ZEUS X",
+      "version": "1.0.0",
+      "family": "Statistical Probability",
+      "method": "Shrinkage + Poisson",
+      "formula": "lambda = A^w * D^(1-w)",
+      "focus": "Hucum ve savunma dengesi",
+      "default_parameters": {
+        "prior_strength": 5.0,
+        "venue_weight": 0.55,
+        "attack_weight": 0.5
+      },
+      "active_parameters": {
+        "prior_strength": 5.0,
+        "venue_weight": 0.55,
+        "attack_weight": 0.5
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": false,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    },
+    {
+      "engine": "ATHENA X",
+      "version": "1.1.0",
+      "family": "Relative Team Strength",
+      "method": "Relative Strength + Poisson + xG/xGA",
+      "formula": "lambda = (1-w)*L*A*D + w*xG",
+      "focus": "Takim gucu, saha avantaji ve xG/xGA",
+      "default_parameters": {
+        "prior_strength": 8.0,
+        "venue_weight": 0.65,
+        "form_weight": 0.25,
+        "xg_weight": 0.4
+      },
+      "active_parameters": {
+        "prior_strength": 8.0,
+        "venue_weight": 0.65,
+        "form_weight": 0.25,
+        "xg_weight": 0.4
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": true,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    },
+    {
+      "engine": "APOLLO X",
+      "version": "1.0.0",
+      "family": "Adaptive Goal Distribution",
+      "method": "Negative Binomial / Poisson",
+      "formula": "Var(G) = mu + alpha * mu^2",
+      "focus": "Gol dagilimi ve varyans",
+      "default_parameters": {
+        "prior_strength": 6.0,
+        "variance_weight": 0.5
+      },
+      "active_parameters": {
+        "prior_strength": 6.0,
+        "variance_weight": 0.5
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": false,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    },
+    {
+      "engine": "ODIN X",
+      "version": "1.0.0",
+      "family": "Bayesian Mathematics",
+      "method": "Gamma-Poisson Predictive",
+      "formula": "E(lambda) = alpha / beta",
+      "focus": "Belirsizlik ve Bayes analizi",
+      "default_parameters": {
+        "prior_strength": 7.0,
+        "venue_weight": 0.7
+      },
+      "active_parameters": {
+        "prior_strength": 7.0,
+        "venue_weight": 0.7
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": false,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    },
+    {
+      "engine": "HADES X",
+      "version": "1.0.0",
+      "family": "Anomaly and Regime Analysis",
+      "method": "Poisson Mixture",
+      "formula": "P = 0.25L + 0.50N + 0.25H",
+      "focus": "Gol anomalileri ve rejim degisimi",
+      "default_parameters": {
+        "prior_strength": 6.0,
+        "sensitivity": 0.5
+      },
+      "active_parameters": {
+        "prior_strength": 6.0,
+        "sensitivity": 0.5
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": false,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    },
+    {
+      "engine": "CHAOS X",
+      "version": "1.0.0",
+      "family": "Adaptive Hybrid Intelligence",
+      "method": "Loss Weighted Ensemble",
+      "formula": "w_i = exp(-T * loss_i) / Z",
+      "focus": "Motorlarin ogrenilmis agirliklari",
+      "default_parameters": {
+        "temperature": 4.0
+      },
+      "active_parameters": {
+        "temperature": 4.0
+      },
+      "parameter_changes": {},
+      "modified": false,
+      "xg_supported": false,
+      "xg_connected": false,
+      "score_distribution": true,
+      "goal_lines": [
+        1.5,
+        2.5,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ]
+    }
+  ]
+}

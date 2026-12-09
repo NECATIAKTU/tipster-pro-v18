@@ -1,0 +1,4994 @@
+{
+  "ZEUS X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6769336716290743,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5902057597736304,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1096822921612697
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5762614505997302,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11209879640162251
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5711907580483494,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11244581268065348
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6769336716290743,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5902057597736304,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1096822921612697
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5762614505997302,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11209879640162251
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5711907580483494,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11244581268065348
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7247404195613595,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0905165541664651
+        },
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7189201701908278,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09015022070608247
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7109252954428763,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09270835599925581
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6863478900040364,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0917653036967036
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6813712528841869,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09491521518688446
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6810822769807908,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09345069101296767
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6795938104749216,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0925231914326235
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6769336716290743,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6660543502809895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09373253822597176
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6543157036152045,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09595141365544121
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6537525845971937,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09515044898729466
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6454832249752195,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09938722416460691
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6433251965550156,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0974237258875657
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6414305946611542,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10023275260915422
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6405627325773879,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0999501191761441
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6332517011261463,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09832418939436799
+        },
+        {
+          "match_id": "eng 2|2026-12-12|lincoln city fc|norwich city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Norwich City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6325723229945975,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10127791781236807
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6312834442986307,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09994329485335918
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6306303843860422,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10024049553268725
+        },
+        {
+          "match_id": "eng 1|2026-12-12|ipswich town fc|newcastle united fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Ipswich Town FC",
+          "away": "Newcastle United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6175021756818173,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10465384423730907
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7247404195613595,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0905165541664651
+        },
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7189201701908278,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09015022070608247
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7109252954428763,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09270835599925581
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6863478900040364,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0917653036967036
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6813712528841869,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09491521518688446
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6810822769807908,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09345069101296767
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6795938104749216,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0925231914326235
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6769336716290743,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6660543502809895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09373253822597176
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6543157036152045,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09595141365544121
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6537525845971937,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09515044898729466
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6454832249752195,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09938722416460691
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6433251965550156,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0974237258875657
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6414305946611542,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10023275260915422
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6405627325773879,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0999501191761441
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6332517011261463,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09832418939436799
+        },
+        {
+          "match_id": "eng 2|2026-12-12|lincoln city fc|norwich city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Norwich City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6325723229945975,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10127791781236807
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6312834442986307,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09994329485335918
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ZEUS X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6306303843860422,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10024049553268725
+        },
+        {
+          "match_id": "eng 1|2026-12-12|ipswich town fc|newcastle united fc",
+          "engine": "ZEUS X",
+          "league": "eng.1",
+          "home": "Ipswich Town FC",
+          "away": "Newcastle United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6175021756818173,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10465384423730907
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6769336716290743,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5902057597736304,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1096822921612697
+        }
+      ]
+    }
+  },
+  "ATHENA X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7364677121674603,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6024016179567016,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10732769900646548
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5963746461299527,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10820638233769815
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5734504830102899,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11216496732203919
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7364677121674603,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6024016179567016,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10732769900646548
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5963746461299527,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10820638233769815
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5734504830102899,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11216496732203919
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7622016073898293,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0847304851308242
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7419895740583076,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08753249493184756
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7364677121674603,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7309460319218996,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09059450019659943
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7290065463776495,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09095529438861524
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7203658947606061,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08302101563346763
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7151400718334756,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09006198742624259
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ATHENA X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7109522458994493,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09199438880277139
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7042264841898986,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09045992656360491
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6942153354548024,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08874539148222481
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6902345602333035,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0937221457848612
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6778514623240615,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09093844473296928
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6712046686093034,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09622523112835614
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ATHENA X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6604031475832423,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09635607226910135
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6580607495047469,
+          "score": [
+            2,
+            0
+          ],
+          "score_probability": 0.09888643517550273
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6493270346480975,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09787944760592093
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6426423689548432,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09666868864531979
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6408707114433567,
+          "score": [
+            2,
+            0
+          ],
+          "score_probability": 0.13236363519774752
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6362641393322936,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10108586476654206
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6332039279270336,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10028609628657673
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7622016073898293,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0847304851308242
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7419895740583076,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08753249493184756
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7364677121674603,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7309460319218996,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09059450019659943
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7290065463776495,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09095529438861524
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7203658947606061,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08302101563346763
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7151400718334756,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09006198742624259
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ATHENA X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7109522458994493,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09199438880277139
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7042264841898986,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09045992656360491
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6942153354548024,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08874539148222481
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6902345602333035,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0937221457848612
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6778514623240615,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09093844473296928
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6712046686093034,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09622523112835614
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ATHENA X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6604031475832423,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09635607226910135
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6580607495047469,
+          "score": [
+            2,
+            0
+          ],
+          "score_probability": 0.09888643517550273
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6493270346480975,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09787944760592093
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6426423689548432,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09666868864531979
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6408707114433567,
+          "score": [
+            2,
+            0
+          ],
+          "score_probability": 0.13236363519774752
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6362641393322936,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10108586476654206
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ATHENA X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6332039279270336,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10028609628657673
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7364677121674603,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6024016179567016,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10732769900646548
+        }
+      ]
+    }
+  },
+  "APOLLO X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6699896810004667,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6028019862705674,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10752306220966884
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5943931906803396,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10901300254995906
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5839688594468234,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10993112715447378
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6699896810004667,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6028019862705674,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10752306220966884
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5943931906803396,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10901300254995906
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5839688594468234,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10993112715447378
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7284998684581943,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08898311399091484
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7012334966087023,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0847725509777182
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6954037525912172,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08961928223283987
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6906976110428912,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0927681965557043
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6874145072282162,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0884998277078909
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6835341269726192,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09274074397046103
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6733493243799316,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09384698078092638
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6702552988885461,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09433863729780802
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6699896810004667,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6692328313507063,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09231786943514508
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6586171088440095,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09458652144820728
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6569306965611639,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09410426608730278
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6519054175604141,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09577749584645974
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6466329288914974,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09920176435178826
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|fc bayern munchen",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "FC Bayern München",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6445744748026825,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09607889069044495
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6436721213103073,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09893145767314623
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6327285850055895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09968946543778613
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6274857173051326,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0890951878950637
+        },
+        {
+          "match_id": "eng 1|2026-12-12|ipswich town fc|newcastle united fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Ipswich Town FC",
+          "away": "Newcastle United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6248192628755793,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1030986153461477
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6238279564643615,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.08843115714749777
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7284998684581943,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08898311399091484
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7012334966087023,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0847725509777182
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6954037525912172,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08961928223283987
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6906976110428912,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0927681965557043
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6874145072282162,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0884998277078909
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6835341269726192,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09274074397046103
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6733493243799316,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09384698078092638
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6702552988885461,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09433863729780802
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6699896810004667,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6692328313507063,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09231786943514508
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6586171088440095,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09458652144820728
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6569306965611639,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09410426608730278
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6519054175604141,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09577749584645974
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6466329288914974,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09920176435178826
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|fc bayern munchen",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "FC Bayern München",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6445744748026825,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09607889069044495
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "APOLLO X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6436721213103073,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09893145767314623
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6327285850055895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09968946543778613
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6274857173051326,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0890951878950637
+        },
+        {
+          "match_id": "eng 1|2026-12-12|ipswich town fc|newcastle united fc",
+          "engine": "APOLLO X",
+          "league": "eng.1",
+          "home": "Ipswich Town FC",
+          "away": "Newcastle United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6248192628755793,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1030986153461477
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6238279564643615,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.08843115714749777
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6699896810004667,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6028019862705674,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10752306220966884
+        }
+      ]
+    }
+  },
+  "ODIN X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6862302398201294,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5945620826227838,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10484548895014272
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5940283135562122,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10438400697158479
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5825855554290919,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1064023654324282
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6862302398201294,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5945620826227838,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10484548895014272
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5940283135562122,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10438400697158479
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5825855554290919,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1064023654324282
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7350933633744428,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0821067543175784
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.713779595376451,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08258747690239193
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7011831972904852,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08634137675066032
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6978880711927671,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08499146029008825
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6915734747572525,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09015399035874745
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6892688396249941,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0884923993503715
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6865504039121844,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.088009876610651
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6862302398201294,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6763886964940062,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09078023625389203
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ODIN X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6739736755926518,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08783872567685337
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6729358618986895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08996956838471516
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6634478168730656,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0896956474434029
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6547143601276746,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09271656618842637
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6480433133899083,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09608521288184647
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6474461672326215,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09354534852165924
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ODIN X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6439353143580242,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09534391600583635
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6436575600748071,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09730009203333095
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|fc bayern munchen",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "FC Bayern München",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6433030272339241,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09656948562755752
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6352148993381775,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09552073788936202
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6253176706245419,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10045080642402796
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7350933633744428,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0821067543175784
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.713779595376451,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08258747690239193
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7011831972904852,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08634137675066032
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6978880711927671,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08499146029008825
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6915734747572525,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09015399035874745
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6892688396249941,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0884923993503715
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6865504039121844,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.088009876610651
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6862302398201294,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6763886964940062,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09078023625389203
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "ODIN X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6739736755926518,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08783872567685337
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6729358618986895,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08996956838471516
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6634478168730656,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0896956474434029
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6547143601276746,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09271656618842637
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6480433133899083,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09608521288184647
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6474461672326215,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09354534852165924
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "ODIN X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6439353143580242,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09534391600583635
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6436575600748071,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09730009203333095
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|fc bayern munchen",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "FC Bayern München",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6433030272339241,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09656948562755752
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6352148993381775,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09552073788936202
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "ODIN X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6253176706245419,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10045080642402796
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6862302398201294,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5945620826227838,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10484548895014272
+        }
+      ]
+    }
+  },
+  "HADES X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.629725005965822,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.61362996770382,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10555348797552311
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6117436481760994,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10589967516904356
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5702980637697531,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11219351588781079
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.629725005965822,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.61362996770382,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10555348797552311
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6117436481760994,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10589967516904356
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5702980637697531,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11219351588781079
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.727868762279881,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08860138058244041
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7171512428591028,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09011774998811933
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7097837028793448,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08834673498948531
+        },
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7054801680634614,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09136044077960596
+        },
+        {
+          "match_id": "ger 3|2026-12-13|fc ingolstadt 04|fortuna koln",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "FC Ingolstadt 04",
+          "away": "Fortuna Köln",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6870426576435775,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09039316162028285
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6666210415419397,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08741832514202616
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6632823122031702,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0947856225231007
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6564248983994335,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0972041953274509
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6550214437971985,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09574864478167622
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6542589227983053,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09231721827891863
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6508974694302145,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08908794356875652
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6491448119370531,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09644143603973432
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479398894033395,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09160083411365053
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6459110289271233,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09492965202587678
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6383372197835704,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1008428217251985
+        },
+        {
+          "match_id": "eng 1|2026-12-12|coventry city fc|aston villa fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Coventry City FC",
+          "away": "Aston Villa FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380569941971714,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1009084940325449
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6371156461254833,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09785486132860821
+        },
+        {
+          "match_id": "eng 1|2026-12-12|fulham fc|brentford fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Fulham FC",
+          "away": "Brentford FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6327037600222761,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10191343677130883
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6308734825677115,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09815869371979058
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.629725005965822,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.727868762279881,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08860138058244041
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7171512428591028,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09011774998811933
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7097837028793448,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08834673498948531
+        },
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7054801680634614,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09136044077960596
+        },
+        {
+          "match_id": "ger 3|2026-12-13|fc ingolstadt 04|fortuna koln",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "FC Ingolstadt 04",
+          "away": "Fortuna Köln",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6870426576435775,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09039316162028285
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6666210415419397,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08741832514202616
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6632823122031702,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0947856225231007
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6564248983994335,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0972041953274509
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6550214437971985,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09574864478167622
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6542589227983053,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09231721827891863
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6508974694302145,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08908794356875652
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "HADES X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6491448119370531,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09644143603973432
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479398894033395,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09160083411365053
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6459110289271233,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09492965202587678
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6383372197835704,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1008428217251985
+        },
+        {
+          "match_id": "eng 1|2026-12-12|coventry city fc|aston villa fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Coventry City FC",
+          "away": "Aston Villa FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380569941971714,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1009084940325449
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6371156461254833,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09785486132860821
+        },
+        {
+          "match_id": "eng 1|2026-12-12|fulham fc|brentford fc",
+          "engine": "HADES X",
+          "league": "eng.1",
+          "home": "Fulham FC",
+          "away": "Brentford FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6327037600222761,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10191343677130883
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6308734825677115,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09815869371979058
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.629725005965822,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.629725005965822,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.61362996770382,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10555348797552311
+        }
+      ]
+    }
+  },
+  "CHAOS X": {
+    "TOP5": {
+      "requested": 5,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6798692621165906,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6006135290521863,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10689410966490238
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5946670036417812,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10801266908169321
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5762987439408616,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11062755769548109
+        }
+      ]
+    },
+    "TOP10": {
+      "requested": 10,
+      "available": 4,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6798692621165906,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6006135290521863,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10689410966490238
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5946670036417812,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10801266908169321
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.5762987439408616,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11062755769548109
+        }
+      ]
+    },
+    "TOP20": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7300390354953511,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08746620298500118
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7113446659897524,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09059359269334585
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6987299801714528,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0889137337643893
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.698417338334023,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09159336910058022
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6878323809981038,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08839695563004034
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6856303744439247,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08854106536757654
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6798692621165906,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6795951199914458,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09087819907143865
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6762304117501443,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09128332737339491
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6685534908424016,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09409113690519655
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6654586644372311,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09103290485052232
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6650894945947656,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09258644008181145
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6593851106230568,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09355196190218541
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6461478410554977,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09839546539221575
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6428368449143974,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09365902381792938
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6378806808106849,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0994734364157777
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6319743425502812,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09959670115717432
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6282537940869053,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10152001804675816
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6248285084042787,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10087690504416956
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6235654362728813,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10031622776304878
+        }
+      ]
+    },
+    "TOP20_MIX": {
+      "requested": 20,
+      "available": 20,
+      "predictions": [
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.7300390354953511,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08746620298500118
+        },
+        {
+          "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "Viktoria Köln",
+          "away": "Fortuna Düsseldorf",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T18:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7113446659897524,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09059359269334585
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6987299801714528,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0889137337643893
+        },
+        {
+          "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "West Ham United FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.698417338334023,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09159336910058022
+        },
+        {
+          "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "1. FC Saarbrücken",
+          "away": "Würzburger Kickers",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6878323809981038,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08839695563004034
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6856303744439247,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08854106536757654
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6798692621165906,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6795951199914458,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09087819907143865
+        },
+        {
+          "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Manchester City FC",
+          "away": "Chelsea FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6762304117501443,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09128332737339491
+        },
+        {
+          "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "TSV Havelse",
+          "away": "TSG 1899 Hoffenheim II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6685534908424016,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09409113690519655
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6654586644372311,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09103290485052232
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6650894945947656,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09258644008181145
+        },
+        {
+          "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Wolverhampton Wanderers FC",
+          "away": "Millwall FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6593851106230568,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09355196190218541
+        },
+        {
+          "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Crystal Palace FC",
+          "away": "Manchester United FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6461478410554977,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09839546539221575
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6428368449143974,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09365902381792938
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6378806808106849,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0994734364157777
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "SV Wehen Wiesbaden",
+          "away": "VfB Stuttgart II",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6319743425502812,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09959670115717432
+        },
+        {
+          "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "SV Waldhof Mannheim",
+          "away": "Jahn Regensburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T13:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6282537940869053,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10152001804675816
+        },
+        {
+          "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Bolton Wanderers FC",
+          "away": "Wrexham AFC",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6248285084042787,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10087690504416956
+        },
+        {
+          "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Sheffield United FC",
+          "away": "Burnley FC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6235654362728813,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10031622776304878
+        }
+      ]
+    },
+    "BANKO2": {
+      "requested": 2,
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6798692621165906,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098
+        },
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6006135290521863,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10689410966490238
+        }
+      ]
+    }
+  }
+}

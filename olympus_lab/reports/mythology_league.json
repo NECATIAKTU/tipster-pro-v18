@@ -1,0 +1,799 @@
+{
+  "name": "MITOLOJI LIGI",
+  "start_date": null,
+  "end_date": null,
+  "common_matches": 0,
+  "status": "WAITING_FOR_RESULTS",
+  "overall_ranking": [],
+  "overall_champions": [],
+  "score_league": [],
+  "score_champions": [],
+  "goal_accuracy_league": [],
+  "category_leagues": {
+    "1.5": {
+      "ranking": [],
+      "champions": []
+    },
+    "2.5": {
+      "ranking": [],
+      "champions": []
+    },
+    "3.5": {
+      "ranking": [],
+      "champions": []
+    },
+    "4.5": {
+      "ranking": [],
+      "champions": []
+    },
+    "5.5": {
+      "ranking": [],
+      "champions": []
+    },
+    "6.5": {
+      "ranking": [],
+      "champions": []
+    }
+  },
+  "coverage": {
+    "ZEUS X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    },
+    "ATHENA X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    },
+    "APOLLO X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    },
+    "ODIN X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    },
+    "HADES X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    },
+    "CHAOS X": {
+      "predictions": 890,
+      "completed": 0,
+      "pending": 890
+    }
+  },
+  "performance": {
+    "start_date": null,
+    "end_date": null,
+    "engines": {
+      "ZEUS X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "ATHENA X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "APOLLO X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "ODIN X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "HADES X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "CHAOS X": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      }
+    },
+    "fair_comparison": {
+      "ZEUS X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "ATHENA X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "APOLLO X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "ODIN X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "HADES X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      },
+      "CHAOS X": {
+        "predictions": 0,
+        "completed": 0,
+        "pending": 0,
+        "score_correct": 0,
+        "score_wrong": 0,
+        "score_accuracy": null,
+        "mean_goal_error": null,
+        "brier": null,
+        "categories": {
+          "1.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "2.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "3.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "4.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "5.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          },
+          "6.5": {
+            "matches": 0,
+            "over_count": 0,
+            "under_count": 0,
+            "over_frequency": null,
+            "brier": null,
+            "mean_probability": null
+          }
+        }
+      }
+    },
+    "common_matches": 0
+  }
+}

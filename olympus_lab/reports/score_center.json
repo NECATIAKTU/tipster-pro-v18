@@ -1,0 +1,1171 @@
+{
+  "generated_at": "2026-12-09T11:19:45.269639+00:00",
+  "start_date": null,
+  "end_date": null,
+  "engines": {
+    "ZEUS X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1096822921612697,
+          "expected_goals": {
+            "home": 1.566503322735595,
+            "away": 1.4939003786218457,
+            "total": 3.0604037013574406
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.112196+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11244581268065348,
+          "expected_goals": {
+            "home": 1.58685333478969,
+            "away": 1.3881694894919097,
+            "total": 2.9750228242815995
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.114073+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11209879640162251,
+          "expected_goals": {
+            "home": 1.5151890792534992,
+            "away": 1.4823638563086332,
+            "total": 2.9975529355621324
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.116039+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ZEUS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09604031523179987,
+          "expected_goals": {
+            "home": 2.302880293332557,
+            "away": 1.1851524459179783,
+            "total": 3.488032739250535
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.117843+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    },
+    "ATHENA X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10732769900646548,
+          "expected_goals": {
+            "home": 1.4805610285384105,
+            "away": 1.635955796536646,
+            "total": 3.1165168250750566
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.112543+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11216496732203919,
+          "expected_goals": {
+            "home": 1.5829256399032459,
+            "away": 1.4021169021128013,
+            "total": 2.985042542016047
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.114359+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10820638233769815,
+          "expected_goals": {
+            "home": 1.4438777722493592,
+            "away": 1.644770265338944,
+            "total": 3.088648037588303
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.116301+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ATHENA X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08906151248816657,
+          "expected_goals": {
+            "home": 2.7233720876537935,
+            "away": 1.1101053509965546,
+            "total": 3.8334774386503483
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.118117+00:00",
+          "model_version": "1.1.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    },
+    "APOLLO X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10752306220966884,
+          "expected_goals": {
+            "home": 1.5621305898111388,
+            "away": 1.5562473863703148,
+            "total": 3.1183779761814536
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.112818+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10993112715447378,
+          "expected_goals": {
+            "home": 1.6514676246115352,
+            "away": 1.3806585825095128,
+            "total": 3.032126207121048
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.114651+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10901300254995906,
+          "expected_goals": {
+            "home": 1.53437001594546,
+            "away": 1.5451754385929635,
+            "total": 3.0795454545384233
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.116593+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "APOLLO X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09650840833549976,
+          "expected_goals": {
+            "home": 2.272965792908551,
+            "away": 1.1780082330554897,
+            "total": 3.4509740259640407
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.118446+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    },
+    "ODIN X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10438400697158479,
+          "expected_goals": {
+            "home": 1.4746162927899,
+            "away": 1.6379870129825855,
+            "total": 3.1126033057724856
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.113064+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1064023654324282,
+          "expected_goals": {
+            "home": 1.6164079822587407,
+            "away": 1.4405487804830215,
+            "total": 3.056956762741762
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.114898+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10484548895014272,
+          "expected_goals": {
+            "home": 1.4832810867237691,
+            "away": 1.627873563215833,
+            "total": 3.111154649939602
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.116837+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "ODIN X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09056848806927342,
+          "expected_goals": {
+            "home": 2.3798328108532325,
+            "away": 1.202586206893312,
+            "total": 3.5824190177465445
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.118717+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    },
+    "HADES X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10555348797552311,
+          "expected_goals": {
+            "home": 1.58758671739686,
+            "away": 1.581607642600484,
+            "total": 3.169194359997344
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.113424+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11219351588781079,
+          "expected_goals": {
+            "home": 1.618214939926396,
+            "away": 1.3528587008667596,
+            "total": 2.971073640793156
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.115397+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10589967516904356,
+          "expected_goals": {
+            "home": 1.5745925055382677,
+            "away": 1.585681185154497,
+            "total": 3.1602736906927644
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.117191+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "HADES X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09857954676486531,
+          "expected_goals": {
+            "home": 2.138318560350606,
+            "away": 1.1082247154131764,
+            "total": 3.2465432757637824
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.119071+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    },
+    "CHAOS X": {
+      "daily_scores": [
+        {
+          "match_id": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Preston North End FC",
+          "away": "Portsmouth FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10689410966490238,
+          "expected_goals": {
+            "home": 1.5342795902543809,
+            "away": 1.5811396434223752,
+            "total": 3.1154192336767563
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.113716+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Lincoln City FC",
+          "away": "Stoke City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11062755769548109,
+          "expected_goals": {
+            "home": 1.6111739042979216,
+            "away": 1.392870491092801,
+            "total": 3.0040443953907223
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.115669+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Derby County FC",
+          "away": "Bristol City FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10801266908169321,
+          "expected_goals": {
+            "home": 1.510262091942071,
+            "away": 1.577172861722174,
+            "total": 3.0874349536642454
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.117481+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Southampton FC",
+          "away": "Burnley FC",
+          "date": "2026-12-09",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09415165417792098,
+          "expected_goals": {
+            "home": 2.3634739090197483,
+            "away": 1.1568153904553022,
+            "total": 3.5202892994750505
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.119391+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
+      "score_results": [],
+      "performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "all_time_performance": {
+        "predictions": 890,
+        "completed": 0,
+        "pending": 890,
+        "correct": 0,
+        "wrong": 0,
+        "accuracy": null,
+        "total_goals_correct": 0,
+        "total_goals_accuracy": null,
+        "home_goal_mae": null,
+        "away_goal_mae": null,
+        "total_goal_mae": null
+      },
+      "league_performance": {
+        "eng.1": {
+          "predictions": 240,
+          "completed": 0,
+          "pending": 240,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.2": {
+          "predictions": 52,
+          "completed": 0,
+          "pending": 52,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.1": {
+          "predictions": 198,
+          "completed": 0,
+          "pending": 198,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.2": {
+          "predictions": 180,
+          "completed": 0,
+          "pending": 180,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "ger.3": {
+          "predictions": 220,
+          "completed": 0,
+          "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        }
+      }
+    }
+  }
+}
