@@ -1,15 +1,17 @@
-
-"""OLYMPUS LAB 2.0 - Chronological decision backtest."""
+"""OLYMPUS LAB - Mathematical decision comparison."""
 
 from collections import defaultdict
 from datetime import datetime, timezone
 
 from .config import ENGINES, GOAL_LINES
 from .engine_manager import run_match
-from .decision_engine import evaluate_prediction
+from .decision_engine import (
+    DECISION_METHODS,
+    evaluate_prediction,
+    compare_methods,
+)
 
-
-VERSION = "1.1.0"
+VERSION = "2.0.0"
 
 TEST_WEIGHTS = (
     0.00,
@@ -26,37 +28,88 @@ def new_metrics():
         "correct": 0,
         "wrong": 0,
         "brier_sum": 0.0,
+        "baseline_brier_sum": 0.0,
+        "probability_sum": 0.0,
+        "baseline_sum": 0.0,
     }
 
 
-def update_metrics(metrics, probability, actual):
-    metrics["tested"] += 1
+def update_metrics(
+    metrics,
+    probability,
+    actual,
+    baseline,
+):
+    actual = int(actual)
 
-    if actual:
-        metrics["correct"] += 1
-    else:
-        metrics["wrong"] += 1
+    metrics["tested"] += 1
+    metrics["correct"] += actual
+    metrics["wrong"] += 1 - actual
 
     metrics["brier_sum"] += (
-        probability - int(actual)
+        probability - actual
     ) ** 2
+
+    metrics["baseline_brier_sum"] += (
+        baseline - actual
+    ) ** 2
+
+    metrics["probability_sum"] += probability
+    metrics["baseline_sum"] += baseline
 
 
 def finalize(metrics):
     n = metrics["tested"]
 
+    baseline_loss = metrics[
+        "baseline_brier_sum"
+    ]
+
+    model_loss = metrics["brier_sum"]
+
     return {
         "tested": n,
         "correct": metrics["correct"],
         "wrong": metrics["wrong"],
+
         "accuracy": (
             round(
                 100 * metrics["correct"] / n, 2
             )
             if n else None
         ),
+
         "brier": (
-            round(metrics["brier_sum"] / n, 6)
+            round(model_loss / n, 6)
+            if n else None
+        ),
+
+        "baseline_brier": (
+            round(baseline_loss / n, 6)
+            if n else None
+        ),
+
+        "brier_skill": (
+            round(
+                1 - model_loss / baseline_loss,
+                6,
+            )
+            if baseline_loss > 0 else None
+        ),
+
+        "average_probability": (
+            round(
+                metrics["probability_sum"] / n,
+                6,
+            )
+            if n else None
+        ),
+
+        "average_baseline": (
+            round(
+                metrics["baseline_sum"] / n,
+                6,
+            )
             if n else None
         ),
     }
@@ -80,10 +133,99 @@ def build_baseline(history):
     }
 
 
+def new_trial():
+    return {
+        "overall": new_metrics(),
+
+        "categories": {
+            str(line): new_metrics()
+            for line in GOAL_LINES
+        },
+
+        "positive_advantage": 0,
+
+        "leagues": defaultdict(new_metrics),
+    }
+
+
+def record_trial(
+    trial,
+    choice,
+    total_goals,
+    league,
+):
+    line = choice["line"]
+
+    probability = choice.get(
+        "adjusted_probability",
+        choice.get("probability"),
+    )
+
+    baseline = choice["league_baseline"]
+
+    actual = total_goals > line
+
+    if probability > baseline:
+        trial["positive_advantage"] += 1
+
+    update_metrics(
+        trial["overall"],
+        probability,
+        actual,
+        baseline,
+    )
+
+    update_metrics(
+        trial["categories"][str(line)],
+        probability,
+        actual,
+        baseline,
+    )
+
+    update_metrics(
+        trial["leagues"][league],
+        probability,
+        actual,
+        baseline,
+    )
+
+
+def finalize_trial(trial):
+    return {
+        "overall": finalize(
+            trial["overall"]
+        ),
+
+        "categories": {
+            line: finalize(metrics)
+            for line, metrics
+            in trial["categories"].items()
+        },
+
+        "positive_advantage": trial[
+            "positive_advantage"
+        ],
+
+        "league_performance": {
+            league: finalize(metrics)
+            for league, metrics
+            in trial["leagues"].items()
+        },
+
+        "higher_goal_selections": sum(
+            metrics["tested"]
+            for line, metrics
+            in trial["categories"].items()
+            if float(line) >= 2.5
+        ),
+    }
+
+
 def new_engine():
     return {
         "matches": 0,
         "score_correct": 0,
+
         "decision": new_metrics(),
         "reference_2_5": new_metrics(),
 
@@ -98,14 +240,13 @@ def new_engine():
         },
 
         "weight_tests": {
-            str(weight): {
-                "overall": new_metrics(),
-                "categories": {
-                    str(line): new_metrics()
-                    for line in GOAL_LINES
-                },
-            }
+            str(weight): new_trial()
             for weight in TEST_WEIGHTS
+        },
+
+        "method_tests": {
+            method: new_trial()
+            for method in DECISION_METHODS
         },
 
         "leagues": defaultdict(new_metrics),
@@ -129,6 +270,14 @@ def run_decision_backtest(
     engines = {
         engine: new_engine()
         for engine in ENGINES
+    }
+
+    method_agreement = {
+        method: {
+            "common": 0,
+            "unanimous": 0,
+        }
+        for method in DECISION_METHODS
     }
 
     tested = 0
@@ -196,6 +345,11 @@ def run_decision_backtest(
         match_scores = {}
         match_choices = {}
 
+        method_choices = {
+            method: {}
+            for method in DECISION_METHODS
+        }
+
         for engine in ENGINES:
             try:
                 if engine not in predictions:
@@ -211,6 +365,9 @@ def run_decision_backtest(
                 decision = evaluate_prediction(
                     prediction,
                     baseline,
+                    parameters={
+                        "decision_method": "LEGACY",
+                    },
                 )
 
                 candidates = decision["candidates"]
@@ -224,25 +381,38 @@ def run_decision_backtest(
                     prediction["score"]
                 )
 
+                comparisons = compare_methods(
+                    candidates
+                )
+
                 alternatives = {}
 
                 for weight in TEST_WEIGHTS:
-                    alternative = evaluate_prediction(
-                        prediction,
-                        baseline,
-                        parameters={
-                            "probability_weight": weight,
-                        },
+                    ranked = sorted(
+                        candidates,
+                        key=lambda row: (
+                            -(
+                                weight
+                                * row["adjusted_probability"]
+                                + (1 - weight)
+                                * row["baseline_advantage"]
+                            ),
+                            -row["adjusted_probability"],
+                            row["line"],
+                        ),
                     )
 
-                    options = alternative["candidates"]
+                    alternatives[str(weight)] = (
+                        ranked[0]
+                    )
 
-                    if not options:
-                        raise ValueError(
-                            "NO_WEIGHT_CANDIDATES"
-                        )
-
-                    alternatives[str(weight)] = options[0]
+                if any(
+                    comparisons.get(method) is None
+                    for method in DECISION_METHODS
+                ):
+                    raise ValueError(
+                        "INCOMPLETE_METHOD_COMPARISON"
+                    )
 
                 target = engines[engine]
 
@@ -253,29 +423,28 @@ def run_decision_backtest(
                 if score == actual:
                     target["score_correct"] += 1
 
-                for weight, chosen in alternatives.items():
-                    chosen_line = chosen["line"]
-
-                    probability = chosen[
-                        "adjusted_probability"
-                    ]
-
-                    success = total_goals > chosen_line
-
-                    trial = target["weight_tests"][weight]
-
-                    update_metrics(
-                        trial["overall"],
-                        probability,
-                        success,
+                for weight, chosen in (
+                    alternatives.items()
+                ):
+                    record_trial(
+                        target["weight_tests"][weight],
+                        chosen,
+                        total_goals,
+                        league,
                     )
 
-                    update_metrics(
-                        trial["categories"][
-                            str(chosen_line)
-                        ],
-                        probability,
-                        success,
+                for method, chosen in (
+                    comparisons.items()
+                ):
+                    record_trial(
+                        target["method_tests"][method],
+                        chosen,
+                        total_goals,
+                        league,
+                    )
+
+                    method_choices[method][engine] = (
+                        chosen["line"]
                     )
 
                 for candidate in candidates:
@@ -286,10 +455,15 @@ def run_decision_backtest(
                         "probability"
                     ]
 
+                    reference = candidate[
+                        "league_baseline"
+                    ]
+
                     update_metrics(
                         target["categories"][key],
                         probability,
                         total_goals > line,
+                        reference,
                     )
 
                     if line == 2.5:
@@ -297,6 +471,7 @@ def run_decision_backtest(
                             target["reference_2_5"],
                             probability,
                             total_goals > 2.5,
+                            reference,
                         )
 
                 choice = candidates[0]
@@ -307,6 +482,10 @@ def run_decision_backtest(
                     "adjusted_probability"
                 ]
 
+                reference = choice[
+                    "league_baseline"
+                ]
+
                 success = total_goals > line
 
                 match_choices[engine] = line
@@ -315,6 +494,7 @@ def run_decision_backtest(
                     target["decision"],
                     probability,
                     success,
+                    reference,
                 )
 
                 update_metrics(
@@ -323,12 +503,14 @@ def run_decision_backtest(
                     ],
                     probability,
                     success,
+                    reference,
                 )
 
                 update_metrics(
                     target["leagues"][league],
                     probability,
                     success,
+                    reference,
                 )
 
             except Exception as error:
@@ -348,27 +530,25 @@ def run_decision_backtest(
             if len(set(match_choices.values())) == 1:
                 unanimous_decisions += 1
 
+        for method, choices in (
+            method_choices.items()
+        ):
+            if len(choices) != len(ENGINES):
+                continue
+
+            method_agreement[method]["common"] += 1
+
+            if len(set(choices.values())) == 1:
+                method_agreement[method][
+                    "unanimous"
+                ] += 1
+
     summary = {}
 
     for engine, target in engines.items():
         n = target["matches"]
 
         summary[engine] = {
-            "weight_tests": {
-                weight: {
-                    "overall": finalize(
-                        trial["overall"]
-                    ),
-                    "categories": {
-                        line: finalize(metrics)
-                        for line, metrics
-                        in trial["categories"].items()
-                    },
-                }
-                for weight, trial
-                in target["weight_tests"].items()
-            },
-
             "matches": n,
 
             "coverage": (
@@ -396,6 +576,18 @@ def run_decision_backtest(
                 target["reference_2_5"]
             ),
 
+            "weight_tests": {
+                weight: finalize_trial(trial)
+                for weight, trial
+                in target["weight_tests"].items()
+            },
+
+            "method_tests": {
+                method: finalize_trial(trial)
+                for method, trial
+                in target["method_tests"].items()
+            },
+
             "all_goal_categories": {
                 key: finalize(value)
                 for key, value
@@ -415,6 +607,29 @@ def run_decision_backtest(
                 for league, value
                 in target["leagues"].items()
             },
+        }
+
+    agreement = {}
+
+    for method, counts in (
+        method_agreement.items()
+    ):
+        n = counts["common"]
+
+        agreement[method] = {
+            "common_matches": n,
+
+            "unanimous_matches": counts[
+                "unanimous"
+            ],
+
+            "agreement_rate": (
+                round(
+                    100 * counts["unanimous"] / n,
+                    2,
+                )
+                if n else None
+            ),
         }
 
     return {
@@ -438,8 +653,12 @@ def run_decision_backtest(
         "tested_matches": tested,
         "warmup_skipped": skipped,
         "common_matches": common_matches,
+
         "unanimous_scores": unanimous_scores,
-        "unanimous_decisions": unanimous_decisions,
+
+        "unanimous_decisions": (
+            unanimous_decisions
+        ),
 
         "score_agreement_rate": (
             round(
@@ -457,7 +676,14 @@ def run_decision_backtest(
             if common_matches else None
         ),
 
+        "method_agreement": agreement,
+
         "tested_weights": list(TEST_WEIGHTS),
+
+        "tested_methods": list(
+            DECISION_METHODS
+        ),
+
         "engines": summary,
         "error_count": len(errors),
         "errors": errors[:200],
