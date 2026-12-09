@@ -1,8 +1,8 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 939,
-  "yeni_mac": 22,
-  "tekrar_mac": 917,
+  "toplam_mac": 941,
+  "yeni_mac": 2,
+  "tekrar_mac": 939,
   "celiskili_mac": 0,
   "atlanan": {
     "unverified_result": 310
@@ -9397,6 +9397,26 @@
       "ev_gol": 0,
       "dep_gol": 1,
       "toplam_gol": 1
+    },
+    {
+      "id": "col.1|401937811",
+      "tarih": "2026-12-09T01:15:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "América de Cali",
+      "deplasman": "Atlético Bucaramanga",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "col.1|401937812",
+      "tarih": "2026-12-09T01:15:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Millonarios",
+      "deplasman": "Deportivo Cali",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
     }
   ]
 }
