@@ -21,6 +21,7 @@ from .archive import (
 
 from .learning import build_learning_state
 from .performance import build_performance
+from .performance_center import build_performance_center
 from .mythology_league import build_mythology_league
 from .calibration import build_calibration
 from .error_lab import build_error_lab
@@ -209,7 +210,11 @@ def run(
     reports = {
         "performance.json":
             build_performance(archive),
-
+        "performance_center.json":
+            build_performance_center(
+                archive,
+                top_history,
+            ),
         "mythology_league.json":
             mythology,
 
