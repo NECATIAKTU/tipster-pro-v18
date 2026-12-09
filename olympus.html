@@ -1127,6 +1127,55 @@ function renderPerformanceCenter(data) {
                         element("p", text)
                     );
                 }
+                  
+                card.appendChild(
+                    element("h3", "GOL GERÇEKLEŞME ORANLARI")
+                );
+
+                for (const line of LINES) {
+                    let won = 0;
+                    let lost = 0;
+                    let waiting = 0;
+
+                    for (const [, stats] of days) {
+                        const row =
+                            stats.goal_outcomes?.[
+                                String(line)
+                            ];
+
+                        won += row?.correct || 0;
+                        lost += row?.wrong || 0;
+                        waiting += row?.pending || 0;
+                    }
+
+                    const total = won + lost;
+
+                    const rate = total
+                        ? "%" + (
+                            100 * won / total
+                        ).toFixed(2)
+                        : "—";
+
+                    card.appendChild(
+                        element("h3", line + " ÜST")
+                    );
+
+                    card.appendChild(
+                        element("p",
+                            "Üst: " + won +
+                            " | Alt: " + lost +
+                            " | Bekleyen: " + waiting
+                        )
+                    );
+
+                    card.appendChild(
+                        element("p",
+                            "Üst gerçekleşme oranı: " + rate
+                        )
+                    );
+                }
+
+
 
                 body.appendChild(card);
             }
