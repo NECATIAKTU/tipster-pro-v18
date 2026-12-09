@@ -106,6 +106,31 @@ jobs:
 
           print("OLYMPUS reports verified")
           PY
+      - name: OLYMPUS file size control
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          limit = 90000000
+          oversized = []
+
+          for folder in ("archive", "state", "reports"):
+              root = Path("olympus_lab") / folder
+
+              for path in root.rglob("*"):
+                  if path.is_file():
+                      size = path.stat().st_size
+
+                      if size > limit:
+                          oversized.append(str(path))
+                          print(f"ERROR: {path}: {size} bytes")
+
+          if oversized:
+              raise SystemExit("Oversized OLYMPUS files")
+
+          print("PASS: OLYMPUS file sizes verified")
+          PY
+
 
       - name: Save OLYMPUS data only
         run: |
