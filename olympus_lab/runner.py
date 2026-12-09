@@ -249,7 +249,34 @@ def run(
                 champions
             ),
     }
+    deep_report = reports["deep_audit.json"]
 
+    for engine in reports["math_dna.json"]["engines"]:
+        usage = deep_report["engines"].get(
+            engine["engine"], {}
+        )
+
+        engine["xg_connected"] = usage.get(
+            "xg_connected", False
+        )
+
+        engine["xg_used_matches"] = usage.get(
+            "xg_used", 0
+        )
+
+        engine["xg_usage_rate"] = usage.get(
+            "usage_rate"
+        )
+
+        engine["xg_effective_weight"] = usage.get(
+            "average_effective_weight"
+        )
+
+    health["deep_data"] = {
+        "status": deep_report["status"],
+        "coverage": deep_report["global"],
+        "engines": deep_report["engines"],
+    }
     if backtest:
         reports["backtest.json"] = (
             run_backtest(history)
