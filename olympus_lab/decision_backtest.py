@@ -10,7 +10,13 @@ from .decision_engine import evaluate_prediction
 
 
 VERSION = "1.0.0"
-
+TEST_WEIGHTS = (
+    0.00,
+    0.25,
+    0.50,
+    0.75,
+    1.00,
+)
 
 def new_metrics():
     return {
@@ -85,6 +91,16 @@ def new_engine():
         "selected_categories": {
             str(line): new_metrics()
             for line in GOAL_LINES
+        },
+        "weight_tests": {
+            str(weight): {
+                "overall": new_metrics(),
+                "categories": {
+                    str(line): new_metrics()
+                    for line in GOAL_LINES
+                },
+            }
+            for weight in TEST_WEIGHTS
         },
         "leagues": defaultdict(new_metrics),
     }
@@ -197,7 +213,37 @@ def run_decision_backtest(
                     continue
 
                 target = engines[engine]
+                for weight in TEST_WEIGHTS:
+                    alternative = evaluate_prediction(
+                        prediction,
+                        baseline,
+                        parameters={
+                            "probability_weight": weight
+                        },
+                    )
 
+                    options = alternative["candidates"]
+
+                    if not options:
+                        continue
+
+                    chosen = options[0]
+                    chosen_line = chosen["line"]
+                    probability = chosen["adjusted_probability"]
+
+                    trial = target["weight_tests"][str(weight)]
+
+                    update_metrics(
+                        trial["overall"],
+                        probability,
+                        total_goals > chosen_line,
+                    )
+
+                    update_metrics(
+                        trial["categories"][str(chosen_line)],
+                        probability,
+                        total_goals > chosen_line,
+                    )
                 target["matches"] += 1
 
                 score = tuple(prediction["score"])
@@ -281,6 +327,18 @@ def run_decision_backtest(
         n = target["matches"]
 
         summary[engine] = {
+            "weight_tests": {
+                weight: {
+                    "overall": finalize(trial["overall"]),
+                    "categories": {
+                        line: finalize(metrics)
+                        for line, metrics
+                        in trial["categories"].items()
+                    },
+                }
+                for weight, trial
+                in target["weight_tests"].items()
+            },
             "matches": n,
             "coverage": (
                 round(100 * n / tested, 2)
