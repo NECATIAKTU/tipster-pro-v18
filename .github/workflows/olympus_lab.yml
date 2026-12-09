@@ -41,6 +41,10 @@ jobs:
       - name: OLYMPUS historical data collection
         run: |
           python dvm_entegrasyon.py --shared "$RUNNER_TEMP/olympus_history.json"
+      - name: OLYMPUS xG data collection
+        run: |
+          python derin_veri_xg_v2.py
+
       - name: Generate OLYMPUS pilot predictions
         run: |
           python -m olympus_lab.runner --write
