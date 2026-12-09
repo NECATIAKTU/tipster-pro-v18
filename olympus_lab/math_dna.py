@@ -132,9 +132,13 @@ def build_math_dna(parameters=None):
             "active_parameters": active,
             "parameter_changes": changes,
             "modified": bool(changes),
+            "xg_supported": dna.get(
+                "xg_supported", False
+            ),
             "xg_connected": dna.get(
                 "xg_connected", False
             ),
+
             "score_distribution": True,
             "goal_lines": [
                 1.5, 2.5, 3.5,
