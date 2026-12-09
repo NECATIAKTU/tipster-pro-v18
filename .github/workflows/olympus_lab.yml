@@ -33,7 +33,11 @@ jobs:
       - name: OLYMPUS system integration test
         run: |
           python -m olympus_lab.system_test
-
+      - name: OLYMPUS live fixture collection
+        env:
+          TIPSTER_FIKSTUR_GUN: '7'
+          TIPSTER_UEFA: '0'
+        run: python fikstur_yeni.py
       - name: Generate OLYMPUS pilot predictions
         run: |
           python -m olympus_lab.runner --write
