@@ -1,5 +1,6 @@
-"""OLYMPUS LAB - Permanent prediction archive."""
+"""OLYMPUS LAB - Permanent sharded prediction archive."""
 
+import hashlib
 import json
 import os
 import tempfile
@@ -10,30 +11,53 @@ from .config import ARCHIVE_DIR, GOAL_LINES
 from .health import check_prediction
 
 ARCHIVE_FILE = ARCHIVE_DIR / "predictions.json"
+SHARD_DIR = ARCHIVE_DIR / "predictions_parts"
 
 
-def load_archive():
-    if not ARCHIVE_FILE.exists():
-        return {}
-
-    with ARCHIVE_FILE.open(
-        "r", encoding="utf-8"
-    ) as f:
+def read_archive_file(path):
+    with path.open("r", encoding="utf-8") as f:
         data = json.load(f)
 
     if not isinstance(data, dict):
-        raise ValueError("Invalid archive")
+        raise ValueError(f"Invalid archive: {path}")
 
     return data
 
 
-def save_archive(archive):
-    ARCHIVE_DIR.mkdir(
-        parents=True, exist_ok=True
-    )
+def shard_key(key):
+    return hashlib.sha256(
+        key.encode("utf-8")
+    ).hexdigest()[:2]
 
+
+def load_archive():
+    archive = {}
+
+    if ARCHIVE_FILE.exists():
+        archive.update(
+            read_archive_file(ARCHIVE_FILE)
+        )
+
+    if SHARD_DIR.exists():
+        for path in sorted(
+            SHARD_DIR.glob("*.json")
+        ):
+            records = read_archive_file(path)
+
+            for key, record in records.items():
+                if shard_key(key) != path.stem:
+                    raise ValueError(
+                        f"Invalid shard: {path}"
+                    )
+
+                archive[key] = record
+
+    return archive
+
+
+def atomic_write(path, data):
     fd, temporary = tempfile.mkstemp(
-        dir=ARCHIVE_DIR,
+        dir=path.parent,
         suffix=".tmp",
     )
 
@@ -42,23 +66,79 @@ def save_archive(archive):
             fd, "w", encoding="utf-8"
         ) as f:
             json.dump(
-                archive,
+                data,
                 f,
                 ensure_ascii=False,
-                indent=2,
+                separators=(",", ":"),
                 allow_nan=False,
             )
 
             f.flush()
             os.fsync(f.fileno())
 
-        os.replace(
-            temporary, ARCHIVE_FILE
-        )
+        if os.path.getsize(temporary) > 90000000:
+            raise ValueError(
+                f"Archive shard too large: {path}"
+            )
+
+        os.replace(temporary, path)
 
     finally:
         if os.path.exists(temporary):
             os.unlink(temporary)
+
+
+def save_archive(archive):
+    SHARD_DIR.mkdir(
+        parents=True, exist_ok=True
+    )
+
+    previous = load_archive()
+
+    if not previous.keys() <= archive.keys():
+        raise ValueError(
+            "Archive protection: missing records"
+        )
+
+    shards = {}
+
+    for key, record in archive.items():
+        prefix = shard_key(key)
+
+        shards.setdefault(
+            prefix, {}
+        )[key] = record
+
+    for prefix, records in sorted(
+        shards.items()
+    ):
+        path = SHARD_DIR / f"{prefix}.json"
+
+        if path.exists():
+            if read_archive_file(path) == records:
+                continue
+
+        atomic_write(path, records)
+
+    verified = {}
+
+    for path in sorted(
+        SHARD_DIR.glob("*.json")
+    ):
+        verified.update(
+            read_archive_file(path)
+        )
+
+    if verified != archive:
+        raise ValueError(
+            "Archive verification failed"
+        )
+
+    if ARCHIVE_FILE.exists():
+        ARCHIVE_FILE.unlink()
+
+
+
 
 
 def lock_predictions(archive, results):
