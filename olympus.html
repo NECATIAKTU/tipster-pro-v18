@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+<title>OLYMPUS LAB</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --gold: #d4af37;
+    --border: #594b2b;
+    --background: #09090b;
+    --surface: #151518;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 16px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+h1 {
+    color: var(--gold);
+    letter-spacing: 4px;
+    margin: 12px 0;
+    font-size: 32px;
+}
+
+h2 {
+    color: var(--gold);
+    font-size: 19px;
+    text-align: center;
+    margin-top: 28px;
+}
+
+.subtitle {
+    color: #b9aa80;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.logo {
+    font-size: 62px;
+    color: var(--gold);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    background: linear-gradient(
+        145deg, #202024, #111113
+    );
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--gold);
+    padding: 16px 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+button:hover,
+button.active {
+    border-color: var(--gold);
+    background: #282215;
+}
+
+.engine {
+    min-height: 105px;
+}
+
+.symbol {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.academy {
+    display: grid;
+    gap: 9px;
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 18px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.status {
+    text-align: center;
+    color: #c4ae70;
+    font-size: 12px;
+    padding: 12px;
+}
+
+.muted {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.match {
+    background: #101012;
+    border: 1px solid #38332a;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.match strong {
+    display: block;
+    margin: 8px 0;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.correct {
+    color: #45d483;
+}
+
+.wrong {
+    color: #ff6262;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #151518;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+details {
+    padding: 10px 0;
+    border-bottom: 1px solid #38332a;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--gold);
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 30px 10px;
+    font-size: 11px;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+    <div class="logo">⚡</div>
+    <h1>OLYMPUS LAB</h1>
+    <div class="subtitle">
+        FOOTBALL MATHEMATICS ACADEMY
+    </div>
+</header>
+
+<div id="systemStatus" class="status">
+    Sistem raporu kontrol ediliyor...
+</div>
+
+<section id="home">
+
+<h2>MATEMATİK MOTORLARI</h2>
+
+<div class="grid" id="engineButtons"></div>
+
+<h2>🏛️ MATEMATİK AKADEMİSİ</h2>
+
+<div class="academy" id="academyButtons"></div>
+
+</section>
+
+<section id="enginePanel" class="panel hidden">
+
+<button onclick="goHome()">← OLYMPUS ANA MERKEZ</button>
+
+<h2 id="engineTitle"></h2>
+
+<div class="grid" id="engineMenu"></div>
+
+<h2>SKOR MERKEZİ</h2>
+
+<div class="academy" id="scoreMenu"></div>
+
+</section>
+
+<section id="contentPanel" class="panel hidden">
+
+<button onclick="goBack()">← GERİ</button>
+
+<h2 id="contentTitle"></h2>
+
+<div id="filters" class="hidden">
+    <input id="search"
+           placeholder="Takım veya lig ara">
+    <select id="leagueFilter">
+        <option value="">Tüm ligler</option>
+    </select>
+</div>
+
+<div id="content"></div>
+
+</section>
+
+<footer>
+    <a href="index.html">← TIPSTER PRO V18</a>
+    <p>OLYMPUS LAB · INDEPENDENT SYSTEM</p>
+</footer>
+
+</main>
+
+<script>
+"use strict";
+
+const BASE = "./olympus_lab/reports/";
+
+const ENGINES = [
+    ["ZEUS X", "⚡"],
+    ["ATHENA X", "🦉"],
+    ["APOLLO X", "☀️"],
+    ["ODIN X", "👁️"],
+    ["HADES X", "🔥"],
+    ["CHAOS X", "🌌"]
+];
+
+const LINES = [
+    1.5, 2.5, 3.5, 4.5, 5.5, 6.5
+];
+
+const ACADEMY = [
+    ["MİTOLOJİ LİGİ", "mythology_league"],
+    ["MİTOLOJİ SKOR LİGİ", "score_league"],
+    ["OLYMPUS ARENASI", "arena"],
+    ["MATEMATİK DNA", "math_dna"],
+    ["HATA LABORATUVARI", "error_lab"],
+    ["ŞAMPİYON VE MEYDAN OKUYAN", "optimization"],
+    ["SİSTEM SAĞLIK MERKEZİ", "health"],
+    ["KALİBRASYON MERKEZİ", "calibration"],
+    ["MATEMATİKSEL TUTARLILIK LİGİ", "consistency"],
+    ["ŞAMPİYONLAR ARŞİVİ", "champions"],
+    ["GEÇMİŞ MAÇ TESTLERİ", "backtest"]
+];
+
+let currentEngine = null;
+let currentRows = [];
+let requestId = 0;
+
+const cache = new Map();
+
+const $ = id => document.getElementById(id);
+
+function element(tag, text, className) {
+    const node = document.createElement(tag);
+
+    if (text !== undefined && text !== null) {
+        node.textContent = String(text);
+    }
+
+    if (className) {
+        node.className = className;
+    }
+
+    return node;
+}
+
+function makeButton(parent, label, action, symbol) {
+    const button = element("button");
+
+    if (symbol) {
+        button.className = "engine";
+        button.append(
+            element("span", symbol, "symbol")
+        );
+    }
+
+    button.append(
+        document.createTextNode(label)
+    );
+
+    button.addEventListener("click", action);
+    parent.append(button);
+}
+
+async function report(name) {
+    if (cache.has(name)) {
+        return cache.get(name);
+    }
+
+    const response = await fetch(
+        BASE + name + ".json",
+        {cache: "no-store"}
+    );
+
+    if (!response.ok) {
+        throw new Error(
+            "Rapor henüz yayınlanmadı: " + name
+        );
+    }
+
+    const data = await response.json();
+
+    cache.set(name, data);
+
+    return data;
+}
+
+function goHome() {
+    requestId++;
+    currentEngine = null;
+    $("home").classList.remove("hidden");
+    $("enginePanel").classList.add("hidden");
+    $("contentPanel").classList.add("hidden");
+}
+
+function goBack() {
+    requestId++;
+
+    $("contentPanel").classList.add("hidden");
+
+    if (currentEngine) {
+        $("enginePanel").classList.remove("hidden");
+    } else {
+        goHome();
+    }
+}
+
+function openEngine(name) {
+    requestId++;
+    currentEngine = name;
+
+    $("home").classList.add("hidden");
+    $("contentPanel").classList.add("hidden");
+    $("enginePanel").classList.remove("hidden");
+
+    $("engineTitle").textContent = name;
+
+    const menu = $("engineMenu");
+
+    menu.replaceChildren();
+
+    makeButton(
+        menu, "GÜNLÜK MAÇLAR",
+        () => openMatches("daily")
+    );
+
+    makeButton(
+        menu, "HAFTALIK MAÇLAR",
+        () => openMatches("weekly")
+    );
+
+    LINES.forEach(line => {
+        makeButton(
+            menu, line + " ÜST",
+            () => openMatches("weekly", line)
+        );
+    });
+
+    [
+        "TOP5", "TOP10", "TOP20",
+        "TOP20_MIX", "BANKO2"
+    ].forEach(name => {
+        makeButton(
+            menu, name.replace("_", " "),
+            () => openTop(name)
+        );
+    });
+
+    makeButton(
+        menu, "GOL PERFORMANSI",
+        () => openEngineReport("performance")
+    );
+
+    makeButton(
+        menu, "TOP ARŞİVİ",
+        () => openEngineReport("top_archive")
+    );
+
+    makeButton(
+        menu, "MATEMATİK ANALİZİ",
+        () => openEngineReport("math_dna")
+    );
+
+    makeButton(
+        menu, "HATA VE GELİŞİM",
+        () => openEngineReport("error_lab")
+    );
+
+    const score = $("scoreMenu");
+    score.replaceChildren();
+
+    makeButton(
+        score, "GÜNLÜK SKOR TAHMİNLERİ",
+        () => openScore("daily_scores")
+    );
+
+    makeButton(
+        score, "SKOR DOĞRU / YANLIŞ",
+        () => openScore("score_results")
+    );
+
+    makeButton(
+        score, "SKOR PERFORMANS ARŞİVİ",
+        () => openScore("performance")
+    );
+}
+
+function showContent(title) {
+    $("home").classList.add("hidden");
+    $("enginePanel").classList.add("hidden");
+    $("contentPanel").classList.remove("hidden");
+    $("filters").classList.add("hidden");
+    $("contentTitle").textContent = title;
+    $("content").textContent = "Yükleniyor...";
+}
+
+function percentage(value) {
+    if (
+        value === null ||
+        value === undefined ||
+        !Number.isFinite(Number(value))
+    ) {
+        return "—";
+    }
+
+    return "%" + (Number(value) * 100).toFixed(1);
+}
+
+function londonDate(value) {
+    return new Intl.DateTimeFormat(
+        "en-CA",
+        {
+            timeZone: "Europe/London",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        }
+    ).format(new Date(value));
+}
+
+function localTime(value) {
+    if (!value) return "—";
+
+    return new Date(value).toLocaleString(
+        "tr-TR",
+        {timeZone: "Europe/London"}
+    );
+}
+
+function scoreText(value) {
+    return Array.isArray(value)
+        ? value.join(" - ")
+        : "—";
+}
+
+function renderCard(row) {
+    const card = element("article", null, "match");
+
+    card.append(
+        element(
+            "div",
+            (row.league || "") + " · " +
+            localTime(row.kickoff),
+            "muted"
+        )
+    );
+
+    card.append(
+        element(
+            "strong",
+            row.home + " - " + row.away
+        )
+    );
+
+    if (row.line !== undefined) {
+        card.append(
+            element(
+                "p",
+                row.line + " ÜST — " +
+                percentage(row.probability),
+                "gold"
+            )
+        );
+    }
+
+    if (row.probabilities && row.line === undefined) {
+        LINES.forEach(line => {
+            card.append(
+                element(
+                    "div",
+                    line + " ÜST — " +
+                    percentage(
+                        row.probabilities[String(line)]
+                    )
+                )
+            );
+        });
+    }
+
+    const score = row.predicted_score || row.score;
+
+    if (score) {
+        card.append(
+            element(
+                "p",
+                "Tahmini skor: " + scoreText(score),
+                "gold"
+            )
+        );
+    }
+
+    if (row.score_probability !== undefined) {
+        card.append(
+            element(
+                "div",
+                "Tam skor olasılığı: " +
+                percentage(row.score_probability),
+                "muted"
+            )
+        );
+    }
+
+    if (row.actual_score) {
+        card.append(
+            element(
+                "p",
+                "Gerçek skor: " +
+                scoreText(row.actual_score)
+            )
+        );
+    }
+
+    if (row.result) {
+        card.append(
+            element(
+                "strong",
+                row.result === "DOGRU"
+                    ? "✓ DOĞRU"
+                    : row.result === "YANLIS"
+                    ? "✗ YANLIŞ"
+                    : "BEKLİYOR",
+                row.result === "DOGRU"
+                    ? "correct"
+                    : row.result === "YANLIS"
+                    ? "wrong" : "muted"
+            )
+        );
+    }
+
+    return card;
+}
+
+function renderMatches(rows) {
+    currentRows = rows;
+
+    $("filters").classList.remove("hidden");
+    $("search").value = "";
+
+    const select = $("leagueFilter");
+
+    select.replaceChildren(
+        new Option("Tüm ligler", "")
+    );
+
+    [...new Set(
+        rows.map(row => row.league).filter(Boolean)
+    )].sort().forEach(league => {
+        select.add(new Option(league, league));
+    });
+
+    filterMatches();
+}
+
+function filterMatches() {
+    const search = $("search").value
+        .toLocaleLowerCase("tr");
+
+    const league = $("leagueFilter").value;
+
+    const rows = currentRows.filter(row => {
+        const text = [
+            row.home, row.away, row.league
+        ].join(" ").toLocaleLowerCase("tr");
+
+        return (
+            (!league || row.league === league)
+            && text.includes(search)
+        );
+    });
+
+    const content = $("content");
+
+    content.replaceChildren(
+        element("p", rows.length + " maç", "muted")
+    );
+
+    if (!rows.length) {
+        content.append(
+            element("p", "Gösterilecek kayıt yok.")
+        );
+        return;
+    }
+
+    rows.forEach(row => {
+        content.append(renderCard(row));
+    });
+}
+
+async function openMatches(period, line) {
+    const engine = currentEngine;
+
+    showContent(
+        engine + " · " +
+        (line !== undefined
+            ? line + " ÜST"
+            : period === "daily"
+            ? "Günlük maçlar"
+            : "Haftalık maçlar")
+    );
+
+    const id = ++requestId;
+
+    try {
+        const data = await report("arena");
+
+        const now = new Date();
+        const today = londonDate(now);
+        const end = new Date(
+            now.getTime() + 7 * 86400000
+        );
+
+        const rows = [];
+
+        for (const match of data.upcoming_matches || []) {
+            const prediction =
+                match.engines?.[engine];
+
+            if (!prediction?.probabilities) continue;
+
+            const kickoff = new Date(match.kickoff);
+
+            if (kickoff <= now) continue;
+
+            if (
+                period === "daily" &&
+                londonDate(kickoff) !== today
+            ) continue;
+
+            if (
+                period === "weekly" &&
+                kickoff >= end
+            ) continue;
+
+            rows.push({
+                ...match,
+                ...prediction,
+                ...(line !== undefined ? {
+                    line,
+                    probability:
+                        prediction.probabilities[
+                            String(line)
+                        ]
+                } : {})
+            });
+        }
+
+        rows.sort(
+            (a, b) =>
+                new Date(a.kickoff) -
+                new Date(b.kickoff)
+        );
+
+        if (id === requestId) renderMatches(rows);
+
+    } catch (error) {
+        if (id === requestId) {
+            $("content").textContent = error.message;
+        }
+    }
+}
+
+async function openTop(name) {
+    const engine = currentEngine;
+    showContent(engine + " · " + name);
+
+    const id = ++requestId;
+
+    try {
+        const data = await report("top_lists");
+
+        const rows =
+            data[engine]?.[name]?.predictions || [];
+
+        if (id === requestId) {
+            renderMatches(rows.filter(
+                row => new Date(row.kickoff) > new Date()
+            ));
+        }
+
+    } catch (error) {
+        if (id === requestId) {
+            $("content").textContent = error.message;
+        }
+    }
+}
+
+function renderObject(data, parent) {
+    if (data === null || data === undefined) {
+        parent.append(
+            element("p", "Henüz veri yok.", "muted")
+        );
+        return;
+    }
+
+    if (typeof data !== "object") {
+        parent.append(element("div", String(data)));
+        return;
+    }
+
+    const entries = Object.entries(data);
+
+    if (!entries.length) {
+        parent.append(
+            element("p", "Henüz kayıt yok.", "muted")
+        );
+        return;
+    }
+
+    for (const [key, value] of entries) {
+        if (value !== null && typeof value === "object") {
+            const details = element("details");
+            const label = key.replaceAll("_", " ");
+
+            details.append(
+                element(
+                    "summary",
+                    label + (
+                        Array.isArray(value)
+                            ? " (" + value.length + ")"
+                            : ""
+                    )
+                )
+            );
+
+            details.addEventListener("toggle", () => {
+                if (
+                    details.open &&
+                    !details.dataset.loaded
+                ) {
+                    details.dataset.loaded = "1";
+                    renderObject(value, details);
+                }
+            });
+
+            parent.append(details);
+
+        } else {
+            parent.append(
+                element(
+                    "p",
+                    key.replaceAll("_", " ") +
+                    ": " + (value ?? "—")
+                )
+            );
+        }
+    }
+}
+
+function showObject(data) {
+    $("content").replaceChildren();
+    renderObject(data, $("content"));
+}
+
+async function openScore(section) {
+    const engine = currentEngine;
+
+    const labels = {
+        daily_scores: "Günlük skor tahminleri",
+        score_results: "Skor doğru / yanlış",
+        performance: "Skor performans arşivi"
+    };
+
+    showContent(engine + " · " + labels[section]);
+
+    const id = ++requestId;
+
+    try {
+        const data = await report("score_center");
+        const engineData = data.engines?.[engine];
+
+        if (id !== requestId) return;
+
+        if (section === "performance") {
+            showObject({
+                performance: engineData?.performance,
+                all_time: engineData?.all_time_performance,
+                leagues: engineData?.league_performance
+            });
+        } else {
+            let rows = engineData?.[section] || [];
+
+            if (section === "daily_scores") {
+                rows = rows.filter(row =>
+                    new Date(row.kickoff) > new Date()
+                    && londonDate(row.kickoff) ===
+                        londonDate(new Date())
+                );
+            }
+
+            renderMatches(rows);
+        }
+
+    } catch (error) {
+        if (id === requestId) {
+            $("content").textContent = error.message;
+        }
+    }
+}
+
+async function openEngineReport(name) {
+    const engine = currentEngine;
+
+    showContent(engine + " · " + name);
+
+    const id = ++requestId;
+
+    try {
+        const data = await report(name);
+        let selected;
+
+        if (name === "top_archive") {
+            selected = Object.values(data).filter(
+                row => row.engine === engine
+            );
+        } else if (name === "math_dna") {
+            selected = data.engines?.find(
+                row => row.engine === engine
+            );
+        } else {
+            selected = data.engines?.[engine];
+        }
+
+        if (id === requestId) showObject(selected);
+
+    } catch (error) {
+        if (id === requestId) {
+            $("content").textContent = error.message;
+        }
+    }
+}
+
+async function openAcademy(title, name) {
+    currentEngine = null;
+
+    showContent(title);
+
+    const id = ++requestId;
+
+    try {
+        const data = await report(
+            name === "score_league"
+                ? "mythology_league"
+                : name
+        );
+
+        if (id !== requestId) return;
+
+        if (name === "score_league") {
+            showObject({
+                common_matches: data.common_matches,
+                ranking: data.score_league,
+                champions: data.score_champions
+            });
+        } else {
+            showObject(data);
+        }
+
+    } catch (error) {
+        if (id === requestId) {
+            $("content").textContent = error.message;
+        }
+    }
+}
+
+ENGINES.forEach(([name, symbol]) => {
+    makeButton(
+        $("engineButtons"),
+        name,
+        () => openEngine(name),
+        symbol
+    );
+});
+
+ACADEMY.forEach(([title, name]) => {
+    makeButton(
+        $("academyButtons"),
+        title,
+        () => openAcademy(title, name)
+    );
+});
+
+$("search").addEventListener(
+    "input", filterMatches
+);
+
+$("leagueFilter").addEventListener(
+    "change", filterMatches
+);
+
+report("health").then(data => {
+    $("systemStatus").textContent =
+        "Sistem: " + data.status +
+        " · Maç: " + (data.total_matches ?? "—") +
+        (data.production_ready
+            ? " · ÜRETİM ONAYLI"
+            : " · PİLOT MOD");
+}).catch(() => {
+    $("systemStatus").textContent =
+        "Sistem raporu bekleniyor · Henüz çalıştırılmadı";
+});
+</script>
+</body>
+</html>
