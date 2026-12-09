@@ -710,7 +710,17 @@ async function openMatches(period, line) {
                 period === "weekly" &&
                 kickoff >= end
             ) continue;
+            if (line !== undefined) {
+                const probability =
+                    prediction.probabilities[String(line)];
 
+                if (
+                    typeof probability !== "number" ||
+                    !Number.isFinite(probability) ||
+                    probability < 0 ||
+                    probability > 1
+                ) continue;
+            }
             rows.push({
                 ...match,
                 ...prediction,
