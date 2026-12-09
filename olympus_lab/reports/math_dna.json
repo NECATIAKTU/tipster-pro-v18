@@ -32,7 +32,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 0,
+      "xg_usage_rate": 0.0,
+      "xg_effective_weight": null
     },
     {
       "engine": "ATHENA X",
@@ -56,7 +59,7 @@
       "parameter_changes": {},
       "modified": false,
       "xg_supported": true,
-      "xg_connected": false,
+      "xg_connected": true,
       "score_distribution": true,
       "goal_lines": [
         1.5,
@@ -65,7 +68,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 111,
+      "xg_usage_rate": 10.82,
+      "xg_effective_weight": 0.136455
     },
     {
       "engine": "APOLLO X",
@@ -94,7 +100,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 0,
+      "xg_usage_rate": 0.0,
+      "xg_effective_weight": null
     },
     {
       "engine": "ODIN X",
@@ -123,7 +132,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 0,
+      "xg_usage_rate": 0.0,
+      "xg_effective_weight": null
     },
     {
       "engine": "HADES X",
@@ -152,7 +164,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 0,
+      "xg_usage_rate": 0.0,
+      "xg_effective_weight": null
     },
     {
       "engine": "CHAOS X",
@@ -179,7 +194,10 @@
         4.5,
         5.5,
         6.5
-      ]
+      ],
+      "xg_used_matches": 0,
+      "xg_usage_rate": 0.0,
+      "xg_effective_weight": null
     }
   ]
 }

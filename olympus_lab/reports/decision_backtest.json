@@ -1,0 +1,3088 @@
+{
+  "center": "OLYMPUS DECISION BACKTEST",
+  "version": "1.1.0",
+  "generated_at": "2026-12-09T20:46:04.632195+00:00",
+  "mode": "CHRONOLOGICAL_PILOT",
+  "status": "TEST_COMPLETED",
+  "tested_matches": 1864,
+  "warmup_skipped": 604,
+  "common_matches": 1864,
+  "unanimous_scores": 1345,
+  "unanimous_decisions": 1863,
+  "score_agreement_rate": 72.16,
+  "decision_agreement_rate": 99.95,
+  "tested_weights": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "engines": {
+    "ZEUS X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 465,
+            "wrong": 1399,
+            "accuracy": 24.95,
+            "brier": 0.119801
+          },
+          "categories": {
+            "1.5": {
+              "tested": 327,
+              "correct": 251,
+              "wrong": 76,
+              "accuracy": 76.76,
+              "brier": 0.182876
+            },
+            "2.5": {
+              "tested": 45,
+              "correct": 29,
+              "wrong": 16,
+              "accuracy": 64.44,
+              "brier": 0.22615
+            },
+            "3.5": {
+              "tested": 279,
+              "correct": 80,
+              "wrong": 199,
+              "accuracy": 28.67,
+              "brier": 0.208565
+            },
+            "4.5": {
+              "tested": 669,
+              "correct": 84,
+              "wrong": 585,
+              "accuracy": 12.56,
+              "brier": 0.112654
+            },
+            "5.5": {
+              "tested": 482,
+              "correct": 21,
+              "wrong": 461,
+              "accuracy": 4.36,
+              "brier": 0.04099
+            },
+            "6.5": {
+              "tested": 62,
+              "correct": 0,
+              "wrong": 62,
+              "accuracy": 0.0,
+              "brier": 0.000326
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1392,
+            "wrong": 472,
+            "accuracy": 74.68,
+            "brier": 0.170003
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1699,
+              "correct": 1335,
+              "wrong": 364,
+              "accuracy": 78.58,
+              "brier": 0.169335
+            },
+            "2.5": {
+              "tested": 82,
+              "correct": 49,
+              "wrong": 33,
+              "accuracy": 59.76,
+              "brier": 0.250451
+            },
+            "3.5": {
+              "tested": 15,
+              "correct": 1,
+              "wrong": 14,
+              "accuracy": 6.67,
+              "brier": 0.142751
+            },
+            "4.5": {
+              "tested": 68,
+              "correct": 7,
+              "wrong": 61,
+              "accuracy": 10.29,
+              "brier": 0.095695
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168165
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168165
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168165
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168165
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168165
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168165
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 253,
+      "score_accuracy": 13.57,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.168165
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.246008
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168165
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.246008
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.207503
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.11581
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.052549
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023475
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168165
+        },
+        "2.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.155354
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.126523
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.182958
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.20585
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.173482
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.205569
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.21219
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.159822
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.130542
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.12791
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.145847
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.157313
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091297
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.124774
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.178712
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.103845
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.253441
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.038472
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.189957
+        }
+      }
+    },
+    "ATHENA X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 462,
+            "wrong": 1402,
+            "accuracy": 24.79,
+            "brier": 0.128148
+          },
+          "categories": {
+            "1.5": {
+              "tested": 282,
+              "correct": 215,
+              "wrong": 67,
+              "accuracy": 76.24,
+              "brier": 0.184523
+            },
+            "2.5": {
+              "tested": 53,
+              "correct": 31,
+              "wrong": 22,
+              "accuracy": 58.49,
+              "brier": 0.254605
+            },
+            "3.5": {
+              "tested": 368,
+              "correct": 111,
+              "wrong": 257,
+              "accuracy": 30.16,
+              "brier": 0.218417
+            },
+            "4.5": {
+              "tested": 613,
+              "correct": 84,
+              "wrong": 529,
+              "accuracy": 13.7,
+              "brier": 0.120658
+            },
+            "5.5": {
+              "tested": 418,
+              "correct": 20,
+              "wrong": 398,
+              "accuracy": 4.78,
+              "brier": 0.043051
+            },
+            "6.5": {
+              "tested": 130,
+              "correct": 1,
+              "wrong": 129,
+              "accuracy": 0.77,
+              "brier": 0.00772
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1382,
+            "wrong": 482,
+            "accuracy": 74.14,
+            "brier": 0.174058
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1642,
+              "correct": 1290,
+              "wrong": 352,
+              "accuracy": 78.56,
+              "brier": 0.169797
+            },
+            "2.5": {
+              "tested": 134,
+              "correct": 77,
+              "wrong": 57,
+              "accuracy": 57.46,
+              "brier": 0.253505
+            },
+            "3.5": {
+              "tested": 23,
+              "correct": 7,
+              "wrong": 16,
+              "accuracy": 30.43,
+              "brier": 0.207467
+            },
+            "4.5": {
+              "tested": 65,
+              "correct": 8,
+              "wrong": 57,
+              "accuracy": 12.31,
+              "brier": 0.106089
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168596
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1863,
+              "correct": 1467,
+              "wrong": 396,
+              "accuracy": 78.74,
+              "brier": 0.168624
+            },
+            "2.5": {
+              "tested": 1,
+              "correct": 1,
+              "wrong": 0,
+              "accuracy": 100.0,
+              "brier": 0.117208
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168545
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168545
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168545
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168545
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 260,
+      "score_accuracy": 13.95,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.168596
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.246414
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168545
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.246414
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.208268
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.116928
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.052934
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023539
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1863,
+          "correct": 1467,
+          "wrong": 396,
+          "accuracy": 78.74,
+          "brier": 0.168624
+        },
+        "2.5": {
+          "tested": 1,
+          "correct": 1,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.117208
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.157712
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.128116
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.180293
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.206468
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.173703
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.206504
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.213488
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.159954
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.131884
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.125682
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.145005
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.15755
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091431
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.122062
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.180537
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.103295
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.256655
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.039248
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.188909
+        }
+      }
+    },
+    "APOLLO X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 449,
+            "wrong": 1415,
+            "accuracy": 24.09,
+            "brier": 0.124848
+          },
+          "categories": {
+            "1.5": {
+              "tested": 279,
+              "correct": 211,
+              "wrong": 68,
+              "accuracy": 75.63,
+              "brier": 0.189248
+            },
+            "2.5": {
+              "tested": 48,
+              "correct": 32,
+              "wrong": 16,
+              "accuracy": 66.67,
+              "brier": 0.222841
+            },
+            "3.5": {
+              "tested": 316,
+              "correct": 91,
+              "wrong": 225,
+              "accuracy": 28.8,
+              "brier": 0.204581
+            },
+            "4.5": {
+              "tested": 750,
+              "correct": 93,
+              "wrong": 657,
+              "accuracy": 12.4,
+              "brier": 0.11197
+            },
+            "5.5": {
+              "tested": 424,
+              "correct": 20,
+              "wrong": 404,
+              "accuracy": 4.72,
+              "brier": 0.04413
+            },
+            "6.5": {
+              "tested": 47,
+              "correct": 2,
+              "wrong": 45,
+              "accuracy": 4.26,
+              "brier": 0.040098
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1395,
+            "wrong": 469,
+            "accuracy": 74.84,
+            "brier": 0.168401
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1704,
+              "correct": 1342,
+              "wrong": 362,
+              "accuracy": 78.76,
+              "brier": 0.167798
+            },
+            "2.5": {
+              "tested": 76,
+              "correct": 44,
+              "wrong": 32,
+              "accuracy": 57.89,
+              "brier": 0.245828
+            },
+            "3.5": {
+              "tested": 15,
+              "correct": 1,
+              "wrong": 14,
+              "accuracy": 6.67,
+              "brier": 0.142955
+            },
+            "4.5": {
+              "tested": 69,
+              "correct": 8,
+              "wrong": 61,
+              "accuracy": 11.59,
+              "brier": 0.103548
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.167595
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.167595
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.167595
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.167595
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.167595
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.167595
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 258,
+      "score_accuracy": 13.84,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.167595
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.245433
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.167595
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.245433
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.207452
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.116146
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.052716
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023521
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.167595
+        },
+        "2.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.154858
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.125394
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.181355
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.206423
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.172959
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.204362
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.211835
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.158231
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.128906
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.125684
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.146777
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.156438
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091889
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.123358
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.180659
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.103017
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.252029
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.036157
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.189976
+        }
+      }
+    },
+    "ODIN X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 441,
+            "wrong": 1423,
+            "accuracy": 23.66,
+            "brier": 0.126653
+          },
+          "categories": {
+            "1.5": {
+              "tested": 266,
+              "correct": 200,
+              "wrong": 66,
+              "accuracy": 75.19,
+              "brier": 0.19126
+            },
+            "2.5": {
+              "tested": 20,
+              "correct": 14,
+              "wrong": 6,
+              "accuracy": 70.0,
+              "brier": 0.238817
+            },
+            "3.5": {
+              "tested": 330,
+              "correct": 105,
+              "wrong": 225,
+              "accuracy": 31.82,
+              "brier": 0.21651
+            },
+            "4.5": {
+              "tested": 724,
+              "correct": 96,
+              "wrong": 628,
+              "accuracy": 13.26,
+              "brier": 0.117249
+            },
+            "5.5": {
+              "tested": 455,
+              "correct": 23,
+              "wrong": 432,
+              "accuracy": 5.05,
+              "brier": 0.046791
+            },
+            "6.5": {
+              "tested": 69,
+              "correct": 3,
+              "wrong": 66,
+              "accuracy": 4.35,
+              "brier": 0.040643
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1365,
+            "wrong": 499,
+            "accuracy": 73.23,
+            "brier": 0.168784
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1644,
+              "correct": 1298,
+              "wrong": 346,
+              "accuracy": 78.95,
+              "brier": 0.167236
+            },
+            "2.5": {
+              "tested": 96,
+              "correct": 51,
+              "wrong": 45,
+              "accuracy": 53.12,
+              "brier": 0.254873
+            },
+            "3.5": {
+              "tested": 33,
+              "correct": 5,
+              "wrong": 28,
+              "accuracy": 15.15,
+              "brier": 0.16687
+            },
+            "4.5": {
+              "tested": 91,
+              "correct": 11,
+              "wrong": 80,
+              "accuracy": 12.09,
+              "brier": 0.106642
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168143
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168143
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168143
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168143
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168143
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168143
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 254,
+      "score_accuracy": 13.63,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.168143
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.245983
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168143
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.245983
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.207704
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.116607
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.052977
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023607
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168143
+        },
+        "2.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.156876
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.126666
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.180744
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.206173
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.174011
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.203597
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.212051
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.159653
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.129514
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.126976
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.145803
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.156495
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091454
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.12244
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.180095
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.106315
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.251861
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.043258
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.189167
+        }
+      }
+    },
+    "HADES X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 465,
+            "wrong": 1399,
+            "accuracy": 24.95,
+            "brier": 0.124614
+          },
+          "categories": {
+            "1.5": {
+              "tested": 301,
+              "correct": 229,
+              "wrong": 72,
+              "accuracy": 76.08,
+              "brier": 0.18713
+            },
+            "2.5": {
+              "tested": 57,
+              "correct": 36,
+              "wrong": 21,
+              "accuracy": 63.16,
+              "brier": 0.228517
+            },
+            "3.5": {
+              "tested": 315,
+              "correct": 93,
+              "wrong": 222,
+              "accuracy": 29.52,
+              "brier": 0.207189
+            },
+            "4.5": {
+              "tested": 691,
+              "correct": 85,
+              "wrong": 606,
+              "accuracy": 12.3,
+              "brier": 0.111889
+            },
+            "5.5": {
+              "tested": 427,
+              "correct": 22,
+              "wrong": 405,
+              "accuracy": 5.15,
+              "brier": 0.047577
+            },
+            "6.5": {
+              "tested": 73,
+              "correct": 0,
+              "wrong": 73,
+              "accuracy": 0.0,
+              "brier": 0.000444
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1392,
+            "wrong": 472,
+            "accuracy": 74.68,
+            "brier": 0.171716
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1688,
+              "correct": 1330,
+              "wrong": 358,
+              "accuracy": 78.79,
+              "brier": 0.169215
+            },
+            "2.5": {
+              "tested": 92,
+              "correct": 49,
+              "wrong": 43,
+              "accuracy": 53.26,
+              "brier": 0.255209
+            },
+            "3.5": {
+              "tested": 19,
+              "correct": 4,
+              "wrong": 15,
+              "accuracy": 21.05,
+              "brier": 0.173845
+            },
+            "4.5": {
+              "tested": 65,
+              "correct": 9,
+              "wrong": 56,
+              "accuracy": 13.85,
+              "brier": 0.117867
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.16922
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.16922
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.16922
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.16922
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.16922
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.16922
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 249,
+      "score_accuracy": 13.36,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.16922
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.24707
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.16922
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.24707
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.208962
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.116298
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.053005
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023503
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.16922
+        },
+        "2.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.155535
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.129064
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.18532
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.204652
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.17685
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.206124
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.21035
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.160711
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.135134
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.127803
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.146169
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.158016
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091943
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.125096
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.181218
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.101373
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.253434
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.037167
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.192558
+        }
+      }
+    },
+    "CHAOS X": {
+      "weight_tests": {
+        "0.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 462,
+            "wrong": 1402,
+            "accuracy": 24.79,
+            "brier": 0.124617
+          },
+          "categories": {
+            "1.5": {
+              "tested": 299,
+              "correct": 229,
+              "wrong": 70,
+              "accuracy": 76.59,
+              "brier": 0.183921
+            },
+            "2.5": {
+              "tested": 42,
+              "correct": 26,
+              "wrong": 16,
+              "accuracy": 61.9,
+              "brier": 0.236765
+            },
+            "3.5": {
+              "tested": 320,
+              "correct": 97,
+              "wrong": 223,
+              "accuracy": 30.31,
+              "brier": 0.212099
+            },
+            "4.5": {
+              "tested": 690,
+              "correct": 87,
+              "wrong": 603,
+              "accuracy": 12.61,
+              "brier": 0.113209
+            },
+            "5.5": {
+              "tested": 454,
+              "correct": 23,
+              "wrong": 431,
+              "accuracy": 5.07,
+              "brier": 0.046997
+            },
+            "6.5": {
+              "tested": 59,
+              "correct": 0,
+              "wrong": 59,
+              "accuracy": 0.0,
+              "brier": 0.00047
+            }
+          }
+        },
+        "0.25": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1388,
+            "wrong": 476,
+            "accuracy": 74.46,
+            "brier": 0.168974
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1689,
+              "correct": 1330,
+              "wrong": 359,
+              "accuracy": 78.74,
+              "brier": 0.168257
+            },
+            "2.5": {
+              "tested": 78,
+              "correct": 47,
+              "wrong": 31,
+              "accuracy": 60.26,
+              "brier": 0.252542
+            },
+            "3.5": {
+              "tested": 20,
+              "correct": 2,
+              "wrong": 18,
+              "accuracy": 10.0,
+              "brier": 0.152559
+            },
+            "4.5": {
+              "tested": 77,
+              "correct": 9,
+              "wrong": 68,
+              "accuracy": 11.69,
+              "brier": 0.104315
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.5": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168097
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168097
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "0.75": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168097
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168097
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        },
+        "1.0": {
+          "overall": {
+            "tested": 1864,
+            "correct": 1468,
+            "wrong": 396,
+            "accuracy": 78.76,
+            "brier": 0.168097
+          },
+          "categories": {
+            "1.5": {
+              "tested": 1864,
+              "correct": 1468,
+              "wrong": 396,
+              "accuracy": 78.76,
+              "brier": 0.168097
+            },
+            "2.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "3.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "4.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "5.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            },
+            "6.5": {
+              "tested": 0,
+              "correct": 0,
+              "wrong": 0,
+              "accuracy": null,
+              "brier": null
+            }
+          }
+        }
+      },
+      "matches": 1864,
+      "coverage": 100.0,
+      "score_correct": 257,
+      "score_accuracy": 13.79,
+      "experimental_decision": {
+        "tested": 1864,
+        "correct": 1468,
+        "wrong": 396,
+        "accuracy": 78.76,
+        "brier": 0.168097
+      },
+      "reference_2_5": {
+        "tested": 1864,
+        "correct": 1015,
+        "wrong": 849,
+        "accuracy": 54.45,
+        "brier": 0.245759
+      },
+      "all_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168097
+        },
+        "2.5": {
+          "tested": 1864,
+          "correct": 1015,
+          "wrong": 849,
+          "accuracy": 54.45,
+          "brier": 0.245759
+        },
+        "3.5": {
+          "tested": 1864,
+          "correct": 562,
+          "wrong": 1302,
+          "accuracy": 30.15,
+          "brier": 0.207601
+        },
+        "4.5": {
+          "tested": 1864,
+          "correct": 248,
+          "wrong": 1616,
+          "accuracy": 13.3,
+          "brier": 0.116143
+        },
+        "5.5": {
+          "tested": 1864,
+          "correct": 104,
+          "wrong": 1760,
+          "accuracy": 5.58,
+          "brier": 0.052747
+        },
+        "6.5": {
+          "tested": 1864,
+          "correct": 45,
+          "wrong": 1819,
+          "accuracy": 2.41,
+          "brier": 0.023499
+        }
+      },
+      "selected_goal_categories": {
+        "1.5": {
+          "tested": 1864,
+          "correct": 1468,
+          "wrong": 396,
+          "accuracy": 78.76,
+          "brier": 0.168097
+        },
+        "2.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "3.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "4.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "5.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        },
+        "6.5": {
+          "tested": 0,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "brier": null
+        }
+      },
+      "league_performance": {
+        "cze.1": {
+          "tested": 220,
+          "correct": 180,
+          "wrong": 40,
+          "accuracy": 81.82,
+          "brier": 0.155756
+        },
+        "hun.1": {
+          "tested": 148,
+          "correct": 127,
+          "wrong": 21,
+          "accuracy": 85.81,
+          "brier": 0.126948
+        },
+        "cro.1": {
+          "tested": 131,
+          "correct": 99,
+          "wrong": 32,
+          "accuracy": 75.57,
+          "brier": 0.18178
+        },
+        "eng.3": {
+          "tested": 228,
+          "correct": 163,
+          "wrong": 65,
+          "accuracy": 71.49,
+          "brier": 0.20566
+        },
+        "eng.4": {
+          "tested": 227,
+          "correct": 176,
+          "wrong": 51,
+          "accuracy": 77.53,
+          "brier": 0.173976
+        },
+        "esp.2": {
+          "tested": 84,
+          "correct": 61,
+          "wrong": 23,
+          "accuracy": 72.62,
+          "brier": 0.205027
+        },
+        "fra.2": {
+          "tested": 75,
+          "correct": 53,
+          "wrong": 22,
+          "accuracy": 70.67,
+          "brier": 0.211811
+        },
+        "ita.2": {
+          "tested": 251,
+          "correct": 203,
+          "wrong": 48,
+          "accuracy": 80.88,
+          "brier": 0.159442
+        },
+        "sco.1": {
+          "tested": 27,
+          "correct": 23,
+          "wrong": 4,
+          "accuracy": 85.19,
+          "brier": 0.130353
+        },
+        "por.1": {
+          "tested": 28,
+          "correct": 24,
+          "wrong": 4,
+          "accuracy": 85.71,
+          "brier": 0.126717
+        },
+        "eng.2": {
+          "tested": 55,
+          "correct": 45,
+          "wrong": 10,
+          "accuracy": 81.82,
+          "brier": 0.145862
+        },
+        "ger.3": {
+          "tested": 120,
+          "correct": 97,
+          "wrong": 23,
+          "accuracy": 80.83,
+          "brier": 0.156985
+        },
+        "ned.1": {
+          "tested": 29,
+          "correct": 26,
+          "wrong": 3,
+          "accuracy": 89.66,
+          "brier": 0.091563
+        },
+        "esp.1": {
+          "tested": 32,
+          "correct": 27,
+          "wrong": 5,
+          "accuracy": 84.38,
+          "brier": 0.123457
+        },
+        "ger.2": {
+          "tested": 93,
+          "correct": 72,
+          "wrong": 21,
+          "accuracy": 77.42,
+          "brier": 0.179708
+        },
+        "ita.1": {
+          "tested": 20,
+          "correct": 18,
+          "wrong": 2,
+          "accuracy": 90.0,
+          "brier": 0.103457
+        },
+        "eng.1": {
+          "tested": 12,
+          "correct": 8,
+          "wrong": 4,
+          "accuracy": 66.67,
+          "brier": 0.253406
+        },
+        "fra.1": {
+          "tested": 9,
+          "correct": 9,
+          "wrong": 0,
+          "accuracy": 100.0,
+          "brier": 0.038767
+        },
+        "ger.1": {
+          "tested": 75,
+          "correct": 57,
+          "wrong": 18,
+          "accuracy": 76.0,
+          "brier": 0.189971
+        }
+      }
+    }
+  },
+  "error_count": 0,
+  "errors": [],
+  "production_ready": false,
+  "archive_modified": false,
+  "automatic_promotion": false
+}

@@ -2,89 +2,89 @@
   "center": "MATEMATIK TUTARLILIK LIGI",
   "engines": {
     "ZEUS X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 669,
-        "3": 180,
-        "1": 41
+        "2": 791,
+        "3": 193,
+        "1": 46
       },
-      "average_expected_goals": 3.1164,
+      "average_expected_goals": 3.0963,
       "errors": [],
       "status": "HEALTHY"
     },
     "ATHENA X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 601,
-        "3": 237,
-        "1": 46,
+        "2": 724,
+        "3": 250,
+        "1": 50,
         "4": 6
       },
-      "average_expected_goals": 3.1805,
+      "average_expected_goals": 3.1532,
       "errors": [],
       "status": "HEALTHY"
     },
     "APOLLO X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 672,
-        "3": 145,
-        "1": 72,
+        "3": 153,
+        "2": 800,
+        "1": 76,
         "0": 1
       },
-      "average_expected_goals": 3.1921,
+      "average_expected_goals": 3.1636,
       "errors": [],
       "status": "HEALTHY"
     },
     "ODIN X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 729,
-        "3": 137,
-        "1": 24
+        "2": 856,
+        "3": 142,
+        "1": 32
       },
-      "average_expected_goals": 3.1921,
+      "average_expected_goals": 3.1646,
       "errors": [],
       "status": "HEALTHY"
     },
     "HADES X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 685,
-        "3": 129,
-        "1": 74,
+        "2": 808,
+        "3": 140,
+        "1": 80,
         "0": 2
       },
-      "average_expected_goals": 3.133,
+      "average_expected_goals": 3.1112,
       "errors": [],
       "status": "HEALTHY"
     },
     "CHAOS X": {
-      "checked": 890,
-      "valid": 890,
+      "checked": 1030,
+      "valid": 1030,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 682,
-        "3": 160,
-        "1": 48
+        "2": 801,
+        "3": 172,
+        "1": 57
       },
-      "average_expected_goals": 3.1628,
+      "average_expected_goals": 3.1378,
       "errors": [],
       "status": "HEALTHY"
     }
@@ -93,32 +93,32 @@
     {
       "engine": "ZEUS X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     },
     {
       "engine": "ATHENA X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     },
     {
       "engine": "APOLLO X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     },
     {
       "engine": "ODIN X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     },
     {
       "engine": "HADES X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     },
     {
       "engine": "CHAOS X",
       "consistency": 100.0,
-      "checked": 890
+      "checked": 1030
     }
   ]
 }
