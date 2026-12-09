@@ -1,3 +1,4 @@
+
 name: OLYMPUS LAB
 
 on:
@@ -30,20 +31,23 @@ jobs:
       - name: Python syntax control
         run: python -m compileall -q olympus_lab
 
-      - name: OLYMPUS system integration test
-        run: |
-          python -m olympus_lab.system_test
       - name: OLYMPUS live fixture collection
         env:
           TIPSTER_FIKSTUR_GUN: '7'
           TIPSTER_UEFA: '0'
         run: python fikstur_yeni.py
+
       - name: OLYMPUS historical data collection
         run: |
           python dvm_entegrasyon.py --shared "$RUNNER_TEMP/olympus_history.json"
+
       - name: OLYMPUS xG data collection
         run: |
           python derin_veri_xg_v2.py
+
+      - name: OLYMPUS system integration test
+        run: |
+          python -m olympus_lab.system_test
 
       - name: Generate OLYMPUS pilot predictions
         run: |
@@ -81,6 +85,8 @@ jobs:
               "optimization.json",
           ]
 
+          reports = {}
+
           for name in required:
               path = root / name
 
@@ -92,13 +98,9 @@ jobs:
               with path.open(
                   encoding="utf-8"
               ) as file:
-                  json.load(file)
+                  reports[name] = json.load(file)
 
-          health = json.loads(
-              (root / "health.json").read_text(
-                  encoding="utf-8"
-              )
-          )
+          health = reports["health.json"]
 
           if health.get("status") in (
               "CRITICAL", "NOT_READY"
@@ -122,8 +124,48 @@ jobs:
                   "Mathematical consistency failure"
               )
 
+          decision = reports["decision_backtest.json"]
+
+          print(
+              "Decision tested matches:",
+              decision.get("tested_matches", 0)
+          )
+
+          print(
+              "Decision common matches:",
+              decision.get("common_matches", 0)
+          )
+
+          print(
+              "Decision error count:",
+              decision.get("error_count", 0)
+          )
+
+          if not decision.get("tested_matches"):
+              print(
+                  "::warning::Decision backtest has insufficient history"
+              )
+
+          if decision.get("error_count", 0):
+              print(
+                  "::warning::Decision backtest contains errors"
+              )
+
+          optimization = reports["optimization.json"]
+
+          if optimization.get("automatic_promotion"):
+              raise RuntimeError(
+                  "Unauthorized model promotion"
+              )
+
+          print(
+              "Baseline reused:",
+              optimization.get("baseline_reused", False)
+          )
+
           print("OLYMPUS reports verified")
           PY
+
       - name: OLYMPUS file size control
         run: |
           python - <<'PY'
@@ -141,14 +183,17 @@ jobs:
 
                       if size > limit:
                           oversized.append(str(path))
-                          print(f"ERROR: {path}: {size} bytes")
+                          print(
+                              f"ERROR: {path}: {size} bytes"
+                          )
 
           if oversized:
-              raise SystemExit("Oversized OLYMPUS files")
+              raise SystemExit(
+                  "Oversized OLYMPUS files"
+              )
 
           print("PASS: OLYMPUS file sizes verified")
           PY
-
 
       - name: Save OLYMPUS data only
         run: |
