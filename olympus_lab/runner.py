@@ -38,6 +38,7 @@ from .arena import build_arena
 from .math_dna import build_math_dna
 from .consistency import build_consistency
 from .independence import build_independence
+from .deep_audit import build_deep_audit
 from .champions_archive import (
     load_champions,
     save_champions,
@@ -232,6 +233,8 @@ def run(
                 build_arena(archive),
                 top_lists,
             ),
+        "deep_audit.json":
+            build_deep_audit(results),
         "math_dna.json":
             build_math_dna(),
 
