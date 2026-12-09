@@ -38,6 +38,9 @@ jobs:
           TIPSTER_FIKSTUR_GUN: '7'
           TIPSTER_UEFA: '0'
         run: python fikstur_yeni.py
+      - name: OLYMPUS historical data collection
+        run: |
+          python dvm_entegrasyon.py --shared "$RUNNER_TEMP/olympus_history.json"
       - name: Generate OLYMPUS pilot predictions
         run: |
           python -m olympus_lab.runner --write
