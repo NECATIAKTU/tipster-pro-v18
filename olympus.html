@@ -1177,6 +1177,130 @@ function renderPerformanceCenter(data) {
 
 
 
+                card.appendChild(
+                    element("h3", "TOP LİSTELERİ")
+                );
+
+                const topButton = makeButton(
+                    card,
+                    "TOP ARŞİV PERFORMANSINI GÖSTER",
+                    async () => {
+                        const id = requestId;
+
+                        try {
+                            const archive =
+                                await report("top_archive");
+
+                            if (id !== requestId) return;
+
+                            const panel = element("div");
+
+                            const names = [
+                                "TOP5",
+                                "TOP10",
+                                "TOP20",
+                                "TOP20_MIX",
+                                "BANKO2"
+                            ];
+
+                            const groups = Object.values(
+                                archive || {}
+                            ).filter(group => {
+                                const day = londonDate(
+                                    group.created_at
+                                );
+
+                                return group.engine === engine
+                                    && day >= start
+                                    && day <= end;
+                            });
+
+                            for (const name of names) {
+                                const seen = new Map();
+
+                                const selected = groups.filter(
+                                    group => group.list_name === name
+                                );
+
+                                for (const group of selected) {
+                                    for (const row of
+                                        group.predictions || []) {
+
+                                        const key =
+                                            row.match_id + "|" +
+                                            row.line;
+
+                                        const result =
+                                            (group.results || [])
+                                            .find(item =>
+                                                item.match_id === row.match_id
+                                                && String(item.line) ===
+                                                    String(row.line)
+                                            );
+
+                                        const status =
+                                            result?.result || "BEKLIYOR";
+
+                                        if (!seen.has(key)
+                                            || status === "DOGRU"
+                                            || status === "YANLIS") {
+                                            seen.set(key, status);
+                                        }
+                                    }
+                                }
+
+                                let won = 0;
+                                let lost = 0;
+                                let waiting = 0;
+
+                                for (const status of seen.values()) {
+                                    if (status === "DOGRU") {
+                                        won++;
+                                    } else if (status === "YANLIS") {
+                                        lost++;
+                                    } else {
+                                        waiting++;
+                                    }
+                                }
+
+                                const total = won + lost;
+
+                                const rate = total
+                                    ? "%" + (
+                                        100 * won / total
+                                    ).toFixed(2)
+                                    : "—";
+
+                                for (const text of [
+                                    name,
+                                    "Liste sürümü: " + selected.length,
+                                    "Toplam: " + seen.size,
+                                    "Doğru: " + won,
+                                    "Yanlış: " + lost,
+                                    "Bekleyen: " + waiting,
+                                    "Başarı: " + rate
+                                ]) {
+                                    panel.appendChild(
+                                        element("p", text)
+                                    );
+                                }
+                            }
+
+                            card.appendChild(panel);
+
+                        } catch (error) {
+                            if (id !== requestId) return;
+
+                            card.appendChild(
+                                element("p",
+                                    "Arşiv hatası: " + error.message
+                                )
+                            );
+                        }
+                    }
+                );
+
+
                 body.appendChild(card);
             }
         }
