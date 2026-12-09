@@ -9,7 +9,8 @@ from .engine_manager import run_match
 from .decision_engine import evaluate_prediction
 
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
+
 TEST_WEIGHTS = (
     0.00,
     0.25,
@@ -17,6 +18,7 @@ TEST_WEIGHTS = (
     0.75,
     1.00,
 )
+
 
 def new_metrics():
     return {
@@ -84,14 +86,17 @@ def new_engine():
         "score_correct": 0,
         "decision": new_metrics(),
         "reference_2_5": new_metrics(),
+
         "categories": {
             str(line): new_metrics()
             for line in GOAL_LINES
         },
+
         "selected_categories": {
             str(line): new_metrics()
             for line in GOAL_LINES
         },
+
         "weight_tests": {
             str(weight): {
                 "overall": new_metrics(),
@@ -102,6 +107,7 @@ def new_engine():
             }
             for weight in TEST_WEIGHTS
         },
+
         "leagues": defaultdict(new_metrics),
     }
 
@@ -180,78 +186,97 @@ def run_decision_backtest(
 
             predictions = output["predictions"]
 
-            match_scores = {}
-            match_choices = {}
+        except Exception as error:
+            errors.append({
+                "match_id": match["id"],
+                "error": str(error),
+            })
+            continue
 
-            for engine in ENGINES:
+        match_scores = {}
+        match_choices = {}
+
+        for engine in ENGINES:
+            try:
                 if engine not in predictions:
-                    errors.append({
-                        "match_id": match["id"],
-                        "engine": engine,
-                        "error": "MISSING_PREDICTION",
-                    })
-                    continue
+                    raise ValueError(
+                        "MISSING_PREDICTION"
+                    )
 
-                prediction = predictions[engine]
+                prediction = {
+                    **predictions[engine],
+                    "engine": engine,
+                }
 
                 decision = evaluate_prediction(
-                    {
-                        **prediction,
-                        "engine": engine,
-                    },
+                    prediction,
                     baseline,
                 )
 
                 candidates = decision["candidates"]
 
                 if not candidates:
-                    errors.append({
-                        "match_id": match["id"],
-                        "engine": engine,
-                        "error": "NO_CANDIDATES",
-                    })
-                    continue
+                    raise ValueError(
+                        "NO_CANDIDATES"
+                    )
 
-                target = engines[engine]
+                score = tuple(
+                    prediction["score"]
+                )
+
+                alternatives = {}
+
                 for weight in TEST_WEIGHTS:
                     alternative = evaluate_prediction(
                         prediction,
                         baseline,
                         parameters={
-                            "probability_weight": weight
+                            "probability_weight": weight,
                         },
                     )
 
                     options = alternative["candidates"]
 
                     if not options:
-                        continue
+                        raise ValueError(
+                            "NO_WEIGHT_CANDIDATES"
+                        )
 
-                    chosen = options[0]
-                    chosen_line = chosen["line"]
-                    probability = chosen["adjusted_probability"]
+                    alternatives[str(weight)] = options[0]
 
-                    trial = target["weight_tests"][str(weight)]
+                target = engines[engine]
 
-                    update_metrics(
-                        trial["overall"],
-                        probability,
-                        total_goals > chosen_line,
-                    )
-
-                    update_metrics(
-                        trial["categories"][str(chosen_line)],
-                        probability,
-                        total_goals > chosen_line,
-                    )
                 target["matches"] += 1
-
-                score = tuple(prediction["score"])
 
                 match_scores[engine] = score
 
                 if score == actual:
                     target["score_correct"] += 1
+
+                for weight, chosen in alternatives.items():
+                    chosen_line = chosen["line"]
+
+                    probability = chosen[
+                        "adjusted_probability"
+                    ]
+
+                    success = total_goals > chosen_line
+
+                    trial = target["weight_tests"][weight]
+
+                    update_metrics(
+                        trial["overall"],
+                        probability,
+                        success,
+                    )
+
+                    update_metrics(
+                        trial["categories"][
+                            str(chosen_line)
+                        ],
+                        probability,
+                        success,
+                    )
 
                 for candidate in candidates:
                     line = candidate["line"]
@@ -306,20 +331,22 @@ def run_decision_backtest(
                     success,
                 )
 
-            if len(match_choices) == len(ENGINES):
-                common_matches += 1
+            except Exception as error:
+                errors.append({
+                    "match_id": match["id"],
+                    "engine": engine,
+                    "error": str(error),
+                })
+                continue
 
-                if len(set(match_scores.values())) == 1:
-                    unanimous_scores += 1
+        if len(match_choices) == len(ENGINES):
+            common_matches += 1
 
-                if len(set(match_choices.values())) == 1:
-                    unanimous_decisions += 1
+            if len(set(match_scores.values())) == 1:
+                unanimous_scores += 1
 
-        except Exception as error:
-            errors.append({
-                "match_id": match["id"],
-                "error": str(error),
-            })
+            if len(set(match_choices.values())) == 1:
+                unanimous_decisions += 1
 
     summary = {}
 
@@ -329,7 +356,9 @@ def run_decision_backtest(
         summary[engine] = {
             "weight_tests": {
                 weight: {
-                    "overall": finalize(trial["overall"]),
+                    "overall": finalize(
+                        trial["overall"]
+                    ),
                     "categories": {
                         line: finalize(metrics)
                         for line, metrics
@@ -339,14 +368,18 @@ def run_decision_backtest(
                 for weight, trial
                 in target["weight_tests"].items()
             },
+
             "matches": n,
+
             "coverage": (
                 round(100 * n / tested, 2)
                 if tested else None
             ),
+
             "score_correct": target[
                 "score_correct"
             ],
+
             "score_accuracy": (
                 round(
                     100 * target["score_correct"] / n,
@@ -354,17 +387,21 @@ def run_decision_backtest(
                 )
                 if n else None
             ),
+
             "experimental_decision": finalize(
                 target["decision"]
             ),
+
             "reference_2_5": finalize(
                 target["reference_2_5"]
             ),
+
             "all_goal_categories": {
                 key: finalize(value)
                 for key, value
                 in target["categories"].items()
             },
+
             "selected_goal_categories": {
                 key: finalize(value)
                 for key, value
@@ -372,6 +409,7 @@ def run_decision_backtest(
                     "selected_categories"
                 ].items()
             },
+
             "league_performance": {
                 league: finalize(value)
                 for league, value
@@ -382,15 +420,27 @@ def run_decision_backtest(
     return {
         "center": "OLYMPUS DECISION BACKTEST",
         "version": VERSION,
+
         "generated_at": datetime.now(
             timezone.utc
         ).isoformat(),
+
         "mode": "CHRONOLOGICAL_PILOT",
+
+        "status": (
+            "INSUFFICIENT_HISTORY"
+            if not tested
+            else "WARNING"
+            if errors
+            else "TEST_COMPLETED"
+        ),
+
         "tested_matches": tested,
         "warmup_skipped": skipped,
         "common_matches": common_matches,
         "unanimous_scores": unanimous_scores,
         "unanimous_decisions": unanimous_decisions,
+
         "score_agreement_rate": (
             round(
                 100 * unanimous_scores
@@ -398,6 +448,7 @@ def run_decision_backtest(
             )
             if common_matches else None
         ),
+
         "decision_agreement_rate": (
             round(
                 100 * unanimous_decisions
@@ -405,9 +456,13 @@ def run_decision_backtest(
             )
             if common_matches else None
         ),
+
+        "tested_weights": list(TEST_WEIGHTS),
         "engines": summary,
         "error_count": len(errors),
         "errors": errors[:200],
+
         "production_ready": False,
         "archive_modified": False,
+        "automatic_promotion": False,
     }
