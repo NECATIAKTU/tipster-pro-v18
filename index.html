@@ -5759,6 +5759,40 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   home.prepend(section);
 })();
 </script>
+<script>
+(function () {
+    const mersin = document.getElementById("mersin-open");
+
+    if (!mersin) return;
+    if (document.getElementById("olympus-open")) return;
+
+    const button = document.createElement("button");
+
+    button.id = "olympus-open";
+    button.type = "button";
+    button.className = "tp-tile";
+
+    button.style.cssText = `
+        background: linear-gradient(145deg,#211c10,#09090b);
+        color: #d4af37;
+        border: 1px solid #d4af37;
+        border-radius: 12px;
+        padding: 18px 10px;
+        width: 100%;
+    `;
+
+    button.innerHTML = `
+        <b>⚡ OLYMPUS LAB</b>
+        <small>Bağımsız Matematik Akademisi</small>
+    `;
+
+    button.onclick = function () {
+        window.location.href = "./olympus.html";
+    };
+
+    mersin.after(button);
+})();
+</script>
 
 </body>
 </html>
