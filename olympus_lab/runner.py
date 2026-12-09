@@ -37,7 +37,7 @@ from .score_center import build_score_center
 from .arena import build_arena
 from .math_dna import build_math_dna
 from .consistency import build_consistency
-
+from .independence import build_independence
 from .champions_archive import (
     load_champions,
     save_champions,
@@ -227,7 +227,11 @@ def run(
 
         "arena.json":
             build_arena(archive),
-
+        "independence.json":
+            build_independence(
+                build_arena(archive),
+                top_lists,
+            ),
         "math_dna.json":
             build_math_dna(),
 
