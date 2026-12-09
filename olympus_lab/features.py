@@ -1,10 +1,21 @@
-"""OLYMPUS LAB - Historical team features."""
+"""OLYMPUS LAB - Historical and deep team features."""
 
 import math
+
+from functools import lru_cache
 from statistics import mean, median, pvariance
 
 from .data_loader import history_before
 from .config import GOAL_LINES
+from .deep_data import (
+    load_deep_data,
+    fixture_deep_data,
+)
+
+
+@lru_cache(maxsize=1)
+def deep_context():
+    return load_deep_data()
 
 
 def average(values):
@@ -27,12 +38,14 @@ def team_records(history, team, venue=None):
         if venue == "away" and not away:
             continue
 
-        gf = match["home_goals"] if home else (
-            match["away_goals"]
+        gf = (
+            match["home_goals"] if home
+            else match["away_goals"]
         )
 
-        ga = match["away_goals"] if home else (
-            match["home_goals"]
+        ga = (
+            match["away_goals"] if home
+            else match["home_goals"]
         )
 
         records.append({
@@ -129,7 +142,9 @@ def league_features(history):
 
 
 def build_features(history, fixture):
-    past = history_before(history, fixture)
+    past = history_before(
+        history, fixture
+    )
 
     home = team_records(
         past, fixture["home_key"]
@@ -158,6 +173,71 @@ def build_features(history, fixture):
     if not past:
         warnings.append("NO_LEAGUE_HISTORY")
 
+    external = {
+        "xg": None,
+        "xga": None,
+        "xg_available": False,
+        "home_xg": None,
+        "away_xg": None,
+        "home_general": None,
+        "away_general": None,
+        "goalkeeper": None,
+        "injuries": None,
+        "striker": None,
+        "motivation": None,
+    }
+
+    try:
+        index, report = deep_context()
+
+        deep = fixture_deep_data(
+            index, fixture
+        )
+
+        external.update(deep)
+
+        external["source_status"] = (
+            report["status"]
+        )
+
+        external["source_matches"] = (
+            report["valid_matches"]
+        )
+
+        if deep["xg_available"]:
+            external["xg"] = {
+                "home": deep["home_xg"]["xg"],
+                "away": deep["away_xg"]["xg"],
+            }
+
+            external["xga"] = {
+                "home": deep["home_xg"]["xga"],
+                "away": deep["away_xg"]["xga"],
+            }
+
+            age = max(
+                deep["home_xg"]["age_days"],
+                deep["away_xg"]["age_days"],
+            )
+
+            external["max_age_days"] = age
+
+            if age > 60:
+                warnings.append("XG_STALE")
+
+            if min(
+                deep["home_xg"]["n"],
+                deep["away_xg"]["n"],
+            ) < 5:
+                warnings.append("XG_LOW_SAMPLE")
+
+        else:
+            warnings.append("XG_UNAVAILABLE")
+
+    except Exception as error:
+        warnings.append("DEEP_DATA_ERROR")
+        external["error"] = str(error)
+
     return {
         "match_id": fixture["id"],
         "league": league_features(past),
@@ -178,12 +258,5 @@ def build_features(history, fixture):
             for n in (5, 10, 15)
         },
         "warnings": warnings,
-        "external_data": {
-            "xg": None,
-            "xga": None,
-            "goalkeeper": None,
-            "injuries": None,
-            "striker": None,
-            "motivation": None,
-        },
+        "external_data": external,
     }
