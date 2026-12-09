@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 917,
-  "yeni_mac": 112,
-  "tekrar_mac": 805,
+  "toplam_mac": 939,
+  "yeni_mac": 22,
+  "tekrar_mac": 917,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 321
+    "unverified_result": 310
   },
   "maclar": [
     {
@@ -9177,6 +9177,226 @@
       "ev_gol": 3,
       "dep_gol": 1,
       "toplam_gol": 4
+    },
+    {
+      "id": "ita.2|401899502",
+      "tarih": "2026-12-08T14:00:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Vicenza",
+      "deplasman": "Mantova",
+      "ev_gol": 1,
+      "dep_gol": 4,
+      "toplam_gol": 5
+    },
+    {
+      "id": "ita.2|401899506",
+      "tarih": "2026-12-08T14:00:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Carrarese",
+      "deplasman": "Pisa",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ita.2|401899508",
+      "tarih": "2026-12-08T16:15:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Ascoli",
+      "deplasman": "Juve Stabia",
+      "ev_gol": 3,
+      "dep_gol": 3,
+      "toplam_gol": 6
+    },
+    {
+      "id": "ned.2|401876061",
+      "tarih": "2026-12-08T17:45:00+00:00",
+      "lig_kodu": "ned.2",
+      "ev_sahibi": "VVV-Venlo",
+      "deplasman": "RKC Waalwijk",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ita.2|401899500",
+      "tarih": "2026-12-08T18:30:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Sampdoria",
+      "deplasman": "Modena",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.5|401889150",
+      "tarih": "2026-12-08T19:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Boreham Wood",
+      "deplasman": "Sutton United",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401880105",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Wrexham",
+      "deplasman": "Charlton Athletic",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401880107",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "West Bromwich Albion",
+      "deplasman": "Cardiff City",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401880108",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Swansea City",
+      "deplasman": "Bolton Wanderers",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401880109",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Queens Park Rangers",
+      "deplasman": "Wolverhampton Wanderers",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880110",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Millwall",
+      "deplasman": "Sheffield United",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401880111",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Blackburn Rovers",
+      "deplasman": "Norwich City",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889151",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Southend United",
+      "deplasman": "Boston United",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.5|401889152",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Solihull Moors",
+      "deplasman": "Worthing",
+      "ev_gol": 4,
+      "dep_gol": 2,
+      "toplam_gol": 6
+    },
+    {
+      "id": "eng.5|401889154",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Kidderminster Harriers",
+      "deplasman": "Carlisle United",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889155",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Hartlepool United",
+      "deplasman": "Forest Green Rovers",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.5|401889156",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Harrogate Town",
+      "deplasman": "Woking",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.5|401889157",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Aldershot Town",
+      "deplasman": "Altrincham",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.5|401889413",
+      "tarih": "2026-12-08T19:45:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Eastleigh",
+      "deplasman": "AFC Hornchurch",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880106",
+      "tarih": "2026-12-08T20:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "West Ham United",
+      "deplasman": "Middlesbrough",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401880112",
+      "tarih": "2026-12-08T20:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Birmingham City",
+      "deplasman": "Watford",
+      "ev_gol": 3,
+      "dep_gol": 3,
+      "toplam_gol": 6
+    },
+    {
+      "id": "per.1|401936454",
+      "tarih": "2026-12-08T23:00:00+00:00",
+      "lig_kodu": "per.1",
+      "ev_sahibi": "Universitario",
+      "deplasman": "Alianza Lima",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
     }
   ]
 }
