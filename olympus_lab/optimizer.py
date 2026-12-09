@@ -1,3 +1,4 @@
+
 """OLYMPUS LAB - Controlled parameter experiments."""
 
 from .config import ENGINES
@@ -31,7 +32,11 @@ CANDIDATES = {
 }
 
 
-def run_optimization(history, active=None):
+def run_optimization(
+    history,
+    active=None,
+    baseline=None,
+):
     active = active or {}
 
     dates = sorted({
@@ -44,14 +49,18 @@ def run_optimization(history, active=None):
             "status": "INSUFFICIENT_HISTORY",
             "parameters": active,
             "experiments": {},
+            "automatic_promotion": False,
         }
 
     cutoff = dates[int(len(dates) * 0.8)]
 
-    baseline = run_backtest(
-        history,
-        parameters=active,
-    )
+    baseline_reused = baseline is not None
+
+    if baseline is None:
+        baseline = run_backtest(
+            history,
+            parameters=active,
+        )
 
     trial_parameters = {
         name: dict(values)
@@ -59,7 +68,9 @@ def run_optimization(history, active=None):
     }
 
     for engine, values in CANDIDATES.items():
-        trial_parameters[engine] = dict(values)
+        trial_parameters.setdefault(
+            engine, {}
+        ).update(values)
 
     challenger = run_backtest(
         history,
@@ -67,6 +78,7 @@ def run_optimization(history, active=None):
     )
 
     experiments = {}
+
     proposed = {
         name: dict(values)
         for name, values in active.items()
@@ -74,38 +86,71 @@ def run_optimization(history, active=None):
 
     for engine in ENGINES:
         old = [
-            row for row in baseline["results"][engine]
+            row
+            for row in baseline["results"][engine]
             if row["date"] >= cutoff
         ]
 
         new = [
-            row for row in challenger["results"][engine]
+            row
+            for row in challenger["results"][engine]
             if row["date"] >= cutoff
         ]
 
-        decision = compare_models(old, new)
+        old_ids = {
+            row["match_id"]
+            for row in old
+        }
+
+        new_ids = {
+            row["match_id"]
+            for row in new
+        }
+
+        comparable = (
+            bool(old)
+            and len(old) == len(new)
+            and len(old_ids) == len(old)
+            and len(new_ids) == len(new)
+            and old_ids == new_ids
+        )
+
+        if comparable:
+            old.sort(
+                key=lambda row: row["match_id"]
+            )
+
+            new.sort(
+                key=lambda row: row["match_id"]
+            )
+
+            decision = compare_models(old, new)
+
+        else:
+            decision = {
+                "promote": False,
+                "status": "NOT_COMPARABLE",
+            }
 
         if (
             engine in CANDIDATES
-            and len(old) == len(new)
-            and {
-                r["match_id"] for r in old
-            } == {
-                r["match_id"] for r in new
-            }
+            and comparable
             and decision.get("promote")
         ):
             proposed[engine] = dict(
-                CANDIDATES[engine]
+                trial_parameters[engine]
             )
 
         experiments[engine] = {
             "current_parameters": active.get(
                 engine, {}
             ),
-            "candidate_parameters": CANDIDATES.get(
-                engine, {}
+            "candidate_parameters": (
+                trial_parameters.get(engine, {})
             ),
+            "comparable": comparable,
+            "baseline_matches": len(old),
+            "challenger_matches": len(new),
             "comparison": decision,
         }
 
@@ -117,5 +162,6 @@ def run_optimization(history, active=None):
         "experiments": experiments,
         "baseline_summary": baseline["summary"],
         "challenger_summary": challenger["summary"],
+        "baseline_reused": baseline_reused,
         "automatic_promotion": False,
     }
