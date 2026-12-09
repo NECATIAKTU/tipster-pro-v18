@@ -47,7 +47,7 @@ jobs:
 
       - name: Generate OLYMPUS pilot predictions
         run: |
-          python -m olympus_lab.runner --write
+          python -m olympus_lab.runner --write --backtest
 
       - name: Verify generated reports
         run: |
@@ -75,6 +75,8 @@ jobs:
               "consistency.json",
               "independence.json",
               "champions.json",
+              "backtest.json",
+              "decision_backtest.json",
           ]
 
           for name in required:
