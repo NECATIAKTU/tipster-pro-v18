@@ -35,16 +35,19 @@ DNA = {
 
     "ATHENA X": {
         "family": "Relative Team Strength",
-        "method": "Relative Strength + Poisson",
-        "formula": "lambda = L * A * D",
+        "method": "Relative Strength + Poisson + xG/xGA",
+        "formula": "lambda = (1-w)*L*A*D + w*xG",
         "parameters": {
             "prior_strength": 8.0,
             "venue_weight": 0.65,
             "form_weight": 0.25,
+            "xg_weight": 0.40,
         },
-        "focus": "Takim gucu ve saha avantaji",
+        "focus": "Takim gucu, saha avantaji ve xG/xGA",
+        "xg_supported": True,
         "xg_connected": False,
     },
+
 
     "APOLLO X": {
         "family": "Adaptive Goal Distribution",
