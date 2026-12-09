@@ -1,21 +1,28 @@
 
-"""OLYMPUS LAB 2.0 - Experimental goal decision engine."""
+"""OLYMPUS LAB - Independent mathematical decision laboratory."""
 
 import math
 
 from .config import ENGINES, GOAL_LINES
 
 
-VERSION = "1.0.0"
+VERSION = "2.0.0"
 
 PILOT_WEIGHTS = {
-    "ZEUS X": 0.50,
-    "ATHENA X": 0.50,
-    "APOLLO X": 0.50,
-    "ODIN X": 0.50,
-    "HADES X": 0.50,
-    "CHAOS X": 0.50,
+    engine: 0.50
+    for engine in ENGINES
 }
+
+DECISION_METHODS = (
+    "LEGACY",
+    "STANDARDIZED",
+    "BALANCED",
+    "INFORMATION",
+)
+
+DEFAULT_METHOD = "LEGACY"
+
+EPSILON = 1e-9
 
 
 def valid_probability(value):
@@ -24,6 +31,64 @@ def valid_probability(value):
         and math.isfinite(value)
         and 0 <= value <= 1
     )
+
+
+def bounded(value):
+    return max(
+        EPSILON,
+        min(1.0 - EPSILON, value),
+    )
+
+
+def calculate_scores(
+    probability,
+    baseline,
+    weight,
+):
+    advantage = probability - baseline
+
+    variance = max(
+        baseline * (1.0 - baseline),
+        EPSILON,
+    )
+
+    standardized = (
+        advantage / math.sqrt(variance)
+    )
+
+    balanced = (
+        standardized * probability
+    )
+
+    p = bounded(probability)
+    b = bounded(baseline)
+
+    divergence = (
+        p * math.log(p / b)
+        + (1.0 - p)
+        * math.log(
+            (1.0 - p) / (1.0 - b)
+        )
+    )
+
+    information = (
+        math.copysign(
+            max(0.0, divergence),
+            advantage,
+        )
+        if advantage != 0
+        else 0.0
+    )
+
+    return {
+        "LEGACY": (
+            weight * probability
+            + (1.0 - weight) * advantage
+        ),
+        "STANDARDIZED": standardized,
+        "BALANCED": balanced,
+        "INFORMATION": information,
+    }
 
 
 def evaluate_prediction(
@@ -44,6 +109,16 @@ def evaluate_prediction(
         "probabilities", {}
     )
 
+    method = parameters.get(
+        "decision_method",
+        DEFAULT_METHOD,
+    )
+
+    if method not in DECISION_METHODS:
+        raise ValueError(
+            "Unknown decision method"
+        )
+
     weight = float(
         parameters.get(
             "probability_weight",
@@ -51,8 +126,13 @@ def evaluate_prediction(
         )
     )
 
-    if not math.isfinite(weight) or not 0 <= weight <= 1:
-        raise ValueError("Invalid decision weight")
+    if (
+        not math.isfinite(weight)
+        or not 0 <= weight <= 1
+    ):
+        raise ValueError(
+            "Invalid decision weight"
+        )
 
     candidates = []
 
@@ -69,12 +149,19 @@ def evaluate_prediction(
             continue
 
         correction = calibration.get(key, {})
+
         adjusted = probability
         sample = 0
 
         if isinstance(correction, dict):
-            observed = correction.get("observed")
-            expected = correction.get("expected")
+            observed = correction.get(
+                "observed"
+            )
+
+            expected = correction.get(
+                "expected"
+            )
+
             n = correction.get("n", 0)
 
             if (
@@ -99,9 +186,10 @@ def evaluate_prediction(
 
         advantage = adjusted - baseline
 
-        decision_score = (
-            weight * adjusted
-            + (1 - weight) * advantage
+        scores = calculate_scores(
+            adjusted,
+            baseline,
+            weight,
         )
 
         candidates.append({
@@ -110,8 +198,10 @@ def evaluate_prediction(
             "adjusted_probability": adjusted,
             "league_baseline": baseline,
             "baseline_advantage": advantage,
-            "decision_score": decision_score,
+            "decision_score": scores[method],
+            "method_scores": scores,
             "calibration_sample": sample,
+            "positive_advantage": advantage > 0,
         })
 
     candidates.sort(
@@ -126,6 +216,7 @@ def evaluate_prediction(
         "engine": engine,
         "version": VERSION,
         "mode": "SHADOW_PILOT",
+        "decision_method": method,
         "status": (
             "CANDIDATES_AVAILABLE"
             if candidates
@@ -137,11 +228,57 @@ def evaluate_prediction(
     }
 
 
+def compare_methods(candidates):
+    comparisons = {}
+
+    for method in DECISION_METHODS:
+        if not candidates:
+            comparisons[method] = None
+            continue
+
+        ranked = sorted(
+            candidates,
+            key=lambda row: (
+                -row["method_scores"][method],
+                -row["adjusted_probability"],
+                row["line"],
+            ),
+        )
+
+        first = ranked[0]
+
+        comparisons[method] = {
+            "line": first["line"],
+            "probability": first[
+                "adjusted_probability"
+            ],
+            "league_baseline": first[
+                "league_baseline"
+            ],
+            "baseline_advantage": first[
+                "baseline_advantage"
+            ],
+            "decision_score": first[
+                "method_scores"
+            ][method],
+            "positive_advantage": first[
+                "positive_advantage"
+            ],
+        }
+
+    return comparisons
+
+
 def build_decision_report(results):
     report = {
         "version": VERSION,
         "mode": "SHADOW_PILOT",
+        "default_method": DEFAULT_METHOD,
+        "experimental_methods": list(
+            DECISION_METHODS
+        ),
         "production_ready": False,
+        "automatic_promotion": False,
         "engines": {
             engine: {
                 "evaluated": 0,
@@ -149,6 +286,17 @@ def build_decision_report(results):
                 "categories": {
                     str(line): 0
                     for line in GOAL_LINES
+                },
+                "method_comparisons": {
+                    method: {
+                        "evaluated": 0,
+                        "positive_advantage": 0,
+                        "categories": {
+                            str(line): 0
+                            for line in GOAL_LINES
+                        },
+                    }
+                    for method in DECISION_METHODS
                 },
                 "matches": [],
             }
@@ -170,11 +318,17 @@ def build_decision_report(results):
 
         for engine in ENGINES:
             target = report["engines"][engine]
+
             prediction = predictions.get(engine)
 
             if not prediction:
                 target["missing"] += 1
                 continue
+
+            prediction = {
+                **prediction,
+                "engine": engine,
+            }
 
             decision = evaluate_prediction(
                 prediction,
@@ -195,6 +349,29 @@ def build_decision_report(results):
                 str(first["line"])
             ] += 1
 
+            comparisons = compare_methods(
+                candidates
+            )
+
+            for method, choice in comparisons.items():
+                if choice is None:
+                    continue
+
+                section = target[
+                    "method_comparisons"
+                ][method]
+
+                section["evaluated"] += 1
+
+                section["categories"][
+                    str(choice["line"])
+                ] += 1
+
+                if choice["positive_advantage"]:
+                    section[
+                        "positive_advantage"
+                    ] += 1
+
             target["matches"].append({
                 "match_id": fixture.get("id"),
                 "league": fixture.get("league"),
@@ -203,6 +380,7 @@ def build_decision_report(results):
                 "kickoff": fixture.get("kickoff"),
                 "experimental_line": first["line"],
                 "candidates": candidates,
+                "method_comparisons": comparisons,
             })
 
     return report
