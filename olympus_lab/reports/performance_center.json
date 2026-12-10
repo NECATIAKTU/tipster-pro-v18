@@ -1,113 +1,113 @@
 {
   "center": "OLYMPUS PERFORMANCE CENTER",
   "version": "1.0.0",
-  "generated_at": "2026-12-09T22:14:45.773037+00:00",
+  "generated_at": "2026-12-10T00:04:14.645111+00:00",
   "engines": {
     "ZEUS X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 32,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 32,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 32,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 32,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -117,83 +117,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -214,13 +214,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -228,83 +228,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -325,13 +325,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -400,22 +400,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -436,13 +436,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -624,22 +624,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -660,13 +660,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -9782,108 +9782,108 @@
     "ATHENA X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 29,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 29,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 29,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 29,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -9893,83 +9893,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -9990,13 +9990,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -10004,83 +10004,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -10101,13 +10101,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -10176,22 +10176,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -10212,13 +10212,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -10400,22 +10400,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -10436,13 +10436,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -19558,108 +19558,108 @@
     "APOLLO X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 30,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 30,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 30,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 30,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -19669,83 +19669,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 30,
@@ -19766,13 +19766,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -19780,83 +19780,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 30,
@@ -19877,13 +19877,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -19952,22 +19952,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 30,
@@ -19988,13 +19988,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -20176,22 +20176,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -20212,13 +20212,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -29334,108 +29334,108 @@
     "ODIN X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 31,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 31,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 31,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 31,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -29445,83 +29445,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 31,
@@ -29542,13 +29542,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -29556,83 +29556,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 31,
@@ -29653,13 +29653,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -29728,22 +29728,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 31,
@@ -29764,13 +29764,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -29952,22 +29952,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -29988,13 +29988,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -39110,108 +39110,108 @@
     "HADES X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 32,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 32,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 32,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 32,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -39221,83 +39221,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -39318,13 +39318,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -39332,83 +39332,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -39429,13 +39429,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -39504,22 +39504,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 32,
@@ -39540,13 +39540,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -39728,22 +39728,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -39764,13 +39764,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -48886,108 +48886,108 @@
     "CHAOS X": {
       "periods": {
         "daily": {
-          "prediction_count": 4,
+          "prediction_count": 1,
           "score": {
-            "total": 4,
+            "total": 1,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 1,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP10": {
-              "total": 4,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             },
             "TOP20": {
-              "total": 29,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 29,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "TOP20_MIX": {
-              "total": 29,
+              "total": 0,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 29,
+              "pending": 0,
               "accuracy": null,
-              "versions": 2
+              "versions": 0
             },
             "BANKO2": {
-              "total": 2,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 1,
               "accuracy": null,
               "versions": 1
             }
@@ -48997,83 +48997,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "weekly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -49094,13 +49094,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -49108,83 +49108,83 @@
           "goal_outcome_scope": "ALL_ARCHIVED_MATCHES"
         },
         "monthly": {
-          "prediction_count": 4,
+          "prediction_count": 5,
           "score": {
-            "total": 4,
+            "total": 5,
             "completed": 0,
             "correct": 0,
             "wrong": 0,
-            "pending": 4,
+            "pending": 5,
             "accuracy": null
           },
           "goal_outcomes": {
             "1.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "2.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "3.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "4.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "5.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             },
             "6.5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null
             }
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -49205,13 +49205,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -49280,22 +49280,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP10": {
-              "total": 4,
+              "total": 5,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 4,
+              "pending": 5,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             },
             "TOP20": {
               "total": 29,
@@ -49316,13 +49316,13 @@
               "versions": 2
             },
             "BANKO2": {
-              "total": 2,
+              "total": 3,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 2,
+              "pending": 3,
               "accuracy": null,
-              "versions": 1
+              "versions": 2
             }
           },
           "brier": null,
@@ -49504,22 +49504,22 @@
           },
           "top_lists": {
             "TOP5": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP10": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             },
             "TOP20": {
               "total": 0,
@@ -49540,13 +49540,13 @@
               "versions": 0
             },
             "BANKO2": {
-              "total": 0,
+              "total": 1,
               "completed": 0,
               "correct": 0,
               "wrong": 0,
-              "pending": 0,
+              "pending": 1,
               "accuracy": null,
-              "versions": 0
+              "versions": 1
             }
           },
           "brier": null,
@@ -58684,16 +58684,16 @@
   },
   "periods": {
     "daily": {
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09"
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10"
     },
     "weekly": {
       "start_date": "2026-12-07",
-      "end_date": "2026-12-09"
+      "end_date": "2026-12-10"
     },
     "monthly": {
       "start_date": "2026-12-01",
-      "end_date": "2026-12-09"
+      "end_date": "2026-12-10"
     },
     "all_time": {
       "start_date": null,

@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-09T22:14:45.696896+00:00",
+  "generated_at": "2026-12-10T00:04:14.563814+00:00",
   "start_date": null,
   "end_date": null,
   "engines": {
     "ZEUS X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ZEUS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107,
+          "expected_goals": {
+            "home": 1.4367816091900187,
+            "away": 1.0114942528686115,
+            "total": 2.4482758620586305
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.763328+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,
@@ -244,7 +269,32 @@
       }
     },
     "ATHENA X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ATHENA X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107,
+          "expected_goals": {
+            "home": 1.4367816091900192,
+            "away": 1.0114942528686115,
+            "total": 2.4482758620586305
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.763610+00:00",
+          "model_version": "1.1.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,
@@ -484,7 +534,32 @@
       }
     },
     "APOLLO X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "APOLLO X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1256265643640286,
+          "expected_goals": {
+            "home": 1.436781609192346,
+            "away": 1.0114942528714115,
+            "total": 2.4482758620637575
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.763865+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,
@@ -724,7 +799,32 @@
       }
     },
     "ODIN X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ODIN X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12750782143038053,
+          "expected_goals": {
+            "home": 1.436781609185011,
+            "away": 1.0114942528619966,
+            "total": 2.4482758620470078
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.764100+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,
@@ -964,7 +1064,32 @@
       }
     },
     "HADES X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "HADES X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107,
+          "expected_goals": {
+            "home": 1.4367816091900192,
+            "away": 1.0114942528686115,
+            "total": 2.4482758620586305
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.764471+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,
@@ -1204,7 +1329,32 @@
       }
     },
     "CHAOS X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "CHAOS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12486075610129349,
+          "expected_goals": {
+            "home": 1.4367816091894827,
+            "away": 1.0114942528678486,
+            "total": 2.448275862057331
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.764737+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [],
       "performance": {
         "predictions": 1030,

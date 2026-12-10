@@ -2,13 +2,47 @@
   "ZEUS X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ZEUS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368063,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ZEUS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368063,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -664,20 +698,71 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ZEUS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368063,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     }
   },
   "ATHENA X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ATHENA X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ATHENA X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -1333,20 +1418,71 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ATHENA X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     }
   },
   "APOLLO X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "APOLLO X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4428518973439133,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1256265643640286
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "APOLLO X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4428518973439133,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1256265643640286
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -2002,20 +2138,71 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "APOLLO X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4428518973439133,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1256265643640286
+        }
+      ]
     }
   },
   "ODIN X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ODIN X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.43499776842565707,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12750782143038053
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ODIN X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.43499776842565707,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12750782143038053
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -2671,20 +2858,71 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "ODIN X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.43499776842565707,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12750782143038053
+        }
+      ]
     }
   },
   "HADES X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "HADES X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "HADES X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -3340,20 +3578,71 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "HADES X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.44285189734368074,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562656436408107
+        }
+      ]
     }
   },
   "CHAOS X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "CHAOS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4412810715601225,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12486075610129349
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "CHAOS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4412810715601225,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12486075610129349
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
@@ -4009,8 +4298,25 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "engine": "CHAOS X",
+          "league": "eng.3",
+          "home": "Leicester City",
+          "away": "Sheffield Wednesday",
+          "date": "2026-12-10",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.4412810715601225,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12486075610129349
+        }
+      ]
     }
   }
 }

@@ -12550,5 +12550,689 @@
     "pending": 20,
     "accuracy": null,
     "status": "BEKLIYOR"
+  },
+  "ZEUS X|TOP5|2026-12-10|ac1f095a7752f74a8a19fe8b59c0ebc08b2f34e8a37e7502f3fc8a74ea7e398e": {
+    "engine": "ZEUS X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ZEUS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368063,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ZEUS X|TOP10|2026-12-10|ac1f095a7752f74a8a19fe8b59c0ebc08b2f34e8a37e7502f3fc8a74ea7e398e": {
+    "engine": "ZEUS X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ZEUS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368063,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ZEUS X|BANKO2|2026-12-10|ac1f095a7752f74a8a19fe8b59c0ebc08b2f34e8a37e7502f3fc8a74ea7e398e": {
+    "engine": "ZEUS X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ZEUS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368063,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ATHENA X|TOP5|2026-12-10|8a47f0d7ad0d74027c8deab3428e2fb2a2a39b1916c4f3e56f1cb4f595ddaf48": {
+    "engine": "ATHENA X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ATHENA X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ATHENA X|TOP10|2026-12-10|8a47f0d7ad0d74027c8deab3428e2fb2a2a39b1916c4f3e56f1cb4f595ddaf48": {
+    "engine": "ATHENA X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ATHENA X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ATHENA X|BANKO2|2026-12-10|8a47f0d7ad0d74027c8deab3428e2fb2a2a39b1916c4f3e56f1cb4f595ddaf48": {
+    "engine": "ATHENA X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ATHENA X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "APOLLO X|TOP5|2026-12-10|52d24260acf20f1ae4d9c75f071a38b363b83f19d9d1b98e535548ad98df0fae": {
+    "engine": "APOLLO X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "APOLLO X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4428518973439133,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.1256265643640286
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "APOLLO X|TOP10|2026-12-10|52d24260acf20f1ae4d9c75f071a38b363b83f19d9d1b98e535548ad98df0fae": {
+    "engine": "APOLLO X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "APOLLO X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4428518973439133,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.1256265643640286
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "APOLLO X|BANKO2|2026-12-10|52d24260acf20f1ae4d9c75f071a38b363b83f19d9d1b98e535548ad98df0fae": {
+    "engine": "APOLLO X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "APOLLO X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4428518973439133,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.1256265643640286
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ODIN X|TOP5|2026-12-10|6f16c89932689fb7856c66bafea8615d34d14086fe7d126e2f501dd5a7f0903e": {
+    "engine": "ODIN X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ODIN X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.43499776842565707,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12750782143038053
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ODIN X|TOP10|2026-12-10|6f16c89932689fb7856c66bafea8615d34d14086fe7d126e2f501dd5a7f0903e": {
+    "engine": "ODIN X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ODIN X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.43499776842565707,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12750782143038053
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "ODIN X|BANKO2|2026-12-10|6f16c89932689fb7856c66bafea8615d34d14086fe7d126e2f501dd5a7f0903e": {
+    "engine": "ODIN X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "ODIN X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.43499776842565707,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12750782143038053
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "HADES X|TOP5|2026-12-10|33d7ba7be06599643391bfb47f623ddb319c91833b8540394eafd6c73a018e2b": {
+    "engine": "HADES X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "HADES X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "HADES X|TOP10|2026-12-10|33d7ba7be06599643391bfb47f623ddb319c91833b8540394eafd6c73a018e2b": {
+    "engine": "HADES X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "HADES X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "HADES X|BANKO2|2026-12-10|33d7ba7be06599643391bfb47f623ddb319c91833b8540394eafd6c73a018e2b": {
+    "engine": "HADES X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "HADES X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.44285189734368074,
+        "score": [
+          1,
+          1
+        ],
+        "score_probability": 0.12562656436408107
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "CHAOS X|TOP5|2026-12-10|b5077d2fcd0d5bd5dd82393ddf69a53b22c695e4c640e49925eb5876078b14ba": {
+    "engine": "CHAOS X",
+    "list_name": "TOP5",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 5,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "CHAOS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4412810715601225,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12486075610129349
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "CHAOS X|TOP10|2026-12-10|b5077d2fcd0d5bd5dd82393ddf69a53b22c695e4c640e49925eb5876078b14ba": {
+    "engine": "CHAOS X",
+    "list_name": "TOP10",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 10,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "CHAOS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4412810715601225,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12486075610129349
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
+  },
+  "CHAOS X|BANKO2|2026-12-10|b5077d2fcd0d5bd5dd82393ddf69a53b22c695e4c640e49925eb5876078b14ba": {
+    "engine": "CHAOS X",
+    "list_name": "BANKO2",
+    "period": "2026-12-10",
+    "created_at": "2026-12-10T00:04:13.298949+00:00",
+    "requested": 2,
+    "predictions": [
+      {
+        "away": "Sheffield Wednesday",
+        "date": "2026-12-10",
+        "engine": "CHAOS X",
+        "home": "Leicester City",
+        "kickoff": "2026-12-10T20:00:00+00:00",
+        "league": "eng.3",
+        "line": 2.5,
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "probability": 0.4412810715601225,
+        "score": [
+          1,
+          0
+        ],
+        "score_probability": 0.12486075610129349
+      }
+    ],
+    "results": [
+      {
+        "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+        "line": 2.5,
+        "result": "BEKLIYOR",
+        "actual_score": null
+      }
+    ],
+    "correct": 0,
+    "wrong": 0,
+    "pending": 1,
+    "accuracy": null,
+    "status": "BEKLIYOR"
   }
 }

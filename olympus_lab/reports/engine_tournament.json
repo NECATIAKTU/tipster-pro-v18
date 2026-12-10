@@ -1,0 +1,1788 @@
+{
+  "center": "OLYMPUS ENGINE TOURNAMENT",
+  "version": "1.0.0",
+  "generated_at": "2026-12-10T00:06:07.844008+00:00",
+  "status": "TEST_COMPLETED",
+  "history_matches": 2468,
+  "tested_matches": 1864,
+  "warmup_skipped": 604,
+  "complete_matches": 1864,
+  "engine_count": 12,
+  "validation_start": "2026-08-19",
+  "engines": {
+    "ZEUS X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 0,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 253,
+        "score_wrong": 1611,
+        "score_accuracy": 13.57,
+        "brier": 0.13558512,
+        "score_log_loss": 2.93189877,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.2322,
+            "brier": 0.16816504,
+            "calibration_gap": -1.5231
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.0641,
+            "brier": 0.24600836,
+            "calibration_gap": -0.3887
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.279,
+            "brier": 0.20750303,
+            "calibration_gap": 2.1288
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 16.6684,
+            "brier": 0.11581001,
+            "calibration_gap": 3.3637
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.5681,
+            "brier": 0.052549,
+            "calibration_gap": 1.9887
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.0687,
+            "brier": 0.02347529,
+            "calibration_gap": 0.6545
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 230,
+        "score_wrong": 1634,
+        "score_accuracy": 12.34,
+        "brier": 0.13588976,
+        "score_log_loss": 2.92081987,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 75.3514,
+            "brier": 0.16999287,
+            "calibration_gap": -3.404
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.0641,
+            "brier": 0.24600836,
+            "calibration_gap": -0.3887
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.279,
+            "brier": 0.20750303,
+            "calibration_gap": 2.1288
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 16.6684,
+            "brier": 0.11581001,
+            "calibration_gap": 3.3637
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.5681,
+            "brier": 0.052549,
+            "calibration_gap": 1.9887
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.0687,
+            "brier": 0.02347529,
+            "calibration_gap": 0.6545
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16816504,
+          "v2_brier": 0.16999287,
+          "improvement_pct": -1.0869,
+          "winner": "V1"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24600836,
+          "v2_brier": 0.24600836,
+          "improvement_pct": -0.0,
+          "winner": "TIE"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20750303,
+          "v2_brier": 0.20750303,
+          "improvement_pct": 0.0,
+          "winner": "TIE"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.11581001,
+          "v2_brier": 0.11581001,
+          "improvement_pct": 0.0,
+          "winner": "TIE"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.052549,
+          "v2_brier": 0.052549,
+          "improvement_pct": 0.0,
+          "winner": "TIE"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02347529,
+          "v2_brier": 0.02347529,
+          "improvement_pct": 0.0,
+          "winner": "TIE"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 50,
+          "score_wrong": 423,
+          "score_accuracy": 10.57,
+          "brier": 0.14948992,
+          "score_log_loss": 3.10898642,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 83.094,
+              "brier": 0.15529061,
+              "calibration_gap": 2.1215
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.7753,
+              "brier": 0.2377444,
+              "calibration_gap": 0.6189
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.0296,
+              "brier": 0.22997436,
+              "calibration_gap": 4.6659
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.3536,
+              "brier": 0.1497511,
+              "calibration_gap": 5.5946
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 11.7118,
+              "brier": 0.08143789,
+              "calibration_gap": 2.8323
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 5.2396,
+              "brier": 0.04274116,
+              "calibration_gap": 0.7998
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 51,
+          "score_wrong": 422,
+          "score_accuracy": 10.78,
+          "brier": 0.14951952,
+          "score_log_loss": 3.11286414,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.965,
+              "brier": 0.15546822,
+              "calibration_gap": 1.9925
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.7753,
+              "brier": 0.2377444,
+              "calibration_gap": 0.6189
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.0296,
+              "brier": 0.22997436,
+              "calibration_gap": 4.6659
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.3536,
+              "brier": 0.1497511,
+              "calibration_gap": 5.5946
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 11.7118,
+              "brier": 0.08143789,
+              "calibration_gap": 2.8323
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 5.2396,
+              "brier": 0.04274116,
+              "calibration_gap": 0.7998
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.14949,
+          "challenger_loss": 0.14952,
+          "improvement_pct": -0.0198,
+          "lower_bound": -8.8e-05
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    },
+    "ATHENA X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 570,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 260,
+        "score_wrong": 1604,
+        "score_accuracy": 13.95,
+        "brier": 0.13610481,
+        "score_log_loss": 2.92665551,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.4473,
+            "brier": 0.16854532,
+            "calibration_gap": -1.3081
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.5443,
+            "brier": 0.24641375,
+            "calibration_gap": 0.0915
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.9084,
+            "brier": 0.20826827,
+            "calibration_gap": 2.7582
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.2526,
+            "brier": 0.11692821,
+            "calibration_gap": 3.9479
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.9899,
+            "brier": 0.05293439,
+            "calibration_gap": 2.4105
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.3194,
+            "brier": 0.02353891,
+            "calibration_gap": 0.9052
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 237,
+        "score_wrong": 1627,
+        "score_accuracy": 12.71,
+        "brier": 0.13661203,
+        "score_log_loss": 2.95486345,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.4327,
+            "brier": 0.16870772,
+            "calibration_gap": -1.3226
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.3944,
+            "brier": 0.24866061,
+            "calibration_gap": -0.0584
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.6419,
+            "brier": 0.20949182,
+            "calibration_gap": 2.4917
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 16.9688,
+            "brier": 0.11626234,
+            "calibration_gap": 3.6641
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.7689,
+            "brier": 0.05288108,
+            "calibration_gap": 2.1895
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.1821,
+            "brier": 0.02366861,
+            "calibration_gap": 0.7679
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16854532,
+          "v2_brier": 0.16870772,
+          "improvement_pct": -0.0964,
+          "winner": "V1"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24641375,
+          "v2_brier": 0.24866061,
+          "improvement_pct": -0.9118,
+          "winner": "V1"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20826827,
+          "v2_brier": 0.20949182,
+          "improvement_pct": -0.5875,
+          "winner": "V1"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.11692821,
+          "v2_brier": 0.11626234,
+          "improvement_pct": 0.5695,
+          "winner": "V2"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.05293439,
+          "v2_brier": 0.05288108,
+          "improvement_pct": 0.1007,
+          "winner": "V2"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02353891,
+          "v2_brier": 0.02366861,
+          "improvement_pct": -0.551,
+          "winner": "V1"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 61,
+          "score_wrong": 412,
+          "score_accuracy": 12.9,
+          "brier": 0.15037386,
+          "score_log_loss": 3.11006016,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 83.3373,
+              "brier": 0.15521147,
+              "calibration_gap": 2.3648
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 63.3393,
+              "brier": 0.23819224,
+              "calibration_gap": 1.1829
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.8208,
+              "brier": 0.23139329,
+              "calibration_gap": 5.4572
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 24.1476,
+              "brier": 0.15260723,
+              "calibration_gap": 6.3886
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.3336,
+              "brier": 0.08196446,
+              "calibration_gap": 3.4541
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 5.6402,
+              "brier": 0.04287449,
+              "calibration_gap": 1.2004
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 53,
+          "score_wrong": 420,
+          "score_accuracy": 11.21,
+          "brier": 0.15034129,
+          "score_log_loss": 3.1190924,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 81.043,
+              "brier": 0.15681278,
+              "calibration_gap": 0.0704
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 59.8691,
+              "brier": 0.24057841,
+              "calibration_gap": -2.2873
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 38.2612,
+              "brier": 0.23102189,
+              "calibration_gap": 1.8976
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 21.3627,
+              "brier": 0.14874492,
+              "calibration_gap": 3.6037
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 10.5618,
+              "brier": 0.0818423,
+              "calibration_gap": 1.6823
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 4.6859,
+              "brier": 0.04304744,
+              "calibration_gap": 0.2462
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.150374,
+          "challenger_loss": 0.150341,
+          "improvement_pct": 0.0217,
+          "lower_bound": -0.002891
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    },
+    "APOLLO X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 0,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 258,
+        "score_wrong": 1606,
+        "score_accuracy": 13.84,
+        "brier": 0.13547731,
+        "score_log_loss": 2.94180569,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.6007,
+            "brier": 0.16759532,
+            "calibration_gap": -1.1546
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.6877,
+            "brier": 0.24543314,
+            "calibration_gap": 0.235
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.9877,
+            "brier": 0.20745209,
+            "calibration_gap": 2.8375
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.2896,
+            "brier": 0.11614612,
+            "calibration_gap": 3.9849
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 8.0209,
+            "brier": 0.05271601,
+            "calibration_gap": 2.4416
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.3561,
+            "brier": 0.02352118,
+            "calibration_gap": 0.942
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 253,
+        "score_wrong": 1611,
+        "score_accuracy": 13.57,
+        "brier": 0.13529552,
+        "score_log_loss": 2.92184475,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 78.318,
+            "brier": 0.16722297,
+            "calibration_gap": -0.4373
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 55.2113,
+            "brier": 0.2456962,
+            "calibration_gap": 0.7585
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.6172,
+            "brier": 0.20756138,
+            "calibration_gap": 2.4669
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 16.2679,
+            "brier": 0.11537584,
+            "calibration_gap": 2.9632
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.2604,
+            "brier": 0.05239234,
+            "calibration_gap": 1.681
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.0613,
+            "brier": 0.0235244,
+            "calibration_gap": 0.6472
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16759532,
+          "v2_brier": 0.16722297,
+          "improvement_pct": 0.2222,
+          "winner": "V2"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24543314,
+          "v2_brier": 0.2456962,
+          "improvement_pct": -0.1072,
+          "winner": "V1"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20745209,
+          "v2_brier": 0.20756138,
+          "improvement_pct": -0.0527,
+          "winner": "V1"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.11614612,
+          "v2_brier": 0.11537584,
+          "improvement_pct": 0.6632,
+          "winner": "V2"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.05271601,
+          "v2_brier": 0.05239234,
+          "improvement_pct": 0.614,
+          "winner": "V2"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02352118,
+          "v2_brier": 0.0235244,
+          "improvement_pct": -0.0137,
+          "winner": "V1"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 52,
+          "score_wrong": 421,
+          "score_accuracy": 10.99,
+          "brier": 0.14988754,
+          "score_log_loss": 3.12569967,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.7405,
+              "brier": 0.15525639,
+              "calibration_gap": 1.768
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.9438,
+              "brier": 0.23659276,
+              "calibration_gap": 0.7874
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.8818,
+              "brier": 0.23072974,
+              "calibration_gap": 5.5182
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 24.5648,
+              "brier": 0.15158511,
+              "calibration_gap": 6.8058
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.8642,
+              "brier": 0.08216349,
+              "calibration_gap": 3.9847
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 6.1023,
+              "brier": 0.04299773,
+              "calibration_gap": 1.6625
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 54,
+          "score_wrong": 419,
+          "score_accuracy": 11.42,
+          "brier": 0.1498466,
+          "score_log_loss": 3.11641919,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.8962,
+              "brier": 0.15529808,
+              "calibration_gap": 1.9237
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 64.0998,
+              "brier": 0.23768731,
+              "calibration_gap": 1.9434
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 42.2179,
+              "brier": 0.23101305,
+              "calibration_gap": 5.8542
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.9562,
+              "brier": 0.14998394,
+              "calibration_gap": 6.1972
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.2955,
+              "brier": 0.08195054,
+              "calibration_gap": 3.416
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 6.0455,
+              "brier": 0.04314667,
+              "calibration_gap": 1.6057
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.149888,
+          "challenger_loss": 0.149847,
+          "improvement_pct": 0.0273,
+          "lower_bound": -0.000623
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    },
+    "ODIN X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 0,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 254,
+        "score_wrong": 1610,
+        "score_accuracy": 13.63,
+        "brier": 0.13583686,
+        "score_log_loss": 2.93634376,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 76.9864,
+            "brier": 0.16814322,
+            "calibration_gap": -1.769
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.3166,
+            "brier": 0.24598344,
+            "calibration_gap": -0.1362
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 33.0823,
+            "brier": 0.20770359,
+            "calibration_gap": 2.9321
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.6679,
+            "brier": 0.1166067,
+            "calibration_gap": 4.3632
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 8.4166,
+            "brier": 0.05297683,
+            "calibration_gap": 2.8372
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.6333,
+            "brier": 0.02360736,
+            "calibration_gap": 1.2192
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 241,
+        "score_wrong": 1623,
+        "score_accuracy": 12.93,
+        "brier": 0.13628727,
+        "score_log_loss": 2.9547028,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 76.4127,
+            "brier": 0.16924796,
+            "calibration_gap": -2.3427
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 53.7486,
+            "brier": 0.24592971,
+            "calibration_gap": -0.7042
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.7719,
+            "brier": 0.20863114,
+            "calibration_gap": 2.6217
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.6364,
+            "brier": 0.11693497,
+            "calibration_gap": 4.3317
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 8.5454,
+            "brier": 0.05324405,
+            "calibration_gap": 2.966
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.7999,
+            "brier": 0.0237358,
+            "calibration_gap": 1.3857
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16814322,
+          "v2_brier": 0.16924796,
+          "improvement_pct": -0.657,
+          "winner": "V1"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24598344,
+          "v2_brier": 0.24592971,
+          "improvement_pct": 0.0218,
+          "winner": "V2"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20770359,
+          "v2_brier": 0.20863114,
+          "improvement_pct": -0.4466,
+          "winner": "V1"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.1166067,
+          "v2_brier": 0.11693497,
+          "improvement_pct": -0.2815,
+          "winner": "V1"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.05297683,
+          "v2_brier": 0.05324405,
+          "improvement_pct": -0.5044,
+          "winner": "V1"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02360736,
+          "v2_brier": 0.0237358,
+          "improvement_pct": -0.5441,
+          "winner": "V1"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 50,
+          "score_wrong": 423,
+          "score_accuracy": 10.57,
+          "brier": 0.15008977,
+          "score_log_loss": 3.11134118,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.722,
+              "brier": 0.15517662,
+              "calibration_gap": 1.7494
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.8917,
+              "brier": 0.23692146,
+              "calibration_gap": 0.7353
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.8956,
+              "brier": 0.23078385,
+              "calibration_gap": 5.5319
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 24.6684,
+              "brier": 0.15226291,
+              "calibration_gap": 6.9094
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.998,
+              "brier": 0.08227486,
+              "calibration_gap": 4.1185
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 6.2054,
+              "brier": 0.04311895,
+              "calibration_gap": 1.7657
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 52,
+          "score_wrong": 421,
+          "score_accuracy": 10.99,
+          "brier": 0.15032246,
+          "score_log_loss": 3.14004492,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 81.6879,
+              "brier": 0.15525959,
+              "calibration_gap": 0.7154
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 61.801,
+              "brier": 0.23601923,
+              "calibration_gap": -0.3555
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.2526,
+              "brier": 0.23061494,
+              "calibration_gap": 4.889
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 24.5813,
+              "brier": 0.15342043,
+              "calibration_gap": 6.8223
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 13.2714,
+              "brier": 0.08323783,
+              "calibration_gap": 4.3919
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 6.5901,
+              "brier": 0.04338276,
+              "calibration_gap": 2.1503
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.15009,
+          "challenger_loss": 0.150322,
+          "improvement_pct": -0.155,
+          "lower_bound": -0.002273
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    },
+    "HADES X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 0,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 249,
+        "score_wrong": 1615,
+        "score_accuracy": 13.36,
+        "brier": 0.13634323,
+        "score_log_loss": 2.94703534,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.4462,
+            "brier": 0.16922046,
+            "calibration_gap": -1.3092
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.501,
+            "brier": 0.24706983,
+            "calibration_gap": 0.0482
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.8231,
+            "brier": 0.20896246,
+            "calibration_gap": 2.6728
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.1609,
+            "brier": 0.11629808,
+            "calibration_gap": 3.8562
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.9226,
+            "brier": 0.05300534,
+            "calibration_gap": 2.3432
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.283,
+            "brier": 0.02350319,
+            "calibration_gap": 0.8688
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 128,
+        "score_wrong": 1736,
+        "score_accuracy": 6.87,
+        "brier": 0.13818821,
+        "score_log_loss": 3.03978655,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 71.7582,
+            "brier": 0.17314574,
+            "calibration_gap": -6.9972
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 55.072,
+            "brier": 0.24747719,
+            "calibration_gap": 0.6192
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 31.7235,
+            "brier": 0.20900849,
+            "calibration_gap": 1.5732
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 19.0655,
+            "brier": 0.11794852,
+            "calibration_gap": 5.7608
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 11.4749,
+            "brier": 0.05631926,
+            "calibration_gap": 5.8955
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 6.3754,
+            "brier": 0.02523008,
+            "calibration_gap": 3.9612
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16922046,
+          "v2_brier": 0.17314574,
+          "improvement_pct": -2.3196,
+          "winner": "V1"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24706983,
+          "v2_brier": 0.24747719,
+          "improvement_pct": -0.1649,
+          "winner": "V1"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20896246,
+          "v2_brier": 0.20900849,
+          "improvement_pct": -0.022,
+          "winner": "V1"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.11629808,
+          "v2_brier": 0.11794852,
+          "improvement_pct": -1.4191,
+          "winner": "V1"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.05300534,
+          "v2_brier": 0.05631926,
+          "improvement_pct": -6.252,
+          "winner": "V1"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02350319,
+          "v2_brier": 0.02523008,
+          "improvement_pct": -7.3475,
+          "winner": "V1"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 48,
+          "score_wrong": 425,
+          "score_accuracy": 10.15,
+          "brier": 0.14983803,
+          "score_log_loss": 3.1252127,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.7273,
+              "brier": 0.15633699,
+              "calibration_gap": 1.7548
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.6709,
+              "brier": 0.23807353,
+              "calibration_gap": 0.5145
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.3442,
+              "brier": 0.22983851,
+              "calibration_gap": 4.9806
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.9201,
+              "brier": 0.15010355,
+              "calibration_gap": 6.1611
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.2807,
+              "brier": 0.0819715,
+              "calibration_gap": 3.4012
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 5.6657,
+              "brier": 0.0427041,
+              "calibration_gap": 1.226
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 38,
+          "score_wrong": 435,
+          "score_accuracy": 8.03,
+          "brier": 0.15133573,
+          "score_log_loss": 3.15725042,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 77.5939,
+              "brier": 0.15664377,
+              "calibration_gap": -3.3786
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 61.8155,
+              "brier": 0.23735576,
+              "calibration_gap": -0.3409
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 42.4132,
+              "brier": 0.23442921,
+              "calibration_gap": 6.0495
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.608,
+              "brier": 0.15006682,
+              "calibration_gap": 5.849
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 14.5609,
+              "brier": 0.0849589,
+              "calibration_gap": 5.6814
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 8.7012,
+              "brier": 0.04455992,
+              "calibration_gap": 4.2614
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.149838,
+          "challenger_loss": 0.151336,
+          "improvement_pct": -0.9995,
+          "lower_bound": -0.003617
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    },
+    "CHAOS X": {
+      "common_matches": 1864,
+      "validation_matches": 473,
+      "fallback_matches": 0,
+      "v1": {
+        "matches": 1864,
+        "score_correct": 257,
+        "score_wrong": 1607,
+        "score_accuracy": 13.79,
+        "brier": 0.13564101,
+        "score_log_loss": 2.93325862,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 77.3426,
+            "brier": 0.16809694,
+            "calibration_gap": -1.4128
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.4227,
+            "brier": 0.24575919,
+            "calibration_gap": -0.0301
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.8161,
+            "brier": 0.20760101,
+            "calibration_gap": 2.6659
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.2079,
+            "brier": 0.11614339,
+            "calibration_gap": 3.9032
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 7.9836,
+            "brier": 0.05274665,
+            "calibration_gap": 2.4042
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.3321,
+            "brier": 0.02349886,
+            "calibration_gap": 0.9179
+          }
+        }
+      },
+      "v2": {
+        "matches": 1864,
+        "score_correct": 231,
+        "score_wrong": 1633,
+        "score_accuracy": 12.39,
+        "brier": 0.13564442,
+        "score_log_loss": 2.94187653,
+        "categories": {
+          "1.5": {
+            "matches": 1864,
+            "actual_over": 1468,
+            "actual_over_rate": 78.76,
+            "average_probability": 75.8706,
+            "brier": 0.16855445,
+            "calibration_gap": -2.8847
+          },
+          "2.5": {
+            "matches": 1864,
+            "actual_over": 1015,
+            "actual_over_rate": 54.45,
+            "average_probability": 54.4959,
+            "brier": 0.24570625,
+            "calibration_gap": 0.0431
+          },
+          "3.5": {
+            "matches": 1864,
+            "actual_over": 562,
+            "actual_over_rate": 30.15,
+            "average_probability": 32.4048,
+            "brier": 0.20744953,
+            "calibration_gap": 2.2546
+          },
+          "4.5": {
+            "matches": 1864,
+            "actual_over": 248,
+            "actual_over_rate": 13.3,
+            "average_probability": 17.3082,
+            "brier": 0.11562999,
+            "calibration_gap": 4.0035
+          },
+          "5.5": {
+            "matches": 1864,
+            "actual_over": 104,
+            "actual_over_rate": 5.58,
+            "average_probability": 8.5098,
+            "brier": 0.0528952,
+            "calibration_gap": 2.9304
+          },
+          "6.5": {
+            "matches": 1864,
+            "actual_over": 45,
+            "actual_over_rate": 2.41,
+            "average_probability": 3.8875,
+            "brier": 0.02363108,
+            "calibration_gap": 1.4733
+          }
+        }
+      },
+      "goal_category_comparison": {
+        "1.5": {
+          "matches": 1864,
+          "v1_brier": 0.16809694,
+          "v2_brier": 0.16855445,
+          "improvement_pct": -0.2722,
+          "winner": "V1"
+        },
+        "2.5": {
+          "matches": 1864,
+          "v1_brier": 0.24575919,
+          "v2_brier": 0.24570625,
+          "improvement_pct": 0.0215,
+          "winner": "V2"
+        },
+        "3.5": {
+          "matches": 1864,
+          "v1_brier": 0.20760101,
+          "v2_brier": 0.20744953,
+          "improvement_pct": 0.073,
+          "winner": "V2"
+        },
+        "4.5": {
+          "matches": 1864,
+          "v1_brier": 0.11614339,
+          "v2_brier": 0.11562999,
+          "improvement_pct": 0.442,
+          "winner": "V2"
+        },
+        "5.5": {
+          "matches": 1864,
+          "v1_brier": 0.05274665,
+          "v2_brier": 0.0528952,
+          "improvement_pct": -0.2816,
+          "winner": "V1"
+        },
+        "6.5": {
+          "matches": 1864,
+          "v1_brier": 0.02349886,
+          "v2_brier": 0.02363108,
+          "improvement_pct": -0.5626,
+          "winner": "V1"
+        }
+      },
+      "validation": {
+        "v1": {
+          "matches": 473,
+          "score_correct": 51,
+          "score_wrong": 422,
+          "score_accuracy": 10.78,
+          "brier": 0.14971153,
+          "score_log_loss": 3.11222624,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 82.9242,
+              "brier": 0.15525204,
+              "calibration_gap": 1.9517
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.9242,
+              "brier": 0.23715388,
+              "calibration_gap": 0.7678
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.5944,
+              "brier": 0.23019672,
+              "calibration_gap": 5.2308
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 24.1309,
+              "brier": 0.15101533,
+              "calibration_gap": 6.3719
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.4377,
+              "brier": 0.08182538,
+              "calibration_gap": 3.5582
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 5.7706,
+              "brier": 0.04282584,
+              "calibration_gap": 1.3309
+            }
+          }
+        },
+        "v2": {
+          "matches": 473,
+          "score_correct": 50,
+          "score_wrong": 423,
+          "score_accuracy": 10.57,
+          "brier": 0.14916556,
+          "score_log_loss": 3.11003752,
+          "categories": {
+            "1.5": {
+              "matches": 473,
+              "actual_over": 383,
+              "actual_over_rate": 80.97,
+              "average_probability": 81.2449,
+              "brier": 0.15495483,
+              "calibration_gap": 0.2724
+            },
+            "2.5": {
+              "matches": 473,
+              "actual_over": 294,
+              "actual_over_rate": 62.16,
+              "average_probability": 62.0761,
+              "brier": 0.23639001,
+              "calibration_gap": -0.0803
+            },
+            "3.5": {
+              "matches": 473,
+              "actual_over": 172,
+              "actual_over_rate": 36.36,
+              "average_probability": 41.0267,
+              "brier": 0.2297982,
+              "calibration_gap": 4.6631
+            },
+            "4.5": {
+              "matches": 473,
+              "actual_over": 84,
+              "actual_over_rate": 17.76,
+              "average_probability": 23.3699,
+              "brier": 0.1491117,
+              "calibration_gap": 5.6109
+            },
+            "5.5": {
+              "matches": 473,
+              "actual_over": 42,
+              "actual_over_rate": 8.88,
+              "average_probability": 12.477,
+              "brier": 0.08184095,
+              "calibration_gap": 3.5975
+            },
+            "6.5": {
+              "matches": 473,
+              "actual_over": 21,
+              "actual_over_rate": 4.44,
+              "average_probability": 6.2479,
+              "brier": 0.04289766,
+              "calibration_gap": 1.8081
+            }
+          }
+        },
+        "comparison": {
+          "matches": 473,
+          "status": "CHAMPION_RETAINED",
+          "promote": false,
+          "champion_loss": 0.149712,
+          "challenger_loss": 0.149166,
+          "improvement_pct": 0.3647,
+          "lower_bound": -0.0004
+        }
+      },
+      "review_required": true,
+      "automatic_promotion": false
+    }
+  },
+  "chaos_learning": {
+    "learned_matches": 1864,
+    "chronological": true,
+    "same_day_learning_blocked": true
+  },
+  "errors": [],
+  "error_count": 0,
+  "archive_modified": false,
+  "automatic_promotion": false,
+  "production_ready": false
+}

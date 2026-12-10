@@ -1,7 +1,7 @@
 {
   "system": "OLYMPUS LAB",
   "version": "OLYMPUS-1.0",
-  "timestamp": "2026-12-09T22:14:35.462926+00:00",
+  "timestamp": "2026-12-10T00:04:04.720047+00:00",
   "engines": {
     "ZEUS X": {
       "success": 1026,
@@ -272,10 +272,9 @@
       "version": "1.0.0",
       "source": "gelecek_maclar.json",
       "status": "AVAILABLE",
-      "accepted": 228,
+      "accepted": 226,
       "rejected": 0,
       "leagues": {
-        "col.1": 2,
         "eng.3": 15,
         "mex.1": 2,
         "aus.1": 7,
@@ -305,18 +304,18 @@
         "rsa.1": 7,
         "eng.5": 1
       },
-      "generated_at": "2026-12-09T22:13:17.054363+00:00",
+      "generated_at": "2026-12-10T00:02:41.001854+00:00",
       "source_errors": 16,
       "read_only": true,
       "conflicts": 0
     },
     "fixture_merge": {
       "existing": 886,
-      "incoming": 228,
+      "incoming": 226,
       "added": 140,
       "total": 1026,
       "rejected": {
-        "NO_LEAGUE_HISTORY": 80,
+        "NO_LEAGUE_HISTORY": 78,
         "DUPLICATE": 8
       },
       "league_count": 16,
@@ -393,8 +392,8 @@
       },
       "xg_coverage": 10.82,
       "xg_usage_rate": 10.82,
-      "average_effective_weight": 0.136455,
-      "average_data_age_days": 37.55,
+      "average_effective_weight": 0.1342,
+      "average_data_age_days": 38.55,
       "average_sample": 9.14,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -417,7 +416,7 @@
         "xg_used": 111,
         "xg_not_used": 915,
         "usage_rate": 10.82,
-        "average_effective_weight": 0.136455,
+        "average_effective_weight": 0.1342,
         "xg_connected": true
       },
       "APOLLO X": {
