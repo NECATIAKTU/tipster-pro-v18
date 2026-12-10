@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 960,
-  "yeni_mac": 19,
-  "tekrar_mac": 941,
+  "toplam_mac": 965,
+  "yeni_mac": 5,
+  "tekrar_mac": 960,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 299
+    "unverified_result": 298
   },
   "maclar": [
     {
@@ -9607,6 +9607,56 @@
       "ev_gol": 0,
       "dep_gol": 2,
       "toplam_gol": 2
+    },
+    {
+      "id": "col.1|401937810",
+      "tarih": "2026-12-10T00:30:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Independiente Santa Fe",
+      "deplasman": "Independiente Medellín",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "col.1|401937813",
+      "tarih": "2026-12-10T00:30:00+00:00",
+      "lig_kodu": "col.1",
+      "ev_sahibi": "Atlético Nacional",
+      "deplasman": "Once Caldas",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ind.1|401925393",
+      "tarih": "2026-12-10T11:30:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Kerala Blasters FC",
+      "deplasman": "Sporting Club Delhi",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ksa.1|401900862",
+      "tarih": "2026-12-10T12:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Abha",
+      "deplasman": "Al Riyadh",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "ind.1|401925392",
+      "tarih": "2026-12-10T14:00:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Chennaiyin FC",
+      "deplasman": "Churchill Brothers",
+      "ev_gol": 4,
+      "dep_gol": 0,
+      "toplam_gol": 4
     }
   ]
 }
