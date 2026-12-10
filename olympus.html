@@ -1394,5 +1394,440 @@ report("health").then(data => {
         "Sistem raporu bekleniyor · Henüz çalıştırılmadı";
 });
 </script>
+
+<script>
+(function () {
+    "use strict";
+
+    const tournamentTitle =
+        "12 MOTORLU MATEMATİK TURNUVASI";
+
+    const identities = {
+        "ZEUS X": "Dixon-Coles",
+        "ATHENA X": "Regresyon ve xG",
+        "APOLLO X": "Adaptif dağılımlar",
+        "ODIN X": "Hiyerarşik Bayes",
+        "HADES X": "Markov rejim geçişleri",
+        "CHAOS X": "Adaptif meta model"
+    };
+
+    function number(value, digits = 2) {
+        if (
+            value === null ||
+            value === undefined ||
+            !Number.isFinite(Number(value))
+        ) {
+            return "—";
+        }
+
+        return Number(value).toLocaleString(
+            "tr-TR",
+            {
+                minimumFractionDigits: digits,
+                maximumFractionDigits: digits
+            }
+        );
+    }
+
+    function addText(parent, tag, value, css) {
+        const node = element(
+            tag, value, css
+        );
+
+        parent.appendChild(node);
+
+        return node;
+    }
+
+    function addTable(parent, headers, rows) {
+        const wrapper = element("div");
+
+        wrapper.style.overflowX = "auto";
+
+        const table = element("table");
+
+        table.style.width = "100%";
+        table.style.borderCollapse = "collapse";
+        table.style.fontSize = "12px";
+        table.style.marginTop = "12px";
+
+        function addRow(values, header) {
+            const row = element("tr");
+
+            values.forEach(value => {
+                const cell = element(
+                    header ? "th" : "td",
+                    value
+                );
+
+                cell.style.padding = "9px 5px";
+                cell.style.textAlign = "center";
+                cell.style.borderBottom =
+                    "1px solid #38332a";
+
+                if (header) {
+                    cell.style.color = "#d4af37";
+                }
+
+                row.appendChild(cell);
+            });
+
+            table.appendChild(row);
+        }
+
+        addRow(headers, true);
+
+        rows.forEach(row => {
+            addRow(row, false);
+        });
+
+        wrapper.appendChild(table);
+        parent.appendChild(wrapper);
+    }
+
+    function renderTournament(data, selected) {
+        const root = $("content");
+
+        root.replaceChildren();
+
+        const summary = element(
+            "div", null, "match"
+        );
+
+        addText(
+            summary,
+            "h2",
+            "OLYMPUS MATEMATİK ARENASI",
+            "gold"
+        );
+
+        addText(
+            summary,
+            "p",
+            "12 MOTOR · 6 MATEMATİK DÜELLOSU"
+        );
+
+        addText(
+            summary,
+            "p",
+            "Test edilen maç: " +
+            number(data.tested_matches, 0)
+        );
+
+        addText(
+            summary,
+            "p",
+            "Tamamlanan maç: " +
+            number(data.complete_matches, 0)
+        );
+
+        addText(
+            summary,
+            "p",
+            "Çalışma hatası: " +
+            number(data.error_count, 0),
+            data.error_count === 0
+                ? "correct"
+                : "wrong"
+        );
+
+        addText(
+            summary,
+            "p",
+            "Doğrulama başlangıcı: " +
+            (data.validation_start || "—"),
+            "muted"
+        );
+
+        addText(
+            summary,
+            "p",
+            "Rapor tarihi: " +
+            (data.generated_at || "—"),
+            "muted"
+        );
+
+        addText(
+            summary,
+            "p",
+            "V2 motorları deneysel adaydır. " +
+            "Otomatik terfi kapalı.",
+            "gold"
+        );
+
+        root.appendChild(summary);
+
+        const engines = data.engines || {};
+
+        Object.entries(engines).forEach(
+            ([engine, item]) => {
+
+                if (
+                    selected &&
+                    selected !== engine
+                ) {
+                    return;
+                }
+
+                const card = element(
+                    "div", null, "match"
+                );
+
+                addText(
+                    card,
+                    "h2",
+                    engine + " V1 — V2",
+                    "gold"
+                );
+
+                addText(
+                    card,
+                    "p",
+                    "V2 Matematik: " +
+                    (identities[engine] || "—")
+                );
+
+                addText(
+                    card,
+                    "p",
+                    "Ortak maç: " +
+                    number(item.common_matches, 0)
+                );
+
+                addText(
+                    card,
+                    "p",
+                    "Doğrulama maçı: " +
+                    number(
+                        item.validation_matches, 0
+                    )
+                );
+
+                addText(
+                    card,
+                    "p",
+                    "V1'e dönüş: " +
+                    number(item.fallback_matches, 0)
+                );
+
+                const comparison =
+                    item.validation?.comparison || {};
+
+                const improvement =
+                    comparison.improvement_pct;
+
+                addText(
+                    card,
+                    "strong",
+                    "Matematiksel gelişim: %" +
+                    number(improvement, 4),
+                    improvement > 0
+                        ? "correct"
+                        : improvement < 0
+                        ? "wrong"
+                        : "muted"
+                );
+
+                const approved =
+                    comparison.promote === true;
+
+                addText(
+                    card,
+                    "strong",
+                    approved
+                        ? "V2 İNCELEMEYE UYGUN"
+                        : "V1 KORUNUYOR",
+                    approved
+                        ? "correct"
+                        : "gold"
+                );
+
+                const v1 = item.v1 || {};
+                const v2 = item.v2 || {};
+
+                addTable(
+                    card,
+                    ["ÖLÇÜM", "V1", "V2"],
+                    [
+                        [
+                            "Brier",
+                            number(v1.brier, 6),
+                            number(v2.brier, 6)
+                        ],
+                        [
+                            "Skor başarı %",
+                            number(v1.score_accuracy),
+                            number(v2.score_accuracy)
+                        ],
+                        [
+                            "Doğru skor",
+                            number(v1.score_correct, 0),
+                            number(v2.score_correct, 0)
+                        ],
+                        [
+                            "Yanlış skor",
+                            number(v1.score_wrong, 0),
+                            number(v2.score_wrong, 0)
+                        ],
+                        [
+                            "Skor log hata",
+                            number(v1.score_log_loss, 6),
+                            number(v2.score_log_loss, 6)
+                        ]
+                    ]
+                );
+
+                const details = element("details");
+
+                details.style.marginTop = "15px";
+
+                addText(
+                    details,
+                    "summary",
+                    "GOL KATEGORİLERİ DÜELLOSU",
+                    "gold"
+                );
+
+                const categories =
+                    item.goal_category_comparison
+                    || {};
+
+                const rows = Object.entries(
+                    categories
+                ).map(([line, result]) => [
+                    line + " ÜST",
+                    number(result.v1_brier, 6),
+                    number(result.v2_brier, 6),
+                    result.winner === "TIE"
+                        ? "EŞİT"
+                        : result.winner || "—"
+                ]);
+
+                addTable(
+                    details,
+                    ["GOL", "V1", "V2", "ÜSTÜN"],
+                    rows
+                );
+
+                addText(
+                    details,
+                    "p",
+                    "Brier değerinde düşük sonuç " +
+                    "daha iyidir.",
+                    "muted"
+                );
+
+                card.appendChild(details);
+
+                if (engine === "CHAOS X") {
+                    addText(
+                        card,
+                        "p",
+                        "V2 öğrenilen maç: " +
+                        number(
+                            data.chaos_learning
+                                ?.learned_matches,
+                            0
+                        ),
+                        "gold"
+                    );
+
+                    addText(
+                        card,
+                        "p",
+                        "V1 ve V2 öğrenme koşulları " +
+                        "henüz eşitlenmedi.",
+                        "muted"
+                    );
+                }
+
+                root.appendChild(card);
+            }
+        );
+    }
+
+    async function openTournament(selected) {
+        currentEngine = null;
+
+        showContent(
+            selected
+                ? selected + " V2 · ADAY MOTOR"
+                : tournamentTitle
+        );
+
+        const id = ++requestId;
+
+        try {
+            const data = await report(
+                "engine_tournament"
+            );
+
+            if (id !== requestId) {
+                return;
+            }
+
+            renderTournament(
+                data,
+                selected
+            );
+
+        } catch (error) {
+            if (id === requestId) {
+                $("content").textContent =
+                    error.message;
+            }
+        }
+    }
+
+    makeButton(
+        $("academyButtons"),
+        tournamentTitle,
+        () => openTournament()
+    );
+
+    const candidateBox = element(
+        "div", null, "panel"
+    );
+
+    addText(
+        candidateBox,
+        "h2",
+        "YENİ NESİL OLYMPUS MOTORLARI",
+        "gold"
+    );
+
+    addText(
+        candidateBox,
+        "p",
+        "V2 · DENEYSEL ADAY MOTORLAR",
+        "muted"
+    );
+
+    const candidateMenu = element(
+        "div", null, "academy"
+    );
+
+    Object.keys(identities).forEach(
+        engine => {
+            makeButton(
+                candidateMenu,
+                engine + " 2.0",
+                () => openTournament(engine)
+            );
+        }
+    );
+
+    candidateBox.appendChild(
+        candidateMenu
+    );
+
+    $("academyButtons").parentNode.insertBefore(
+        candidateBox,
+        $("academyButtons").nextSibling
+    );
+
+})();
+</script>
+
 </body>
 </html>
