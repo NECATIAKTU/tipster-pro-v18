@@ -3969,8 +3969,9 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "YANLIS",
+          "skor": "1-1",
+          "sonuc_kayit": "2026-12-10T01:00:54.610878+00:00"
         }
       ]
     },
@@ -16310,21 +16311,30 @@
       ]
     }
   ],
-  "guncelleme": "2026-12-09T11:34:33.192273+00:00",
+  "guncelleme": "2026-12-10T01:00:54.610878+00:00",
   "saglik": [
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
-    "2026-12-07|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-07|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-10|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-10|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-14|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-14|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
+    "2026-12-14|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|ANA MOTOR V18: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|PUSULA X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|ATLAS X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|MATRIX X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|TEMPO X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|MERSIN LAB: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|TOP ELIT: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|YILDIZ TAHMIN: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
     "DOGRU": 47,
-    "YANLIS": 11,
-    "BEKLIYOR": 80
+    "YANLIS": 12,
+    "BEKLIYOR": 79
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
