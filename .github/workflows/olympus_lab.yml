@@ -1,4 +1,3 @@
-
 name: OLYMPUS LAB
 
 on:
@@ -53,6 +52,73 @@ jobs:
         run: |
           python -m olympus_lab.runner --write --backtest --optimize
 
+      - name: OLYMPUS 12 engine mathematical tournament
+        run: |
+          python - <<'PY'
+          import json
+
+          from olympus_lab.data_loader import load_data
+          from olympus_lab.engine_tournament import run_tournament
+          from olympus_lab.runner import save_report
+
+          data = load_data()
+
+          result = run_tournament(
+              data["history"]
+          )
+
+          save_report(
+              "engine_tournament.json",
+              result
+          )
+
+          print(
+              "Tournament status:",
+              result.get("status")
+          )
+
+          print(
+              "Tested matches:",
+              result.get("tested_matches", 0)
+          )
+
+          print(
+              "Complete matches:",
+              result.get("complete_matches", 0)
+          )
+
+          print(
+              "Tournament errors:",
+              result.get("error_count", 0)
+          )
+
+          for engine, report in result.get(
+              "engines", {}
+          ).items():
+              print(
+                  engine,
+                  json.dumps(
+                      report["validation"]["comparison"],
+                      ensure_ascii=False
+                  )
+              )
+
+          if not result.get("complete_matches"):
+              print(
+                  "::warning::No complete tournament matches"
+              )
+
+          if result.get("error_count", 0):
+              print(
+                  "::warning::Tournament contains candidate errors"
+              )
+
+          if result.get("automatic_promotion"):
+              raise RuntimeError(
+                  "Unauthorized engine promotion"
+              )
+          PY
+
       - name: Verify generated reports
         run: |
           python - <<'PY'
@@ -83,6 +149,7 @@ jobs:
               "backtest.json",
               "decision_backtest.json",
               "optimization.json",
+              "engine_tournament.json",
           ]
 
           reports = {}
@@ -143,7 +210,7 @@ jobs:
 
           if not decision.get("tested_matches"):
               print(
-                  "::warning::Decision backtest has insufficient history"
+                  "::warning::Insufficient decision history"
               )
 
           if decision.get("error_count", 0):
@@ -161,6 +228,38 @@ jobs:
           print(
               "Baseline reused:",
               optimization.get("baseline_reused", False)
+          )
+
+          tournament = reports["engine_tournament.json"]
+
+          if tournament.get("automatic_promotion"):
+              raise RuntimeError(
+                  "Unauthorized tournament promotion"
+              )
+
+          if tournament.get("archive_modified"):
+              raise RuntimeError(
+                  "Tournament archive modification"
+              )
+
+          if tournament.get("production_ready"):
+              raise RuntimeError(
+                  "Unauthorized production activation"
+              )
+
+          print(
+              "Tournament tested matches:",
+              tournament.get("tested_matches", 0)
+          )
+
+          print(
+              "Tournament complete matches:",
+              tournament.get("complete_matches", 0)
+          )
+
+          print(
+              "Tournament error count:",
+              tournament.get("error_count", 0)
           )
 
           print("OLYMPUS reports verified")
