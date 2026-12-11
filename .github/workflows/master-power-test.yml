@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -26,8 +29,6 @@ jobs:
         run: python master_power/audit.py
 
       - name: MASTER DATA Live Check
-        env:
-          PYTHONDONTWRITEBYTECODE: '1'
         run: |
           python - <<'PY'
           import json
@@ -75,9 +76,40 @@ jobs:
           year = today.year if today.month >= 7 else today.year - 1
           base = "https://raw.githubusercontent.com/openfootball/football.json/master"
 
+          def extract_matches(data):
+              if isinstance(data, list):
+                  for item in data:
+                      yield from extract_matches(item)
+              elif isinstance(data, dict):
+                  if "team1" in data and "team2" in data:
+                      yield data
+                  else:
+                      for key in ("matches", "rounds"):
+                          if key in data:
+                              yield from extract_matches(data[key])
+
+          def team_name(value):
+              if isinstance(value, str):
+                  return value.strip()
+              if isinstance(value, dict):
+                  name = value.get("name")
+                  if isinstance(name, str):
+                      return name.strip()
+              return ""
+
+          def full_time(value):
+              if isinstance(value, dict):
+                  value = value.get("ft")
+              if not isinstance(value, list) or len(value) != 2:
+                  return None
+              if all(type(g) is int and g >= 0 for g in value):
+                  return tuple(value)
+              return None
+
           for league, code in leagues.items():
               print("\nLEAGUE:", league)
-              matches = set()
+              matches = {}
+              conflicts = set()
 
               for y in range(year, year - 3, -1):
                   season = f"{y}-{str(y+1)[-2:]}"
@@ -88,41 +120,60 @@ jobs:
                           data = json.load(response)
 
                       count = 0
-                      for m in data.get("matches", []):
-                          score = (m.get("score") or {}).get("ft")
-                          if not isinstance(score, list) or len(score) != 2:
-                              continue
-                          if not all(type(g) is int and g >= 0 for g in score):
-                              continue
+                      rejected = 0
+                      rows = list(extract_matches(data))
+
+                      for m in rows:
+                          score = full_time(m.get("score"))
+                          home = team_name(m.get("team1"))
+                          away = team_name(m.get("team2"))
 
                           try:
-                              day = datetime.strptime(m["date"], "%Y-%m-%d").date()
+                              day = datetime.strptime(
+                                  m["date"], "%Y-%m-%d"
+                              ).date()
                           except (ValueError, KeyError, TypeError):
+                              rejected += 1
                               continue
 
-                          home = m.get("team1")
-                          away = m.get("team2")
-
-                          if not isinstance(home, str) or not isinstance(away, str):
+                          if score is None or not home or not away:
+                              rejected += 1
                               continue
 
-                          if day >= today or not home.strip() or not away.strip():
+                          if day >= today or home == away:
+                              rejected += 1
                               continue
 
-                          matches.add((day, home, away))
+                          key = (day, home, away)
+
+                          if key in matches and matches[key] != score:
+                              conflicts.add(key)
+
+                          matches[key] = score
                           count += 1
 
-                      print(season, "AVAILABLE", count)
+                      print(season, "FORMAT:", type(data).__name__)
+                      print("ROWS:", len(rows))
+                      print("AVAILABLE:", count)
+                      print("REJECTED:", rejected)
+
+                      if not rows:
+                          print("WARNING: UNKNOWN OR EMPTY FORMAT")
 
                   except HTTPError as e:
                       print(season, "HTTP", e.code)
                   except Exception as e:
                       print(season, "ERROR", str(e))
 
+              valid = set(matches) - conflicts
+
+              print("UNIQUE CANDIDATES:", len(valid))
+              print("SCORE CONFLICTS:", len(conflicts))
+
               for days in (90, 180, 365, 730):
                   total = sum(
                       0 < (today - m[0]).days <= days
-                      for m in matches
+                      for m in valid
                   )
                   print("WINDOW", days, "DAYS:", total)
 
