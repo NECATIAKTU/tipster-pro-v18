@@ -180,11 +180,47 @@ def olympus_diagnostics(root):
     complete=[m for m in matches.values() if len(m)==6]
     return dict(engines={k:dict(v) for k,v in groups.items()},complete_six_engine_matches=len(complete),same_score_matches=sum(len(set(m.values()))==1 for m in complete),scope='descriptive scores only; agreement is not accuracy; no engine changes')
 
+def activation(root):
+    """Prequential V18 experiment; never writes or publishes predictions."""
+    rows=[]; excluded=Counter(); seen=set()
+    def probs(d):
+        p=[float(d[l+'_ust'])/100 for l in LINES]
+        if any(not math.isfinite(v) or not 0<=v<=1 for v in p) or any(a<b for a,b in zip(p,p[1:])): raise ValueError('probability')
+        return p
+    for r in read(root/'v18_tahmin_arsivi.json'):
+        if r.get('durum')!='DOGRULANDI': continue
+        try:
+            m=r['mac']; key=r['kimlik']; created=timestamp(m['hesaplama_zamani_utc']); lock=timestamp(r['kilit_zamani_utc']); kick=timestamp(m['tarih']); verified=timestamp(r['sonuc_dogrulama_zamani_utc'])
+            if key in seen or not created<=lock<kick<verified: raise ValueError('time or duplicate')
+            total=r['sonuc']['toplam_gol']
+            if type(total) is not int or total<0: raise ValueError('score')
+            base=probs(r['olasiliklar']); alt=probs(m['alternatif_tahmin']); history=m['gol_gecmisi']; frequencies=[]
+            for side in ('ev','dep'):
+                games=history[side]
+                if len(games)<5 or any(len(g)!=2 or any(type(v) is not int or v<0 for v in g) for g in games): raise ValueError('history')
+                frequencies.append([sum(sum(g)>float(l) for g in games)/len(games) for l in LINES])
+            freq=[(a+b)/2 for a,b in zip(*frequencies)]
+            candidates={'base':base,'alternative':alt,'blend_25':[.75*a+.25*b for a,b in zip(base,alt)],'blend_50':[(a+b)/2 for a,b in zip(base,alt)],'frequency_10':[.9*a+.1*b for a,b in zip(base,freq)],'frequency_25':[.75*a+.25*b for a,b in zip(base,freq)]}
+            rows.append((created,verified,key,total,candidates)); seen.add(key)
+        except (KeyError,TypeError,ValueError,AttributeError,OverflowError): excluded['missing_or_invalid']+=1
+    rows.sort(key=lambda r:(r[0],r[2])); metrics=defaultdict(lambda:[0,0.,0.,0.]); chosen=Counter(); warmup=0
+    for created,verified,key,total,candidates in rows:
+        prior=[r for r in rows if r[1]<created]
+        if len(prior)<30: warmup+=1; continue
+        # Select one full distribution using previous verified outcomes, preserving monotonicity.
+        def loss(name):
+            return sum((r[4][name][i]-int(r[3]>float(LINES[i])))**2 for r in prior for i in range(1,6))/(5*len(prior))
+        best=min(candidates,key=loss); chosen[best]+=1
+        for name,p in {**candidates,'adaptive':candidates[best]}.items():
+            for i,l in enumerate(LINES):
+                y=int(total>float(l)); v=p[i]; q=max(1e-12,min(1-1e-12,v)); a=metrics[name,l]; a[0]+=1; a[1]+=(v-y)**2; a[2]-=y*math.log(q)+(1-y)*math.log(1-q); a[3]+=y
+    return {'scope':'V18 archived pre-match fields only; research, no production changes; history provenance not independently verified','eligible':len(rows),'warmup_excluded':warmup,'evaluated':len(rows)-warmup,'excluded':dict(excluded),'adaptive_choices':dict(chosen),'metrics':[{'model':name,'line':l,'n':a[0],'brier':a[1]/a[0],'log_loss':a[2]/a[0],'events':a[3]} for (name,l),a in sorted(metrics.items())]}
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); parser.add_argument('--as-of'); args=parser.parse_args()
     now=datetime.now(timezone.utc)
     if args.as_of:
         now,exact=date(args.as_of)
         if not exact: parser.error('--as-of requires timezone')
-    result=dict(version='MASTER_POWER_V2',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root))
+    result=dict(version='MASTER_POWER_V3',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root),activation=activation(args.root))
     print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))
