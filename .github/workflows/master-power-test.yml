@@ -43,18 +43,90 @@ jobs:
               prepare_shared(output, now=now)
               data = json.loads(output.read_text())
 
-              print("MASTER DATA - 16 LEAGUES")
               for league, rows in sorted(data["history"].items()):
-                  status = data["statuses"].get(league)
-                  print(league, len(rows), status)
+                  print(league, len(rows), data["statuses"].get(league))
 
-              print("OpenLigaDB - GER.3")
               rows = snapshot(now)
-              print("Total:", len(rows))
+              print("OpenLigaDB total:", len(rows))
               print("Finished:", sum(
                   r.get("durum") == "FINISHED"
                   for r in rows
               ))
+          PY
+
+      - name: MASTER DATA Missing Leagues
+        run: |
+          python - <<'PY'
+          import json
+          import urllib.request
+          from datetime import datetime, timezone
+          from urllib.error import HTTPError
+
+          leagues = {
+              "eng.3": "en.3",
+              "eng.4": "en.4",
+              "esp.2": "es.2",
+              "fra.2": "fr.2",
+              "ita.2": "it.2",
+              "sco.1": "sco.1"
+          }
+
+          today = datetime.now(timezone.utc).date()
+          year = today.year if today.month >= 7 else today.year - 1
+          base = "https://raw.githubusercontent.com/openfootball/football.json/master"
+
+          for league, code in leagues.items():
+              print("\nLEAGUE:", league)
+              matches = set()
+
+              for y in range(year, year - 3, -1):
+                  season = f"{y}-{str(y+1)[-2:]}"
+                  url = f"{base}/{season}/{code}.json"
+
+                  try:
+                      with urllib.request.urlopen(url, timeout=20) as response:
+                          data = json.load(response)
+
+                      count = 0
+                      for m in data.get("matches", []):
+                          score = (m.get("score") or {}).get("ft")
+                          if not isinstance(score, list) or len(score) != 2:
+                              continue
+                          if not all(type(g) is int and g >= 0 for g in score):
+                              continue
+
+                          try:
+                              day = datetime.strptime(m["date"], "%Y-%m-%d").date()
+                          except (ValueError, KeyError, TypeError):
+                              continue
+
+                          home = m.get("team1")
+                          away = m.get("team2")
+
+                          if not isinstance(home, str) or not isinstance(away, str):
+                              continue
+
+                          if day >= today or not home.strip() or not away.strip():
+                              continue
+
+                          matches.add((day, home, away))
+                          count += 1
+
+                      print(season, "AVAILABLE", count)
+
+                  except HTTPError as e:
+                      print(season, "HTTP", e.code)
+                  except Exception as e:
+                      print(season, "ERROR", str(e))
+
+              for days in (90, 180, 365, 730):
+                  total = sum(
+                      0 < (today - m[0]).days <= days
+                      for m in matches
+                  )
+                  print("WINDOW", days, "DAYS:", total)
+
+          print("\nREAD ONLY - NO ENGINE CHANGES")
           PY
 
       - name: System Protection Check
