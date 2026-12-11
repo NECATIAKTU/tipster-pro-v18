@@ -11681,10 +11681,11 @@
     "guven_sinifi": "SARI",
     "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
     "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "0-1",
+    "toplam_gol": 1,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-11T15:23:37.020058+00:00"
   },
   {
     "id": "aus.w.1|401913225",
@@ -11698,10 +11699,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
     "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "1-2",
+    "toplam_gol": 3,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-11T15:23:37.020058+00:00"
   },
   {
     "id": "ksa.1|401900857",
@@ -11715,10 +11717,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-04T15:06:55.784361+00:00",
     "kilit_zamani_utc": "2026-12-04T15:06:58.261914+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "2-1",
+    "toplam_gol": 3,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-11T15:23:37.020058+00:00"
   },
   {
     "id": "ksa.1|401900859",
@@ -14471,10 +14474,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
     "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "0-1",
+    "toplam_gol": 1,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-11T15:23:37.020058+00:00"
   },
   {
     "id": "aut.1|401881728",
@@ -15665,10 +15669,11 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
     "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "2-1",
+    "toplam_gol": 3,
+    "tahmin_sonucu": "DOGRU",
+    "dogrulama_zamani_utc": "2026-12-11T15:23:37.020058+00:00"
   },
   {
     "id": "mex.1|401938872",
@@ -16583,6 +16588,57 @@
     "guven_sinifi": "NORMAL",
     "rapor_zamani_utc": "2026-12-11T01:16:55.546665+00:00",
     "kilit_zamani_utc": "2026-12-11T01:17:00.115183+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "aus.1|401892122",
+    "tarih": "2026-12-18T08:40:00+00:00",
+    "lig": "Avustralya A-League",
+    "ev_sahibi": "Sydney FC",
+    "deplasman": "Perth Glory FC",
+    "tahmin": "1.5 UST",
+    "gol_cizgisi": "1.5",
+    "model_yuzdesi": 68.2,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-11T15:23:33.282562+00:00",
+    "kilit_zamani_utc": "2026-12-11T15:23:36.945569+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "ksa.1|401900849",
+    "tarih": "2026-12-18T13:00:00+00:00",
+    "lig": "Suudi Arabistan Pro League",
+    "ev_sahibi": "Al Khaleej",
+    "deplasman": "Al Diriyah",
+    "tahmin": "2.5 UST",
+    "gol_cizgisi": "2.5",
+    "model_yuzdesi": 64.1,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-11T15:23:33.282562+00:00",
+    "kilit_zamani_utc": "2026-12-11T15:23:36.945569+00:00",
+    "durum": "BEKLIYOR",
+    "skor": null,
+    "toplam_gol": null,
+    "tahmin_sonucu": null
+  },
+  {
+    "id": "rsa.1|401901985",
+    "tarih": "2026-12-16T16:00:00+00:00",
+    "lig": "Guney Afrika Premiership",
+    "ev_sahibi": "Polokwane City FC",
+    "deplasman": "Golden Arrows",
+    "tahmin": "1.5 UST",
+    "gol_cizgisi": "1.5",
+    "model_yuzdesi": 54.2,
+    "guven_sinifi": "NORMAL",
+    "rapor_zamani_utc": "2026-12-11T15:23:33.282562+00:00",
+    "kilit_zamani_utc": "2026-12-11T15:23:36.945569+00:00",
     "durum": "BEKLIYOR",
     "skor": null,
     "toplam_gol": null,
