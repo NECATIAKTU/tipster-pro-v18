@@ -5791,6 +5791,18 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     };
 
     mersin.after(button);
+    const master = button.cloneNode(false);
+    master.id = "master-power-open";
+    master.style.color = "#39ff88";
+    master.style.borderColor = "#39ff88";
+    master.innerHTML = `
+        <b>⚡ MASTER POWER</b>
+        <small>Matematiksel Aktivasyon Merkezi</small>
+    `;
+    master.onclick = function () {
+        window.location.href = "./master_power.html";
+    };
+    button.after(master);
 })();
 </script>
 
