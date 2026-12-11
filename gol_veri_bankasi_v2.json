@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 968,
-  "yeni_mac": 3,
-  "tekrar_mac": 965,
+  "toplam_mac": 973,
+  "yeni_mac": 5,
+  "tekrar_mac": 968,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 298
+    "unverified_result": 295
   },
   "maclar": [
     {
@@ -9687,6 +9687,56 @@
       "ev_gol": 2,
       "dep_gol": 0,
       "toplam_gol": 2
+    },
+    {
+      "id": "mex.1|401938871",
+      "tarih": "2026-12-11T02:00:00+00:00",
+      "lig_kodu": "mex.1",
+      "ev_sahibi": "Cruz Azul",
+      "deplasman": "Guadalajara",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.w.1|401913225",
+      "tarih": "2026-12-11T05:50:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Adelaide United",
+      "deplasman": "Sydney FC",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.1|401892128",
+      "tarih": "2026-12-11T08:40:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Adelaide United FC",
+      "deplasman": "Macarthur FC",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "aus.1|401892127",
+      "tarih": "2026-12-11T10:45:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Perth Glory FC",
+      "deplasman": "Melbourne City FC",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900857",
+      "tarih": "2026-12-11T11:40:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Qadsiah",
+      "deplasman": "Al Fateh",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
     }
   ]
 }
