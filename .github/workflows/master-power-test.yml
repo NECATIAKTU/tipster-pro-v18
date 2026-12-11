@@ -1,4 +1,4 @@
-name: MASTER POWER TEST V1
+name: MASTER POWER
 
 on:
   workflow_dispatch:
@@ -23,10 +23,43 @@ jobs:
           python-version: '3.11'
 
       - name: MASTER POWER Audit
+        run: python master_power/audit.py
+
+      - name: MASTER DATA Live Check
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
         run: |
-          python master_power/audit.py
+          python - <<'PY'
+          import json
+          import tempfile
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from dvm_entegrasyon import prepare_shared, snapshot
+
+          now = datetime.now(timezone.utc)
+
+          with tempfile.TemporaryDirectory() as tmp:
+              output = Path(tmp) / "shared_history.json"
+              prepare_shared(output, now=now)
+              data = json.loads(output.read_text())
+
+              print("MASTER DATA - 16 LEAGUES")
+              for league, rows in sorted(data["history"].items()):
+                  status = data["statuses"].get(league)
+                  print(league, len(rows), status)
+
+              print("OpenLigaDB - GER.3")
+              rows = snapshot(now)
+              print("Total:", len(rows))
+              print("Finished:", sum(
+                  r.get("durum") == "FINISHED"
+                  for r in rows
+              ))
+          PY
 
       - name: System Protection Check
+        if: always()
         run: |
           git diff --exit-code
           git diff --cached --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
