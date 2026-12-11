@@ -216,11 +216,130 @@ def activation(root):
                 y=int(total>float(l)); v=p[i]; q=max(1e-12,min(1-1e-12,v)); a=metrics[name,l]; a[0]+=1; a[1]+=(v-y)**2; a[2]-=y*math.log(q)+(1-y)*math.log(1-q); a[3]+=y
     return {'scope':'V18 archived pre-match fields only; research, no production changes; history provenance not independently verified','eligible':len(rows),'warmup_excluded':warmup,'evaluated':len(rows)-warmup,'excluded':dict(excluded),'adaptive_choices':dict(chosen),'metrics':[{'model':name,'line':l,'n':a[0],'brier':a[1]/a[0],'log_loss':a[2]/a[0],'events':a[3]} for (name,l),a in sorted(metrics.items())]}
 
+def activation_extended(root, now):
+    """Fixed candidate comparisons on matched archived records; no fitting or publication."""
+    exclusions=Counter(); cohorts=defaultdict(list); seen=set(); dates=[]
+    archive=read(root/'v18_tahmin_arsivi.json')
+    ids=Counter(r.get('kimlik') for r in archive)
+    def probs(d):
+        p=[float(d[l+'_ust'])/100 for l in LINES]
+        if any(not math.isfinite(v) or not 0<=v<=1 for v in p) or any(a<b for a,b in zip(p,p[1:])): raise ValueError('probability')
+        return p
+    for r in archive:
+        if r.get('durum')!='DOGRULANDI': continue
+        try:
+            key=r['kimlik']; m=r['mac']; lock=timestamp(r['kilit_zamani_utc']); kick=timestamp(m['tarih']); verified=timestamp(r['sonuc_dogrulama_zamani_utc']); created=timestamp(m['hesaplama_zamani_utc'])
+            if not key or ids[key]!=1 or not created<=lock<kick<verified<=now: raise ValueError('time')
+            total=r['sonuc']['toplam_gol']; base=probs(r['olasiliklar'])
+            if type(total) is not int or total<0: raise ValueError('score')
+        except (KeyError,TypeError,ValueError,AttributeError,OverflowError):
+            exclusions['base_identity_time_score_or_probability']+=1; continue
+        dates.append((created,verified)); cohorts['base_all'].append((total,{'base':base}))
+        try:
+            alt=probs(m['alternatif_tahmin'])
+        except (KeyError,TypeError,ValueError,AttributeError,OverflowError):
+            exclusions['alternative_missing_or_invalid']+=1; alt=None
+        if alt is not None:
+            cohorts['base_vs_alternative'].append((total,{'base':base,'alternative':alt,'blend_25':[.75*a+.25*b for a,b in zip(base,alt)],'blend_50':[(a+b)/2 for a,b in zip(base,alt)]}))
+        try:
+            freq=[]
+            for side in ('ev','dep'):
+                games=m['gol_gecmisi'][side]
+                if len(games)<5 or any(len(g)!=2 or any(type(v) is not int or v<0 for v in g) for g in games): raise ValueError('history')
+                freq.append([sum(sum(g)>float(l) for g in games)/len(games) for l in LINES])
+            f=[(a+b)/2 for a,b in zip(*freq)]
+        except (KeyError,TypeError,ValueError,AttributeError,OverflowError):
+            exclusions['goal_history_missing_or_invalid']+=1; continue
+        cohorts['base_vs_frequency'].append((total,{'base':base,'frequency_10':[.9*a+.1*b for a,b in zip(base,f)],'frequency_25':[.75*a+.25*b for a,b in zip(base,f)]}))
+    results={}
+    for cohort,rows in cohorts.items():
+        metrics=[]
+        for i,l in enumerate(LINES):
+            ys=[int(t>float(l)) for t,_ in rows]
+            for model in rows[0][1]:
+                ps=[d[model][i] for _,d in rows]; n=len(ps)
+                qs=[max(1e-12,min(1-1e-12,p)) for p in ps]
+                b=sum((p-y)**2 for p,y in zip(ps,ys))/n
+                loss=-sum(y*math.log(q)+(1-y)*math.log(1-q) for q,y in zip(qs,ys))/n
+                base_b=sum((d['base'][i]-y)**2 for (_,d),y in zip(rows,ys))/n
+                metrics.append(dict(line=l,model=model,n=n,events=sum(ys),brier=round(b,6),log_loss=round(loss,6),delta_brier=round(b-base_b,6)))
+        results[cohort]=dict(n=len(rows),metrics=metrics)
+    return dict(scope='Retrospective fixed comparisons, not independent holdout; archive feature provenance not independently verified; no production change',exclusions=dict(exclusions),cohorts=results,earliest_creation=min((d[0] for d in dates),default=now).isoformat(),latest_verification=max((d[1] for d in dates),default=now).isoformat())
+
+
+def discovery(root, now):
+    """Fixed research rankings and expanding-time comparisons; no engine writes."""
+    archive=read(root/'v18_tahmin_arsivi.json'); ids=Counter(r.get('kimlik') for r in archive)
+    rejected=Counter(); past=[]; future=[]
+    def vector(d):
+        p=[float(d[l+'_ust'])/100 for l in LINES]
+        if any(not math.isfinite(x) or not 0<=x<=1 for x in p) or any(a<b for a,b in zip(p,p[1:])): raise ValueError('probability')
+        return p
+    for r in archive:
+        try:
+            m=r['mac']; key=r['kimlik']; created=timestamp(m['hesaplama_zamani_utc']); lock=timestamp(r['kilit_zamani_utc']); kick=timestamp(m['tarih'])
+            if not key or ids[key]!=1 or not created<=lock<kick or lock>now: raise ValueError('identity/time')
+            base=vector(r['olasiliklar']); models={'base':base}
+            try: alt=vector(m['alternatif_tahmin']); models['alternative']=alt; models['blend_25']=[.75*a+.25*b for a,b in zip(base,alt)]
+            except (KeyError,TypeError,ValueError,AttributeError,OverflowError): pass
+            try:
+                f=[]
+                for side in ('ev','dep'):
+                    games=m['gol_gecmisi'][side]
+                    if len(games)<5 or any(len(g)!=2 or any(type(v) is not int or v<0 for v in g) for g in games): raise ValueError('history')
+                    f.append([sum(sum(g)>float(l) for g in games)/len(games) for l in LINES])
+                models['frequency_25']=[.75*b+.125*(h+a) for b,h,a in zip(base,*f)]
+            except (KeyError,TypeError,ValueError,AttributeError,OverflowError): pass
+            row=dict(id=key,kick=kick,lock=lock,models=models,league=m.get('lig_kodu'),match=f"{m.get('ev_sahibi')} - {m.get('deplasman')}",original=r.get('kilitli_secim'))
+            if kick>now and r.get('durum')!='DOGRULANDI': future.append(row); continue
+            if r.get('durum')!='DOGRULANDI': continue
+            verified=timestamp(r['sonuc_dogrulama_zamani_utc']); s=r['sonuc']; h=s['ev_gol']; a=s['dep_gol']; total=s['toplam_gol']
+            if not kick<verified<=now or any(type(v) is not int or v<0 for v in (h,a,total)) or h+a!=total: raise ValueError('result')
+            row.update(verified=verified,total=total); past.append(row)
+        except (KeyError,TypeError,ValueError,AttributeError,OverflowError): rejected['invalid_record']+=1
+    # Same match pool, equal daily selection budget, no optimization on evaluation outcomes.
+    comparisons=[]
+    for model in ('alternative','blend_25','frequency_25'):
+        rows=[r for r in past if model in r['models']]; days=defaultdict(list)
+        for r in rows: days[r['kick'].astimezone(timezone.utc).date()].append(r)
+        for i,l in enumerate(LINES[1:],1):
+            for budget in (5,10):
+                stats={name:Counter() for name in ('base',model)}
+                for day,group in sorted(days.items()):
+                    for name in stats:
+                        picks=sorted(group,key=lambda r:(-r['models'][name][i],r['id']))[:budget]
+                        stats[name]['n']+=len(picks); stats[name]['hits']+=sum(r['total']>float(l) for r in picks)
+                comparisons.append(dict(model=model,line=l,daily_budget=budget,cohort=len(rows),days=len(days),events=sum(r['total']>float(l) for r in rows),base=dict(stats['base']),candidate=dict(stats[model])))
+    # Future output uses fixed, transparent variants, never claims they are calibrated or promoted.
+    candidates=[]
+    for i,l in enumerate(LINES[1:],1):
+        for model in ('base','alternative','frequency_25'):
+            pool=[r for r in future if model in r['models']]
+            for r in sorted(pool,key=lambda r:(-r['models'][model][i],r['id']))[:10]:
+                candidates.append(dict(id=r['id'],match=r['match'],league=r['league'],kickoff=r['kick'].isoformat(),line=l,model=model,experimental_probability=round(r['models'][model][i]*100,2),original_locked=r['original']))
+    return dict(scope='Retrospective daily equal-budget ranking; not a daily published backtest (all archived locks before individual kickoff, not necessarily before day start). Future rows are research-only, not selections; no engine integration. Feature provenance not independently verified.',past=len(past),future=len(future),rejected=dict(rejected),comparisons=comparisons,candidates=candidates)
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); parser.add_argument('--as-of'); args=parser.parse_args()
     now=datetime.now(timezone.utc)
     if args.as_of:
         now,exact=date(args.as_of)
         if not exact: parser.error('--as-of requires timezone')
-    result=dict(version='MASTER_POWER_V3',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root),activation=activation(args.root))
+    result=dict(version='MASTER_POWER_V5',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root),activation=activation(args.root),fixed_comparison=activation_extended(args.root,now),discovery=discovery(args.root,now))
     print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))
+    print("\nMASTER POWER V5 SUMMARY")
+    ext=result['fixed_comparison']
+    print("FIXED COHORTS:", {k:v['n'] for k,v in ext['cohorts'].items()})
+    print("EXCLUSIONS (may overlap):", ext['exclusions'])
+    print("ADAPTIVE EVALUATED:", result['activation']['evaluated'])
+    for cohort,group in ext['cohorts'].items():
+        print(cohort)
+        for r in group['metrics']:
+            if r['line'] != '1.5': print(r['line'],r['model'], 'n=',r['n'],'events=',r['events'],'Brier=',r['brier'],'delta=',r['delta_brier'])
+    d=result['discovery']
+    print("DISCOVERY PAST/FUTURE:",d['past'],d['future'])
+    for r in d['comparisons']:
+        if r['daily_budget']==10: print(r['model'],r['line'],r['base'],r['candidate'])
+    print("EXPERIMENTAL FUTURE ROWS:",len(d['candidates']))
+    print("RESEARCH ONLY - NO ENGINE CHANGES")
