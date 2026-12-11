@@ -106,7 +106,6 @@ jobs:
 
               if isinstance(value, dict):
                   name = value.get("name")
-
                   if isinstance(name, str):
                       return name.strip()
 
@@ -125,7 +124,6 @@ jobs:
               return None
 
           for league, code in leagues.items():
-
               print("\nLEAGUE:", league)
 
               matches = {}
@@ -147,7 +145,6 @@ jobs:
                       rows = list(extract_matches(data))
 
                       for m in rows:
-
                           score = full_time(m.get("score"))
                           home = team_name(m.get("team1"))
                           away = team_name(m.get("team2"))
@@ -182,9 +179,6 @@ jobs:
                       print("AVAILABLE:", count)
                       print("REJECTED:", rejected)
 
-                      if not rows:
-                          print("WARNING: UNKNOWN OR EMPTY FORMAT")
-
                   except HTTPError as e:
                       print(season, "HTTP", e.code)
 
@@ -197,15 +191,13 @@ jobs:
               print("SCORE CONFLICTS:", len(conflicts))
 
               for days in (90, 180, 365, 730):
-
                   total = sum(
                       0 < (today - m[0]).days <= days
                       for m in valid
                   )
-
                   print("WINDOW", days, "DAYS:", total)
 
-          print("\nREAD ONLY - NO ENGINE CHANGES")
+          print("READ ONLY - NO ENGINE CHANGES")
           PY
 
       - name: MASTER DATA ESPN Check
@@ -213,6 +205,7 @@ jobs:
           python - <<'PY'
           import json
           import urllib.request
+          from collections import Counter
           from datetime import datetime, timezone, timedelta
 
           leagues = [
@@ -227,18 +220,65 @@ jobs:
 
           now = datetime.now(timezone.utc)
 
-          success = 0
+          summary = {}
           total_finished = 0
           total_errors = 0
-          summary = {}
+          reachable = 0
+
+          def status_type(obj):
+              status = obj.get("status") or {}
+              if not isinstance(status, dict):
+                  return {}
+              value = status.get("type") or {}
+              return value if isinstance(value, dict) else {}
+
+          def is_finished(status):
+              name = str(status.get("name", "")).upper()
+              state = str(status.get("state", "")).lower()
+
+              blocked = (
+                  "CANCEL",
+                  "POSTPON",
+                  "ABANDON",
+                  "SUSPEND",
+                  "FORFEIT"
+              )
+
+              if any(word in name for word in blocked):
+                  return False
+
+              if name == "STATUS_FINAL":
+                  return True
+
+              if name == "STATUS_FULL_TIME":
+                  return True
+
+              return (
+                  status.get("completed") is True
+                  and state == "post"
+              )
+
+          def read_score(value):
+              if type(value) is int and value >= 0:
+                  return value
+
+              if isinstance(value, str) and value.isdigit():
+                  return int(value)
+
+              return None
 
           for league in leagues:
 
               print("\nLEAGUE:", league)
 
-              matches = set()
+              matches = {}
+              conflicts = set()
+              events_seen = set()
+              states = Counter()
+
               errors = 0
               requests_ok = 0
+              rejected = 0
 
               for offset in range(1, 8):
 
@@ -273,13 +313,129 @@ jobs:
 
                       for event in events:
 
-                          status = event.get(
-                              "status", {}
-                          ).get("type", {})
+                          event_id = event.get("id")
 
-                          if status.get("name") == "STATUS_FINAL":
-                              if event.get("id"):
-                                  matches.add(event["id"])
+                          if not event_id:
+                              rejected += 1
+                              continue
+
+                          events_seen.add(event_id)
+
+                          event_status = status_type(event)
+
+                          competitions = event.get(
+                              "competitions"
+                          ) or []
+
+                          if len(competitions) != 1:
+                              rejected += 1
+                              continue
+
+                          comp = competitions[0]
+                          comp_status = status_type(comp)
+
+                          status = comp_status or event_status
+
+                          name = str(
+                              status.get("name", "UNKNOWN")
+                          )
+
+                          state = str(
+                              status.get("state", "UNKNOWN")
+                          )
+
+                          completed = status.get("completed")
+
+                          states[
+                              f"{name}|{state}|{completed}"
+                          ] += 1
+
+                          print(
+                              "EVENT:",
+                              event_id,
+                              "STATUS:", name,
+                              "STATE:", state,
+                              "COMPLETED:", completed
+                          )
+
+                          if not is_finished(status):
+                              continue
+
+                          if event_status and comp_status:
+                              if is_finished(event_status) != is_finished(comp_status):
+                                  rejected += 1
+                                  continue
+
+                          try:
+                              kickoff = datetime.fromisoformat(
+                                  event["date"].replace(
+                                      "Z", "+00:00"
+                                  )
+                              )
+
+                              if kickoff.tzinfo is None or kickoff >= now:
+                                  rejected += 1
+                                  continue
+
+                          except (ValueError, KeyError, TypeError):
+                              rejected += 1
+                              continue
+
+                          competitors = comp.get(
+                              "competitors"
+                          ) or []
+
+                          home = [
+                              c for c in competitors
+                              if c.get("homeAway") == "home"
+                          ]
+
+                          away = [
+                              c for c in competitors
+                              if c.get("homeAway") == "away"
+                          ]
+
+                          if len(home) != 1 or len(away) != 1:
+                              rejected += 1
+                              continue
+
+                          hs = read_score(home[0].get("score"))
+                          aws = read_score(away[0].get("score"))
+
+                          if hs is None or aws is None:
+                              rejected += 1
+                              continue
+
+                          home_team = home[0].get("team") or {}
+                          away_team = away[0].get("team") or {}
+
+                          home_id = home_team.get("id")
+                          away_id = away_team.get("id")
+
+                          if not home_id or not away_id or home_id == away_id:
+                              rejected += 1
+                              continue
+
+                          record = (
+                              kickoff.isoformat(),
+                              str(home_id),
+                              str(away_id),
+                              hs,
+                              aws
+                          )
+
+                          if event_id in matches:
+                              if matches[event_id] != record:
+                                  conflicts.add(event_id)
+
+                          matches[event_id] = record
+
+                          print(
+                              "FINISHED:",
+                              home_team.get("displayName"),
+                              hs, "-", aws,
+                              away_team.get("displayName")
+                          )
 
                       print(date, "OK", len(events))
 
@@ -292,20 +448,28 @@ jobs:
                       if getattr(e, "code", None) in (403, 429):
                           break
 
-              if requests_ok == 7:
-                  success += 1
+              valid = set(matches) - conflicts
 
-              total_finished += len(matches)
+              if requests_ok == 7:
+                  reachable += 1
+
+              total_finished += len(valid)
               total_errors += errors
 
               summary[league] = {
                   "successful_requests": requests_ok,
-                  "finished_matches": len(matches),
-                  "errors": errors
+                  "events_received": len(events_seen),
+                  "finished_candidates": len(valid),
+                  "rejected_records": rejected,
+                  "conflicts": len(conflicts),
+                  "errors": errors,
+                  "status_types": dict(states)
               }
 
-              print("SUCCESSFUL REQUESTS:", requests_ok)
-              print("FINISHED MATCHES:", len(matches))
+              print("EVENTS RECEIVED:", len(events_seen))
+              print("FINISHED CANDIDATES:", len(valid))
+              print("REJECTED:", rejected)
+              print("CONFLICTS:", len(conflicts))
               print("SOURCE ERRORS:", errors)
 
           print("\nMASTER DATA ESPN SUMMARY")
@@ -318,17 +482,22 @@ jobs:
 
           print(
               "FULLY REACHABLE LEAGUES:",
-              success,
+              reachable,
               "/",
               len(leagues)
           )
 
-          print("TOTAL FINISHED MATCHES:", total_finished)
+          print("TOTAL FINISHED CANDIDATES:", total_finished)
           print("TOTAL SOURCE ERRORS:", total_errors)
           print("READ ONLY - NO ENGINE CHANGES")
 
-          if success != len(leagues):
+          if reachable != len(leagues):
               raise SystemExit(1)
+
+          if total_finished == 0:
+              raise SystemExit(
+                  "NO FINISHED RESULTS VERIFIED"
+              )
           PY
 
       - name: Final System Protection Check
