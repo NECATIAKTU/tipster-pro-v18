@@ -1,33 +1,33 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-10T15:54:51.368113+00:00",
-  "toplam_kilitli_tahmin": 935,
-  "degerlendirilen": 638,
-  "dogru": 391,
-  "yanlis": 247,
+  "olusturulma_utc": "2026-12-11T01:17:00.203525+00:00",
+  "toplam_kilitli_tahmin": 938,
+  "degerlendirilen": 641,
+  "dogru": 393,
+  "yanlis": 248,
   "bekleyen": 295,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 138,
+      "dogru": 139,
       "yanlis": 55,
-      "bekleyen": 88,
-      "degerlendirilen": 193,
-      "basari_yuzdesi": 71.5
+      "bekleyen": 89,
+      "degerlendirilen": 194,
+      "basari_yuzdesi": 71.65
     },
     "2.5": {
       "dogru": 219,
-      "yanlis": 159,
+      "yanlis": 160,
       "bekleyen": 168,
-      "degerlendirilen": 378,
-      "basari_yuzdesi": 57.94
+      "degerlendirilen": 379,
+      "basari_yuzdesi": 57.78
     },
     "3.5": {
-      "dogru": 34,
+      "dogru": 35,
       "yanlis": 30,
-      "bekleyen": 36,
-      "degerlendirilen": 64,
-      "basari_yuzdesi": 53.12
+      "bekleyen": 35,
+      "degerlendirilen": 65,
+      "basari_yuzdesi": 53.85
     },
     "4.5": {
       "dogru": 0,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.29,
+  "basari_yuzdesi": 61.31,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -66,10 +66,10 @@
       "basari_yuzdesi": 70.87
     },
     "NORMAL": {
-      "dogru": 318,
-      "yanlis": 217,
-      "degerlendirilen": 535,
-      "basari_yuzdesi": 59.44
+      "dogru": 320,
+      "yanlis": 218,
+      "degerlendirilen": 538,
+      "basari_yuzdesi": 59.48
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -11684,10 +11684,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-03T21:12:33.290460+00:00",
       "kilit_zamani_utc": "2026-12-03T21:12:36.063268+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T01:17:00.203525+00:00"
     },
     {
       "id": "ind.1|401925392",
@@ -11719,10 +11720,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-03T21:12:33.290460+00:00",
       "kilit_zamani_utc": "2026-12-03T21:12:36.063268+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-1",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T01:17:00.203525+00:00"
     },
     {
       "id": "ksa.1|401900856",
@@ -11736,10 +11738,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-03T21:12:33.290460+00:00",
       "kilit_zamani_utc": "2026-12-03T21:12:36.063268+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T01:17:00.203525+00:00"
     },
     {
       "id": "aus.1|401892127",
@@ -16604,6 +16607,57 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-10T15:54:46.561986+00:00",
       "kilit_zamani_utc": "2026-12-10T15:54:51.274111+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "col.1|401940757",
+      "tarih": "2026-12-17T00:30:00+00:00",
+      "lig": "Kolombiya Primera A",
+      "ev_sahibi": "Atlético Bucaramanga",
+      "deplasman": "Independiente Santa Fe",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 67.3,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T01:16:55.546665+00:00",
+      "kilit_zamani_utc": "2026-12-11T01:17:00.115183+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "eng.4|401881214",
+      "tarih": "2026-12-17T20:00:00+00:00",
+      "lig": "Ingiltere League Two",
+      "ev_sahibi": "Crewe Alexandra",
+      "deplasman": "Salford City",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 70.4,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-11T01:16:55.546665+00:00",
+      "kilit_zamani_utc": "2026-12-11T01:17:00.115183+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ksa.1|401900850",
+      "tarih": "2026-12-17T17:30:00+00:00",
+      "lig": "Suudi Arabistan Pro League",
+      "ev_sahibi": "Al Hilal",
+      "deplasman": "Abha",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 68.2,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T01:16:55.546665+00:00",
+      "kilit_zamani_utc": "2026-12-11T01:17:00.115183+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
