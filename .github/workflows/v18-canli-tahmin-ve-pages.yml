@@ -621,7 +621,10 @@ jobs:
             echo "OLYMPUS raporlari henuz uretilmedi"
           fi
 
-
+      - name: MASTER POWER V6 Sayfa Olustur
+        continue-on-error: true
+        run: |
+          python master_power/audit.py --page site/master_power.html
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
 
