@@ -320,15 +320,58 @@ def discovery(root, now):
     return dict(scope='Retrospective daily equal-budget ranking; not a daily published backtest (all archived locks before individual kickoff, not necessarily before day start). Future rows are research-only, not selections; no engine integration. Feature provenance not independently verified.',past=len(past),future=len(future),rejected=dict(rejected),comparisons=comparisons,candidates=candidates)
 
 
+def render_page(result, root, now, output):
+    """Write only the explicitly requested standalone HTML page; no engine writes."""
+    from html import escape
+    def e(x): return escape(str(x if x is not None else '—'), quote=True)
+    def table(headers, rows, cls=''):
+        return '<div class="scroll"><table class="'+cls+'"><thead><tr>'+''.join('<th>'+e(h)+'</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+e(x)+'</td>' for x in row)+'</tr>' for row in rows)+'</tbody></table></div>'
+    a=result['audit']; d=result['discovery']; counts=a['counts']; fixed=result['fixed_comparison']; act=result['activation']
+    def section(id,title,body): return f'<section id="{id}"><h2>{title}</h2>{body}</section>'
+    def pct(n,k): return f'%{100*n/k:.1f}' if k else '—'
+    labels={'base':'Ana model','alternative':'Alternatif','blend_25':'Birleşim %25','blend_50':'Birleşim %50','frequency_10':'Frekans %10','frequency_25':'Frekans %25'}
+    cards=[('V18 sonuçlanan',counts.get('v18_resolved',0)),('OLYMPUS kayıtları',counts.get('olympus',0)),('Geçmiş veri',counts.get('data_gecmis',0)),('Araştırma maç havuzu',d['future']),('Adaptif test',act['evaluated']),('Denetim uyarıları',sum(a['issues'].values()))]
+    body='<div class="cards">'+''.join(f'<article><small>{e(k)}</small><strong>{e(v)}</strong></article>' for k,v in cards)+'</div>'
+    body+=section('performans','01 / Kilitli gerçek performans', '<p>Yalnızca V18 arşivindeki sonuçlandırılmış kilitli seçimler. Deneysel sonuçlar dahil değildir.</p>'+table(['Çizgi','Doğru','Yanlış','Toplam','Başarı'],[(l+' ÜST',v['wins'],v['n']-v['wins'],v['n'],pct(v['wins'],v['n'])) for l,v in sorted(a['v18_locked'].items())]))
+    body+=section('matematik','02 / Matematik laboratuvarı','<p>Aynı örneklemde karşılaştırma. Brier ve Log Loss: düşük daha iyi. Bağımsız ileri test değildir.</p>'+table(['Grup','Çizgi','Matematik','Maç','Brier','Log Loss','Δ Brier'],[(k,r['line'],labels.get(r['model'],r['model']),r['n'],r['brier'],r['log_loss'],r['delta_brier']) for k,g in fixed['cohorts'].items() for r in g['metrics'] if r['line']!='1.5']))
+    body+=section('kesif','03 / Gol keşif karşılaştırması','<p>Günlük eşit seçim bütçesiyle geriye dönük sıralama. Yayınlanmış TOP listesi başarısı değildir.</p>'+table(['Çizgi','Matematik','Günlük limit','Ana doğru','Deney doğru','Fark'],[(r['line'],labels.get(r['model'],r['model']),r['daily_budget'],f"{r['base'].get('hits',0)}/{r['base'].get('n',0)}",f"{r['candidate'].get('hits',0)}/{r['candidate'].get('n',0)}",r['candidate'].get('hits',0)-r['base'].get('hits',0)) for r in d['comparisons']]))
+    rows=[r for r in d['candidates'] if timestamp(r['kickoff'])>now]
+    body+=section('aday','04 / Gelecek maç araştırması','<p>Deneysel sıralama; kilitli tahmin veya öneri değildir. Aynı maç farklı çizgi ve modellerde tekrar edebilir. Başlangıç saati geçen kayıtlar gizlenir.</p><label>Filtre <input id="filter" placeholder="Takım, lig veya çizgi"></label><p id="empty" hidden>Uygun kayıt yok.</p>'+table(['Maç','Lig','Başlangıç UTC','Çizgi','Matematik','Deneysel olasılık','Orijinal seçim'],[(r['match'],r['league'],r['kickoff'],r['line']+' ÜST',labels.get(r['model'],r['model']),f"%{r['experimental_probability']:.2f}",r['original_locked']) for r in rows],'candidates'))
+    body+=section('olympus','05 / OLYMPUS veri sağlığı','<p>Salt okunur. Yüzde eşiği veya karar müdahalesi yok.</p>'+table(['Motor','Kayıt','xG eksik','Ev örneklem uyarısı','Dep örneklem uyarısı'],[(k,v.get('n',0),v.get('warning:XG_UNAVAILABLE',0),v.get('warning:LOW_HOME_SAMPLE',0),v.get('warning:LOW_AWAY_SAMPLE',0)) for k,v in result['olympus_diagnostics']['engines'].items()]))
+    deep=root/'site/derin_veri_ortak.json'; deepmsg='Bu çalıştırmada köprü çıktısı bulunamadı.'
+    if deep.is_file():
+        try:
+            x=read(deep); deepmsg=f"Köprü zamanı: {x.get('updated_at')} | xG kayıtları: {x.get('xg_matches')} | Takım profili: {len(x.get('team_profiles') or [])}. Bu çıktı ana tahminlere bağlanmış sayılmaz."
+        except Exception: deepmsg='Köprü çıktısı okunamadı.'
+    top=root/'top_elit_arsiv.json'; topmsg='Arşiv bulunamadı.'
+    if top.is_file():
+        try: topmsg=f"Arşiv yayın sayısı: {len(read(top).get('yayinlar',[]))}. Ağırlık optimizasyonu ve üretim bağlantısı henüz doğrulanmadı."
+        except Exception: topmsg='Arşiv okunamadı.'
+    body+=section('veri','06 / Entegrasyon durumu',table(['Bileşen','Durum'],[('TOP ELİT',topmsg),('Derin Veri',deepmsg),('MERSİN LAB','Ayrı depo; bağlantı doğrulanmadı.'),('Ana motorlar','Değiştirilmedi; deneysel destek henüz üretimde değil.'),('Adaptif öğrenme',f"{act['evaluated']} değerlendirme / {act['eligible']} uygun kayıt"),('Geçmiş veri kaynağı','Bağımsız doğrulama tamamlanmadı.')]))
+    css='''*{box-sizing:border-box}body{margin:0;background:#0c1015;color:#e8edf2;font:15px system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:22px}header{border-bottom:3px solid #c83b42;padding:20px 0}h1{font-size:clamp(28px,5vw,48px);margin:8px 0}small,p{color:#aeb9c5}a{color:#80dfab}nav{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}nav a{padding:8px 12px;background:#202831;border-radius:6px;text-decoration:none}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}article,section{background:#151b22;border:1px solid #303b47;border-radius:12px;padding:16px}article strong{display:block;font-size:28px;color:#7cdda4;margin-top:8px}section{margin:20px 0}h2{font-size:20px;margin:0 0 12px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:10px;border-bottom:1px solid #303b47;white-space:nowrap}th{color:#aeb9c5;font-size:12px}input{background:#0c1015;color:white;border:1px solid #667480;padding:10px;border-radius:6px;max-width:100%}footer{padding:20px 0;color:#aeb9c5}'''
+    js="""const f=document.getElementById('filter');function update(){let n=0;for(const r of document.querySelectorAll('.candidates tbody tr')){const t=Date.parse(r.cells[2].textContent);r.hidden=!(t>Date.now()&&r.textContent.toLocaleLowerCase('tr').includes(f.value.toLocaleLowerCase('tr')));if(!r.hidden)n++}document.getElementById('empty').hidden=n>0}f.addEventListener('input',update);update();setInterval(update,60000);"""
+    html='<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MASTER POWER | V18</title><style>'+css+'</style><main><header><a href="index.html">← TIPSTER PRO V18</a><h1>MASTER POWER</h1><p>Matematiksel aktivasyon merkezi · Araştırma modu · '+e(now.isoformat())+' UTC veri kesiti</p></header><nav>'+''.join(f'<a href="#{i}">{t}</a>' for i,t in [('performans','Performans'),('matematik','Matematik'),('kesif','Gol keşfi'),('aday','Maç araştırması'),('olympus','OLYMPUS'),('veri','Veri')])+'</nav>'+body+'<footer>Kaynak: yerel V18 arşivleri. Bu sayfa motorların tahminlerini değiştirmez. Güncellik son üretim zamanına bağlıdır.</footer></main><script>'+js+'</script></html>'
+    if output.name!='master_power.html' or output.is_symlink(): raise ValueError('Output must be master_power.html, not a symlink')
+    output.parent.mkdir(parents=True,exist_ok=True)
+    import tempfile, os
+    with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=output.parent,delete=False) as tmp:
+        tmp.write(html); name=tmp.name
+    os.replace(name,output)
+
+
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); parser.add_argument('--as-of'); args=parser.parse_args()
+    parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); parser.add_argument('--as-of'); parser.add_argument('--page',type=Path); args=parser.parse_args()
     now=datetime.now(timezone.utc)
     if args.as_of:
         now,exact=date(args.as_of)
         if not exact: parser.error('--as-of requires timezone')
-    result=dict(version='MASTER_POWER_V5',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root),activation=activation(args.root),fixed_comparison=activation_extended(args.root,now),discovery=discovery(args.root,now))
+    result=dict(version='MASTER_POWER_V6',read_only=not bool(args.page),audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root),activation=activation(args.root),fixed_comparison=activation_extended(args.root,now),discovery=discovery(args.root,now))
+    if args.page:
+        render_page(result,args.root,now,args.page)
+        print("MASTER POWER PAGE CREATED:",args.page)
+        raise SystemExit(0)
     print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))
-    print("\nMASTER POWER V5 SUMMARY")
+    print("\nMASTER POWER V6 SUMMARY")
     ext=result['fixed_comparison']
     print("FIXED COHORTS:", {k:v['n'] for k,v in ext['cohorts'].items()})
     print("EXCLUSIONS (may overlap):", ext['exclusions'])
