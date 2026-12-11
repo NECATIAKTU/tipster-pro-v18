@@ -17994,9 +17994,132 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2026-12-17|PERSEMBE-CUMA|ATLAS X",
+      "sistem": "ATLAS X",
+      "donem": "PERSEMBE-CUMA",
+      "baslangic": "2026-12-17",
+      "bitis": "2026-12-18",
+      "kilit": "2026-12-11T15:23:54.176923+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "eng.4|401881214",
+          "mac": "Crewe Alexandra - Salford City",
+          "lig": "Ingiltere League Two",
+          "tarih": "2026-12-17T20:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 81.1,
+          "kaynak_kilit": "2026-12-11T15:14:17.646022+00:00",
+          "kaynak": "ATLAS X",
+          "secim_puani": 83.86,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2,
+                "yedigi": 1.8,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.6,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.8,
+                "yedigi": 1.9,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.73,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 13,
+                "attigi": 1.62,
+                "yedigi": 1.69,
+                "ust_frekansi": 92.3,
+                "gol_atamama": 7.7,
+                "gol_yememe": 15.4,
+                "puan_ort": 1.38,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.68,
+                "iki_takim_gol": 76.9,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.2,
+                "yedigi": 1.4,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 0.49,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.7,
+                "yedigi": 1.1,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 13,
+                "attigi": 1.92,
+                "yedigi": 1.15,
+                "ust_frekansi": 84.6,
+                "gol_atamama": 0,
+                "gol_yememe": 23.1,
+                "puan_ort": 2.08,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.59,
+                "iki_takim_gol": 76.9,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-11T15:23:54.176923+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2026-12-11T01:17:20.376001+00:00",
+  "guncelleme": "2026-12-11T15:23:54.176923+00:00",
   "saglik": [
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
@@ -18005,7 +18128,7 @@
     "2026-12-14|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-14|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|ASLAN MODU: 1/2 uygun aday (esik korunuyor)",
-    "2026-12-17|PERSEMBE-CUMA|ATLAS X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-17|PERSEMBE-CUMA|ATLAS X: 1/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|TOP ELIT: 1/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
@@ -18013,7 +18136,7 @@
   "sayaclar": {
     "DOGRU": 47,
     "YANLIS": 12,
-    "BEKLIYOR": 93
+    "BEKLIYOR": 94
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
