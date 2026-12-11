@@ -65,6 +65,126 @@ def audit(root):
         rows=bank[section]; counts['data_'+section]=len(rows); coverage[section]=dict(Counter(r.get('lig_kodu','UNKNOWN') for r in rows.values() if isinstance(r,dict)))
     return {'version':'MASTER_TEST_V1','read_only':True,'counts':dict(counts),'issues':dict(issues),'examples':dict(examples),'v18_locked':{l:{'n':a[0],'wins':a[1]} for l,a in locked.items()},'v18_probability_metrics':{k:{'n':a[0],'mean_probability':a[1]/a[0],'observed_rate':a[2]/a[0],'brier':a[3]/a[0]} for k,a in metrics.items()},'olympus_engines':dict(engines),'data_coverage':coverage}
 
+
+"""Read-only DVM coverage report. No engine imports, network or writes."""
+import argparse
+import json
+from collections import Counter, defaultdict
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+import hashlib
+
+
+def date(value):
+    try:
+        if not isinstance(value, str):
+            return None, False
+        d = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        exact = d.tzinfo is not None and len(value) > 10
+        return d.astimezone(timezone.utc) if exact else d.replace(tzinfo=timezone.utc), exact
+    except (ValueError, OverflowError):
+        return None, False
+
+
+def report(root, now):
+    base = root / 'dunya_veri_merkezi'
+    raw = (base / 'veri_bankasi.json').read_bytes()
+    bank = json.loads(raw)
+    catalog = json.loads((base / 'lig_haritasi.json').read_text(encoding='utf-8'))
+    leagues = {x['kod']: x for x in catalog['ligler']}
+    passive = set(catalog.get('pasif_arsiv_ligleri', []))
+    rows = defaultdict(Counter)
+    latest = {}
+    sources = Counter()
+    issues = Counter()
+    for section in ('gecmis', 'fikstur'):
+        seen = set()
+        for record in bank[section].values():
+            league = record.get('lig_kodu') or 'UNKNOWN'
+            r = rows[league]
+            r[section] += 1
+            sources[record.get('kaynak') or 'UNKNOWN'] += 1
+            d, exact = date(record.get('tarih'))
+            if not d:
+                issues['invalid_date'] += 1
+                continue
+            if not exact:
+                r['date_without_exact_timezone'] += 1
+            key = (league, record.get('ev_sahibi'), record.get('deplasman'), d.isoformat())
+            if key in seen:
+                issues['duplicate_exact_key'] += 1
+            seen.add(key)
+            if section == 'gecmis':
+                if record.get('durum') != 'FINISHED' or any(type(record.get(k)) is not int or record[k] < 0 for k in ('ev_gol','dep_gol')):
+                    issues['invalid_finished_record'] += 1
+                    continue
+                if d >= now:
+                    issues['history_not_before_cutoff'] += 1
+                    continue
+                latest[league] = max(d, latest.get(league, d))
+                for days in (90,180,365,730):
+                    if d >= now - timedelta(days=days):
+                        r[f'history_{days}d'] += 1
+            elif d < now:
+                r['past_scheduled'] += 1
+            elif exact and record.get('durum') == 'SCHEDULED':
+                r['future_exact'] += 1
+            else:
+                r['future_unverified'] += 1
+    out = []
+    for league in sorted(set(leagues) | set(rows)):
+        r = rows[league]
+        out.append(dict(kod=league, lig=leagues.get(league, {}).get('lig'), pasif_arsiv=league in passive, **{k:r[k] for k in ('gecmis','fikstur','history_90d','history_180d','history_365d','history_730d','past_scheduled','future_exact','future_unverified','date_without_exact_timezone')}, latest_history=latest[league].isoformat() if league in latest else None))
+    return dict(version='MASTER_DATA_V1', read_only=True, cutoff=now.isoformat(), bank_updated=bank.get('guncelleme'), bank_sha256=hashlib.sha256(raw).hexdigest(), catalog_leagues=len(leagues), bank_connected=bank.get('ana_sistem_baglantisi'), history_total=len(bank['gecmis']), fixture_total=len(bank['fikstur']), quarantine_total=len(bank['karantina']), sources=dict(sources), issues=dict(issues), leagues=out)
+
+
+
+
+def calibration(root):
+    groups=defaultdict(lambda: [0,0.,0.,0.,0.])
+    excluded=Counter()
+    def add(engine,line,p,total,league):
+        if not math.isfinite(p) or not 0<=p<=1: raise ValueError('probability')
+        y=int(total>float(line)); band=min(9,int(p*10))
+        for key in ((engine,line,'ALL',str(band)),(engine,line,league,'ALL')):
+            a=groups[key]; a[0]+=1; a[1]+=p; a[2]+=y; a[3]+=(p-y)**2; q=min(1-1e-12,max(1e-12,p)); a[4]-=y*math.log(q)+(1-y)*math.log(1-q)
+    for engine,filename in [('V18','v18_tahmin_arsivi.json'),('ASLAN','aslan_tahmin_arsivi.json')]:
+        if not (root/filename).exists(): excluded[engine+'_missing_archive']+=1; continue
+        seen=set()
+        for r in read(root/filename):
+            try:
+                if r.get('durum')!='DOGRULANDI': continue
+                m=r['mac'] if engine=='V18' else r
+                total=(r.get('sonuc') or {}).get('toplam_gol') if engine=='V18' else r.get('toplam_gol')
+                if type(total) is not int or total<0: raise ValueError('score')
+                key=r.get('kimlik') if engine=='V18' else r.get('id')
+                if not key or key in seen or timestamp(r['kilit_zamani_utc'])>=timestamp(m['tarih']): raise ValueError('identity/time')
+                seen.add(key)
+                league=m.get('lig_kodu') or str(key).split('|')[0]
+                vals={l:float(r['olasiliklar'][l+'_ust'])/100 for l in LINES} if engine=='V18' else {str(r['gol_cizgisi']):float(r['model_yuzdesi'])/100}
+                if any(l not in LINES or not math.isfinite(p) or not 0<=p<=1 for l,p in vals.items()): raise ValueError('probability')
+                for l,p in vals.items(): add(engine,l,p,total,league)
+            except (KeyError,TypeError,ValueError,AttributeError): excluded[engine+'_invalid']+=1
+    rows=[]
+    for (engine,line,league,band),a in sorted(groups.items()):
+        n=a[0]; rows.append(dict(engine=engine,line=line,league=league,probability_band=band,n=n,mean_probability=a[1]/n,observed_rate=a[2]/n,brier=a[3]/n,log_loss=a[4]/n,gap=a[1]/n-a[2]/n,small_sample=n<30))
+    return dict(scope='V18 all archived lines; ASLAN selected line only; descriptive, not out-of-sample validation',excluded=dict(excluded),rows=rows)
+
+def olympus_diagnostics(root):
+    groups=defaultdict(Counter); matches=defaultdict(dict)
+    for path in sorted((root/'olympus_lab/archive/predictions_parts').glob('*.json')):
+        for key,r in read(path).items():
+            g=groups[r['engine']]; g['n']+=1
+            for w in set(r.get('diagnostics',{}).get('warnings',[])): g['warning:'+str(w)]+=1
+            if r.get('match_id') and r.get('score') is not None: matches[r['match_id']][r['engine']]=tuple(r['score'])
+    complete=[m for m in matches.values() if len(m)==6]
+    return dict(engines={k:dict(v) for k,v in groups.items()},complete_six_engine_matches=len(complete),same_score_matches=sum(len(set(m.values()))==1 for m in complete),scope='descriptive scores only; agreement is not accuracy; no engine changes')
+
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); args=parser.parse_args()
-    print(json.dumps(audit(args.root),ensure_ascii=False,indent=2,allow_nan=False))
+    parser=argparse.ArgumentParser(); parser.add_argument('--root',type=Path,default=Path(__file__).resolve().parent.parent); parser.add_argument('--as-of'); args=parser.parse_args()
+    now=datetime.now(timezone.utc)
+    if args.as_of:
+        now,exact=date(args.as_of)
+        if not exact: parser.error('--as-of requires timezone')
+    result=dict(version='MASTER_POWER_V2',read_only=True,audit=audit(args.root),data_quality=report(args.root,now),calibration=calibration(args.root),olympus_diagnostics=olympus_diagnostics(args.root))
+    print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))
