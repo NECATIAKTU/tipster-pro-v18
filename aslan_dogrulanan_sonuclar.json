@@ -1,33 +1,33 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-11T19:28:55.900903+00:00",
-  "toplam_kilitli_tahmin": 957,
-  "degerlendirilen": 650,
-  "dogru": 399,
-  "yanlis": 251,
-  "bekleyen": 305,
+  "olusturulma_utc": "2026-12-11T23:38:00.457670+00:00",
+  "toplam_kilitli_tahmin": 965,
+  "degerlendirilen": 678,
+  "dogru": 417,
+  "yanlis": 261,
+  "bekleyen": 285,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 140,
+      "dogru": 145,
       "yanlis": 56,
-      "bekleyen": 91,
-      "degerlendirilen": 196,
-      "basari_yuzdesi": 71.43
+      "bekleyen": 88,
+      "degerlendirilen": 201,
+      "basari_yuzdesi": 72.14
     },
     "2.5": {
-      "dogru": 223,
-      "yanlis": 162,
-      "bekleyen": 171,
-      "degerlendirilen": 385,
-      "basari_yuzdesi": 57.92
+      "dogru": 233,
+      "yanlis": 170,
+      "bekleyen": 158,
+      "degerlendirilen": 403,
+      "basari_yuzdesi": 57.82
     },
     "3.5": {
-      "dogru": 36,
-      "yanlis": 30,
-      "bekleyen": 40,
-      "degerlendirilen": 66,
-      "basari_yuzdesi": 54.55
+      "dogru": 39,
+      "yanlis": 32,
+      "bekleyen": 36,
+      "degerlendirilen": 71,
+      "basari_yuzdesi": 54.93
     },
     "4.5": {
       "dogru": 0,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.38,
+  "basari_yuzdesi": 61.5,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -60,16 +60,16 @@
       "basari_yuzdesi": null
     },
     "SARI": {
-      "dogru": 75,
-      "yanlis": 31,
-      "degerlendirilen": 106,
-      "basari_yuzdesi": 70.75
+      "dogru": 79,
+      "yanlis": 32,
+      "degerlendirilen": 111,
+      "basari_yuzdesi": 71.17
     },
     "NORMAL": {
-      "dogru": 324,
-      "yanlis": 220,
-      "degerlendirilen": 544,
-      "basari_yuzdesi": 59.56
+      "dogru": 338,
+      "yanlis": 229,
+      "degerlendirilen": 567,
+      "basari_yuzdesi": 59.61
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -11828,10 +11828,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-5",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "bel.1|401878924",
@@ -11845,10 +11846,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-2",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "bol.1|401938064",
@@ -11896,10 +11898,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "esp.1|401882773",
@@ -11913,10 +11916,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-0",
+      "toplam_gol": 0,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "esp.2|401883094",
@@ -11930,10 +11934,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-3",
+      "toplam_gol": 6,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.1|401876375",
@@ -11947,10 +11952,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.2|401876669",
@@ -11964,10 +11970,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.2|401876673",
@@ -11981,10 +11988,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-2",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.2|401876672",
@@ -11998,10 +12006,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-1",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.2|401876668",
@@ -12015,10 +12024,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-2",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "fra.2|401876671",
@@ -12032,10 +12042,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-4",
+      "toplam_gol": 6,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ger.1|401884704",
@@ -12049,10 +12060,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-3",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ger.2|401885024",
@@ -12102,10 +12114,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ita.1|401874775",
@@ -12119,10 +12132,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-3",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ksa.1|401900860",
@@ -12136,10 +12150,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875487",
@@ -12153,10 +12168,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "6-2",
+      "toplam_gol": 8,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875485",
@@ -12170,10 +12186,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875486",
@@ -12187,10 +12204,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-1",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875484",
@@ -12204,10 +12222,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-0",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875483",
@@ -12221,10 +12240,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-1",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401875482",
@@ -12238,10 +12258,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-2",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401876069",
@@ -12255,10 +12276,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-2",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401876070",
@@ -12272,10 +12294,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-0",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401876071",
@@ -12289,10 +12312,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ned.2|401876072",
@@ -12306,10 +12330,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-0",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "por.1|401885375",
@@ -12323,10 +12348,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "sco.2|401878511",
@@ -12340,10 +12366,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-04T23:31:17.750421+00:00",
       "kilit_zamani_utc": "2026-12-04T23:31:20.471836+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-4",
+      "toplam_gol": 5,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "tur.1|401888364",
@@ -14796,10 +14823,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
       "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-11T23:38:00.457670+00:00"
     },
     {
       "id": "ecu.1|401921356",
@@ -16990,6 +17018,142 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-11T19:28:52.363542+00:00",
       "kilit_zamani_utc": "2026-12-11T19:28:55.824100+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "bel.1|401878914",
+      "tarih": "2026-12-18T19:45:00+00:00",
+      "lig": "Belcika Pro League",
+      "ev_sahibi": "Antwerp",
+      "deplasman": "OH Leuven",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 68.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "eng.2|401880078",
+      "tarih": "2026-12-18T20:00:00+00:00",
+      "lig": "Ingiltere Championship",
+      "ev_sahibi": "West Bromwich Albion",
+      "deplasman": "Sheffield United",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 51.0,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "eng.3|401880057",
+      "tarih": "2026-12-18T19:45:00+00:00",
+      "lig": "Ingiltere League One",
+      "ev_sahibi": "Cambridge United",
+      "deplasman": "Stevenage",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 65.9,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "eng.5|401889146",
+      "tarih": "2026-12-18T19:45:00+00:00",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "AFC Fylde",
+      "deplasman": "Southend United",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 66.8,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ger.1|401884700",
+      "tarih": "2026-12-18T19:30:00+00:00",
+      "lig": "Almanya Bundesliga",
+      "ev_sahibi": "Bayern Munich",
+      "deplasman": "Werder Bremen",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 64.7,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ita.1|401874996",
+      "tarih": "2026-12-18T19:45:00+00:00",
+      "lig": "Italya Serie A",
+      "ev_sahibi": "Lecce",
+      "deplasman": "Internazionale",
+      "tahmin": "3.5 UST",
+      "gol_cizgisi": "3.5",
+      "model_yuzdesi": 58.3,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "ita.2|401899484",
+      "tarih": "2026-12-18T19:30:00+00:00",
+      "lig": "Italya Serie B",
+      "ev_sahibi": "Hellas Verona",
+      "deplasman": "Cremonese",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 50.9,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "sco.2|401878503",
+      "tarih": "2026-12-18T19:30:00+00:00",
+      "lig": "Iskocya Championship",
+      "ev_sahibi": "Queen's Park",
+      "deplasman": "Raith Rovers",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 54.7,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-11T23:37:56.656671+00:00",
+      "kilit_zamani_utc": "2026-12-11T23:38:00.396381+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
