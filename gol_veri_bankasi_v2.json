@@ -1,8 +1,8 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 965,
-  "yeni_mac": 5,
-  "tekrar_mac": 960,
+  "toplam_mac": 968,
+  "yeni_mac": 3,
+  "tekrar_mac": 965,
   "celiskili_mac": 0,
   "atlanan": {
     "unverified_result": 298
@@ -9657,6 +9657,36 @@
       "ev_gol": 4,
       "dep_gol": 0,
       "toplam_gol": 4
+    },
+    {
+      "id": "ksa.1|401900439",
+      "tarih": "2026-12-10T14:45:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Faisaly",
+      "deplasman": "Al Khaleej",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ksa.1|401900856",
+      "tarih": "2026-12-10T17:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Diriyah",
+      "deplasman": "Al Fayha",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880702",
+      "tarih": "2026-12-10T20:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Leicester City",
+      "deplasman": "Sheffield Wednesday",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
     }
   ]
 }
