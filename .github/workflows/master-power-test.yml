@@ -1,0 +1,32 @@
+name: MASTER POWER TEST V1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  master-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: MASTER POWER Audit
+        run: |
+          python master_power/audit.py
+
+      - name: System Protection Check
+        run: |
+          git diff --exit-code
+          git diff --cached --exit-code
