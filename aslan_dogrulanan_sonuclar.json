@@ -1,19 +1,19 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-12T22:00:47.308894+00:00",
-  "toplam_kilitli_tahmin": 1084,
-  "degerlendirilen": 792,
-  "dogru": 490,
+  "olusturulma_utc": "2026-12-12T22:51:28.983056+00:00",
+  "toplam_kilitli_tahmin": 1087,
+  "degerlendirilen": 793,
+  "dogru": 491,
   "yanlis": 302,
-  "bekleyen": 290,
+  "bekleyen": 292,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 171,
+      "dogru": 172,
       "yanlis": 69,
-      "bekleyen": 99,
-      "degerlendirilen": 240,
-      "basari_yuzdesi": 71.25
+      "bekleyen": 101,
+      "degerlendirilen": 241,
+      "basari_yuzdesi": 71.37
     },
     "2.5": {
       "dogru": 277,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.87,
+  "basari_yuzdesi": 61.92,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -66,10 +66,10 @@
       "basari_yuzdesi": 69.77
     },
     "NORMAL": {
-      "dogru": 400,
+      "dogru": 401,
       "yanlis": 263,
-      "degerlendirilen": 663,
-      "basari_yuzdesi": 60.33
+      "degerlendirilen": 664,
+      "basari_yuzdesi": 60.39
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -14312,10 +14312,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-05T22:31:11.836779+00:00",
       "kilit_zamani_utc": "2026-12-05T22:31:14.440254+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-4",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-12T22:51:28.983056+00:00"
     },
     {
       "id": "sco.1|401878313",
@@ -19291,6 +19292,57 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-12T22:00:43.333852+00:00",
       "kilit_zamani_utc": "2026-12-12T22:00:47.225698+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "arg.2|401938870",
+      "tarih": "2026-12-13T23:00:00+00:00",
+      "lig": "Arjantin Primera Nacional",
+      "ev_sahibi": "Colón (Santa Fe)",
+      "deplasman": "Deportivo Madryn",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 50.0,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-12T22:51:24.777334+00:00",
+      "kilit_zamani_utc": "2026-12-12T22:51:28.882220+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "rsa.1|401901992",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig": "Guney Afrika Premiership",
+      "ev_sahibi": "Chippa United",
+      "deplasman": "AmaZulu",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 58.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-12T22:51:24.777334+00:00",
+      "kilit_zamani_utc": "2026-12-12T22:51:28.882220+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "rsa.1|401901987",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig": "Guney Afrika Premiership",
+      "ev_sahibi": "Kaizer Chiefs",
+      "deplasman": "TS Galaxy FC",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 66.6,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-12T22:51:24.777334+00:00",
+      "kilit_zamani_utc": "2026-12-12T22:51:28.882220+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
