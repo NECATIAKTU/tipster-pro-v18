@@ -11463,10 +11463,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "0-6",
           "secim_kilit": "2026-12-05T22:31:28.431414+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T22:01:04.099147+00:00"
         }
       ]
     },
@@ -11586,10 +11587,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "0-6",
           "secim_kilit": "2026-12-05T22:31:28.431414+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T22:01:04.099147+00:00"
         }
       ]
     },
@@ -20618,21 +20620,267 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2026-12-19|CUMARTESI|FIRSAT TAHMIN",
+      "sistem": "FIRSAT TAHMIN",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-19",
+      "bitis": "2026-12-19",
+      "kilit": "2026-12-12T22:01:04.099147+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "esp.1|401882762",
+          "mac": "Barcelona - Real Sociedad",
+          "lig": "Ispanya La Liga",
+          "tarih": "2026-12-19T20:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 85.6,
+          "kaynak_kilit": "2026-12-12T22:00:56.177877+00:00",
+          "kaynak": "FIRSAT TAHMIN",
+          "secim_puani": 88.71,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 3.2,
+                "yedigi": 1.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 3,
+                "medyan_toplam": 5,
+                "toplam_gol_std": 1.2,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 3.4,
+                "yedigi": 1.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 10.0,
+                "puan_ort": 2.7,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.56,
+                "iki_takim_gol": 90.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 12,
+                "attigi": 3.75,
+                "yedigi": 1.33,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 8.3,
+                "puan_ort": 2.75,
+                "medyan_toplam": 5.0,
+                "toplam_gol_std": 1.89,
+                "iki_takim_gol": 91.7,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.2,
+                "yedigi": 2.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 0.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.67,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2,
+                "yedigi": 2.3,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.62,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.82,
+                "yedigi": 2.36,
+                "ust_frekansi": 90.9,
+                "gol_atamama": 18.2,
+                "gol_yememe": 9.1,
+                "puan_ort": 1.36,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.59,
+                "iki_takim_gol": 72.7,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-12T22:01:04.099147+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19|CUMARTESI|GOL KESIF",
+      "sistem": "GOL KESIF",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-19",
+      "bitis": "2026-12-19",
+      "kilit": "2026-12-12T22:01:04.099147+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "esp.1|401882762",
+          "mac": "Barcelona - Real Sociedad",
+          "lig": "Ispanya La Liga",
+          "tarih": "2026-12-19T20:00:00+00:00",
+          "cizgi": 3.5,
+          "yuzde": 70.3,
+          "kaynak_kilit": "2026-12-12T22:00:56.177877+00:00",
+          "kaynak": "GOL KESIF",
+          "secim_puani": 70.44,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 3.2,
+                "yedigi": 1.2,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 3,
+                "medyan_toplam": 5,
+                "toplam_gol_std": 1.2,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 3.4,
+                "yedigi": 1.2,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 0,
+                "gol_yememe": 10.0,
+                "puan_ort": 2.7,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.56,
+                "iki_takim_gol": 90.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 12,
+                "attigi": 3.75,
+                "yedigi": 1.33,
+                "ust_frekansi": 66.7,
+                "gol_atamama": 0,
+                "gol_yememe": 8.3,
+                "puan_ort": 2.75,
+                "medyan_toplam": 5.0,
+                "toplam_gol_std": 1.89,
+                "iki_takim_gol": 91.7,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.2,
+                "yedigi": 2.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 0.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.67,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2,
+                "yedigi": 2.3,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.62,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.82,
+                "yedigi": 2.36,
+                "ust_frekansi": 63.6,
+                "gol_atamama": 18.2,
+                "gol_yememe": 9.1,
+                "puan_ort": 1.36,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.59,
+                "iki_takim_gol": 72.7,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-12T22:01:04.099147+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2026-12-12T18:22:45.888000+00:00",
+  "guncelleme": "2026-12-12T22:01:04.099147+00:00",
   "saglik": [
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
-    "2026-12-19|CUMARTESI|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-19|CUMARTESI|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-19|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
+    "2026-12-19|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
     "2026-12-14|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-14|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-17|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
-    "DOGRU": 77,
+    "DOGRU": 79,
     "YANLIS": 18,
     "BEKLIYOR": 79
   },
