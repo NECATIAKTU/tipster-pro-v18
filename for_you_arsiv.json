@@ -11102,10 +11102,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "0-3",
           "secim_kilit": "2026-12-05T22:31:28.431414+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T18:22:45.888000+00:00"
         }
       ]
     },
@@ -20619,7 +20620,7 @@
       ]
     }
   ],
-  "guncelleme": "2026-12-12T16:18:32.957148+00:00",
+  "guncelleme": "2026-12-12T18:22:45.888000+00:00",
   "saglik": [
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
@@ -20631,9 +20632,9 @@
     "2026-12-17|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
-    "DOGRU": 76,
+    "DOGRU": 77,
     "YANLIS": 18,
-    "BEKLIYOR": 80
+    "BEKLIYOR": 79
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
