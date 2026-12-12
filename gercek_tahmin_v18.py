@@ -121,7 +121,7 @@ def _event_stats(events):
     return dict(teams), valid
 
 
-def _power_history(lig, now, events):
+def _power_history(lig, now, events, days=90):
     # Existing DVM source, season, identity and conflict policies remain authoritative.
     if lig not in dvm.DVM_LIGLER or lig == dvm.LIG:
         return None
@@ -140,7 +140,7 @@ def _power_history(lig, now, events):
         if not parsed:
             continue
         day, h, a, _, _ = parsed
-        if day >= now.date() - timedelta(days=90):
+        if day >= now.date() - timedelta(days=days):
             continue
         hi, ai = dvm._club_identity(lig, h), dvm._club_identity(lig, a)
         if any((day + timedelta(days=off), x, y) in blocked for off in (-1, 0, 1) for x, y in ((hi, ai), (ai, hi))):
@@ -296,9 +296,9 @@ def historical_stats(lig, now, days, fetch=get_json, power=None):
         banka_eklenen += 1      
     dvm_audit = dvm.shared_history(lig, now, days, events)
     teams, valid = _event_stats(events)
-    if power is not None and days == 90:
+    if power is not None and days in (90, 150):
         try:
-            extended = _power_history(lig, now, events)
+            extended = _power_history(lig, now, events, days)
             if extended is not None:
                 power.update(extended)
         except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
