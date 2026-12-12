@@ -75,7 +75,8 @@ jobs:
       - name: Yeni lig kaynaklarini dogrula
         id: league_sources
         continue-on-error: true
-        run: python lig_kaynak_dogrulama.py --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
+        run: python lig_kaynak_dogrulama.py --limit 40 --cikti "lig_kaynak_raporu_${{ github.run_id }}_${{ github.run_attempt }}.json"
+
       - name: ESPN guncel fikstur
         env:
           TIPSTER_FIKSTUR_GUN: '7'
