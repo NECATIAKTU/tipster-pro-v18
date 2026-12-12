@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1013,
-  "yeni_mac": 8,
-  "tekrar_mac": 1005,
+  "toplam_mac": 1014,
+  "yeni_mac": 1,
+  "tekrar_mac": 1013,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 293
+    "unverified_result": 317
   },
   "maclar": [
     {
@@ -10136,6 +10136,16 @@
       "deplasman": "Tokyo Verdy 1969",
       "ev_gol": 1,
       "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "tur.1|401888221",
+      "tarih": "2026-12-12T10:30:00+00:00",
+      "lig_kodu": "tur.1",
+      "ev_sahibi": "Erzurum BB",
+      "deplasman": "Kasimpasa",
+      "ev_gol": 0,
+      "dep_gol": 1,
       "toplam_gol": 1
     }
   ]
