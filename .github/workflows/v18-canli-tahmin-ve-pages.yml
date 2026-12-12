@@ -156,16 +156,27 @@ jobs:
                   continue
 
           history.sort(key=lambda x:x[0])
-          split = int(len(history)*.7)
-          test = history[split:]
-          train = [r for r in history[:split] if test and r[1] < test[0][0]]
 
           def loss(rows, index):
               return sum((r[index][i]-r[4][i])**2 for r in rows for i in range(1,6))/(5*len(rows))
 
+          train = history
+          test = []
+          for r in history:
+              prior = [x for x in history if x[1] < r[0]]
+              if len(prior) >= 30:
+                  test.append(r)
+
           active = len(train) >= 30 and len(test) >= 20
           if active:
               active = loss(train,3) < loss(train,2) and loss(test,3) + .002 < loss(test,2)
+
+          print('MASTER POWER WALK FORWARD:',len(test))
+          if test:
+              print('BASE BRIER:',loss(test,2))
+              print('POWER BRIER:',loss(test,3))
+
+
 
           changed = 0
           if active:
