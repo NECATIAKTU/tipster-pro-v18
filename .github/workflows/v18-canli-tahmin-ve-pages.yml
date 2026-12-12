@@ -726,6 +726,13 @@ jobs:
         continue-on-error: true
         run: |
           python master_power/audit.py --page site/master_power.html
+      - name: GUNUN BANKOLARI kalici arsiv ve yayin
+        id: gunun_bankolari
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          cp banko_menu.js site/
+          bash banko_yayin.sh
       - name: GitHub Pages hazirla
         uses: actions/configure-pages@v5
 
