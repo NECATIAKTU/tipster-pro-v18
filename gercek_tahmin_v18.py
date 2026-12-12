@@ -86,7 +86,92 @@ def banka_lig_kayitlari(records, lig, now, days):
             continue
 
     return selected
-def historical_stats(lig, now, days, fetch=get_json):
+def _event_stats(events):
+    teams = defaultdict(bos_takim)
+    valid = 0
+    def event_order(e):
+        raw = e.get('date')
+        dt = tarih_utc(raw)
+        if dt is None:
+            try: dt = datetime.strptime(str(raw), '%Y-%m-%d').replace(tzinfo=timezone.utc)
+            except (ValueError, TypeError): dt = datetime.min.replace(tzinfo=timezone.utc)
+        return dt, str(e.get('id',''))
+    for event in sorted(events.values(), key=event_order):
+        try:
+            competitors = event['competitions'][0]['competitors']
+            home = next(c for c in competitors if c['homeAway'] == 'home')
+            away = next(c for c in competitors if c['homeAway'] == 'away')
+            h, a = home['team']['displayName'], away['team']['displayName']
+            hg, ag = int(home['score']), int(away['score'])
+            if not h or not a or hg < 0 or ag < 0 or h == a:
+                continue
+        except (KeyError, IndexError, StopIteration, ValueError, TypeError):
+            continue
+        teams[h]['mac'] += 1; teams[h]['attigi'] += hg; teams[h]['yedigi'] += ag
+        teams[a]['mac'] += 1; teams[a]['attigi'] += ag; teams[a]['yedigi'] += hg
+        teams[h]['ev_mac'] += 1
+        teams[h]['ev_attigi'] += hg
+        teams[h]['ev_yedigi'] += ag
+        teams[h]['son_maclar'].append((hg, ag))
+        teams[a]['dep_mac'] += 1
+        teams[a]['dep_attigi'] += ag
+        teams[a]['dep_yedigi'] += hg
+        teams[a]['son_maclar'].append((ag, hg))
+        valid += 1
+    return dict(teams), valid
+
+
+def _power_history(lig, now, events):
+    # Existing DVM source, season, identity and conflict policies remain authoritative.
+    if lig not in dvm.DVM_LIGLER or lig == dvm.LIG:
+        return None
+    bank = dvm.read_bank()
+    blocked = set()
+    for key, row in bank['gecmis'].items():
+        if key in bank['karantina'] and isinstance(row, dict) and row.get('lig_kodu') == lig:
+            day = dvm._history_day(row.get('yerel_tarih') or row.get('tarih'))
+            if day:
+                blocked.add((day, dvm._club_identity(lig, row.get('ev_sahibi')), dvm._club_identity(lig, row.get('deplasman'))))
+    rows = []
+    for key, row in bank['gecmis'].items():
+        if key in bank['karantina']:
+            continue
+        parsed = dvm._history_row(row, lig, now, 365)
+        if not parsed:
+            continue
+        day, h, a, _, _ = parsed
+        if day >= now.date() - timedelta(days=90):
+            continue
+        hi, ai = dvm._club_identity(lig, h), dvm._club_identity(lig, a)
+        if any((day + timedelta(days=off), x, y) in blocked for off in (-1, 0, 1) for x, y in ((hi, ai), (ai, hi))):
+            continue
+        rows.append(row)
+    merged = dict(events)
+    audit = dvm.reconcile_history(merged, rows, lig, now, 365)
+    if not audit['dvm_eklenen']:
+        return None
+    teams, _ = _event_stats(merged)
+    return {'teams': teams, 'audit': audit}
+
+
+def _power_candidate(home, away, original_teams, power):
+    teams = power.get('teams', {})
+    if any(t not in teams or teams[t]['mac'] - original_teams[t]['mac'] < 3 for t in (home, away)):
+        return None
+    model = mac_analizi(home, away, teams)
+    probabilities = {}
+    for k in range(1, 7):
+        key = f'{k + 0.5:.1f}_ust'
+        f = sum(sum(sum(g) > k for g in teams[t]['son_maclar']) / len(teams[t]['son_maclar']) for t in (home, away)) / 2
+        probabilities[key] = round(.75 * model[key] + 25 * f, 1)
+    return {'surum': 'MASTER_POWER_365_PILOT', 'durum': 'GOLGE_TEST',
+            'olasiliklar': probabilities, 'poisson_365': model,
+            'ev_mac': teams[home]['mac'], 'dep_mac': teams[away]['mac'],
+            'ev_ek_mac': teams[home]['mac'] - original_teams[home]['mac'],
+            'dep_ek_mac': teams[away]['mac'] - original_teams[away]['mac']}
+
+
+def historical_stats(lig, now, days, fetch=get_json, power=None):
     events = {}
     errors = 0
     tarih_reddedilen = 0
@@ -210,37 +295,14 @@ def historical_stats(lig, now, days, fetch=get_json):
 
         banka_eklenen += 1      
     dvm_audit = dvm.shared_history(lig, now, days, events)
-    teams = defaultdict(bos_takim)
-    valid = 0
-    def event_order(e):
-        raw = e.get('date')
-        dt = tarih_utc(raw)
-        if dt is None:
-            try: dt = datetime.strptime(str(raw), '%Y-%m-%d').replace(tzinfo=timezone.utc)
-            except (ValueError, TypeError): dt = datetime.min.replace(tzinfo=timezone.utc)
-        return dt, str(e.get('id',''))
-    for event in sorted(events.values(), key=event_order):
+    teams, valid = _event_stats(events)
+    if power is not None and days == 90:
         try:
-            competitors = event['competitions'][0]['competitors']
-            home = next(c for c in competitors if c['homeAway'] == 'home')
-            away = next(c for c in competitors if c['homeAway'] == 'away')
-            h, a = home['team']['displayName'], away['team']['displayName']
-            hg, ag = int(home['score']), int(away['score'])
-            if not h or not a or hg < 0 or ag < 0 or h == a:
-                continue
-        except (KeyError, IndexError, StopIteration, ValueError, TypeError):
-            continue
-        teams[h]['mac'] += 1; teams[h]['attigi'] += hg; teams[h]['yedigi'] += ag
-        teams[a]['mac'] += 1; teams[a]['attigi'] += ag; teams[a]['yedigi'] += hg
-        teams[h]['ev_mac'] += 1
-        teams[h]['ev_attigi'] += hg
-        teams[h]['ev_yedigi'] += ag
-        teams[h]['son_maclar'].append((hg, ag))
-        teams[a]['dep_mac'] += 1
-        teams[a]['dep_attigi'] += ag
-        teams[a]['dep_yedigi'] += hg
-        teams[a]['son_maclar'].append((ag, hg))
-        valid += 1
+            extended = _power_history(lig, now, events)
+            if extended is not None:
+                power.update(extended)
+        except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError):
+            pass  # Optional support never interrupts the original model.
     return dict(teams), {
         "tamamlanmis_mac": valid,
         "hata_gunu": errors,
@@ -279,6 +341,7 @@ def produce(fixture, now, days=90, fetch=get_json):
     for league, fixtures in sorted(by_league.items()):
         is_dvm = league == dvm.LIG and league not in LIGLER
         label = dvm.AD if is_dvm else LIGLER[league]
+        power = {}
         if is_dvm:
             try:
                 teams, provenance = dvm.history(now, days)
@@ -287,7 +350,7 @@ def produce(fixture, now, days=90, fetch=get_json):
                 audit[league] = {'lig': label, 'durum': 'DVM_VERI_EKSIK', 'hata': str(exc)}
                 continue
         else:
-            teams, provenance = historical_stats(league, now, days, fetch)
+            teams, provenance = historical_stats(league, now, days, fetch, power=power)
         audit[league] = {'lig': label, **provenance, 'takim_sayisi': len(teams)}
         # Partial source failures cannot be silently treated as complete history.
         if provenance['hata_gunu'] > max(2, days // 10) or provenance['tamamlanmis_mac'] < 10:
@@ -351,6 +414,13 @@ def produce(fixture, now, days=90, fetch=get_json):
                 },
                 'alternatif_tahmin': alternatif,
             })
+            try:
+                candidate = _power_candidate(home, away, teams, power)
+                if candidate:
+                    predictions[-1]['master_power_365'] = candidate
+                    status['MASTER_POWER_365_ADAY'] += 1
+            except (ValueError, ArithmeticError, KeyError, TypeError):
+                pass
             status['TAHMIN_URETILDI'] += 1
     return {'olusturulma_utc': now.isoformat(), 'model': 'TIPSTER PRO V18',
             'not': 'Model olasiliklari kalibre edilmis basari oranlari degildir.',
