@@ -99,6 +99,98 @@ jobs:
           DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
           TIPSTER_DVM_TUM_LIGLER: '1'
         run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
+      - name: MASTER POWER Tahmin Aktivasyonu
+        continue-on-error: true
+        run: |
+          python - <<'PYCODE'
+          import math
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from v18_sonuc_takip import oku, yaz, utc, kimlik, olasiliklar
+          lines = [f'{i + 0.5:.1f}_ust' for i in range(1, 7)]
+          now = datetime.now(timezone.utc)
+          archive = oku(Path('v18_tahmin_arsivi.json'), [])
+          path = Path('v18_canli_cikti.json')
+          data = oku(path, {})
+          existing = {r.get('kimlik') for r in archive}
+
+          def vectors(m, base):
+              p = [float(base[k]) / 100 for k in lines]
+              if any(not math.isfinite(x) or not 0 <= x <= 1 for x in p):
+                  raise ValueError('Invalid probability')
+              if any(a < b for a, b in zip(p, p[1:])):
+                  raise ValueError('Invalid order')
+              freq = []
+              for side in ('ev', 'dep'):
+                  g = m['gol_gecmisi'][side]
+                  if len(g) < 5:
+                      raise ValueError('Insufficient history')
+                  if any(len(x) != 2 or any(type(v) is not int or v < 0 for v in x) for x in g):
+                      raise ValueError('Invalid history')
+                  freq.append([sum(sum(x) > i + 0.5 for x in g) / len(g) for i in range(1, 7)])
+              q = [.75*a + .125*(b+c) for a,b,c in zip(p,*freq)]
+              return p,q
+
+          history = []
+          for r in archive:
+              try:
+                  if r.get('durum') != 'DOGRULANDI':
+                      continue
+                  m = r['mac']
+                  created = utc(m['hesaplama_zamani_utc'])
+                  locked = utc(r['kilit_zamani_utc'])
+                  kick = utc(m['tarih'])
+                  verified = utc(r['sonuc_dogrulama_zamani_utc'])
+                  if not created <= locked < kick < verified < now:
+                      continue
+                  total = r['sonuc']['toplam_gol']
+                  if type(total) is not int or total < 0:
+                      continue
+                  p,q = vectors(m,m.get('master_power_original',r['olasiliklar']))
+                  y = [int(total > i + 0.5) for i in range(1,7)]
+                  history.append((created,verified,p,q,y))
+              except (KeyError,TypeError,ValueError):
+                  continue
+
+          history.sort(key=lambda x:x[0])
+          split = int(len(history)*.7)
+          test = history[split:]
+          train = [r for r in history[:split] if test and r[1] < test[0][0]]
+
+          def loss(rows, index):
+              return sum((r[index][i]-r[4][i])**2 for r in rows for i in range(1,6))/(5*len(rows))
+
+          active = len(train) >= 30 and len(test) >= 20
+          if active:
+              active = loss(train,3) < loss(train,2) and loss(test,3) + .002 < loss(test,2)
+
+          changed = 0
+          if active:
+              for m in data['tahminler']:
+                  try:
+                      key = kimlik(m)
+                      created = utc(m['hesaplama_zamani_utc'])
+                      kick = utc(m['tarih'])
+                      if not key or key in existing or not created <= now < kick:
+                          continue
+                      if 'master_power_original' in m:
+                          continue
+                      base = olasiliklar(m)
+                      p,q = vectors(m,base)
+                      m['master_power_original'] = base
+                      m['tahmin'].update({k:round(v*100,1) for k,v in zip(lines,q)})
+                      m['master_power'] = 'FREQUENCY_25'
+                      changed += 1
+                  except (KeyError,TypeError,ValueError):
+                      continue
+              if changed:
+                  yaz(path,data)
+
+          print('MASTER POWER TRAIN:',len(train))
+          print('MASTER POWER TEST:',len(test))
+          print('MASTER POWER ACTIVE:',active)
+          print('MASTER POWER UPDATED:',changed)
+          PYCODE
 
       - name: V18 tahminlerini arsivle
         run: python v18_sonuc_takip.py --arsivle v18_canli_cikti.json
