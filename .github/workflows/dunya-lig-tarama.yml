@@ -1,0 +1,68 @@
+name: DUNYA LIG TARAMA 256
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dunya-lig-tarama
+  cancel-in-progress: false
+
+jobs:
+  lig-tarama:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - name: Kaynak kodu al
+        uses: actions/checkout@v4
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Tum lig kaynaklarini tara
+        run: |
+          python -u lig_kaynak_dogrulama.py \
+            --cikti dunya_lig_tarama_raporu.json
+
+      - name: Tarama sonuclarini goster
+        run: |
+          python - <<'PY'
+          import json
+          from collections import Counter
+
+          with open("dunya_lig_tarama_raporu.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          print("TOPLAM ADAY:", data["aday_sayisi"])
+          print("TARANAN:", data["taranan"])
+          print("DOGRULANAN:", data["erisim_var"])
+
+          counts = Counter(
+              x["durum"] for x in data["ligler"]
+          )
+
+          for durum, sayi in counts.items():
+              print(durum, sayi)
+
+          for lig in data["ligler"]:
+              print(
+                  lig["lig_kodu"],
+                  lig["lig"],
+                  lig["durum"],
+                  "GECMIS:", lig["gecmis_mac"],
+                  "FIKSTUR:", lig["gelecek_mac"]
+              )
+          PY
+
+      - name: Dunya lig raporunu sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dunya-lig-tarama-raporu
+          path: dunya_lig_tarama_raporu.json
+          retention-days: 30
