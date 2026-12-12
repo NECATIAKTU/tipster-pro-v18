@@ -101,7 +101,7 @@ jobs:
           DVM_SNAPSHOT: ${{ runner.temp }}/dvm_snapshot.json
           DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
           TIPSTER_DVM_TUM_LIGLER: '1'
-        run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
+        run: python gercek_tahmin_v18.py --gecmis-gun 150 --cikti v18_canli_cikti.json
       - name: MASTER POWER 365 Performans
         continue-on-error: true
         run: |
