@@ -92,6 +92,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 3
         run: python dvm_entegrasyon.py --shared "$RUNNER_TEMP/dvm_shared_snapshot.json"
+      - name: V18 gercek mac sonuclarini kontrol et
+        run: python v18_sonuc_takip.py --kontrol
+
 
       - name: Gercek mac gecmisi ve V18 model tahminleri
         env:
