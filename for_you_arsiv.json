@@ -8127,10 +8127,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T09:43:03.564069+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "jpn.1|401877519",
@@ -8241,10 +8242,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "3-2",
           "secim_kilit": "2026-12-05T09:43:03.564069+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         }
       ]
     },
@@ -8364,10 +8366,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T09:43:03.564069+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "ger.3|dvm-ol-84913",
@@ -10025,10 +10028,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T14:01:34.931988+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "tur.1|401888226",
@@ -10262,10 +10266,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T14:01:34.931988+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "tur.1|401888226",
@@ -10499,10 +10504,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T14:01:34.931988+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "tur.1|401888226",
@@ -10736,10 +10742,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-05T14:01:34.931988+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-12T10:28:32.863468+00:00"
         },
         {
           "id": "tur.1|401888226",
@@ -18471,14 +18478,377 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2026-12-19|CUMARTESI|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-19",
+      "bitis": "2026-12-19",
+      "kilit": "2026-12-12T10:28:32.863468+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "aus.1|401892121",
+          "mac": "Wellington Phoenix - Auckland FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2026-12-19T04:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 85.8,
+          "kaynak_kilit": "2026-12-12T10:28:06.981428+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_puani": 86.87,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 0.6,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 60.0,
+                "puan_ort": 2,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 40.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 0.67,
+                "ust_frekansi": 83.3,
+                "gol_atamama": 16.7,
+                "gol_yememe": 50.0,
+                "puan_ort": 2.17,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.11,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 16.7
+              },
+              "15": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 0.67,
+                "ust_frekansi": 83.3,
+                "gol_atamama": 16.7,
+                "gol_yememe": 50.0,
+                "puan_ort": 2.17,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.11,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 16.7
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.4,
+                "yedigi": 1.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 2.48,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 1.67,
+                "ust_frekansi": 83.3,
+                "gol_atamama": 16.7,
+                "gol_yememe": 16.7,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.29,
+                "iki_takim_gol": 83.3,
+                "golsuz_mac": 16.7
+              },
+              "15": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 1.67,
+                "ust_frekansi": 83.3,
+                "gol_atamama": 16.7,
+                "gol_yememe": 16.7,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.29,
+                "iki_takim_gol": 83.3,
+                "golsuz_mac": 16.7
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-12T10:28:32.863468+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "jpn.1|401877501",
+          "mac": "JEF United Ichihara-Chiba - Cerezo Osaka",
+          "lig": "Japonya J1 League",
+          "tarih": "2026-12-19T04:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 82.8,
+          "kaynak_kilit": "2026-12-12T10:28:06.981428+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_puani": 84.32,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.4,
+                "yedigi": 1.4,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.6,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 1.3,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 10.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.66,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.45,
+                "yedigi": 1.36,
+                "ust_frekansi": 72.7,
+                "gol_atamama": 9.1,
+                "gol_yememe": 36.4,
+                "puan_ort": 1.36,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.59,
+                "iki_takim_gol": 63.6,
+                "golsuz_mac": 9.1
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.4,
+                "yedigi": 2.4,
+                "ust_frekansi": 100,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.3,
+                "yedigi": 2.3,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 0.8,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.74,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 11,
+                "attigi": 1.27,
+                "yedigi": 2.18,
+                "ust_frekansi": 90.9,
+                "gol_atamama": 18.2,
+                "gol_yememe": 9.1,
+                "puan_ort": 0.82,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.72,
+                "iki_takim_gol": 81.8,
+                "golsuz_mac": 9.1
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-12T10:28:32.863468+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19|CUMARTESI|ASLAN MODU",
+      "sistem": "ASLAN MODU",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-19",
+      "bitis": "2026-12-19",
+      "kilit": "2026-12-12T10:28:32.863468+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "aus.1|401892121",
+          "mac": "Wellington Phoenix - Auckland FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2026-12-19T04:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 66.8,
+          "kaynak_kilit": "2026-12-12T10:28:14.628525+00:00",
+          "kaynak": "ASLAN MODU",
+          "secim_puani": 65.91,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 0.6,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 60.0,
+                "puan_ort": 2,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 40.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 0.67,
+                "ust_frekansi": 66.7,
+                "gol_atamama": 16.7,
+                "gol_yememe": 50.0,
+                "puan_ort": 2.17,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.11,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 16.7
+              },
+              "15": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 0.67,
+                "ust_frekansi": 66.7,
+                "gol_atamama": 16.7,
+                "gol_yememe": 50.0,
+                "puan_ort": 2.17,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.11,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 16.7
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.4,
+                "yedigi": 1.8,
+                "ust_frekansi": 40.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 2.48,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 1.67,
+                "ust_frekansi": 50.0,
+                "gol_atamama": 16.7,
+                "gol_yememe": 16.7,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.29,
+                "iki_takim_gol": 83.3,
+                "golsuz_mac": 16.7
+              },
+              "15": {
+                "n": 6,
+                "attigi": 1.67,
+                "yedigi": 1.67,
+                "ust_frekansi": 50.0,
+                "gol_atamama": 16.7,
+                "gol_yememe": 16.7,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.29,
+                "iki_takim_gol": 83.3,
+                "golsuz_mac": 16.7
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol yememe"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-12T10:28:32.863468+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2026-12-12T00:14:18.857904+00:00",
+  "guncelleme": "2026-12-12T10:28:32.863468+00:00",
   "saglik": [
     "2026-12-12|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
     "2026-12-12|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
-    "2026-12-19|CUMARTESI|ANA MOTOR V18: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-19|CUMARTESI|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-19|CUMARTESI|ASLAN MODU: 1/2 uygun aday (esik korunuyor)",
     "2026-12-19|CUMARTESI|PUSULA X: 0/2 uygun aday (esik korunuyor)",
     "2026-12-19|CUMARTESI|ATLAS X: 0/2 uygun aday (esik korunuyor)",
     "2026-12-19|CUMARTESI|MATRIX X: 0/2 uygun aday (esik korunuyor)",
@@ -18494,9 +18864,9 @@
     "2026-12-17|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
-    "DOGRU": 63,
+    "DOGRU": 70,
     "YANLIS": 14,
-    "BEKLIYOR": 79
+    "BEKLIYOR": 75
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
