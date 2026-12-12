@@ -54,6 +54,373 @@ ADAYLAR = {
     "aus.2": "Avustralya Alt Lig",
     "aus.w.1": "Avustralya A-League Women"
 }
+# ==================================================
+# AVRUPA VE AMERIKA LIG GENISLETME V1
+# Kaynak dogrulama adaylari
+# ==================================================
+
+ADAYLAR.update({
+
+    # AVRUPA UST LIGLERI
+
+    "alb.1": "Arnavutluk Super Lig",
+    "and.1": "Andorra Primera",
+    "arm.1": "Ermenistan Premier Lig",
+    "aze.1": "Azerbaycan Premier Lig",
+    "blr.1": "Belarus Premier Lig",
+    "bih.1": "Bosna Hersek Premier Lig",
+    "bul.1": "Bulgaristan First League",
+    "cyp.1": "Kibris First Division",
+    "est.1": "Estonya Meistriliiga",
+    "fro.1": "Faroe Adalari Premier Lig",
+    "geo.1": "Gurcistan Erovnuli Liga",
+    "gib.1": "Cebelitarik Football League",
+    "isr.1": "Israil Premier Lig",
+    "kaz.1": "Kazakistan Premier Lig",
+    "kos.1": "Kosova Super Lig",
+    "lva.1": "Letonya Virsliga",
+    "ltu.1": "Litvanya A Lyga",
+    "lux.1": "Luksemburg National Division",
+    "mlt.1": "Malta Premier Lig",
+    "mda.1": "Moldova Super Liga",
+    "mne.1": "Karadag First League",
+    "mkd.1": "Kuzey Makedonya First League",
+    "nir.1": "Kuzey Irlanda Premiership",
+    "rus.1": "Rusya Premier Lig",
+    "smr.1": "San Marino League",
+    "svk.1": "Slovakya First League",
+    "svn.1": "Slovenya PrvaLiga",
+    "ukr.1": "Ukrayna Premier Lig",
+    "wal.1": "Galler Premier Lig",
+
+    # TURKIYE
+
+    "tur.2": "Turkiye 1 Lig",
+    "tur.3": "Turkiye 2 Lig",
+    "tur.4": "Turkiye 3 Lig",
+    "tur.5": "Turkiye BAL",
+
+    # INGILTERE
+
+    "eng.6": "Ingiltere National North South",
+    "eng.7": "Ingiltere Regional Premier",
+    "eng.8": "Ingiltere Regional Division One",
+
+    # ALMANYA
+
+    "ger.3": "Almanya 3 Liga",
+    "ger.4": "Almanya Regionalliga",
+    "ger.5": "Almanya Oberliga",
+
+    # ISPANYA
+
+    "esp.3": "Ispanya Primera Federacion",
+    "esp.4": "Ispanya Segunda Federacion",
+    "esp.5": "Ispanya Tercera Federacion",
+
+    # ITALYA
+
+    "ita.3": "Italya Serie C",
+    "ita.4": "Italya Serie D",
+    "ita.5": "Italya Eccellenza",
+
+    # FRANSA
+
+    "fra.3": "Fransa National",
+    "fra.4": "Fransa National 2",
+    "fra.5": "Fransa National 3",
+
+    # HOLLANDA
+
+    "ned.3": "Hollanda Tweede Divisie",
+    "ned.4": "Hollanda Derde Divisie",
+    "ned.5": "Hollanda Vierde Divisie",
+
+    # PORTEKIZ
+
+    "por.3": "Portekiz Liga 3",
+    "por.4": "Portekiz Campeonato",
+    "por.5": "Portekiz Bolgesel Ligler",
+
+    # BELCIKA
+
+    "bel.3": "Belcika National 1",
+    "bel.4": "Belcika National 2",
+    "bel.5": "Belcika National 3",
+
+    # ISVICRE
+
+    "sui.1": "Isvicre Super League",
+    "sui.3": "Isvicre Promotion League",
+    "sui.4": "Isvicre 1 Liga Classic",
+    "sui.5": "Isvicre 2 Liga Interregional",
+
+    # ISVEC
+
+    "swe.3": "Isvec Ettan",
+    "swe.4": "Isvec Division 2",
+    "swe.5": "Isvec Division 3",
+
+    # NORVEC
+
+    "nor.3": "Norvec Second Division",
+    "nor.4": "Norvec Third Division",
+    "nor.5": "Norvec Fourth Division",
+
+    # DANIMARKA
+
+    "den.3": "Danimarka Second Division",
+    "den.4": "Danimarka Third Division",
+    "den.5": "Danimarka Series",
+
+    # AVUSTURYA
+
+    "aut.3": "Avusturya Regionalliga",
+    "aut.4": "Avusturya Landesliga",
+
+    # ISKOCYA
+
+    "sco.3": "Iskocya League One",
+    "sco.4": "Iskocya League Two",
+    "sco.5": "Iskocya Highland Lowland",
+
+    # YUNANISTAN
+
+    "gre.2": "Yunanistan Super League 2",
+    "gre.3": "Yunanistan Gamma Ethniki",
+
+    # POLONYA
+
+    "pol.1": "Polonya Ekstraklasa",
+    "pol.2": "Polonya I Liga",
+    "pol.3": "Polonya II Liga",
+    "pol.4": "Polonya III Liga",
+    "pol.5": "Polonya IV Liga",
+
+    # IRLANDA
+
+    "irl.1": "Irlanda Premier Division",
+    "irl.2": "Irlanda First Division",
+
+    # ROMANYA
+
+    "rou.2": "Romanya Liga 2",
+    "rou.3": "Romanya Liga 3",
+    "rou.4": "Romanya Liga 4",
+
+    # CEKYA
+
+    "cze.2": "Cekya Second League",
+    "cze.3": "Cekya Third League",
+    "cze.4": "Cekya Fourth League",
+
+    # HIRVATISTAN
+
+    "cro.2": "Hirvatistan First NL",
+    "cro.3": "Hirvatistan Second NL",
+    "cro.4": "Hirvatistan Third NL",
+
+    # SIRBISTAN
+
+    "srb.2": "Sirbistan First League",
+    "srb.3": "Sirbistan Regional League",
+
+    # MACARISTAN
+
+    "hun.2": "Macaristan NB II",
+    "hun.3": "Macaristan NB III",
+
+    # FINLANDIYA
+
+    "fin.2": "Finlandiya Ykkosliiga",
+    "fin.3": "Finlandiya Ykkonen",
+    "fin.4": "Finlandiya Kakkonen",
+    "fin.5": "Finlandiya Kolmonen",
+
+    # IZLANDA
+
+    "isl.2": "Izlanda First Division",
+    "isl.3": "Izlanda Second Division",
+    "isl.4": "Izlanda Third Division",
+    "isl.5": "Izlanda Fourth Division",
+
+    # RUSYA
+
+    "rus.2": "Rusya First League",
+    "rus.3": "Rusya Second League",
+    "rus.4": "Rusya Alt Lig",
+
+    # UKRAYNA
+
+    "ukr.2": "Ukrayna First League",
+    "ukr.3": "Ukrayna Second League",
+
+    # DIGER AVRUPA ALT LIGLERI
+
+    "alb.2": "Arnavutluk First Division",
+    "alb.3": "Arnavutluk Second Division",
+    "and.2": "Andorra Second Division",
+    "arm.2": "Ermenistan First League",
+    "aze.2": "Azerbaycan First League",
+    "aze.3": "Azerbaycan Second League",
+    "blr.2": "Belarus First League",
+    "blr.3": "Belarus Second League",
+    "bih.2": "Bosna Hersek First League",
+    "bih.3": "Bosna Hersek Alt Lig",
+    "bul.2": "Bulgaristan Second League",
+    "bul.3": "Bulgaristan Third League",
+    "cyp.2": "Kibris Second Division",
+    "cyp.3": "Kibris Third Division",
+    "est.2": "Estonya Esiliiga",
+    "est.3": "Estonya Esiliiga B",
+    "est.4": "Estonya Second League",
+    "fro.2": "Faroe Adalari First Division",
+    "fro.3": "Faroe Adalari Second Division",
+    "geo.2": "Gurcistan Erovnuli Liga 2",
+    "geo.3": "Gurcistan Liga 3",
+    "geo.4": "Gurcistan Liga 4",
+    "isr.2": "Israil Liga Leumit",
+    "isr.3": "Israil Liga Alef",
+    "isr.4": "Israil Liga Bet",
+    "kaz.2": "Kazakistan First League",
+    "kaz.3": "Kazakistan Second League",
+    "kos.2": "Kosova First League",
+    "kos.3": "Kosova Second League",
+    "lva.2": "Letonya First League",
+    "lva.3": "Letonya Second League",
+    "ltu.2": "Litvanya I Lyga",
+    "ltu.3": "Litvanya II Lyga",
+    "lux.2": "Luksemburg Division Honour",
+    "lux.3": "Luksemburg First Division",
+    "mlt.2": "Malta Challenge League",
+    "mlt.3": "Malta Amateur League",
+    "mda.2": "Moldova Liga 1",
+    "mda.3": "Moldova Liga 2",
+    "mne.2": "Karadag Second League",
+    "mne.3": "Karadag Third League",
+    "mkd.2": "Kuzey Makedonya Second League",
+    "mkd.3": "Kuzey Makedonya Third League",
+    "nir.2": "Kuzey Irlanda Championship",
+    "nir.3": "Kuzey Irlanda Intermediate",
+    "svk.2": "Slovakya Second League",
+    "svk.3": "Slovakya Third League",
+    "svk.4": "Slovakya Fourth League",
+    "svn.2": "Slovenya Second League",
+    "svn.3": "Slovenya Third League",
+    "wal.2": "Galler Cymru North South",
+    "wal.3": "Galler Ardal Leagues",
+
+    # ==========================================
+    # GUNEY AMERIKA
+    # ==========================================
+
+    # BREZILYA
+
+    "bra.2": "Brezilya Serie B",
+    "bra.3": "Brezilya Serie C",
+    "bra.4": "Brezilya Serie D",
+    "bra.camp.paulista": "Brezilya Paulista",
+    "bra.camp.carioca": "Brezilya Carioca",
+    "bra.camp.mineiro": "Brezilya Mineiro",
+    "bra.camp.gaucho": "Brezilya Gaucho",
+    "bra.camp.baiano": "Brezilya Baiano",
+    "bra.camp.paranaense": "Brezilya Paranaense",
+    "bra.camp.cearense": "Brezilya Cearense",
+    "bra.camp.goiano": "Brezilya Goiano",
+    "bra.camp.pernambucano": "Brezilya Pernambucano",
+    "bra.camp.catarinense": "Brezilya Catarinense",
+    "bra.camp.paraense": "Brezilya Paraense",
+    "bra.camp.alagoano": "Brezilya Alagoano",
+    "bra.camp.amazonense": "Brezilya Amazonense",
+    "bra.camp.capixaba": "Brezilya Capixaba",
+    "bra.camp.maranhense": "Brezilya Maranhense",
+    "bra.camp.paraibano": "Brezilya Paraibano",
+    "bra.camp.potiguar": "Brezilya Potiguar",
+    "bra.camp.sergipano": "Brezilya Sergipano",
+    "bra.camp.brasiliense": "Brezilya Brasiliense",
+    "bra.camp.matogrossense": "Brezilya Mato Grosso",
+    "bra.camp.sulmatogrossense": "Brezilya Mato Grosso Sul",
+    "bra.camp.acreano": "Brezilya Acreano",
+    "bra.camp.amapaense": "Brezilya Amapaense",
+    "bra.camp.piauiense": "Brezilya Piauiense",
+    "bra.camp.rondoniense": "Brezilya Rondoniense",
+    "bra.camp.roraimense": "Brezilya Roraimense",
+    "bra.camp.tocantinense": "Brezilya Tocantinense",
+
+    # ARJANTIN
+
+    "arg.2": "Arjantin Primera Nacional",
+    "arg.3": "Arjantin Primera B Metropolitana",
+    "arg.4": "Arjantin Primera C",
+    "arg.tfa": "Arjantin Federal A",
+
+    # KOLOMBIYA
+
+    "col.2": "Kolombiya Primera B",
+
+    # SILI
+
+    "chi.2": "Sili Primera B",
+    "chi.3": "Sili Segunda Division",
+
+    # URUGUAY
+
+    "uru.2": "Uruguay Segunda Division",
+
+    # PARAGUAY
+
+    "par.2": "Paraguay Division Intermedia",
+
+    # PERU
+
+    "per.2": "Peru Liga 2",
+    "per.3": "Peru Liga 3",
+
+    # EKVADOR
+
+    "ecu.2": "Ekvador Serie B",
+
+    # VENEZUELA
+
+    "ven.2": "Venezuela Segunda Division",
+
+    # BOLIVYA
+
+    "bol.2": "Bolivya Copa Simon Bolivar",
+
+    # ==========================================
+    # KUZEY VE ORTA AMERIKA
+    # ==========================================
+
+    # ABD
+
+    "usa.2": "ABD USL Championship",
+    "usa.3": "ABD USL League One",
+    "usa.4": "ABD MLS Next Pro",
+
+    # MEKSIKA
+
+    "mex.2": "Meksika Liga Expansion",
+    "mex.3": "Meksika Liga Premier",
+
+    # KANADA
+
+    "can.1": "Kanada Premier League",
+    "can.2": "Kanada League1",
+
+    # ORTA AMERIKA
+
+    "crc.1": "Kosta Rika Primera",
+    "hon.1": "Honduras Liga Nacional",
+    "gua.1": "Guatemala Liga Nacional",
+    "pan.1": "Panama Premier League",
+    "slv.1": "El Salvador Primera",
+    "nic.1": "Nikaragua Liga Primera",
+    "blz.1": "Belize Premier League",
+
+})
+
+# AVRUPA VE AMERIKA GENISLETME SONU
 
 
 def veri_al(kod, baslangic, bitis):
