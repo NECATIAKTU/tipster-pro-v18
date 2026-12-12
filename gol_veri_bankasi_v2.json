@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1093,
-  "yeni_mac": 53,
-  "tekrar_mac": 1040,
+  "toplam_mac": 1120,
+  "yeni_mac": 27,
+  "tekrar_mac": 1093,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 309
+    "unverified_result": 293
   },
   "maclar": [
     {
@@ -10859,6 +10859,16 @@
       "toplam_gol": 4
     },
     {
+      "id": "ger.3|dvm-ol-84905",
+      "tarih": "2026-12-12T15:30:00+00:00",
+      "lig_kodu": "ger.3",
+      "ev_sahibi": "Preußen Münster",
+      "deplasman": "SV Meppen",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
       "id": "gre.1|401896803",
       "tarih": "2026-12-12T15:30:00+00:00",
       "lig_kodu": "gre.1",
@@ -10929,6 +10939,76 @@
       "toplam_gol": 1
     },
     {
+      "id": "gre.1|401896710",
+      "tarih": "2026-12-12T16:30:00+00:00",
+      "lig_kodu": "gre.1",
+      "ev_sahibi": "Levadiakos",
+      "deplasman": "Asteras Tripoli",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ita.1|401874982",
+      "tarih": "2026-12-12T17:00:00+00:00",
+      "lig_kodu": "ita.1",
+      "ev_sahibi": "Lecce",
+      "deplasman": "Sassuolo",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "bel.1|401878922",
+      "tarih": "2026-12-12T17:15:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "RAAL La Louvière",
+      "deplasman": "Antwerp",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.1|401878742",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Manchester City",
+      "deplasman": "Chelsea",
+      "ev_gol": 3,
+      "dep_gol": 3,
+      "toplam_gol": 6
+    },
+    {
+      "id": "esp.1|401882770",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "lig_kodu": "esp.1",
+      "ev_sahibi": "Málaga",
+      "deplasman": "Barcelona",
+      "ev_gol": 0,
+      "dep_gol": 6,
+      "toplam_gol": 6
+    },
+    {
+      "id": "esp.2|401882288",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "lig_kodu": "esp.2",
+      "ev_sahibi": "Real Oviedo",
+      "deplasman": "Real Sociedad II",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ger.1|401884705",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "lig_kodu": "ger.1",
+      "ev_sahibi": "Borussia Mönchengladbach",
+      "deplasman": "Eintracht Frankfurt",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
       "id": "ksa.1|401900858",
       "tarih": "2026-12-12T17:30:00+00:00",
       "lig_kodu": "ksa.1",
@@ -10937,6 +11017,196 @@
       "ev_gol": 2,
       "dep_gol": 1,
       "toplam_gol": 3
+    },
+    {
+      "id": "ned.1|401875513",
+      "tarih": "2026-12-12T17:45:00+00:00",
+      "lig_kodu": "ned.1",
+      "ev_sahibi": "Heerenveen",
+      "deplasman": "Go Ahead Eagles",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "por.1|401885371",
+      "tarih": "2026-12-12T18:00:00+00:00",
+      "lig_kodu": "por.1",
+      "ev_sahibi": "Maritimo",
+      "deplasman": "Rio Ave",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aut.1|401881729",
+      "tarih": "2026-12-12T18:30:00+00:00",
+      "lig_kodu": "aut.1",
+      "ev_sahibi": "Rapid Vienna",
+      "deplasman": "SV Josko Ried",
+      "ev_gol": 4,
+      "dep_gol": 0,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ita.2|401899492",
+      "tarih": "2026-12-12T18:30:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Sampdoria",
+      "deplasman": "Vicenza",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bol.1|401938061",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "Real Tomayapo",
+      "deplasman": "Universitario de Vinto",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bol.1|401938062",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "GV San José",
+      "deplasman": "Independiente Petrolero",
+      "ev_gol": 3,
+      "dep_gol": 6,
+      "toplam_gol": 9
+    },
+    {
+      "id": "bol.1|401938079",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "lig_kodu": "bol.1",
+      "ev_sahibi": "ABB",
+      "deplasman": "Nacional Potosí",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "fra.2|401876670",
+      "tarih": "2026-12-12T19:00:00+00:00",
+      "lig_kodu": "fra.2",
+      "ev_sahibi": "Metz",
+      "deplasman": "Stade de Reims",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ger.2|401885027",
+      "tarih": "2026-12-12T19:30:00+00:00",
+      "lig_kodu": "ger.2",
+      "ev_sahibi": "Dynamo Dresden",
+      "deplasman": "Energie Cottbus",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bel.1|401878920",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "Zulte-Waregem",
+      "deplasman": "Standard Liege",
+      "ev_gol": 4,
+      "dep_gol": 2,
+      "toplam_gol": 6
+    },
+    {
+      "id": "bel.1|401878921",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "Waasland-Beveren",
+      "deplasman": "Cercle Brugge KSV",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "fra.1|401876371",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "fra.1",
+      "ev_sahibi": "Nice",
+      "deplasman": "Lens",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "fra.1|401876373",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "fra.1",
+      "ev_sahibi": "Le Havre AC",
+      "deplasman": "Le Mans",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "fra.1|401876374",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "fra.1",
+      "ev_sahibi": "Brest",
+      "deplasman": "Troyes",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "fra.1|401876376",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "fra.1",
+      "ev_sahibi": "Angers",
+      "deplasman": "Strasbourg",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ita.1|401874821",
+      "tarih": "2026-12-12T19:45:00+00:00",
+      "lig_kodu": "ita.1",
+      "ev_sahibi": "Como",
+      "deplasman": "Bologna",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "esp.1|401882775",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "lig_kodu": "esp.1",
+      "ev_sahibi": "Real Betis",
+      "deplasman": "Racing Santander",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "esp.2|401883301",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "lig_kodu": "esp.2",
+      "ev_sahibi": "Las Palmas",
+      "deplasman": "RC Celta Fortuna",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ned.1|401875515",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "lig_kodu": "ned.1",
+      "ev_sahibi": "PEC Zwolle",
+      "deplasman": "Excelsior",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
     }
   ]
 }
