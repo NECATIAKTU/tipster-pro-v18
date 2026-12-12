@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1120,
-  "yeni_mac": 27,
-  "tekrar_mac": 1093,
+  "toplam_mac": 1121,
+  "yeni_mac": 1,
+  "tekrar_mac": 1120,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 293
+    "unverified_result": 292
   },
   "maclar": [
     {
@@ -11207,6 +11207,16 @@
       "ev_gol": 0,
       "dep_gol": 2,
       "toplam_gol": 2
+    },
+    {
+      "id": "por.1|401885372",
+      "tarih": "2026-12-12T20:30:00+00:00",
+      "lig_kodu": "por.1",
+      "ev_sahibi": "Gil Vicente",
+      "deplasman": "Sporting CP",
+      "ev_gol": 0,
+      "dep_gol": 4,
+      "toplam_gol": 4
     }
   ]
 }
