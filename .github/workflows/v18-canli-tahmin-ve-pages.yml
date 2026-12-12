@@ -102,108 +102,103 @@ jobs:
           DVM_SHARED_SNAPSHOT: ${{ runner.temp }}/dvm_shared_snapshot.json
           TIPSTER_DVM_TUM_LIGLER: '1'
         run: python gercek_tahmin_v18.py --gecmis-gun 90 --cikti v18_canli_cikti.json
-      - name: MASTER POWER Tahmin Aktivasyonu
+      - name: MASTER POWER 365 Performans
         continue-on-error: true
         run: |
           python - <<'PYCODE'
           import math
-          from datetime import datetime, timezone
+          from collections import Counter
           from pathlib import Path
-          from v18_sonuc_takip import oku, yaz, utc, kimlik, olasiliklar
-          lines = [f'{i + 0.5:.1f}_ust' for i in range(1, 7)]
-          now = datetime.now(timezone.utc)
+          from datetime import datetime, timezone
+          from v18_sonuc_takip import oku, utc, kilitli_secim_uret
+
           archive = oku(Path('v18_tahmin_arsivi.json'), [])
-          path = Path('v18_canli_cikti.json')
-          data = oku(path, {})
-          existing = {r.get('kimlik') for r in archive}
+          data = oku(Path('v18_canli_cikti.json'), {})
+          now = datetime.now(timezone.utc)
+          lines = [f'{i}.5_ust' for i in range(1,7)]
+          counts = Counter(r.get('kimlik') for r in archive)
+          stats = {k:[0,0.0,0.0] for k in lines}
+          picks = {'BASE':Counter(), 'POWER':Counter()}
+          pending = completed = invalid = policy_missing = 0
 
-          def vectors(m, base):
-              p = [float(base[k]) / 100 for k in lines]
-              if any(not math.isfinite(x) or not 0 <= x <= 1 for x in p):
-                  raise ValueError('Invalid probability')
-              if any(a < b for a, b in zip(p, p[1:])):
-                  raise ValueError('Invalid order')
-              freq = []
-              for side in ('ev', 'dep'):
-                  g = m['gol_gecmisi'][side]
-                  if len(g) < 5:
-                      raise ValueError('Insufficient history')
-                  if any(len(x) != 2 or any(type(v) is not int or v < 0 for v in x) for x in g):
-                      raise ValueError('Invalid history')
-                  freq.append([sum(sum(x) > i + 0.5 for x in g) / len(g) for i in range(1, 7)])
-              q = [.75*a + .125*(b+c) for a,b,c in zip(p,*freq)]
-              return p,q
+          def vector(prob):
+              v = [float(prob[k])/100 for k in lines]
+              if any(not math.isfinite(x) or not 0 <= x <= 1 for x in v):
+                  raise ValueError('Probability')
+              if any(a < b for a,b in zip(v,v[1:])):
+                  raise ValueError('Order')
+              return v
 
-          history = []
+          def outcome(choice,total):
+              if choice == 'RISKLI':
+                  return 'RISKLI'
+              if choice not in [f'{i}.5 UST' for i in range(1,7)]:
+                  raise ValueError('Choice')
+              return 'DOGRU' if total > float(choice.split()[0]) else 'YANLIS'
+
           for r in archive:
+              m = r.get('mac',{})
+              pilot = m.get('master_power_365')
+              if not pilot:
+                  continue
               try:
-                  if r.get('durum') != 'DOGRULANDI':
-                      continue
-                  m = r['mac']
+                  if not r.get('kimlik') or counts[r['kimlik']] != 1:
+                      raise ValueError('Duplicate')
+                  if pilot['surum'] != 'MASTER_POWER_365_PILOT' or pilot['durum'] != 'GOLGE_TEST':
+                      raise ValueError('Version')
                   created = utc(m['hesaplama_zamani_utc'])
                   locked = utc(r['kilit_zamani_utc'])
                   kick = utc(m['tarih'])
+                  if not created <= locked < kick or locked > now:
+                      raise ValueError('Time')
+                  base = m.get('master_power_original',r['olasiliklar'])
+                  power = pilot['olasiliklar']
+                  p,q = vector(base),vector(power)
+                  if r.get('durum') != 'DOGRULANDI':
+                      pending += 1
+                      continue
                   verified = utc(r['sonuc_dogrulama_zamani_utc'])
-                  if not created <= locked < kick < verified < now:
-                      continue
-                  total = r['sonuc']['toplam_gol']
-                  if type(total) is not int or total < 0:
-                      continue
-                  p,q = vectors(m,m.get('master_power_original',r['olasiliklar']))
-                  y = [int(total > i + 0.5) for i in range(1,7)]
-                  history.append((created,verified,p,q,y))
-              except (KeyError,TypeError,ValueError):
+                  if not kick < verified <= now:
+                      raise ValueError('Result time')
+                  score = r['sonuc']
+                  h,a,total = (score[k] for k in ('ev_gol','dep_gol','toplam_gol'))
+                  if any(type(x) is not int or x < 0 for x in (h,a,total)) or h+a != total:
+                      raise ValueError('Score')
+                  for i,k in enumerate(lines):
+                      y = int(total > i+1.5)
+                      stats[k][0] += 1
+                      stats[k][1] += (p[i]-y)**2
+                      stats[k][2] += (q[i]-y)**2
+                  completed += 1
+              except (KeyError,TypeError,ValueError,AttributeError,OverflowError):
+                  invalid += 1
                   continue
+              try:
+                  thresholds = r['secim_esikleri']
+                  if set(thresholds) != {f'{i}.5' for i in range(1,7)} or any(type(x) not in (int,float) or not 0 <= x <= 100 for x in thresholds.values()):
+                      raise ValueError('Thresholds')
+                  if r['secim_politikasi'] != 'YUKSEK_CIZGIDEN_BASLA_V1':
+                      raise ValueError('Policy')
+                  cfg = {'otomatik_secim_aktif':True,'esikler':thresholds,'secim_politikasi':r['secim_politikasi']}
+                  original = outcome(r['kilitli_secim'],total)
+                  alternative = outcome(kilitli_secim_uret(power,cfg),total)
+                  picks['BASE'][original] += 1
+                  picks['POWER'][alternative] += 1
+              except (KeyError,TypeError,ValueError,AttributeError):
+                  policy_missing += 1
 
-          history.sort(key=lambda x:x[0])
-
-          def loss(rows, index):
-              return sum((r[index][i]-r[4][i])**2 for r in rows for i in range(1,6))/(5*len(rows))
-
-          train = history
-          test = []
-          for r in history:
-              prior = [x for x in history if x[1] < r[0]]
-              if len(prior) >= 30:
-                  test.append(r)
-
-          active = len(train) >= 30 and len(test) >= 20
-          if active:
-              active = loss(train,3) < loss(train,2) and loss(test,3) + .002 < loss(test,2)
-
-          print('MASTER POWER WALK FORWARD:',len(test))
-          if test:
-              print('BASE BRIER:',loss(test,2))
-              print('POWER BRIER:',loss(test,3))
-
-
-
-          changed = 0
-          if active:
-              for m in data['tahminler']:
-                  try:
-                      key = kimlik(m)
-                      created = utc(m['hesaplama_zamani_utc'])
-                      kick = utc(m['tarih'])
-                      if not key or key in existing or not created <= now < kick:
-                          continue
-                      if 'master_power_original' in m:
-                          continue
-                      base = olasiliklar(m)
-                      p,q = vectors(m,base)
-                      m['master_power_original'] = base
-                      m['tahmin'].update({k:round(v*100,1) for k,v in zip(lines,q)})
-                      m['master_power'] = 'FREQUENCY_25'
-                      changed += 1
-                  except (KeyError,TypeError,ValueError):
-                      continue
-              if changed:
-                  yaz(path,data)
-
-          print('MASTER POWER TRAIN:',len(train))
-          print('MASTER POWER TEST:',len(test))
-          print('MASTER POWER ACTIVE:',active)
-          print('MASTER POWER UPDATED:',changed)
+          candidates = sum(bool(m.get('master_power_365')) for m in data.get('tahminler',[]))
+          print('MASTER POWER 365 ADAY:',candidates)
+          print('MASTER POWER 365 BEKLEYEN:',pending)
+          print('MASTER POWER 365 SONUCLANAN:',completed)
+          print('MASTER POWER 365 GECERSIZ:',invalid)
+          print('MASTER POWER 365 POLITIKA EKSIK:',policy_missing)
+          for k,(n,b,p) in stats.items():
+              print(k,'N:',n,'BASE:',round(b/n,6) if n else None,'POWER:',round(p/n,6) if n else None)
+          print('BASE D/Y:',dict(picks['BASE']))
+          print('POWER D/Y (SIMULASYON):',dict(picks['POWER']))
+          print('MASTER POWER 365 MODE: GOLGE_TEST')
+          print('MASTER POWER UPDATED: 0')
           PYCODE
 
       - name: V18 tahminlerini arsivle
