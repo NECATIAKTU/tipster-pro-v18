@@ -652,6 +652,7 @@ def main():
         type=int,
         default=len(ADAYLAR)
     )
+    parser.add_argument("--oncelikli", action="store_true")
 
     args = parser.parse_args()
 
