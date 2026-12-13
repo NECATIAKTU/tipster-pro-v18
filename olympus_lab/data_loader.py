@@ -10,6 +10,7 @@ from .data_bridge import (
     merge_fixtures,
 )
 from .history_bridge import merge_history
+from .mersin_history_bridge import merge_mersin_history
 from dunya_veri_merkezi.dogrulama import (
     normalize,
     tarih_dogrula,
@@ -175,6 +176,11 @@ def load_data(path=DATA_BANK, now=None):
         blocked=blocked,
         now=now,
     )
+    history, mersin_report = merge_mersin_history(
+        history,
+        blocked=blocked,
+        now=now,
+    )
 
     for counts in leagues.values():
         counts["history"] = 0
@@ -217,6 +223,7 @@ def load_data(path=DATA_BANK, now=None):
             "live_bridge": bridge_report,
             "fixture_merge": merge_report,
             "history_bridge": history_report,
+            "mersin_history_bridge": mersin_report,
             "read_only": True,
         },
     }
