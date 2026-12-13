@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1121,
-  "yeni_mac": 1,
-  "tekrar_mac": 1120,
+  "toplam_mac": 1125,
+  "yeni_mac": 4,
+  "tekrar_mac": 1121,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 292
+    "unverified_result": 298
   },
   "maclar": [
     {
@@ -11209,6 +11209,16 @@
       "toplam_gol": 2
     },
     {
+      "id": "ven.1|401937634",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "lig_kodu": "ven.1",
+      "ev_sahibi": "Carabobo",
+      "deplasman": "Deportivo Táchira",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
       "id": "por.1|401885372",
       "tarih": "2026-12-12T20:30:00+00:00",
       "lig_kodu": "por.1",
@@ -11217,6 +11227,36 @@
       "ev_gol": 0,
       "dep_gol": 4,
       "toplam_gol": 4
+    },
+    {
+      "id": "ecu.1|401921331",
+      "tarih": "2026-12-12T21:30:00+00:00",
+      "lig_kodu": "ecu.1",
+      "ev_sahibi": "Orense",
+      "deplasman": "Manta F.C.",
+      "ev_gol": 4,
+      "dep_gol": 0,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ecu.1|401921356",
+      "tarih": "2026-12-12T21:30:00+00:00",
+      "lig_kodu": "ecu.1",
+      "ev_sahibi": "Delfín",
+      "deplasman": "Técnico Universitario",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "usa.1|401938766",
+      "tarih": "2026-12-12T23:30:00+00:00",
+      "lig_kodu": "usa.1",
+      "ev_sahibi": "New England Revolution",
+      "deplasman": "Charlotte FC",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
     }
   ]
 }
