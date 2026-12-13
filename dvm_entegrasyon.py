@@ -98,7 +98,7 @@ def _history_row(m, league, now, days):
         return None
     if not dt and raw_day != day:
         return None
-    year = day.year if day.month >= 7 else day.year-1
+    year = day.year if league == 'fin.1' else (day.year if day.month >= 7 else day.year-1)
     if int(m['sezon'][:4]) != year:
         return None
     h,a = m.get('ev_sahibi'),m.get('deplasman')
