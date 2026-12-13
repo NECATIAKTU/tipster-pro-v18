@@ -12,7 +12,7 @@ from .config import VERSION, REPORT_DIR
 from .data_loader import load_data
 from .health import health_report
 from .engine_manager import run_all
-
+from motor_ulke_filtresi import izin_var
 from .archive import (
     load_archive,
     save_archive,
@@ -140,11 +140,24 @@ def run(
                 prediction.setdefault(
                     "diagnostics", {}
                 )["fixture_profile"] = profile
+    filtered_matches = [
+        {
+            **result,
+            "predictions": {
+                name: prediction
+                for name, prediction in result["predictions"].items()
+                if izin_var(name, result["match"]["league"])
+            },
+        }
+        for result in results["matches"]
+    ]
 
     locked = lock_predictions(
         archive,
-        results["matches"],
+        filtered_matches,
     )
+
+    
 
     active_ids = {
         fixture["id"]
@@ -155,6 +168,7 @@ def run(
         key: record
         for key, record in archive.items()
         if record["match_id"] in active_ids
+        and izin_var(record["engine"], record["league"])
     }
 
     top_lists = build_top_lists(
