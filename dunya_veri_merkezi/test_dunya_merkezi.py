@@ -366,13 +366,13 @@ class IndirmeGuvenlikTestleri(unittest.TestCase):
 class PasifArsivTest(unittest.TestCase):
     def test_30_harita(self):
         r = dunya_merkezi.ligleri_kontrol()
-        self.assertEqual(len(r["aday_ligler"]), 49)
+        self.assertEqual(len(r["aday_ligler"]), 51)
         self.assertEqual(r["pilot_lig"], 19)
-        self.assertEqual(set(r["pasif_arsiv_ligleri"]), {"rou.1", "rus.1", "fin.1"})
+        self.assertEqual(set(r["pasif_arsiv_ligleri"]), {"rus.1"})
 
     def test_31_ag_kilidi(self):
         with patch.object(veri_toplayici, "veri_getir") as ag:
-            for lig in ("rou.1", "rus.1", "fin.1"):
+             for lig in ("rus.1",):
                 with self.assertRaises(PermissionError):
                     veri_toplayici.football_data_maclari("X.csv", lig, "UTC")
                 with self.assertRaises(PermissionError):
@@ -384,7 +384,7 @@ class PasifArsivTest(unittest.TestCase):
     def test_32_banka_koruma(self):
         import copy
         banka = veri_bankasi.bos_banka()
-        mac = dict(ornek_mac(), lig_kodu="rou.1")
+        mac = dict(ornek_mac(), lig_kodu="rus.1")
         banka["gecmis"][mac_anahtari(mac)] = mac
         once = copy.deepcopy(banka)
         yeni = dict(mac, ev_gol=99)
@@ -397,10 +397,10 @@ class PasifArsivTest(unittest.TestCase):
 
     def test_33_kalite_ayrimi(self):
         banka = veri_bankasi.bos_banka()
-        banka["gecmis"]["a"] = dict(ornek_mac(), lig_kodu="fin.1")
+        banka["gecmis"]["a"] = dict(ornek_mac(), lig_kodu="rus.1")
         with patch.object(veri_bankasi, "banka_oku", return_value=banka):
             r = veri_bankasi.banka_kalite_raporu()
-        self.assertEqual(r["pasif_arsiv"]["fin.1"]["gecmis"], 1)
+        self.assertEqual(r["pasif_arsiv"]["rus.1"]["gecmis"], 1)
         self.assertEqual(r["ligler"], {})
         self.assertEqual(r["sezon_eksik"], 0)
 
