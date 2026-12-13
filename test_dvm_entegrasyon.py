@@ -74,9 +74,9 @@ class SharedBridgeTests(unittest.TestCase):
     def event(self, day, home='Home City', away='Away United'):
         return {'date':day.isoformat(), 'competitions':[{'competitors':[{'homeAway':'home','team':{'displayName':home},'score':'2'},{'homeAway':'away','team':{'displayName':away},'score':'1'}]}]}
     def test_scope(self):
-        self.assertEqual(len(d.DVM_LIGLER),16)
+        self.assertEqual(len(d.DVM_LIGLER),18)
         self.assertFalse(d.DVM_LIGLER & d.ADAY_LIGLER)
-        self.assertFalse(d.DVM_LIGLER & {'rus.1','rou.1','fin.1'})
+        self.assertFalse(d.DVM_LIGLER & {'rus.1'})
     def test_reconcile(self):
         day=NOW.date()-timedelta(days=2)
         events={'espn':self.event(day)}
@@ -101,7 +101,7 @@ class SharedBridgeTests(unittest.TestCase):
             result=d.prepare_shared(out,NOW,lambda:{'gecmis':{},'fikstur':{},'karantina':{}},getter)
             self.assertEqual(set(result),d.DVM_LIGLER)
             self.assertEqual(len(calls),15)
-            self.assertTrue(all('KAYNAK_HATASI' in result[k] for k in d.DVM_LIGLER-{d.LIG}))
+            self.assertTrue(all('KAYNAK_HATASI' in result[k] or result[k] == 'KAYNAK_ESLESTIRMESI_BEKLIYOR' for k in d.DVM_LIGLER-{d.LIG}))
             self.assertTrue(out.exists())
     def test_real_source_mixed_score_shapes(self):
         day=NOW.date()-timedelta(days=2)
