@@ -6,7 +6,7 @@ import unicodedata
 from datetime import datetime, timezone
 
 
-PASIF_ARSIV_LIGLERI = frozenset({"rou.1", "rus.1", "fin.1"})
+PASIF_ARSIV_LIGLERI = frozenset({"rus.1"})
 
 
 def pasif_arsiv_ligi(kod):
