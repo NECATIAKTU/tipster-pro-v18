@@ -84,7 +84,7 @@
       "kod": "rou.1",
       "ulke": "Romanya",
       "lig": "SuperLiga",
-      "durum": "PASIF_ARSIV"
+      "durum": "TEST_BEKLIYOR"
     },
     {
       "kod": "cze.1",
@@ -110,7 +110,7 @@
       "kod": "fin.1",
       "ulke": "Finlandiya",
       "lig": "Veikkausliiga",
-      "durum": "PASIF_ARSIV"
+      "durum": "TEST_BEKLIYOR"
     },
     {
       "kod": "isl.1",
@@ -492,9 +492,7 @@
     "kaynak_dogrulama_zorunlu": true,
     "yayin_izni_dogrulama_zorunlu": true
   },
-  "pasif_arsiv_ligleri": [
-    "fin.1",
-    "rou.1",
+    "pasif_arsiv_ligleri": [
     "rus.1"
   ]
 }
