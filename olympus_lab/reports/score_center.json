@@ -1,61 +1,554 @@
 {
-  "generated_at": "2026-12-10T00:04:14.563814+00:00",
+  "generated_at": "2026-12-13T12:19:00.053563+00:00",
   "start_date": null,
   "end_date": null,
   "engines": {
     "ZEUS X": {
       "daily_scores": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
           "engine": "ZEUS X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ned.1",
+          "home": "Willem II",
+          "away": "ADO Den Haag",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
           "predicted_score": [
             1,
             1
           ],
-          "score_probability": 0.12562656436408107,
+          "score_probability": 0.0869219231290853,
           "expected_goals": {
-            "home": 1.4367816091900187,
-            "away": 1.0114942528686115,
-            "total": 2.4482758620586305
+            "home": 1.8351787904273984,
+            "away": 1.8056023867457822,
+            "total": 3.6407811771731806
           },
           "actual_score": null,
           "result": "BEKLIYOR",
           "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.763328+00:00",
+          "locked_at": "2026-12-09T20:45:31.935398+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
+          "engine": "ZEUS X",
+          "league": "ned.1",
+          "home": "FC Groningen",
+          "away": "Feyenoord Rotterdam",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08501152462629645,
+          "expected_goals": {
+            "home": 1.5422886266092828,
+            "away": 2.4764616490239457,
+            "total": 4.018750275633229
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.933092+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|lorient|lille",
+          "engine": "ZEUS X",
+          "league": "fra.1",
+          "home": "Lorient",
+          "away": "Lille",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10644178102734779,
+          "expected_goals": {
+            "home": 1.7073170731629854,
+            "away": 1.4146341463372374,
+            "total": 3.1219512195002226
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.944929+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "sco 1|2026-12-13|heart of midlothian|motherwell",
+          "engine": "ZEUS X",
+          "league": "sco.1",
+          "home": "Heart of Midlothian",
+          "away": "Motherwell",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09942173422238197,
+          "expected_goals": {
+            "home": 2.046681604607715,
+            "away": 1.045281068371723,
+            "total": 3.091962672979438
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.955604+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
+          "engine": "ZEUS X",
+          "league": "ned.1",
+          "home": "AZ Alkmaar",
+          "away": "NEC Nijmegen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:45:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08226718250382262,
+          "expected_goals": {
+            "home": 1.741935483860228,
+            "away": 2.1290322580609358,
+            "total": 3.870967741921164
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.964483+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
+          "engine": "ZEUS X",
+          "league": "fra.1",
+          "home": "Stade Rennais",
+          "away": "AS Monaco",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10644178102734779,
+          "expected_goals": {
+            "home": 1.7073170731629854,
+            "away": 1.4146341463372374,
+            "total": 3.1219512195002226
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.966818+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|ajax amsterdam|sc cambuur",
+          "engine": "ZEUS X",
+          "league": "ned.1",
+          "home": "Ajax Amsterdam",
+          "away": "SC Cambuur",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:00:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08226718250382262,
+          "expected_goals": {
+            "home": 1.741935483860228,
+            "away": 2.1290322580609358,
+            "total": 3.870967741921164
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.989522+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|lyon|marseille",
+          "engine": "ZEUS X",
+          "league": "fra.1",
+          "home": "Lyon",
+          "away": "Marseille",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10644178102734779,
+          "expected_goals": {
+            "home": 1.7073170731629854,
+            "away": 1.4146341463372374,
+            "total": 3.1219512195002226
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.991668+00:00",
           "model_version": "1.0.0"
         }
       ],
-      "score_results": [],
+      "score_results": [
+        {
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10679698480815598,
+          "expected_goals": {
+            "home": 1.8501067775409152,
+            "away": 1.0639593127826565,
+            "total": 2.914066090323572
+          },
+          "actual_score": [
+            3,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.226774+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09373253822597176,
+          "expected_goals": {
+            "home": 1.9314745905243653,
+            "away": 1.4987514272694693,
+            "total": 3.4302260177938346
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.224711+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0925231914326235,
+          "expected_goals": {
+            "home": 2.072994189357526,
+            "away": 1.429391393113165,
+            "total": 3.502385582470691
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.183855+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09832418939436799,
+          "expected_goals": {
+            "home": 2.226816850578128,
+            "away": 1.0369829528081485,
+            "total": 3.2637998033862763
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.181745+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0917653036967036,
+          "expected_goals": {
+            "home": 2.0844191294409438,
+            "away": 1.4548114361002176,
+            "total": 3.5392305655411613
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.179725+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09270835599925581,
+          "expected_goals": {
+            "home": 2.5471616634337315,
+            "away": 1.131425504571155,
+            "total": 3.6785871680048867
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.186075+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11702749424989327,
+          "expected_goals": {
+            "home": 1.6390094642551836,
+            "away": 1.0295779181790186,
+            "total": 2.668587382434202
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.160661+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.105906753302878,
+          "expected_goals": {
+            "home": 1.8722893933080222,
+            "away": 1.0117780253434254,
+            "total": 2.8840674186514477
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 4,
+          "locked_at": "2026-12-09T11:19:41.162317+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.12618518254320396,
+          "expected_goals": {
+            "home": 2.284417609526356,
+            "away": 0.744662190932707,
+            "total": 3.029079800459063
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.158633+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "ZEUS X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09885855763065333,
+          "expected_goals": {
+            "home": 2.0239889474749218,
+            "away": 1.123667534087177,
+            "total": 3.1476564815620987
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.154482+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.11872867837821417,
+          "expected_goals": {
+            "home": 1.6384596029216312,
+            "away": 0.9862113336993056,
+            "total": 2.624670936620937
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.119766+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ZEUS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0974237258875657,
+          "expected_goals": {
+            "home": 2.1049350835624514,
+            "away": 1.2088036389266066,
+            "total": 3.3137387224890578
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.121434+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "performance": {
-        "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "predictions": 1040,
+        "completed": 12,
+        "pending": 1028,
+        "correct": 1,
+        "wrong": 11,
+        "accuracy": 8.33,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.5,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.75
       },
       "all_time_performance": {
-        "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "predictions": 1040,
+        "completed": 12,
+        "pending": 1028,
+        "correct": 1,
+        "wrong": 11,
+        "accuracy": 8.33,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.5,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.75
       },
       "league_performance": {
         "eng.1": {
@@ -164,29 +657,29 @@
         },
         "ger.1": {
           "predictions": 204,
-          "completed": 0,
-          "pending": 204,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 198,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.1667,
+          "away_goal_mae": 1.1667,
+          "total_goal_mae": 1.6667
         },
         "ger.2": {
           "predictions": 184,
-          "completed": 0,
-          "pending": 184,
+          "completed": 6,
+          "pending": 178,
           "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "wrong": 6,
+          "accuracy": 0.0,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.8333,
+          "away_goal_mae": 1.0,
+          "total_goal_mae": 1.8333
         },
         "ger.3": {
           "predictions": 220,
@@ -228,9 +721,9 @@
           "total_goal_mae": null
         },
         "ned.1": {
-          "predictions": 8,
+          "predictions": 13,
           "completed": 0,
-          "pending": 8,
+          "pending": 13,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -254,9 +747,9 @@
           "total_goal_mae": null
         },
         "sco.1": {
-          "predictions": 4,
+          "predictions": 9,
           "completed": 0,
-          "pending": 4,
+          "pending": 9,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -269,58 +762,358 @@
       }
     },
     "ATHENA X": {
-      "daily_scores": [
+      "daily_scores": [],
+      "score_results": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
           "engine": "ATHENA X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
           "predicted_score": [
             1,
             1
           ],
-          "score_probability": 0.12562656436408107,
+          "score_probability": 0.10415067670430056,
           "expected_goals": {
-            "home": 1.4367816091900192,
-            "away": 1.0114942528686115,
-            "total": 2.4482758620586305
+            "home": 1.8778926602052686,
+            "away": 1.1779487813859821,
+            "total": 3.0558414415912507
           },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.763610+00:00",
+          "actual_score": [
+            3,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.227044+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08302101563346763,
+          "expected_goals": {
+            "home": 1.9707589710557594,
+            "away": 1.7637811501841092,
+            "total": 3.734540121239869
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.225016+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09045992656360491,
+          "expected_goals": {
+            "home": 2.15193663618479,
+            "away": 1.4877982437940116,
+            "total": 3.6397348799788016
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.180026+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09622523112835614,
+          "expected_goals": {
+            "home": 2.3711076004649083,
+            "away": 1.0863088005086767,
+            "total": 3.4574164009735853
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.186395+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09093844473296928,
+          "expected_goals": {
+            "home": 2.004525327206679,
+            "away": 1.4884494256507073,
+            "total": 3.4929747528573865
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.184426+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.09888643517550273,
+          "expected_goals": {
+            "home": 2.4205491811124165,
+            "away": 0.9680757425903833,
+            "total": 3.3886249237027997
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.182018+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09937229051290625,
+          "expected_goals": {
+            "home": 2.042337590634535,
+            "away": 1.0574059772655116,
+            "total": 3.0997435679000462
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.162590+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.13236363519774752,
+          "expected_goals": {
+            "home": 2.6810607496990055,
+            "away": 0.6204194382508715,
+            "total": 3.301480187949877
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.158877+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12077882068024155,
+          "expected_goals": {
+            "home": 1.6389645533296318,
+            "away": 0.9688944535311939,
+            "total": 2.6078590068608256
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.160921+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "ATHENA X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10674248344524168,
+          "expected_goals": {
+            "home": 1.8379192718538586,
+            "away": 1.132315693572576,
+            "total": 2.9702349654264344
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.154771+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09006198742624259,
+          "expected_goals": {
+            "home": 2.2197159638568316,
+            "away": 1.483673641634346,
+            "total": 3.7033896054911777
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.121731+00:00",
+          "model_version": "1.1.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "ATHENA X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.13260051276877552,
+          "expected_goals": {
+            "home": 1.5069129197809004,
+            "away": 0.9235645485713332,
+            "total": 2.4304774683522337
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.120011+00:00",
           "model_version": "1.1.0"
         }
       ],
-      "score_results": [],
       "performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
+        "completed": 12,
+        "pending": 1018,
         "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "wrong": 12,
+        "accuracy": 0.0,
+        "total_goals_correct": 1,
+        "total_goals_accuracy": 8.33,
+        "home_goal_mae": 1.3333,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.9167
       },
       "all_time_performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
+        "completed": 12,
+        "pending": 1018,
         "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "wrong": 12,
+        "accuracy": 0.0,
+        "total_goals_correct": 1,
+        "total_goals_accuracy": 8.33,
+        "home_goal_mae": 1.3333,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.9167
       },
       "league_performance": {
         "eng.1": {
@@ -429,29 +1222,29 @@
         },
         "ger.1": {
           "predictions": 204,
-          "completed": 0,
-          "pending": 204,
+          "completed": 6,
+          "pending": 198,
           "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
+          "wrong": 6,
+          "accuracy": 0.0,
           "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "total_goals_accuracy": 0.0,
+          "home_goal_mae": 1.0,
+          "away_goal_mae": 1.3333,
+          "total_goal_mae": 2.0
         },
         "ger.2": {
           "predictions": 184,
-          "completed": 0,
-          "pending": 184,
+          "completed": 6,
+          "pending": 178,
           "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "wrong": 6,
+          "accuracy": 0.0,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.6667,
+          "away_goal_mae": 0.8333,
+          "total_goal_mae": 1.8333
         },
         "ger.3": {
           "predictions": 220,
@@ -534,58 +1327,358 @@
       }
     },
     "APOLLO X": {
-      "daily_scores": [
+      "daily_scores": [],
+      "score_results": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
           "engine": "APOLLO X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
           "predicted_score": [
             1,
             1
           ],
-          "score_probability": 0.1256265643640286,
+          "score_probability": 0.10330989233963299,
           "expected_goals": {
-            "home": 1.436781609192346,
-            "away": 1.0114942528714115,
-            "total": 2.4482758620637575
+            "home": 1.8477363977102443,
+            "away": 1.222817514182658,
+            "total": 3.0705539118929024
           },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.763865+00:00",
+          "actual_score": [
+            3,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.227316+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0847725509777182,
+          "expected_goals": {
+            "home": 2.0529870846373353,
+            "away": 1.629172073782642,
+            "total": 3.682159158419977
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.225320+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08961928223283987,
+          "expected_goals": {
+            "home": 2.0604319368461903,
+            "away": 1.5291470076759333,
+            "total": 3.5895789445221236
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.180365+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.08843115714749777,
+          "expected_goals": {
+            "home": 2.2406024764563384,
+            "away": 1.1646634177676,
+            "total": 3.4052658942239384
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 4,
+          "locked_at": "2026-12-09T11:19:41.186674+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0890951878950637,
+          "expected_goals": {
+            "home": 2.2465169526164783,
+            "away": 1.1266397480611237,
+            "total": 3.373156700677602
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.182326+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0927681965557043,
+          "expected_goals": {
+            "home": 2.1635248569730634,
+            "away": 1.401054762750561,
+            "total": 3.5645796197236246
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.184712+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.10174278819462232,
+          "expected_goals": {
+            "home": 1.9168965207931365,
+            "away": 1.137547404588345,
+            "total": 3.0544439253814817
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 5,
+          "locked_at": "2026-12-09T11:19:41.162856+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11457650468224072,
+          "expected_goals": {
+            "home": 1.6878156988614295,
+            "away": 1.0217244236273917,
+            "total": 2.7095401224888214
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.161171+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.11852758258162356,
+          "expected_goals": {
+            "home": 2.1981610311832105,
+            "away": 0.7982683435292989,
+            "total": 2.9964293747125095
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.159146+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "APOLLO X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.09696781685460625,
+          "expected_goals": {
+            "home": 1.9319594406675549,
+            "away": 1.2064162952904371,
+            "total": 3.1383757359579922
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.155046+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09410426608730278,
+          "expected_goals": {
+            "home": 1.9900111340539102,
+            "away": 1.3927897414022863,
+            "total": 3.3828008754561965
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.122026+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "APOLLO X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.1192625007717108,
+          "expected_goals": {
+            "home": 1.5990435475400997,
+            "away": 1.0236358704191186,
+            "total": 2.622679417959218
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.120245+00:00",
           "model_version": "1.0.0"
         }
       ],
-      "score_results": [],
       "performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 3,
+        "total_goals_accuracy": 25.0,
+        "home_goal_mae": 1.25,
+        "away_goal_mae": 1.3333,
+        "total_goal_mae": 2.0833
       },
       "all_time_performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 3,
+        "total_goals_accuracy": 25.0,
+        "home_goal_mae": 1.25,
+        "away_goal_mae": 1.3333,
+        "total_goal_mae": 2.0833
       },
       "league_performance": {
         "eng.1": {
@@ -694,29 +1787,29 @@
         },
         "ger.1": {
           "predictions": 204,
-          "completed": 0,
-          "pending": 204,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 198,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 0.8333,
+          "away_goal_mae": 1.5,
+          "total_goal_mae": 2.3333
         },
         "ger.2": {
           "predictions": 184,
-          "completed": 0,
-          "pending": 184,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 178,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 2,
+          "total_goals_accuracy": 33.33,
+          "home_goal_mae": 1.6667,
+          "away_goal_mae": 1.1667,
+          "total_goal_mae": 1.8333
         },
         "ger.3": {
           "predictions": 220,
@@ -799,58 +1892,358 @@
       }
     },
     "ODIN X": {
-      "daily_scores": [
+      "daily_scores": [],
+      "score_results": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
           "engine": "ODIN X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
           "predicted_score": [
             1,
+            1
+          ],
+          "score_probability": 0.1052191720315009,
+          "expected_goals": {
+            "home": 1.751671852087623,
+            "away": 1.3144870006760847,
+            "total": 3.066158852763708
+          },
+          "actual_score": [
+            3,
             0
           ],
-          "score_probability": 0.12750782143038053,
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.227654+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08258747690239193,
           "expected_goals": {
-            "home": 1.436781609185011,
-            "away": 1.0114942528619966,
-            "total": 2.4482758620470078
+            "home": 1.9379238393163285,
+            "away": 1.7969365011565326,
+            "total": 3.734860340472861
           },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.764100+00:00",
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.225663+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09354534852165924,
+          "expected_goals": {
+            "home": 2.2222222222193526,
+            "away": 1.1444052172123012,
+            "total": 3.366627439431654
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.182725+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08499146029008825,
+          "expected_goals": {
+            "home": 2.0318205529427957,
+            "away": 1.609143073923211,
+            "total": 3.640963626866007
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 4,
+          "locked_at": "2026-12-09T11:19:41.180658+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09271656618842637,
+          "expected_goals": {
+            "home": 2.139898989889827,
+            "away": 1.2624885215768462,
+            "total": 3.4023875114666735
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.187169+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.088009876610651,
+          "expected_goals": {
+            "home": 1.935353535339184,
+            "away": 1.6397612488420026,
+            "total": 3.5751147841811868
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.185018+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10244157085577327,
+          "expected_goals": {
+            "home": 1.8646425633806685,
+            "away": 1.1973321889547057,
+            "total": 3.061974752335374
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 4,
+          "locked_at": "2026-12-09T11:19:41.163298+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1158841173127949,
+          "expected_goals": {
+            "home": 1.58394135222943,
+            "away": 1.098221110413294,
+            "total": 2.682162462642724
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.161431+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.12217473400979909,
+          "expected_goals": {
+            "home": 2.2312481579569945,
+            "away": 0.7808723843129167,
+            "total": 3.012120542269911
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.159465+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "ODIN X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10221612985651633,
+          "expected_goals": {
+            "home": 1.8252477829875862,
+            "away": 1.2945890833175222,
+            "total": 3.1198368663051084
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.155556+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08996956838471516,
+          "expected_goals": {
+            "home": 1.9817973750863183,
+            "away": 1.515323820760471,
+            "total": 3.4971211958467894
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.122319+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "ODIN X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11965673128586746,
+          "expected_goals": {
+            "home": 1.4880735257283484,
+            "away": 1.0759932768275977,
+            "total": 2.564066802555946
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.120532+00:00",
           "model_version": "1.0.0"
         }
       ],
-      "score_results": [],
       "performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 3,
+        "total_goals_accuracy": 25.0,
+        "home_goal_mae": 1.5,
+        "away_goal_mae": 1.0,
+        "total_goal_mae": 1.8333
       },
       "all_time_performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 3,
+        "total_goals_accuracy": 25.0,
+        "home_goal_mae": 1.5,
+        "away_goal_mae": 1.0,
+        "total_goal_mae": 1.8333
       },
       "league_performance": {
         "eng.1": {
@@ -959,29 +2352,29 @@
         },
         "ger.1": {
           "predictions": 204,
-          "completed": 0,
-          "pending": 204,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 198,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.3333,
+          "away_goal_mae": 1.1667,
+          "total_goal_mae": 2.1667
         },
         "ger.2": {
           "predictions": 184,
-          "completed": 0,
-          "pending": 184,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 178,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 2,
+          "total_goals_accuracy": 33.33,
+          "home_goal_mae": 1.6667,
+          "away_goal_mae": 0.8333,
+          "total_goal_mae": 1.5
         },
         "ger.3": {
           "predictions": 220,
@@ -1064,58 +2457,358 @@
       }
     },
     "HADES X": {
-      "daily_scores": [
+      "daily_scores": [],
+      "score_results": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
           "engine": "HADES X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.11548090708645649,
+          "expected_goals": {
+            "home": 1.6056423821831947,
+            "away": 1.062601585849924,
+            "total": 2.668243968033119
+          },
+          "actual_score": [
+            3,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.227965+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
           "predicted_score": [
             1,
             1
           ],
-          "score_probability": 0.12562656436408107,
+          "score_probability": 0.09859174509833314,
           "expected_goals": {
-            "home": 1.4367816091900192,
-            "away": 1.0114942528686115,
-            "total": 2.4482758620586305
+            "home": 1.835905852375638,
+            "away": 1.456904705911903,
+            "total": 3.292810558287541
           },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.764471+00:00",
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.226016+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08834673498948531,
+          "expected_goals": {
+            "home": 2.107694541919972,
+            "away": 1.564222891441804,
+            "total": 3.671917433361776
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.181026+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0947856225231007,
+          "expected_goals": {
+            "home": 2.0731733173557285,
+            "away": 1.34254494045957,
+            "total": 3.4157182578152985
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.185385+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08741832514202616,
+          "expected_goals": {
+            "home": 2.3543039493861597,
+            "away": 1.2237653546142868,
+            "total": 3.5780693040004463
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.187527+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09160083411365053,
+          "expected_goals": {
+            "home": 2.2809082092072566,
+            "away": 1.1438871392369663,
+            "total": 3.424795348444223
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.183064+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12632571622375666,
+          "expected_goals": {
+            "home": 2.0708536833146836,
+            "away": 0.7520363230995032,
+            "total": 2.8228900064141866
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.159758+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.10833443923559904,
+          "expected_goals": {
+            "home": 1.8369144926786114,
+            "away": 1.0900835235168642,
+            "total": 2.9269980161954754
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 5,
+          "locked_at": "2026-12-09T11:19:41.163596+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10895969631940469,
+          "expected_goals": {
+            "home": 1.8015597055145407,
+            "away": 1.0905797078372,
+            "total": 2.8921394133517406
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.161720+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "HADES X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08908794356875652,
+          "expected_goals": {
+            "home": 2.1259374780405573,
+            "away": 1.3275463046942106,
+            "total": 3.453483782734768
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.155880+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09785486132860821,
+          "expected_goals": {
+            "home": 1.932306847344141,
+            "away": 1.352403063564187,
+            "total": 3.2847099109083278
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.122649+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "HADES X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11353379557717581,
+          "expected_goals": {
+            "home": 1.7055899735928024,
+            "away": 1.0918421076703873,
+            "total": 2.7974320812631897
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.120827+00:00",
           "model_version": "1.0.0"
         }
       ],
-      "score_results": [],
       "performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.3333,
+        "away_goal_mae": 1.0,
+        "total_goal_mae": 1.8333
       },
       "all_time_performance": {
         "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "completed": 12,
+        "pending": 1018,
+        "correct": 2,
+        "wrong": 10,
+        "accuracy": 16.67,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.3333,
+        "away_goal_mae": 1.0,
+        "total_goal_mae": 1.8333
       },
       "league_performance": {
         "eng.1": {
@@ -1224,29 +2917,29 @@
         },
         "ger.1": {
           "predictions": 204,
-          "completed": 0,
-          "pending": 204,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 198,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.1667,
+          "away_goal_mae": 1.1667,
+          "total_goal_mae": 1.6667
         },
         "ger.2": {
           "predictions": 184,
-          "completed": 0,
-          "pending": 184,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "completed": 6,
+          "pending": 178,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.5,
+          "away_goal_mae": 0.8333,
+          "total_goal_mae": 2.0
         },
         "ger.3": {
           "predictions": 220,
@@ -1331,62 +3024,1515 @@
     "CHAOS X": {
       "daily_scores": [
         {
-          "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
+          "match_id": "ger 2|2026-12-13|spvgg greuther furth|vfl wolfsburg",
           "engine": "CHAOS X",
-          "league": "eng.3",
-          "home": "Leicester City",
-          "away": "Sheffield Wednesday",
-          "date": "2026-12-10",
-          "kickoff": "2026-12-10T20:00:00+00:00",
+          "league": "ger.2",
+          "home": "SpVgg Greuther Fürth",
+          "away": "VfL Wolfsburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T12:30:00+00:00",
           "predicted_score": [
             1,
-            0
+            1
           ],
-          "score_probability": 0.12486075610129349,
+          "score_probability": 0.11324647265441894,
           "expected_goals": {
-            "home": 1.4367816091894827,
-            "away": 1.0114942528678486,
-            "total": 2.448275862057331
+            "home": 1.4069161102081011,
+            "away": 1.3560735408136184,
+            "total": 2.7629896510217193
           },
           "actual_score": null,
           "result": "BEKLIYOR",
           "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.764737+00:00",
+          "locked_at": "2026-12-09T11:19:41.232475+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-13|vfl bochum|1 fc heidenheim 1846",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "VfL Bochum",
+          "away": "1. FC Heidenheim 1846",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T12:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11179752994825118,
+          "expected_goals": {
+            "home": 1.690900265439501,
+            "away": 1.1571853796336693,
+            "total": 2.84808564507317
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.230146+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 3|2026-12-13|sg sonnenhof grossaspach|alemannia aachen",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "SG Sonnenhof Großaspach",
+          "away": "Alemannia Aachen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T12:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11718337428144712,
+          "expected_goals": {
+            "home": 1.2887337091121696,
+            "away": 1.4894481198848153,
+            "total": 2.778181828996985
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.236101+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-13|vfl osnabruck|fc st pauli",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "VfL Osnabrück",
+          "away": "FC St. Pauli",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T12:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12008774331863228,
+          "expected_goals": {
+            "home": 1.489530874668563,
+            "away": 1.189551169847444,
+            "total": 2.679082044516007
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.234347+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-13|vfl osnabruck|st pauli",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "VfL Osnabruck",
+          "away": "St. Pauli",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T12:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11863846570667289,
+          "expected_goals": {
+            "home": 1.4545773766487191,
+            "away": 1.2561202171233392,
+            "total": 2.7106975937720583
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.929074+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 1|2026-12-13|atletico madrid|valencia",
+          "engine": "CHAOS X",
+          "league": "esp.1",
+          "home": "Atlético Madrid",
+          "away": "Valencia",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09913556720391344,
+          "expected_goals": {
+            "home": 1.8330840678370035,
+            "away": 1.4351360840413083,
+            "total": 3.268220151878312
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.930969+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 2|2026-12-13|eibar|sporting gijon",
+          "engine": "CHAOS X",
+          "league": "esp.2",
+          "home": "Eibar",
+          "away": "Sporting Gijón",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1128376377657506,
+          "expected_goals": {
+            "home": 1.6084357847545128,
+            "away": 1.310576773615741,
+            "total": 2.9190125583702535
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.932743+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
+          "engine": "CHAOS X",
+          "league": "ned.1",
+          "home": "Willem II",
+          "away": "ADO Den Haag",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0865805439811613,
+          "expected_goals": {
+            "home": 1.880618672740816,
+            "away": 1.7537102801380295,
+            "total": 3.6343289528788456
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.936980+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
+          "engine": "CHAOS X",
+          "league": "ned.1",
+          "home": "FC Groningen",
+          "away": "Feyenoord Rotterdam",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08181894231734042,
+          "expected_goals": {
+            "home": 1.6092563388827228,
+            "away": 2.5031175089940527,
+            "total": 4.112373847876776
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.934978+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 1|2026-12-13|brighton hove albion|everton",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Brighton & Hove Albion",
+          "away": "Everton",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10500655240459626,
+          "expected_goals": {
+            "home": 1.6888888888816775,
+            "away": 1.4444444444378253,
+            "total": 3.133333333319503
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.940600+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 2|2026-12-13|sudtirol|hellas verona",
+          "engine": "CHAOS X",
+          "league": "ita.2",
+          "home": "Sudtirol",
+          "away": "Hellas Verona",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1156158791073423,
+          "expected_goals": {
+            "home": 1.5901060070637674,
+            "away": 1.1802120141300747,
+            "total": 2.770318021193842
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.951821+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 1|2026-12-13|sunderland|nottingham forest",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Sunderland",
+          "away": "Nottingham Forest",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10523254758003454,
+          "expected_goals": {
+            "home": 1.6842422947681919,
+            "away": 1.4436664028802118,
+            "total": 3.1279086976484036
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.942677+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 2|2026-12-13|cremonese|carrarese",
+          "engine": "CHAOS X",
+          "league": "ita.2",
+          "home": "Cremonese",
+          "away": "Carrarese",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1156158791073423,
+          "expected_goals": {
+            "home": 1.5901060070637674,
+            "away": 1.1802120141300747,
+            "total": 2.770318021193842
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.950065+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 2|2026-12-13|virtus entella|arezzo",
+          "engine": "CHAOS X",
+          "league": "ita.2",
+          "home": "Virtus Entella",
+          "away": "Arezzo",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12328070870128885,
+          "expected_goals": {
+            "home": 1.410649368922775,
+            "away": 1.1897890659423271,
+            "total": 2.600438434865102
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.953408+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 1|2026-12-13|internazionale|torino",
+          "engine": "CHAOS X",
+          "league": "ita.1",
+          "home": "Internazionale",
+          "away": "Torino",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11390677203817563,
+          "expected_goals": {
+            "home": 1.4799999999904168,
+            "away": 1.4199999999938993,
+            "total": 2.899999999984316
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.948115+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 2|2026-12-13|lincoln city|norwich city",
+          "engine": "CHAOS X",
+          "league": "eng.2",
+          "home": "Lincoln City",
+          "away": "Norwich City",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10343929085278274,
+          "expected_goals": {
+            "home": 1.7727272727136063,
+            "away": 1.3749999999961,
+            "total": 3.147727272709706
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.944528+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|lorient|lille",
+          "engine": "CHAOS X",
+          "league": "fra.1",
+          "home": "Lorient",
+          "away": "Lille",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10564352156364003,
+          "expected_goals": {
+            "home": 1.6988592066676516,
+            "away": 1.4102403947465612,
+            "total": 3.1090996014142127
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.946366+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 1|2026-12-13|arsenal|afc bournemouth",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Arsenal",
+          "away": "AFC Bournemouth",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10485982938132928,
+          "expected_goals": {
+            "home": 1.7177835029853454,
+            "away": 1.4210316602949697,
+            "total": 3.138815163280315
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.938791+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|mainz|sc freiburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Mainz",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10476339215153448,
+          "expected_goals": {
+            "home": 1.734836855051682,
+            "away": 1.3905656907346184,
+            "total": 3.1254025457863004
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.955211+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FSV Mainz 05",
+          "away": "SC Freiburg",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0994734364157777,
+          "expected_goals": {
+            "home": 1.6777112971695254,
+            "away": 1.6303402098673625,
+            "total": 3.308051507036888
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.238009+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "sco 1|2026-12-13|heart of midlothian|motherwell",
+          "engine": "CHAOS X",
+          "league": "sco.1",
+          "home": "Heart of Midlothian",
+          "away": "Motherwell",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09771004427171907,
+          "expected_goals": {
+            "home": 2.0547687987136833,
+            "away": 1.042031064449918,
+            "total": 3.0967998631636013
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.956923+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 2|2026-12-13|granada|girona",
+          "engine": "CHAOS X",
+          "league": "esp.2",
+          "home": "Granada",
+          "away": "Girona",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11501407611795292,
+          "expected_goals": {
+            "home": 1.5565217391273607,
+            "away": 1.2782608695542865,
+            "total": 2.834782608681647
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.960661+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 1|2026-12-13|deportivo|athletic club",
+          "engine": "CHAOS X",
+          "league": "esp.1",
+          "home": "Deportivo",
+          "away": "Athletic Club",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10717589975945016,
+          "expected_goals": {
+            "home": 1.691580374887943,
+            "away": 1.3766216579101196,
+            "total": 3.0682020327980624
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.958923+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "por 1|2026-12-13|moreirense|fc famalicao",
+          "engine": "CHAOS X",
+          "league": "por.1",
+          "home": "Moreirense",
+          "away": "FC Famalicao",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11399580044110179,
+          "expected_goals": {
+            "home": 1.3071891081202298,
+            "away": 1.5792001498417803,
+            "total": 2.8863892579620103
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.964154+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 3|2026-12-13|fc ingolstadt 04|fortuna koln",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "FC Ingolstadt 04",
+          "away": "Fortuna Köln",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10620410369954728,
+          "expected_goals": {
+            "home": 1.6849067318736126,
+            "away": 1.4326743901422618,
+            "total": 3.1175811220158742
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.264175+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "por 1|2026-12-13|casa pia|c d nacional",
+          "engine": "CHAOS X",
+          "league": "por.1",
+          "home": "Casa Pia",
+          "away": "C.D. Nacional",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11275279957973147,
+          "expected_goals": {
+            "home": 1.4137931034437514,
+            "away": 1.5172413792988806,
+            "total": 2.931034482742632
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.962446+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
+          "engine": "CHAOS X",
+          "league": "ned.1",
+          "home": "AZ Alkmaar",
+          "away": "NEC Nijmegen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:45:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08071416603861895,
+          "expected_goals": {
+            "home": 1.7506544713685444,
+            "away": 2.1044552015159113,
+            "total": 3.8551096728844554
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.966357+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 2|2026-12-13|us avellino|empoli",
+          "engine": "CHAOS X",
+          "league": "ita.2",
+          "home": "US Avellino",
+          "away": "Empoli",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1152008220324742,
+          "expected_goals": {
+            "home": 1.5253989335172298,
+            "away": 1.3500182516783399,
+            "total": 2.8754171851955697
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.969971+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
+          "engine": "CHAOS X",
+          "league": "fra.1",
+          "home": "Stade Rennais",
+          "away": "AS Monaco",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1051367711314028,
+          "expected_goals": {
+            "home": 1.7073170731625364,
+            "away": 1.4146341463363208,
+            "total": 3.1219512194988575
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.968253+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 1|2026-12-13|coventry city|aston villa",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Coventry City",
+          "away": "Aston Villa",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10500655240459626,
+          "expected_goals": {
+            "home": 1.6888888888816775,
+            "away": 1.4444444444378253,
+            "total": 3.133333333319503
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.971771+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|fc bayern munchen",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "FC Bayern München",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10303655918409294,
+          "expected_goals": {
+            "home": 1.5785966305498362,
+            "away": 1.6182057039888855,
+            "total": 3.196802334538722
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.266173+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|tsg hoffenheim|bayern munich",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "Bayern Munich",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09361295585627132,
+          "expected_goals": {
+            "home": 1.9121693184751094,
+            "away": 1.515778774683988,
+            "total": 3.427948093159097
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.973878+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 1|2026-12-13|parma|fiorentina",
+          "engine": "CHAOS X",
+          "league": "ita.1",
+          "home": "Parma",
+          "away": "Fiorentina",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11409163010333452,
+          "expected_goals": {
+            "home": 1.47602750933943,
+            "away": 1.4189061257566344,
+            "total": 2.8949336350960646
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.975635+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 1|2026-12-13|real sociedad|getafe",
+          "engine": "CHAOS X",
+          "league": "esp.1",
+          "home": "Real Sociedad",
+          "away": "Getafe",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09956766836565036,
+          "expected_goals": {
+            "home": 1.8344047457583865,
+            "away": 1.4179187098373511,
+            "total": 3.2523234555957377
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.977538+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 2|2026-12-13|cordoba|castellon",
+          "engine": "CHAOS X",
+          "league": "esp.2",
+          "home": "Córdoba",
+          "away": "Castellón",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11501407611795292,
+          "expected_goals": {
+            "home": 1.5565217391273607,
+            "away": 1.2782608695542865,
+            "total": 2.834782608681647
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.979380+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 2|2026-12-13|mallorca|burgos",
+          "engine": "CHAOS X",
+          "league": "esp.2",
+          "home": "Mallorca",
+          "away": "Burgos",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11501407611795292,
+          "expected_goals": {
+            "home": 1.5565217391273607,
+            "away": 1.2782608695542865,
+            "total": 2.834782608681647
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.981350+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "por 1|2026-12-13|vitoria de guimaraes|alverca",
+          "engine": "CHAOS X",
+          "league": "por.1",
+          "home": "Vitória de Guimaraes",
+          "away": "Alverca",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11275279957973147,
+          "expected_goals": {
+            "home": 1.4137931034437514,
+            "away": 1.5172413792988806,
+            "total": 2.931034482742632
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.983111+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 2|2026-12-13|modena|catanzaro",
+          "engine": "CHAOS X",
+          "league": "ita.2",
+          "home": "Modena",
+          "away": "Catanzaro",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1156158791073423,
+          "expected_goals": {
+            "home": 1.5901060070637674,
+            "away": 1.1802120141300747,
+            "total": 2.770318021193842
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.987290+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 3|2026-12-13|hansa rostock|sc verl",
+          "engine": "CHAOS X",
+          "league": "ger.3",
+          "home": "Hansa Rostock",
+          "away": "SC Verl",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10961393687009843,
+          "expected_goals": {
+            "home": 1.7503154695693741,
+            "away": 1.173834536812526,
+            "total": 2.9241500063819004
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.269968+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|werder bremen|bayer leverkusen",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Werder Bremen",
+          "away": "Bayer Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09110560898440478,
+          "expected_goals": {
+            "home": 2.0790084740939507,
+            "away": 1.3464183502812712,
+            "total": 3.425426824375222
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.985247+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SV Werder Bremen",
+          "away": "Bayer 04 Leverkusen",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08746620298500118,
+          "expected_goals": {
+            "home": 2.274068148870716,
+            "away": 1.5309078310129123,
+            "total": 3.8049759798836282
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T11:19:41.268238+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ned 1|2026-12-13|ajax amsterdam|sc cambuur",
+          "engine": "CHAOS X",
+          "league": "ned.1",
+          "home": "Ajax Amsterdam",
+          "away": "SC Cambuur",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:00:00+00:00",
+          "predicted_score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08095740981959715,
+          "expected_goals": {
+            "home": 1.7419354838598442,
+            "away": 2.129032258059139,
+            "total": 3.8709677419189834
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.991213+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "eng 1|2026-12-13|crystal palace|manchester united",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Crystal Palace",
+          "away": "Manchester United",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10516908501961449,
+          "expected_goals": {
+            "home": 1.6851332528938179,
+            "away": 1.4444320700194138,
+            "total": 3.1295653229132316
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.989136+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ita 1|2026-12-13|napoli|ac milan",
+          "engine": "CHAOS X",
+          "league": "ita.1",
+          "home": "Napoli",
+          "away": "AC Milan",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11452154280029639,
+          "expected_goals": {
+            "home": 1.407828986394681,
+            "away": 1.4880179265984932,
+            "total": 2.895846912993174
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.995012+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "fra 1|2026-12-13|lyon|marseille",
+          "engine": "CHAOS X",
+          "league": "fra.1",
+          "home": "Lyon",
+          "away": "Marseille",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10482583739387856,
+          "expected_goals": {
+            "home": 1.7130834123251644,
+            "away": 1.416413901957468,
+            "total": 3.1294973142826326
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.993088+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 1|2026-12-13|real madrid|osasuna",
+          "engine": "CHAOS X",
+          "league": "esp.1",
+          "home": "Real Madrid",
+          "away": "Osasuna",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09870026847897795,
+          "expected_goals": {
+            "home": 1.8464234284421464,
+            "away": 1.4292050857404397,
+            "total": 3.275628514182586
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.996869+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "esp 2|2026-12-13|real valladolid|tenerife",
+          "engine": "CHAOS X",
+          "league": "esp.2",
+          "home": "Real Valladolid",
+          "away": "Tenerife",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11499773623826463,
+          "expected_goals": {
+            "home": 1.6059031508041295,
+            "away": 1.222638517165815,
+            "total": 2.8285416679699447
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:31.998598+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "por 1|2026-12-13|fc porto|estrela",
+          "engine": "CHAOS X",
+          "league": "por.1",
+          "home": "FC Porto",
+          "away": "Estrela",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11040798264977617,
+          "expected_goals": {
+            "home": 1.6936242870899663,
+            "away": 1.2310103587462269,
+            "total": 2.924634645836193
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-09T20:45:32.000259+00:00",
           "model_version": "1.0.0"
         }
       ],
-      "score_results": [],
+      "score_results": [
+        {
+          "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "Dynamo Dresden",
+          "away": "Energie Cottbus",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10664617230527194,
+          "expected_goals": {
+            "home": 1.7866100139454493,
+            "away": 1.1683628389754612,
+            "total": 2.9549728529209105
+          },
+          "actual_score": [
+            3,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.228287+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Mönchengladbach",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.08854106536757654,
+          "expected_goals": {
+            "home": 1.9458100675818855,
+            "away": 1.6291091716609312,
+            "total": 3.5749192392428166
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.226384+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "1. FC Köln",
+          "away": "RB Leipzig",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09087819907143865,
+          "expected_goals": {
+            "home": 2.0499142452464363,
+            "away": 1.4602403541632012,
+            "total": 3.5101545994096375
+          },
+          "actual_score": [
+            4,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.185707+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "SV 07 Elversberg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09103290485052232,
+          "expected_goals": {
+            "home": 2.330614935926193,
+            "away": 1.173730319807713,
+            "total": 3.504345255733906
+          },
+          "actual_score": [
+            1,
+            4
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.187888+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Borussia Dortmund",
+          "away": "FC Augsburg",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0889137337643893,
+          "expected_goals": {
+            "home": 2.0872605594669382,
+            "away": 1.5290245305870356,
+            "total": 3.6162850900539736
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.181356+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "1. FC Union Berlin",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T14:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09365902381792938,
+          "expected_goals": {
+            "home": 2.2794026831467264,
+            "away": 1.0839981599817845,
+            "total": 3.363400843128511
+          },
+          "actual_score": [
+            2,
+            1
+          ],
+          "result": "DOGRU",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.183409+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "Holstein Kiel",
+          "away": "Hannover 96",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.1146939484051571,
+          "expected_goals": {
+            "home": 1.6702581548380433,
+            "away": 1.0417995227176196,
+            "total": 2.712057677555663
+          },
+          "actual_score": [
+            4,
+            0
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.162008+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "Hertha BSC",
+          "away": "SV Darmstadt 98",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.12491176875350103,
+          "expected_goals": {
+            "home": 2.29314824633605,
+            "away": 0.7392517360250594,
+            "total": 3.0323999823611096
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 0,
+          "locked_at": "2026-12-09T11:19:41.160039+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "Eintracht Braunschweig",
+          "away": "Karlsruher SC",
+          "date": "2026-12-12",
+          "kickoff": "2026-12-12T12:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10077810061337553,
+          "expected_goals": {
+            "home": 1.9066161121589946,
+            "away": 1.0988294239337704,
+            "total": 3.0054455360927648
+          },
+          "actual_score": [
+            4,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 4,
+          "locked_at": "2026-12-09T11:19:41.163965+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09839365139230331,
+          "expected_goals": {
+            "home": 1.9490105842048957,
+            "away": 1.2169069821923846,
+            "total": 3.1659175663972805
+          },
+          "actual_score": [
+            1,
+            3
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 2,
+          "locked_at": "2026-12-09T11:19:41.156250+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "1. FC Magdeburg",
+          "away": "1. FC Nürnberg",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09258644008181145,
+          "expected_goals": {
+            "home": 2.0457532807807306,
+            "away": 1.3905987812575795,
+            "total": 3.43635206203831
+          },
+          "actual_score": [
+            1,
+            1
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 1,
+          "locked_at": "2026-12-09T11:19:41.123197+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "engine": "CHAOS X",
+          "league": "ger.2",
+          "home": "DSC Arminia Bielefeld",
+          "away": "1. FC Kaiserslautern",
+          "date": "2026-12-11",
+          "kickoff": "2026-12-11T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.11808684069411905,
+          "expected_goals": {
+            "home": 1.5876159139127564,
+            "away": 1.0202494274375484,
+            "total": 2.607865341350305
+          },
+          "actual_score": [
+            2,
+            2
+          ],
+          "result": "YANLIS",
+          "total_goal_error": 3,
+          "locked_at": "2026-12-09T11:19:41.121096+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "performance": {
-        "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "predictions": 1111,
+        "completed": 12,
+        "pending": 1099,
+        "correct": 1,
+        "wrong": 11,
+        "accuracy": 8.33,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.4167,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.8333
       },
       "all_time_performance": {
-        "predictions": 1030,
-        "completed": 0,
-        "pending": 1030,
-        "correct": 0,
-        "wrong": 0,
-        "accuracy": null,
-        "total_goals_correct": 0,
-        "total_goals_accuracy": null,
-        "home_goal_mae": null,
-        "away_goal_mae": null,
-        "total_goal_mae": null
+        "predictions": 1111,
+        "completed": 12,
+        "pending": 1099,
+        "correct": 1,
+        "wrong": 11,
+        "accuracy": 8.33,
+        "total_goals_correct": 2,
+        "total_goals_accuracy": 16.67,
+        "home_goal_mae": 1.4167,
+        "away_goal_mae": 1.0833,
+        "total_goal_mae": 1.8333
       },
       "league_performance": {
         "eng.1": {
-          "predictions": 250,
+          "predictions": 255,
           "completed": 0,
-          "pending": 250,
+          "pending": 255,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1397,9 +4543,9 @@
           "total_goal_mae": null
         },
         "eng.2": {
-          "predictions": 64,
+          "predictions": 76,
           "completed": 0,
-          "pending": 64,
+          "pending": 76,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1410,9 +4556,9 @@
           "total_goal_mae": null
         },
         "eng.3": {
-          "predictions": 15,
+          "predictions": 27,
           "completed": 0,
-          "pending": 15,
+          "pending": 27,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1423,9 +4569,9 @@
           "total_goal_mae": null
         },
         "eng.4": {
-          "predictions": 13,
+          "predictions": 24,
           "completed": 0,
-          "pending": 13,
+          "pending": 24,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1436,9 +4582,9 @@
           "total_goal_mae": null
         },
         "esp.1": {
-          "predictions": 10,
+          "predictions": 14,
           "completed": 0,
-          "pending": 10,
+          "pending": 14,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1449,9 +4595,9 @@
           "total_goal_mae": null
         },
         "esp.2": {
-          "predictions": 11,
+          "predictions": 16,
           "completed": 0,
-          "pending": 11,
+          "pending": 16,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1488,30 +4634,30 @@
           "total_goal_mae": null
         },
         "ger.1": {
-          "predictions": 204,
-          "completed": 0,
-          "pending": 204,
-          "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "predictions": 208,
+          "completed": 6,
+          "pending": 202,
+          "correct": 1,
+          "wrong": 5,
+          "accuracy": 16.67,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.0,
+          "away_goal_mae": 1.1667,
+          "total_goal_mae": 1.8333
         },
         "ger.2": {
-          "predictions": 184,
-          "completed": 0,
-          "pending": 184,
+          "predictions": 186,
+          "completed": 6,
+          "pending": 180,
           "correct": 0,
-          "wrong": 0,
-          "accuracy": null,
-          "total_goals_correct": 0,
-          "total_goals_accuracy": null,
-          "home_goal_mae": null,
-          "away_goal_mae": null,
-          "total_goal_mae": null
+          "wrong": 6,
+          "accuracy": 0.0,
+          "total_goals_correct": 1,
+          "total_goals_accuracy": 16.67,
+          "home_goal_mae": 1.8333,
+          "away_goal_mae": 1.0,
+          "total_goal_mae": 1.8333
         },
         "ger.3": {
           "predictions": 220,
@@ -1527,9 +4673,9 @@
           "total_goal_mae": null
         },
         "ita.1": {
-          "predictions": 10,
+          "predictions": 16,
           "completed": 0,
-          "pending": 10,
+          "pending": 16,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1540,9 +4686,9 @@
           "total_goal_mae": null
         },
         "ita.2": {
-          "predictions": 10,
+          "predictions": 18,
           "completed": 0,
-          "pending": 10,
+          "pending": 18,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1553,9 +4699,9 @@
           "total_goal_mae": null
         },
         "ned.1": {
-          "predictions": 8,
+          "predictions": 13,
           "completed": 0,
-          "pending": 8,
+          "pending": 13,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1566,9 +4712,9 @@
           "total_goal_mae": null
         },
         "por.1": {
-          "predictions": 9,
+          "predictions": 11,
           "completed": 0,
-          "pending": 9,
+          "pending": 11,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1579,9 +4725,9 @@
           "total_goal_mae": null
         },
         "sco.1": {
-          "predictions": 4,
+          "predictions": 9,
           "completed": 0,
-          "pending": 4,
+          "pending": 9,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,

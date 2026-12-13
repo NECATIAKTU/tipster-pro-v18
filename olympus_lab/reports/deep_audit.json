@@ -1,17 +1,17 @@
 {
   "center": "DERIN VERI DENETIM MERKEZI",
   "version": "1.0.0",
-  "generated_at": "2026-12-10T00:04:14.937923+00:00",
+  "generated_at": "2026-12-13T12:19:00.388740+00:00",
   "status": "PARTIAL_COVERAGE",
   "source_statuses": {
-    "AVAILABLE": 1026
+    "AVAILABLE": 976
   },
-  "source_match_count": 13055,
+  "source_match_count": 13061,
   "global": {
-    "matches": 1026,
-    "xg_available": 111,
-    "xg_used": 111,
-    "xg_missing": 915,
+    "matches": 976,
+    "xg_available": 105,
+    "xg_used": 105,
+    "xg_missing": 871,
     "xg_stale": 0,
     "xg_low_sample": 8,
     "deep_fields": {
@@ -20,10 +20,10 @@
       "striker": 0,
       "motivation": 0
     },
-    "xg_coverage": 10.82,
-    "xg_usage_rate": 10.82,
-    "average_effective_weight": 0.1342,
-    "average_data_age_days": 38.55,
+    "xg_coverage": 10.76,
+    "xg_usage_rate": 10.76,
+    "average_effective_weight": 0.127408,
+    "average_data_age_days": 41.68,
     "average_sample": 9.14,
     "deep_field_coverage": {
       "goalkeeper": 0.0,
@@ -34,49 +34,49 @@
   },
   "engines": {
     "ZEUS X": {
-      "predictions": 1026,
+      "predictions": 976,
       "xg_used": 0,
-      "xg_not_used": 1026,
+      "xg_not_used": 976,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "ATHENA X": {
-      "predictions": 1026,
-      "xg_used": 111,
-      "xg_not_used": 915,
-      "usage_rate": 10.82,
-      "average_effective_weight": 0.1342,
+      "predictions": 976,
+      "xg_used": 105,
+      "xg_not_used": 871,
+      "usage_rate": 10.76,
+      "average_effective_weight": 0.127408,
       "xg_connected": true
     },
     "APOLLO X": {
-      "predictions": 1026,
+      "predictions": 976,
       "xg_used": 0,
-      "xg_not_used": 1026,
+      "xg_not_used": 976,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "ODIN X": {
-      "predictions": 1026,
+      "predictions": 976,
       "xg_used": 0,
-      "xg_not_used": 1026,
+      "xg_not_used": 976,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "HADES X": {
-      "predictions": 1026,
+      "predictions": 976,
       "xg_used": 0,
-      "xg_not_used": 1026,
+      "xg_not_used": 976,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "CHAOS X": {
-      "predictions": 1026,
+      "predictions": 976,
       "xg_used": 0,
-      "xg_not_used": 1026,
+      "xg_not_used": 976,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
@@ -84,10 +84,10 @@
   },
   "leagues": {
     "eng.1": {
-      "matches": 250,
-      "xg_available": 4,
-      "xg_used": 4,
-      "xg_missing": 246,
+      "matches": 241,
+      "xg_available": 3,
+      "xg_used": 3,
+      "xg_missing": 238,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -96,11 +96,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 1.6,
-      "xg_usage_rate": 1.6,
-      "average_effective_weight": 0.141147,
-      "average_data_age_days": 38.25,
-      "average_sample": 10,
+      "xg_coverage": 1.24,
+      "xg_usage_rate": 1.24,
+      "average_effective_weight": 0.119381,
+      "average_data_age_days": 43,
+      "average_sample": 8.33,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -109,10 +109,10 @@
       }
     },
     "eng.2": {
-      "matches": 60,
-      "xg_available": 0,
-      "xg_used": 0,
-      "xg_missing": 60,
+      "matches": 49,
+      "xg_available": 2,
+      "xg_used": 2,
+      "xg_missing": 47,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -121,11 +121,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 0.0,
-      "xg_usage_rate": 0.0,
-      "average_effective_weight": null,
-      "average_data_age_days": null,
-      "average_sample": null,
+      "xg_coverage": 4.08,
+      "xg_usage_rate": 4.08,
+      "average_effective_weight": 0.130234,
+      "average_data_age_days": 43,
+      "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -159,10 +159,10 @@
       }
     },
     "eng.4": {
-      "matches": 13,
+      "matches": 12,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 13,
+      "xg_missing": 12,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -184,9 +184,9 @@
       }
     },
     "esp.1": {
-      "matches": 10,
-      "xg_available": 9,
-      "xg_used": 9,
+      "matches": 9,
+      "xg_available": 8,
+      "xg_used": 8,
       "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
@@ -196,11 +196,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 90.0,
-      "xg_usage_rate": 90.0,
-      "average_effective_weight": 0.134807,
-      "average_data_age_days": 38.67,
-      "average_sample": 9.11,
+      "xg_coverage": 88.89,
+      "xg_usage_rate": 88.89,
+      "average_effective_weight": 0.126038,
+      "average_data_age_days": 43.75,
+      "average_sample": 9.5,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -234,10 +234,10 @@
       }
     },
     "fra.1": {
-      "matches": 9,
-      "xg_available": 4,
-      "xg_used": 4,
-      "xg_missing": 5,
+      "matches": 3,
+      "xg_available": 2,
+      "xg_used": 2,
+      "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -246,10 +246,10 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 44.44,
-      "xg_usage_rate": 44.44,
-      "average_effective_weight": 0.141681,
-      "average_data_age_days": 38,
+      "xg_coverage": 66.67,
+      "xg_usage_rate": 66.67,
+      "average_effective_weight": 0.133536,
+      "average_data_age_days": 41.5,
       "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -259,10 +259,10 @@
       }
     },
     "fra.2": {
-      "matches": 9,
+      "matches": 1,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 9,
+      "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -284,10 +284,10 @@
       }
     },
     "ger.1": {
-      "matches": 204,
-      "xg_available": 76,
-      "xg_used": 76,
-      "xg_missing": 128,
+      "matches": 199,
+      "xg_available": 72,
+      "xg_used": 72,
+      "xg_missing": 127,
       "xg_stale": 0,
       "xg_low_sample": 8,
       "deep_fields": {
@@ -296,11 +296,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 37.25,
-      "xg_usage_rate": 37.25,
-      "average_effective_weight": 0.132911,
-      "average_data_age_days": 38.47,
-      "average_sample": 8.97,
+      "xg_coverage": 36.18,
+      "xg_usage_rate": 36.18,
+      "average_effective_weight": 0.126087,
+      "average_data_age_days": 41.67,
+      "average_sample": 8.99,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -309,10 +309,10 @@
       }
     },
     "ger.2": {
-      "matches": 184,
+      "matches": 177,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 184,
+      "xg_missing": 177,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -334,10 +334,10 @@
       }
     },
     "ger.3": {
-      "matches": 220,
+      "matches": 213,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 220,
+      "xg_missing": 213,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -359,10 +359,10 @@
       }
     },
     "ita.1": {
-      "matches": 10,
+      "matches": 11,
       "xg_available": 9,
       "xg_used": 9,
-      "xg_missing": 1,
+      "xg_missing": 2,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -371,10 +371,10 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 90.0,
-      "xg_usage_rate": 90.0,
-      "average_effective_weight": 0.140619,
-      "average_data_age_days": 38.44,
+      "xg_coverage": 81.82,
+      "xg_usage_rate": 81.82,
+      "average_effective_weight": 0.137347,
+      "average_data_age_days": 39.89,
       "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -384,10 +384,10 @@
       }
     },
     "ita.2": {
-      "matches": 10,
+      "matches": 13,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 10,
+      "xg_missing": 13,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -409,9 +409,9 @@
       }
     },
     "ned.1": {
-      "matches": 8,
-      "xg_available": 5,
-      "xg_used": 5,
+      "matches": 9,
+      "xg_available": 6,
+      "xg_used": 6,
       "xg_missing": 3,
       "xg_stale": 0,
       "xg_low_sample": 0,
@@ -421,11 +421,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 62.5,
-      "xg_usage_rate": 62.5,
-      "average_effective_weight": 0.136997,
-      "average_data_age_days": 38,
-      "average_sample": 9.2,
+      "xg_coverage": 66.67,
+      "xg_usage_rate": 66.67,
+      "average_effective_weight": 0.126731,
+      "average_data_age_days": 41.33,
+      "average_sample": 8.67,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -434,10 +434,10 @@
       }
     },
     "por.1": {
-      "matches": 9,
-      "xg_available": 4,
-      "xg_used": 4,
-      "xg_missing": 5,
+      "matches": 7,
+      "xg_available": 3,
+      "xg_used": 3,
+      "xg_missing": 4,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -446,11 +446,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 44.44,
-      "xg_usage_rate": 44.44,
-      "average_effective_weight": 0.124963,
-      "average_data_age_days": 41.5,
-      "average_sample": 8.75,
+      "xg_coverage": 42.86,
+      "xg_usage_rate": 42.86,
+      "average_effective_weight": 0.136336,
+      "average_data_age_days": 40.33,
+      "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -459,10 +459,10 @@
       }
     },
     "sco.1": {
-      "matches": 4,
+      "matches": 6,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 4,
+      "xg_missing": 6,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -485,266 +485,16 @@
     }
   },
   "missing_reasons": {
-    "UNAVAILABLE": 915
+    "UNAVAILABLE": 871
   },
   "used_matches": [
-    {
-      "match_id": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
-      "league": "ger.1",
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "effective_weight": 0.15131031167920103,
-      "age_days": 34,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ita 1|2026-12-11|udinese|frosinone",
-      "league": "ita.1",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "esp 1|2026-12-11|elche|sevilla",
-      "league": "esp.1",
-      "home": "Elche",
-      "away": "Sevilla",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "esp 1|2026-12-12|levante|alaves",
-      "league": "esp.1",
-      "home": "Levante",
-      "away": "Alavés",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ita 1|2026-12-12|cagliari|venezia",
-      "league": "ita.1",
-      "home": "Cagliari",
-      "away": "Venezia",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|borussia dortmund|fc augsburg",
-      "league": "ger.1",
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|1 fc koln|rb leipzig",
-      "league": "ger.1",
-      "home": "1. FC Köln",
-      "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|sc paderborn 07|sv elversberg",
-      "league": "ger.1",
-      "home": "SC Paderborn 07",
-      "away": "SV Elversberg",
-      "effective_weight": 0.11538996207609734,
-      "age_days": 33,
-      "sample": 5,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|fulham|brentford",
-      "league": "eng.1",
-      "home": "Fulham",
-      "away": "Brentford",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "esp 1|2026-12-12|villarreal|rayo vallecano",
-      "league": "esp.1",
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "effective_weight": 0.15643899186934182,
-      "age_days": 32,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "por 1|2026-12-12|estoril|santa clara",
-      "league": "por.1",
-      "home": "Estoril",
-      "away": "Santa Clara",
-      "effective_weight": 0.12388240542957639,
-      "age_days": 46,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ita 1|2026-12-12|lecce|sassuolo",
-      "league": "ita.1",
-      "home": "Lecce",
-      "away": "Sassuolo",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|borussia monchengladbach|eintracht frankfurt",
-      "league": "ger.1",
-      "home": "Borussia Mönchengladbach",
-      "away": "Eintracht Frankfurt",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|manchester city|chelsea",
-      "league": "eng.1",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "esp 1|2026-12-12|malaga|barcelona",
-      "league": "esp.1",
-      "home": "Málaga",
-      "away": "Barcelona",
-      "effective_weight": 0.12587995862846982,
-      "age_days": 33,
-      "sample": 6,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ned 1|2026-12-12|heerenveen|go ahead eagles",
-      "league": "ned.1",
-      "home": "Heerenveen",
-      "away": "Go Ahead Eagles",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "por 1|2026-12-12|maritimo|rio ave",
-      "league": "por.1",
-      "home": "Maritimo",
-      "away": "Rio Ave",
-      "effective_weight": 0.10440915535220321,
-      "age_days": 39,
-      "sample": 5,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "fra 1|2026-12-12|angers|strasbourg",
-      "league": "fra.1",
-      "home": "Angers",
-      "away": "Strasbourg",
-      "effective_weight": 0.15131031167920103,
-      "age_days": 34,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "fra 1|2026-12-12|nice|lens",
-      "league": "fra.1",
-      "home": "Nice",
-      "away": "Lens",
-      "effective_weight": 0.13464828812583726,
-      "age_days": 41,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ita 1|2026-12-12|como|bologna",
-      "league": "ita.1",
-      "home": "Como",
-      "away": "Bologna",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "esp 1|2026-12-12|real betis|racing santander",
-      "league": "esp.1",
-      "home": "Real Betis",
-      "away": "Racing Santander",
-      "effective_weight": 0.11201828051620188,
-      "age_days": 40,
-      "sample": 6,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ned 1|2026-12-12|pec zwolle|excelsior",
-      "league": "ned.1",
-      "home": "PEC Zwolle",
-      "away": "Excelsior",
-      "effective_weight": 0.12388240542957639,
-      "age_days": 46,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "por 1|2026-12-12|gil vicente|sporting cp",
-      "league": "por.1",
-      "home": "Gil Vicente",
-      "away": "Sporting CP",
-      "effective_weight": 0.13464828812583726,
-      "age_days": 41,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ned 1|2026-12-13|psv eindhoven|telstar",
-      "league": "ned.1",
-      "home": "PSV Eindhoven",
-      "away": "Telstar",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ita 1|2026-12-13|lazio|as roma",
-      "league": "ita.1",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
     {
       "match_id": "esp 1|2026-12-13|atletico madrid|valencia",
       "league": "esp.1",
       "home": "Atlético Madrid",
       "away": "Valencia",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -753,8 +503,8 @@
       "league": "ned.1",
       "home": "Willem II",
       "away": "ADO Den Haag",
-      "effective_weight": 0.11390089674785804,
-      "age_days": 39,
+      "effective_weight": 0.10834588446358025,
+      "age_days": 42,
       "sample": 6,
       "source": "XG_V2_PILOT"
     },
@@ -763,8 +513,8 @@
       "league": "eng.1",
       "home": "Sunderland",
       "away": "Nottingham Forest",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -773,8 +523,8 @@
       "league": "fra.1",
       "home": "Lorient",
       "away": "Lille",
-      "effective_weight": 0.14155185348320373,
-      "age_days": 38,
+      "effective_weight": 0.13464828812583726,
+      "age_days": 41,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -783,8 +533,8 @@
       "league": "ned.1",
       "home": "AZ Alkmaar",
       "away": "NEC Nijmegen",
-      "effective_weight": 0.15643899186934182,
-      "age_days": 32,
+      "effective_weight": 0.1488093722053459,
+      "age_days": 35,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -793,8 +543,8 @@
       "league": "ita.1",
       "home": "Parma",
       "away": "Fiorentina",
-      "effective_weight": 0.14155185348320373,
-      "age_days": 38,
+      "effective_weight": 0.13464828812583726,
+      "age_days": 41,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -803,8 +553,8 @@
       "league": "esp.1",
       "home": "Real Sociedad",
       "away": "Getafe",
-      "effective_weight": 0.15643899186934182,
-      "age_days": 32,
+      "effective_weight": 0.1488093722053459,
+      "age_days": 35,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -813,8 +563,8 @@
       "league": "ger.1",
       "home": "Werder Bremen",
       "away": "Bayer Leverkusen",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -823,8 +573,8 @@
       "league": "eng.1",
       "home": "Crystal Palace",
       "away": "Manchester United",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -833,8 +583,8 @@
       "league": "fra.1",
       "home": "Lyon",
       "away": "Marseille",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -843,8 +593,8 @@
       "league": "ita.1",
       "home": "Napoli",
       "away": "AC Milan",
-      "effective_weight": 0.15643899186934182,
-      "age_days": 32,
+      "effective_weight": 0.1488093722053459,
+      "age_days": 35,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -853,8 +603,8 @@
       "league": "esp.1",
       "home": "Real Madrid",
       "away": "Osasuna",
-      "effective_weight": 0.11024069433792781,
-      "age_days": 53,
+      "effective_weight": 0.1048641922316262,
+      "age_days": 56,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -863,8 +613,8 @@
       "league": "por.1",
       "home": "FC Porto",
       "away": "Estrela",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -873,8 +623,8 @@
       "league": "ita.1",
       "home": "Atalanta",
       "away": "Genoa",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -883,8 +633,8 @@
       "league": "ita.1",
       "home": "Juventus",
       "away": "Monza",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -893,8 +643,48 @@
       "league": "esp.1",
       "home": "Espanyol",
       "away": "Celta Vigo",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-18|frosinone|lazio",
+      "league": "ita.1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ned 1|2026-12-18|telstar|willem ii",
+      "league": "ned.1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "esp 1|2026-12-19|sevilla|racing santander",
+      "league": "esp.1",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "effective_weight": 0.11776158057242457,
+      "age_days": 37,
+      "sample": 6,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-19|sassuolo|parma",
+      "league": "ita.1",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "effective_weight": 0.13464828812583726,
+      "age_days": 41,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -903,9 +693,79 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ger 1|2026-12-19|bayer leverkusen|eintracht frankfurt",
+      "league": "ger.1",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "eng 1|2026-12-19|manchester city|hull city",
+      "league": "eng.1",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "effective_weight": 0.09767549413323742,
+      "age_days": 43,
+      "sample": 5,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|burnley|stoke city",
+      "league": "eng.2",
+      "home": "Burnley",
+      "away": "Stoke City",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|middlesbrough|portsmouth",
+      "league": "eng.2",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "esp 1|2026-12-19|valencia|espanyol",
+      "league": "esp.1",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "effective_weight": 0.1280814136239465,
+      "age_days": 44,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ned 1|2026-12-19|excelsior|az alkmaar",
+      "league": "ned.1",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-19|ac milan|como",
+      "league": "ita.1",
+      "home": "AC Milan",
+      "away": "Como",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
       "source": "XG_V2_PILOT"
     },
     {
@@ -913,8 +773,88 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "esp 1|2026-12-19|osasuna|villarreal",
+      "league": "esp.1",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "effective_weight": 0.11589285560188752,
+      "age_days": 50,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ned 1|2026-12-19|fortuna sittard|sparta rotterdam",
+      "league": "ned.1",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "por 1|2026-12-19|alverca|gil vicente",
+      "league": "por.1",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-19|as roma|juventus",
+      "league": "ita.1",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "esp 1|2026-12-19|barcelona|real sociedad",
+      "league": "esp.1",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "por 1|2026-12-19|arouca|casa pia",
+      "league": "por.1",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ned 1|2026-12-20|nec nijmegen|ado den haag",
+      "league": "ned.1",
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "effective_weight": 0.09641502754571461,
+      "age_days": 49,
+      "sample": 6,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-20|fiorentina|bologna",
+      "league": "ita.1",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -923,8 +863,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -933,8 +873,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -943,8 +883,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "FC Augsburg",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -953,8 +893,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "FC Schalke 04",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -963,8 +903,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -973,8 +913,8 @@
       "league": "ger.1",
       "home": "SC Paderborn 07",
       "away": "RB Leipzig",
-      "effective_weight": 0.1026834238065184,
-      "age_days": 40,
+      "effective_weight": 0.09767549413323742,
+      "age_days": 43,
       "sample": 5,
       "source": "XG_V2_PILOT"
     },
@@ -983,8 +923,8 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -993,8 +933,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "Borussia Mönchengladbach",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1003,8 +943,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1013,8 +953,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "Hamburger SV",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1023,8 +963,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1033,8 +973,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "FC Augsburg",
-      "effective_weight": 0.15131031167920103,
-      "age_days": 34,
+      "effective_weight": 0.14393082069963,
+      "age_days": 37,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1043,8 +983,8 @@
       "league": "ger.1",
       "home": "SC Paderborn 07",
       "away": "1. FC Köln",
-      "effective_weight": 0.10440915535220321,
-      "age_days": 39,
+      "effective_weight": 0.09931706075828191,
+      "age_days": 42,
       "sample": 5,
       "source": "XG_V2_PILOT"
     },
@@ -1053,8 +993,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1063,8 +1003,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "FC Augsburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1073,8 +1013,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1083,8 +1023,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1093,8 +1033,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "Eintracht Frankfurt",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1103,8 +1043,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1113,8 +1053,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1123,8 +1063,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1133,8 +1073,8 @@
       "league": "ger.1",
       "home": "SC Paderborn 07",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.1026834238065184,
-      "age_days": 40,
+      "effective_weight": 0.09767549413323742,
+      "age_days": 43,
       "sample": 5,
       "source": "XG_V2_PILOT"
     },
@@ -1143,8 +1083,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1153,8 +1093,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "Eintracht Frankfurt",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1163,8 +1103,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "Hamburger SV",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1173,8 +1113,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1183,8 +1123,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1193,8 +1133,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "1. FC Köln",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1203,8 +1143,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1213,8 +1153,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "Hamburger SV",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1223,8 +1163,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "Eintracht Frankfurt",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1233,8 +1173,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1243,8 +1183,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1253,8 +1193,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1263,8 +1203,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "1. FC Köln",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1273,8 +1213,8 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "FC Schalke 04",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1283,8 +1223,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "FC Augsburg",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1293,8 +1233,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "Eintracht Frankfurt",
-      "effective_weight": 0.15131031167920103,
-      "age_days": 34,
+      "effective_weight": 0.14393082069963,
+      "age_days": 37,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1303,8 +1243,8 @@
       "league": "ger.1",
       "home": "SC Paderborn 07",
       "away": "Borussia Mönchengladbach",
-      "effective_weight": 0.11348273375940077,
-      "age_days": 34,
+      "effective_weight": 0.10794811552472253,
+      "age_days": 37,
       "sample": 5,
       "source": "XG_V2_PILOT"
     },
@@ -1313,8 +1253,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1323,8 +1263,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1333,8 +1273,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "Hamburger SV",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1343,8 +1283,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "Borussia Mönchengladbach",
-      "effective_weight": 0.15131031167920103,
-      "age_days": 34,
+      "effective_weight": 0.14393082069963,
+      "age_days": 37,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1353,8 +1293,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "FC Schalke 04",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1363,8 +1303,8 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1373,8 +1313,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1383,8 +1323,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1393,8 +1333,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "FC Schalke 04",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1403,8 +1343,8 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "FC Augsburg",
-      "effective_weight": 0.1538532827681298,
-      "age_days": 33,
+      "effective_weight": 0.1463497696250737,
+      "age_days": 36,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1413,8 +1353,8 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "1. FC Köln",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1423,8 +1363,8 @@
       "league": "ger.1",
       "home": "Eintracht Frankfurt",
       "away": "Borussia Mönchengladbach",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1433,8 +1373,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1443,8 +1383,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "Hamburger SV",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1453,8 +1393,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1463,8 +1403,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1473,8 +1413,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "FC Schalke 04",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1483,8 +1423,8 @@
       "league": "ger.1",
       "home": "SC Paderborn 07",
       "away": "FC Augsburg",
-      "effective_weight": 0.11538996207609734,
-      "age_days": 33,
+      "effective_weight": 0.10976232721880529,
+      "age_days": 36,
       "sample": 5,
       "source": "XG_V2_PILOT"
     },
@@ -1493,8 +1433,8 @@
       "league": "ger.1",
       "home": "RB Leipzig",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     },
@@ -1503,8 +1443,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "1. FC Köln",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1513,8 +1453,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "VfB Stuttgart",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1523,8 +1463,8 @@
       "league": "ger.1",
       "home": "FC Schalke 04",
       "away": "Eintracht Frankfurt",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1533,8 +1473,8 @@
       "league": "ger.1",
       "home": "Borussia Dortmund",
       "away": "1. FC Köln",
-      "effective_weight": 0.13921220713627094,
-      "age_days": 39,
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1543,8 +1483,8 @@
       "league": "ger.1",
       "home": "VfB Stuttgart",
       "away": "RB Leipzig",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1553,8 +1493,8 @@
       "league": "ger.1",
       "home": "Borussia Mönchengladbach",
       "away": "FC Augsburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1563,8 +1503,8 @@
       "league": "ger.1",
       "home": "Hamburger SV",
       "away": "SC Freiburg",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1573,8 +1513,8 @@
       "league": "ger.1",
       "home": "SC Freiburg",
       "away": "Borussia Dortmund",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1583,8 +1523,8 @@
       "league": "ger.1",
       "home": "FC Augsburg",
       "away": "Hamburger SV",
-      "effective_weight": 0.13691123174202455,
-      "age_days": 40,
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1593,755 +1533,13 @@
       "league": "ger.1",
       "home": "1. FC Köln",
       "away": "SC Paderborn 07",
-      "effective_weight": 0.09127415449468303,
-      "age_days": 40,
+      "effective_weight": 0.08682266145176659,
+      "age_days": 43,
       "sample": 4,
       "source": "XG_V2_PILOT"
     }
   ],
   "unavailable_matches": [
-    {
-      "match_id": "eng 3|2026-12-10|leicester city|sheffield wednesday",
-      "league": "eng.3",
-      "home": "Leicester City",
-      "away": "Sheffield Wednesday",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
-      "league": "ger.2",
-      "home": "DSC Arminia Bielefeld",
-      "away": "1. FC Kaiserslautern",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-11|1 fc magdeburg|1 fc nurnberg",
-      "league": "ger.2",
-      "home": "1. FC Magdeburg",
-      "away": "1. FC Nürnberg",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-11|arminia bielefeld|kaiserslautern",
-      "league": "ger.2",
-      "home": "Arminia Bielefeld",
-      "away": "Kaiserslautern",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-11|viktoria koln|fortuna dusseldorf",
-      "league": "ger.3",
-      "home": "Viktoria Köln",
-      "away": "Fortuna Düsseldorf",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-11|as nancy lorraine|clermont foot",
-      "league": "fra.2",
-      "home": "AS Nancy Lorraine",
-      "away": "Clermont Foot",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-11|boulogne|rodez aveyron",
-      "league": "fra.2",
-      "home": "Boulogne",
-      "away": "Rodez Aveyron",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-11|guingamp|dijon fco",
-      "league": "fra.2",
-      "home": "Guingamp",
-      "away": "Dijon FCO",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-11|nantes|annecy",
-      "league": "fra.2",
-      "home": "Nantes",
-      "away": "Annecy",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-11|stade laval|dunkerque",
-      "league": "fra.2",
-      "home": "Stade Laval",
-      "away": "Dunkerque",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "esp 2|2026-12-11|almeria|albacete",
-      "league": "esp.2",
-      "home": "Almería",
-      "away": "Albacete",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 1|2026-12-11|hamburg sv|schalke 04",
-      "league": "ger.1",
-      "home": "Hamburg SV",
-      "away": "Schalke 04",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 1|2026-12-11|aj auxerre|toulouse",
-      "league": "fra.1",
-      "home": "AJ Auxerre",
-      "away": "Toulouse",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
-      "league": "eng.2",
-      "home": "Bolton Wanderers FC",
-      "away": "Wrexham AFC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-11|bolton wanderers|wrexham",
-      "league": "eng.2",
-      "home": "Bolton Wanderers",
-      "away": "Wrexham",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "por 1|2026-12-11|academico de viseu|arouca",
-      "league": "por.1",
-      "home": "Académico de Viseu",
-      "away": "Arouca",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|hertha bsc|sv darmstadt 98",
-      "league": "ger.2",
-      "home": "Hertha BSC",
-      "away": "SV Darmstadt 98",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|holstein kiel|hannover 96",
-      "league": "ger.2",
-      "home": "Holstein Kiel",
-      "away": "Hannover 96",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|eintracht braunschweig|karlsruher sc",
-      "league": "ger.2",
-      "home": "Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|hertha berlin|sv darmstadt 98",
-      "league": "ger.2",
-      "home": "Hertha Berlin",
-      "away": "SV Darmstadt 98",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|tsv eintracht braunschweig|karlsruher sc",
-      "league": "ger.2",
-      "home": "TSV Eintracht Braunschweig",
-      "away": "Karlsruher SC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|preston north end fc|middlesbrough fc",
-      "league": "eng.2",
-      "home": "Preston North End FC",
-      "away": "Middlesbrough FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|queens park rangers fc|watford fc",
-      "league": "eng.2",
-      "home": "Queens Park Rangers FC",
-      "away": "Watford FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|stoke city fc|west bromwich albion fc",
-      "league": "eng.2",
-      "home": "Stoke City FC",
-      "away": "West Bromwich Albion FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|preston north end|middlesbrough",
-      "league": "eng.2",
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|queens park rangers|watford",
-      "league": "eng.2",
-      "home": "Queens Park Rangers",
-      "away": "Watford",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|stoke city|west bromwich albion",
-      "league": "eng.2",
-      "home": "Stoke City",
-      "away": "West Bromwich Albion",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|burton albion|reading",
-      "league": "eng.3",
-      "home": "Burton Albion",
-      "away": "Reading",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|stevenage|stockport county",
-      "league": "eng.3",
-      "home": "Stevenage",
-      "away": "Stockport County",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|chesterfield|grimsby town",
-      "league": "eng.4",
-      "home": "Chesterfield",
-      "away": "Grimsby Town",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|tranmere rovers|york city",
-      "league": "eng.4",
-      "home": "Tranmere Rovers",
-      "away": "York City",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|rot weiss essen|msv duisburg",
-      "league": "ger.3",
-      "home": "Rot-Weiss Essen",
-      "away": "MSV Duisburg",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|sv wehen wiesbaden|vfb stuttgart ii",
-      "league": "ger.3",
-      "home": "SV Wehen Wiesbaden",
-      "away": "VfB Stuttgart II",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|sv waldhof mannheim|jahn regensburg",
-      "league": "ger.3",
-      "home": "SV Waldhof Mannheim",
-      "away": "Jahn Regensburg",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|1 fc saarbrucken|wurzburger kickers",
-      "league": "ger.3",
-      "home": "1. FC Saarbrücken",
-      "away": "Würzburger Kickers",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|tsv havelse|tsg 1899 hoffenheim ii",
-      "league": "ger.3",
-      "home": "TSV Havelse",
-      "away": "TSG 1899 Hoffenheim II",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "esp 2|2026-12-12|leganes|ceuta",
-      "league": "esp.2",
-      "home": "Leganés",
-      "away": "Ceuta",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-12|pau|saint etienne",
-      "league": "fra.2",
-      "home": "Pau",
-      "away": "Saint-Étienne",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-12|red star fc 93|grenoble",
-      "league": "fra.2",
-      "home": "Red Star FC 93",
-      "away": "Grenoble",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-12|juve stabia|padova",
-      "league": "ita.2",
-      "home": "Juve Stabia",
-      "away": "Padova",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-12|mantova|benevento",
-      "league": "ita.2",
-      "home": "Mantova",
-      "away": "Benevento",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-12|pisa|ascoli",
-      "league": "ita.2",
-      "home": "Pisa",
-      "away": "Ascoli",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|vfb stuttgart|1 fc union berlin",
-      "league": "ger.1",
-      "home": "VfB Stuttgart",
-      "away": "1. FC Union Berlin",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|sc paderborn 07|sv 07 elversberg",
-      "league": "ger.1",
-      "home": "SC Paderborn 07",
-      "away": "SV 07 Elversberg",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 1|2026-12-12|fc cologne|rb leipzig",
-      "league": "ger.1",
-      "home": "FC Cologne",
-      "away": "RB Leipzig",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|sunderland afc|nottingham forest fc",
-      "league": "eng.1",
-      "home": "Sunderland AFC",
-      "away": "Nottingham Forest FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
-      "league": "eng.1",
-      "home": "Crystal Palace FC",
-      "away": "Manchester United FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|hull city afc|tottenham hotspur fc",
-      "league": "eng.1",
-      "home": "Hull City AFC",
-      "away": "Tottenham Hotspur FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|brighton hove albion fc|everton fc",
-      "league": "eng.1",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Everton FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|ipswich town fc|newcastle united fc",
-      "league": "eng.1",
-      "home": "Ipswich Town FC",
-      "away": "Newcastle United FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|coventry city fc|aston villa fc",
-      "league": "eng.1",
-      "home": "Coventry City FC",
-      "away": "Aston Villa FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|arsenal fc|afc bournemouth",
-      "league": "eng.1",
-      "home": "Arsenal FC",
-      "away": "AFC Bournemouth",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|manchester city fc|chelsea fc",
-      "league": "eng.1",
-      "home": "Manchester City FC",
-      "away": "Chelsea FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|liverpool fc|leeds united fc",
-      "league": "eng.1",
-      "home": "Liverpool FC",
-      "away": "Leeds United FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|fulham fc|brentford fc",
-      "league": "eng.1",
-      "home": "Fulham FC",
-      "away": "Brentford FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|charlton athletic fc|swansea city afc",
-      "league": "eng.2",
-      "home": "Charlton Athletic FC",
-      "away": "Swansea City AFC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|west ham united fc|bristol city fc",
-      "league": "eng.2",
-      "home": "West Ham United FC",
-      "away": "Bristol City FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|lincoln city fc|norwich city fc",
-      "league": "eng.2",
-      "home": "Lincoln City FC",
-      "away": "Norwich City FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|blackburn rovers fc|derby county fc",
-      "league": "eng.2",
-      "home": "Blackburn Rovers FC",
-      "away": "Derby County FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|portsmouth fc|birmingham city fc",
-      "league": "eng.2",
-      "home": "Portsmouth FC",
-      "away": "Birmingham City FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|sheffield united fc|burnley fc",
-      "league": "eng.2",
-      "home": "Sheffield United FC",
-      "away": "Burnley FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
-      "league": "eng.2",
-      "home": "Wolverhampton Wanderers FC",
-      "away": "Millwall FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|cardiff city fc|southampton fc",
-      "league": "eng.2",
-      "home": "Cardiff City FC",
-      "away": "Southampton FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|ipswich town|newcastle united",
-      "league": "eng.1",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-12|liverpool|leeds united",
-      "league": "eng.1",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|blackburn rovers|derby county",
-      "league": "eng.2",
-      "home": "Blackburn Rovers",
-      "away": "Derby County",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|cardiff city|southampton",
-      "league": "eng.2",
-      "home": "Cardiff City",
-      "away": "Southampton",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|charlton athletic|swansea city",
-      "league": "eng.2",
-      "home": "Charlton Athletic",
-      "away": "Swansea City",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|portsmouth|birmingham city",
-      "league": "eng.2",
-      "home": "Portsmouth",
-      "away": "Birmingham City",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|sheffield united|burnley",
-      "league": "eng.2",
-      "home": "Sheffield United",
-      "away": "Burnley",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|west ham united|bristol city",
-      "league": "eng.2",
-      "home": "West Ham United",
-      "away": "Bristol City",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-12|wolverhampton wanderers|millwall",
-      "league": "eng.2",
-      "home": "Wolverhampton Wanderers",
-      "away": "Millwall",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|bradford city|afc wimbledon",
-      "league": "eng.3",
-      "home": "Bradford City",
-      "away": "AFC Wimbledon",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|doncaster rovers|bromley",
-      "league": "eng.3",
-      "home": "Doncaster Rovers",
-      "away": "Bromley",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|huddersfield town|leyton orient",
-      "league": "eng.3",
-      "home": "Huddersfield Town",
-      "away": "Leyton Orient",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|luton town|wigan athletic",
-      "league": "eng.3",
-      "home": "Luton Town",
-      "away": "Wigan Athletic",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|mansfield town|wycombe wanderers",
-      "league": "eng.3",
-      "home": "Mansfield Town",
-      "away": "Wycombe Wanderers",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|milton keynes dons|cambridge united",
-      "league": "eng.3",
-      "home": "Milton Keynes Dons",
-      "away": "Cambridge United",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|notts county|plymouth argyle",
-      "league": "eng.3",
-      "home": "Notts County",
-      "away": "Plymouth Argyle",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|oxford united|blackpool",
-      "league": "eng.3",
-      "home": "Oxford United",
-      "away": "Blackpool",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 3|2026-12-12|peterborough united|barnsley",
-      "league": "eng.3",
-      "home": "Peterborough United",
-      "away": "Barnsley",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|barnet|northampton town",
-      "league": "eng.4",
-      "home": "Barnet",
-      "away": "Northampton Town",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|bristol rovers|accrington stanley",
-      "league": "eng.4",
-      "home": "Bristol Rovers",
-      "away": "Accrington Stanley",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|cheltenham town|crewe alexandra",
-      "league": "eng.4",
-      "home": "Cheltenham Town",
-      "away": "Crewe Alexandra",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|crawley town|newport county",
-      "league": "eng.4",
-      "home": "Crawley Town",
-      "away": "Newport County",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|exeter city|rochdale",
-      "league": "eng.4",
-      "home": "Exeter City",
-      "away": "Rochdale",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|fleetwood town|swindon town",
-      "league": "eng.4",
-      "home": "Fleetwood Town",
-      "away": "Swindon Town",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|oldham athletic|gillingham",
-      "league": "eng.4",
-      "home": "Oldham Athletic",
-      "away": "Gillingham",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|rotherham united|walsall",
-      "league": "eng.4",
-      "home": "Rotherham United",
-      "away": "Walsall",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|salford city|colchester united",
-      "league": "eng.4",
-      "home": "Salford City",
-      "away": "Colchester United",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 4|2026-12-12|shrewsbury town|port vale",
-      "league": "eng.4",
-      "home": "Shrewsbury Town",
-      "away": "Port Vale",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "sco 1|2026-12-12|dundee united|st mirren",
-      "league": "sco.1",
-      "home": "Dundee United",
-      "away": "St Mirren",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "sco 1|2026-12-12|falkirk|aberdeen",
-      "league": "sco.1",
-      "home": "Falkirk",
-      "away": "Aberdeen",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "sco 1|2026-12-12|kilmarnock|dundee",
-      "league": "sco.1",
-      "home": "Kilmarnock",
-      "away": "Dundee",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "esp 2|2026-12-12|cadiz|cd sabadell",
-      "league": "esp.2",
-      "home": "Cádiz",
-      "away": "CD Sabadell",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 3|2026-12-12|preussen munster|sv meppen",
-      "league": "ger.3",
-      "home": "Preußen Münster",
-      "away": "SV Meppen",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ned 1|2026-12-12|fc utrecht|fortuna sittard",
-      "league": "ned.1",
-      "home": "FC Utrecht",
-      "away": "Fortuna Sittard",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 1|2026-12-12|paris saint germain|paris fc",
-      "league": "fra.1",
-      "home": "Paris Saint-Germain",
-      "away": "Paris FC",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-12|cesena|palermo",
-      "league": "ita.2",
-      "home": "Cesena",
-      "away": "Palermo",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "esp 2|2026-12-12|real oviedo|real sociedad ii",
-      "league": "esp.2",
-      "home": "Real Oviedo",
-      "away": "Real Sociedad II",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-12|sampdoria|vicenza",
-      "league": "ita.2",
-      "home": "Sampdoria",
-      "away": "Vicenza",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 2|2026-12-12|metz|stade de reims",
-      "league": "fra.2",
-      "home": "Metz",
-      "away": "Stade de Reims",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
-      "league": "ger.2",
-      "home": "Dynamo Dresden",
-      "away": "Energie Cottbus",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 1|2026-12-12|brest|troyes",
-      "league": "fra.1",
-      "home": "Brest",
-      "away": "Troyes",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "fra 1|2026-12-12|le havre ac|le mans",
-      "league": "fra.1",
-      "home": "Le Havre AC",
-      "away": "Le Mans",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "esp 2|2026-12-12|las palmas|rc celta fortuna",
-      "league": "esp.2",
-      "home": "Las Palmas",
-      "away": "RC Celta Fortuna",
-      "reason": "UNAVAILABLE"
-    },
     {
       "match_id": "ger 2|2026-12-13|vfl bochum|1 fc heidenheim 1846",
       "league": "ger.2",
@@ -2644,6 +1842,13 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "eng 4|2026-12-17|crewe alexandra|salford city",
+      "league": "eng.4",
+      "home": "Crewe Alexandra",
+      "away": "Salford City",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "ger 2|2026-12-18|1 fc nurnberg|vfl osnabruck",
       "league": "ger.2",
       "home": "1. FC Nürnberg",
@@ -2672,10 +1877,45 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "ger 1|2026-12-18|bayern munich|werder bremen",
+      "league": "ger.1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-18|hellas verona|cremonese",
+      "league": "ita.2",
+      "home": "Hellas Verona",
+      "away": "Cremonese",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-18|cambridge united|stevenage",
+      "league": "eng.3",
+      "home": "Cambridge United",
+      "away": "Stevenage",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 1|2026-12-18|lecce|internazionale",
+      "league": "ita.1",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "eng 2|2026-12-18|west bromwich albion fc|sheffield united fc",
       "league": "eng.2",
       "home": "West Bromwich Albion FC",
       "away": "Sheffield United FC",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-18|west bromwich albion|sheffield united",
+      "league": "eng.2",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
       "reason": "UNAVAILABLE"
     },
     {
@@ -2697,6 +1937,20 @@
       "league": "ger.2",
       "home": "Karlsruher SC",
       "away": "Dynamo Dresden",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ger 2|2026-12-19|st pauli|hertha berlin",
+      "league": "ger.2",
+      "home": "St. Pauli",
+      "away": "Hertha Berlin",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ger 2|2026-12-19|vfl wolfsburg|arminia bielefeld",
+      "league": "ger.2",
+      "home": "VfL Wolfsburg",
+      "away": "Arminia Bielefeld",
       "reason": "UNAVAILABLE"
     },
     {
@@ -2735,6 +1989,69 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "eng 1|2026-12-19|brentford|newcastle united",
+      "league": "eng.1",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|birmingham city|west ham united",
+      "league": "eng.2",
+      "home": "Birmingham City",
+      "away": "West Ham United",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|bristol city|cardiff city",
+      "league": "eng.2",
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|millwall|charlton athletic",
+      "league": "eng.2",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|swansea city|preston north end",
+      "league": "eng.2",
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|watford|bolton wanderers",
+      "league": "eng.2",
+      "home": "Watford",
+      "away": "Bolton Wanderers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|barnsley|huddersfield town",
+      "league": "eng.3",
+      "home": "Barnsley",
+      "away": "Huddersfield Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|sheffield wednesday|luton town",
+      "league": "eng.3",
+      "home": "Sheffield Wednesday",
+      "away": "Luton Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|northampton town|exeter city",
+      "league": "eng.4",
+      "home": "Northampton Town",
+      "away": "Exeter City",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "ger 3|2026-12-19|tsg 1899 hoffenheim ii|sv wehen wiesbaden",
       "league": "ger.3",
       "home": "TSG 1899 Hoffenheim II",
@@ -2770,6 +2087,48 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "esp 2|2026-12-19|cd sabadell|las palmas",
+      "league": "esp.2",
+      "home": "CD Sabadell",
+      "away": "Las Palmas",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|benevento|pisa",
+      "league": "ita.2",
+      "home": "Benevento",
+      "away": "Pisa",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|carrarese|us avellino",
+      "league": "ita.2",
+      "home": "Carrarese",
+      "away": "US Avellino",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|juve stabia|mantova",
+      "league": "ita.2",
+      "home": "Juve Stabia",
+      "away": "Mantova",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|padova|cesena",
+      "league": "ita.2",
+      "home": "Padova",
+      "away": "Cesena",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|vicenza|sudtirol",
+      "league": "ita.2",
+      "home": "Vicenza",
+      "away": "Sudtirol",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "ger 1|2026-12-19|bayer 04 leverkusen|eintracht frankfurt",
       "league": "ger.1",
       "home": "Bayer 04 Leverkusen",
@@ -2788,6 +2147,20 @@
       "league": "ger.1",
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ger 1|2026-12-19|mainz|fc cologne",
+      "league": "ger.1",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ger 1|2026-12-19|sv elversberg|hamburg sv",
+      "league": "ger.1",
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
       "reason": "UNAVAILABLE"
     },
     {
@@ -2903,6 +2276,209 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "eng 1|2026-12-19|afc bournemouth|coventry city",
+      "league": "eng.1",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 1|2026-12-19|leeds united|fulham",
+      "league": "eng.1",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|derby county|lincoln city",
+      "league": "eng.2",
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|norwich city|wolverhampton wanderers",
+      "league": "eng.2",
+      "home": "Norwich City",
+      "away": "Wolverhampton Wanderers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|southampton|blackburn rovers",
+      "league": "eng.2",
+      "home": "Southampton",
+      "away": "Blackburn Rovers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 2|2026-12-19|wrexham|queens park rangers",
+      "league": "eng.2",
+      "home": "Wrexham",
+      "away": "Queens Park Rangers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|afc wimbledon|oxford united",
+      "league": "eng.3",
+      "home": "AFC Wimbledon",
+      "away": "Oxford United",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|blackpool|burton albion",
+      "league": "eng.3",
+      "home": "Blackpool",
+      "away": "Burton Albion",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|bromley|bradford city",
+      "league": "eng.3",
+      "home": "Bromley",
+      "away": "Bradford City",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|leyton orient|notts county",
+      "league": "eng.3",
+      "home": "Leyton Orient",
+      "away": "Notts County",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|plymouth argyle|mansfield town",
+      "league": "eng.3",
+      "home": "Plymouth Argyle",
+      "away": "Mansfield Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|reading|leicester city",
+      "league": "eng.3",
+      "home": "Reading",
+      "away": "Leicester City",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|stockport county|milton keynes dons",
+      "league": "eng.3",
+      "home": "Stockport County",
+      "away": "Milton Keynes Dons",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|wigan athletic|peterborough united",
+      "league": "eng.3",
+      "home": "Wigan Athletic",
+      "away": "Peterborough United",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 3|2026-12-19|wycombe wanderers|doncaster rovers",
+      "league": "eng.3",
+      "home": "Wycombe Wanderers",
+      "away": "Doncaster Rovers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|accrington stanley|chesterfield",
+      "league": "eng.4",
+      "home": "Accrington Stanley",
+      "away": "Chesterfield",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|gillingham|cheltenham town",
+      "league": "eng.4",
+      "home": "Gillingham",
+      "away": "Cheltenham Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|grimsby town|barnet",
+      "league": "eng.4",
+      "home": "Grimsby Town",
+      "away": "Barnet",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|newport county|oldham athletic",
+      "league": "eng.4",
+      "home": "Newport County",
+      "away": "Oldham Athletic",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|port vale|rotherham united",
+      "league": "eng.4",
+      "home": "Port Vale",
+      "away": "Rotherham United",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|rochdale|bristol rovers",
+      "league": "eng.4",
+      "home": "Rochdale",
+      "away": "Bristol Rovers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|swindon town|tranmere rovers",
+      "league": "eng.4",
+      "home": "Swindon Town",
+      "away": "Tranmere Rovers",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|walsall|shrewsbury town",
+      "league": "eng.4",
+      "home": "Walsall",
+      "away": "Shrewsbury Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-19|york city|crawley town",
+      "league": "eng.4",
+      "home": "York City",
+      "away": "Crawley Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "sco 1|2026-12-19|dundee united|kilmarnock",
+      "league": "sco.1",
+      "home": "Dundee United",
+      "away": "Kilmarnock",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "sco 1|2026-12-19|hibernian|st johnstone",
+      "league": "sco.1",
+      "home": "Hibernian",
+      "away": "St Johnstone",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "sco 1|2026-12-19|motherwell|dundee",
+      "league": "sco.1",
+      "home": "Motherwell",
+      "away": "Dundee",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "sco 1|2026-12-19|st mirren|falkirk",
+      "league": "sco.1",
+      "home": "St Mirren",
+      "away": "Falkirk",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "esp 2|2026-12-19|ceuta|eibar",
+      "league": "esp.2",
+      "home": "Ceuta",
+      "away": "Eibar",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "ger 3|2026-12-19|sv meppen|fc ingolstadt 04",
       "league": "ger.3",
       "home": "SV Meppen",
@@ -2910,10 +2486,66 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "ita 2|2026-12-19|empoli|sampdoria",
+      "league": "ita.2",
+      "home": "Empoli",
+      "away": "Sampdoria",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 1|2026-12-19|liverpool|tottenham hotspur",
+      "league": "eng.1",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "esp 2|2026-12-19|burgos|girona",
+      "league": "esp.2",
+      "home": "Burgos",
+      "away": "Girona",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "esp 2|2026-12-19|real sociedad ii|cordoba",
+      "league": "esp.2",
+      "home": "Real Sociedad II",
+      "away": "Córdoba",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-19|ascoli|modena",
+      "league": "ita.2",
+      "home": "Ascoli",
+      "away": "Modena",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "ger 2|2026-12-19|vfl bochum|1 fc magdeburg",
       "league": "ger.2",
       "home": "VfL Bochum",
       "away": "1. FC Magdeburg",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "esp 2|2026-12-19|almeria|real valladolid",
+      "league": "esp.2",
+      "home": "Almería",
+      "away": "Real Valladolid",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ned 1|2026-12-19|fc utrecht|heerenveen",
+      "league": "ned.1",
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "sco 1|2026-12-20|aberdeen|celtic",
+      "league": "sco.1",
+      "home": "Aberdeen",
+      "away": "Celtic",
       "reason": "UNAVAILABLE"
     },
     {

@@ -1,35 +1,35 @@
 {
   "system": "OLYMPUS LAB",
   "version": "OLYMPUS-1.0",
-  "timestamp": "2026-12-10T00:04:04.720047+00:00",
+  "timestamp": "2026-12-13T12:18:49.767240+00:00",
   "engines": {
     "ZEUS X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     },
     "ATHENA X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     },
     "APOLLO X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     },
     "ODIN X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     },
     "HADES X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     },
     "CHAOS X": {
-      "success": 1026,
+      "success": 976,
       "errors": 0,
       "degraded": 0
     }
@@ -38,24 +38,24 @@
     {
       "name": "HISTORY",
       "status": "OK",
-      "detail": 2468
+      "detail": 9513
     },
     {
       "name": "FIXTURES",
       "status": "OK",
-      "detail": 1026
+      "detail": 976
     },
     {
       "name": "LEAGUES",
       "status": "OK",
-      "detail": 19
+      "detail": 21
     },
     {
       "name": "LEAGUE_ger.1",
       "status": "OK",
       "detail": {
-        "history": 108,
-        "fixtures": 204
+        "history": 114,
+        "fixtures": 199
       }
     },
     {
@@ -63,7 +63,7 @@
       "status": "OK",
       "detail": {
         "history": 45,
-        "fixtures": 250
+        "fixtures": 241
       }
     },
     {
@@ -71,7 +71,7 @@
       "status": "OK",
       "detail": {
         "history": 88,
-        "fixtures": 60
+        "fixtures": 49
       }
     },
     {
@@ -79,7 +79,7 @@
       "status": "OK",
       "detail": {
         "history": 64,
-        "fixtures": 10
+        "fixtures": 9
       }
     },
     {
@@ -87,7 +87,7 @@
       "status": "OK",
       "detail": {
         "history": 41,
-        "fixtures": 9
+        "fixtures": 3
       }
     },
     {
@@ -95,7 +95,7 @@
       "status": "OK",
       "detail": {
         "history": 50,
-        "fixtures": 10
+        "fixtures": 11
       }
     },
     {
@@ -103,7 +103,7 @@
       "status": "OK",
       "detail": {
         "history": 62,
-        "fixtures": 8
+        "fixtures": 9
       }
     },
     {
@@ -111,15 +111,15 @@
       "status": "OK",
       "detail": {
         "history": 58,
-        "fixtures": 9
+        "fixtures": 7
       }
     },
     {
       "name": "LEAGUE_ger.2",
       "status": "OK",
       "detail": {
-        "history": 126,
-        "fixtures": 184
+        "history": 132,
+        "fixtures": 177
       }
     },
     {
@@ -135,7 +135,7 @@
       "status": "OK",
       "detail": {
         "history": 261,
-        "fixtures": 13
+        "fixtures": 12
       }
     },
     {
@@ -143,7 +143,7 @@
       "status": "OK",
       "detail": {
         "history": 58,
-        "fixtures": 4
+        "fixtures": 6
       }
     },
     {
@@ -159,7 +159,7 @@
       "status": "OK",
       "detail": {
         "history": 283,
-        "fixtures": 10
+        "fixtures": 13
       }
     },
     {
@@ -167,7 +167,7 @@
       "status": "OK",
       "detail": {
         "history": 107,
-        "fixtures": 9
+        "fixtures": 1
       }
     },
     {
@@ -175,16 +175,16 @@
       "status": "OK",
       "detail": {
         "history": 150,
-        "fixtures": 220
+        "fixtures": 213
       }
     }
   ],
   "status": "PILOT_OK",
   "production_ready": false,
   "data": {
-    "history_count": 2468,
-    "fixture_count": 1026,
-    "league_count": 19,
+    "history_count": 9513,
+    "fixture_count": 976,
+    "league_count": 21,
     "leagues": {
       "cze.1": {
         "history": 252,
@@ -199,40 +199,48 @@
         "fixtures": 0
       },
       "ger.1": {
-        "history": 108,
-        "fixtures": 204
+        "history": 114,
+        "fixtures": 199
       },
       "eng.1": {
         "history": 45,
-        "fixtures": 250
+        "fixtures": 241
+      },
+      "rou.1": {
+        "history": 4310,
+        "fixtures": 0
+      },
+      "fin.1": {
+        "history": 2723,
+        "fixtures": 0
       },
       "eng.2": {
         "history": 88,
-        "fixtures": 60
+        "fixtures": 49
       },
       "esp.1": {
         "history": 64,
-        "fixtures": 10
+        "fixtures": 9
       },
       "fra.1": {
         "history": 41,
-        "fixtures": 9
+        "fixtures": 3
       },
       "ita.1": {
         "history": 50,
-        "fixtures": 10
+        "fixtures": 11
       },
       "ned.1": {
         "history": 62,
-        "fixtures": 8
+        "fixtures": 9
       },
       "por.1": {
         "history": 58,
-        "fixtures": 9
+        "fixtures": 7
       },
       "ger.2": {
-        "history": 126,
-        "fixtures": 184
+        "history": 132,
+        "fixtures": 177
       },
       "eng.3": {
         "history": 261,
@@ -240,11 +248,11 @@
       },
       "eng.4": {
         "history": 261,
-        "fixtures": 13
+        "fixtures": 12
       },
       "sco.1": {
         "history": 58,
-        "fixtures": 4
+        "fixtures": 6
       },
       "esp.2": {
         "history": 115,
@@ -252,106 +260,110 @@
       },
       "ita.2": {
         "history": 283,
-        "fixtures": 10
+        "fixtures": 13
       },
       "fra.2": {
         "history": 107,
-        "fixtures": 9
+        "fixtures": 1
       },
       "ger.3": {
         "history": 150,
-        "fixtures": 220
+        "fixtures": 213
       }
     },
     "rejected": {
-      "PASSIVE_LEAGUE": 10449,
-      "INVALID_FIXTURE": 72
+      "PASSIVE_LEAGUE": 3416,
+      "INVALID_FIXTURE": 113
     },
     "bank_updated": "2026-12-01T14:48:29.935723+00:00",
     "live_bridge": {
       "version": "1.0.0",
       "source": "gelecek_maclar.json",
       "status": "AVAILABLE",
-      "accepted": 226,
+      "accepted": 231,
       "rejected": 0,
       "leagues": {
-        "eng.3": 15,
-        "mex.1": 2,
-        "aus.1": 7,
-        "tur.1": 9,
-        "ger.2": 9,
-        "aut.1": 6,
-        "fra.2": 9,
-        "esp.2": 11,
-        "ger.1": 9,
-        "sco.2": 6,
         "bel.1": 9,
-        "fra.1": 9,
-        "ita.1": 10,
-        "eng.2": 12,
-        "esp.1": 10,
-        "por.1": 9,
-        "jpn.1": 12,
-        "eng.4": 13,
-        "ita.2": 10,
-        "eng.1": 10,
+        "ger.2": 9,
+        "esp.1": 9,
+        "esp.2": 11,
+        "tur.1": 10,
+        "aut.1": 3,
+        "ned.1": 9,
+        "eng.1": 11,
+        "eng.2": 13,
+        "fra.1": 3,
+        "ita.1": 11,
+        "ita.2": 13,
+        "ger.1": 9,
         "gre.1": 8,
-        "sco.1": 4,
-        "ned.1": 8,
-        "arg.1": 1,
-        "usa.1": 2,
+        "sco.1": 6,
+        "por.1": 7,
         "nor.1": 8,
-        "rsa.1": 7,
-        "eng.5": 1
+        "crc.1": 1,
+        "arg.3": 2,
+        "hon.1": 1,
+        "col.1": 2,
+        "gua.1": 1,
+        "mex.1": 1,
+        "fra.2": 1,
+        "aus.1": 6,
+        "rsa.1": 10,
+        "eng.3": 15,
+        "eng.4": 12,
+        "eng.5": 11,
+        "sco.2": 6,
+        "jpn.1": 12,
+        "usa.1": 1
       },
-      "generated_at": "2026-12-10T00:02:41.001854+00:00",
+      "generated_at": "2026-12-13T12:17:26.864457+00:00",
       "source_errors": 16,
       "read_only": true,
       "conflicts": 0
     },
     "fixture_merge": {
-      "existing": 886,
-      "incoming": 226,
-      "added": 140,
-      "total": 1026,
+      "existing": 845,
+      "incoming": 231,
+      "added": 131,
+      "total": 976,
       "rejected": {
-        "NO_LEAGUE_HISTORY": 78,
+        "NO_LEAGUE_HISTORY": 92,
         "DUPLICATE": 8
       },
       "league_count": 16,
       "leagues": {
-        "eng.3": 15,
-        "ger.2": 184,
-        "ger.3": 220,
-        "fra.2": 9,
-        "ger.1": 204,
+        "ger.2": 177,
+        "ger.3": 213,
+        "esp.1": 9,
         "esp.2": 11,
-        "fra.1": 9,
-        "ita.1": 10,
-        "eng.2": 60,
-        "esp.1": 10,
-        "por.1": 9,
-        "eng.4": 13,
-        "ita.2": 10,
-        "eng.1": 250,
-        "sco.1": 4,
-        "ned.1": 8
+        "ned.1": 9,
+        "eng.1": 241,
+        "eng.2": 49,
+        "fra.1": 3,
+        "ita.1": 11,
+        "ita.2": 13,
+        "ger.1": 199,
+        "sco.1": 6,
+        "por.1": 7,
+        "fra.2": 1,
+        "eng.3": 15,
+        "eng.4": 12
       }
     },
     "history_bridge": {
       "version": "1.0.0",
       "status": "UPDATED",
-      "existing": 2450,
-      "incoming": 1442,
-      "added": 18,
-      "total": 2468,
+      "existing": 9483,
+      "incoming": 1454,
+      "added": 30,
+      "total": 9513,
       "rejected": {
         "DUPLICATE": 774,
         "VERIFICATION_ONLY": 26
       },
       "leagues": {
-        "ger.1": 9,
-        "ger.2": 9
+        "ger.1": 15,
+        "ger.2": 15
       },
       "source_statuses": {
         "eng.1": "GUNCEL_GECMIS_VAR",
@@ -360,6 +372,7 @@
         "eng.4": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
         "esp.1": "GUNCEL_GECMIS_VAR",
         "esp.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "fin.1": "KAYNAK_ESLESTIRMESI_BEKLIYOR",
         "fra.1": "GUNCEL_GECMIS_VAR",
         "fra.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
         "ger.1": "GUNCEL_GECMIS_VAR",
@@ -368,6 +381,7 @@
         "ita.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
         "ned.1": "GUNCEL_GECMIS_VAR",
         "por.1": "GUNCEL_GECMIS_VAR",
+        "rou.1": "KAYNAK_ESLESTIRMESI_BEKLIYOR",
         "sco.1": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
         "ger.3": "BAGIMSIZ_OPENLIGADB_KOPRUSU"
       },
@@ -378,10 +392,10 @@
   "deep_data": {
     "status": "PARTIAL_COVERAGE",
     "coverage": {
-      "matches": 1026,
-      "xg_available": 111,
-      "xg_used": 111,
-      "xg_missing": 915,
+      "matches": 976,
+      "xg_available": 105,
+      "xg_used": 105,
+      "xg_missing": 871,
       "xg_stale": 0,
       "xg_low_sample": 8,
       "deep_fields": {
@@ -390,10 +404,10 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 10.82,
-      "xg_usage_rate": 10.82,
-      "average_effective_weight": 0.1342,
-      "average_data_age_days": 38.55,
+      "xg_coverage": 10.76,
+      "xg_usage_rate": 10.76,
+      "average_effective_weight": 0.127408,
+      "average_data_age_days": 41.68,
       "average_sample": 9.14,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -404,57 +418,57 @@
     },
     "engines": {
       "ZEUS X": {
-        "predictions": 1026,
+        "predictions": 976,
         "xg_used": 0,
-        "xg_not_used": 1026,
+        "xg_not_used": 976,
         "usage_rate": 0.0,
         "average_effective_weight": null,
         "xg_connected": false
       },
       "ATHENA X": {
-        "predictions": 1026,
-        "xg_used": 111,
-        "xg_not_used": 915,
-        "usage_rate": 10.82,
-        "average_effective_weight": 0.1342,
+        "predictions": 976,
+        "xg_used": 105,
+        "xg_not_used": 871,
+        "usage_rate": 10.76,
+        "average_effective_weight": 0.127408,
         "xg_connected": true
       },
       "APOLLO X": {
-        "predictions": 1026,
+        "predictions": 976,
         "xg_used": 0,
-        "xg_not_used": 1026,
+        "xg_not_used": 976,
         "usage_rate": 0.0,
         "average_effective_weight": null,
         "xg_connected": false
       },
       "ODIN X": {
-        "predictions": 1026,
+        "predictions": 976,
         "xg_used": 0,
-        "xg_not_used": 1026,
+        "xg_not_used": 976,
         "usage_rate": 0.0,
         "average_effective_weight": null,
         "xg_connected": false
       },
       "HADES X": {
-        "predictions": 1026,
+        "predictions": 976,
         "xg_used": 0,
-        "xg_not_used": 1026,
+        "xg_not_used": 976,
         "usage_rate": 0.0,
         "average_effective_weight": null,
         "xg_connected": false
       },
       "CHAOS X": {
-        "predictions": 1026,
+        "predictions": 976,
         "xg_used": 0,
-        "xg_not_used": 1026,
+        "xg_not_used": 976,
         "usage_rate": 0.0,
         "average_effective_weight": null,
         "xg_connected": false
       }
     }
   },
-  "total_matches": 1026,
-  "complete_matches": 1026,
+  "total_matches": 976,
+  "complete_matches": 976,
   "partial_matches": 0,
   "failed_matches": 0,
   "match_errors": [],

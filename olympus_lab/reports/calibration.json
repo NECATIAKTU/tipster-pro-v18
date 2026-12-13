@@ -1,224 +1,2634 @@
 {
   "start_date": null,
   "end_date": null,
-  "completed_predictions": 0,
-  "status": "WAITING_FOR_RESULTS",
+  "completed_predictions": 72,
+  "status": "ACTIVE",
   "engines": {
     "ZEUS X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.180719,
+          "buckets": [
+            {
+              "range": "70-80%",
+              "matches": 4,
+              "predicted": 76.34,
+              "observed": 100.0,
+              "gap": 23.66,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 8,
+              "predicted": 84.72,
+              "observed": 100.0,
+              "gap": 15.28,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.22451,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 2,
+              "predicted": 49.32,
+              "observed": 100.0,
+              "gap": 50.68,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 3,
+              "predicted": 56.36,
+              "observed": 66.67,
+              "gap": 10.3,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 6,
+              "predicted": 65.29,
+              "observed": 83.33,
+              "gap": 18.04,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 1,
+              "predicted": 71.09,
+              "observed": 100.0,
+              "gap": 28.91,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.277213,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 2,
+              "predicted": 27.42,
+              "observed": 100.0,
+              "gap": 72.58,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 4,
+              "predicted": 35.14,
+              "observed": 50.0,
+              "gap": 14.86,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 5,
+              "predicted": 44.37,
+              "observed": 60.0,
+              "gap": 15.63,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 1,
+              "predicted": 50.14,
+              "observed": 100.0,
+              "gap": 49.86,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.117307,
+          "buckets": [
+            {
+              "range": "10-20%",
+              "matches": 5,
+              "predicted": 15.69,
+              "observed": 20.0,
+              "gap": 4.31,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 6,
+              "predicted": 24.99,
+              "observed": 33.33,
+              "gap": 8.34,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 1,
+              "predicted": 30.87,
+              "observed": 100.0,
+              "gap": 69.13,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.061518,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 6,
+              "predicted": 7.33,
+              "observed": 16.67,
+              "gap": 9.34,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 6,
+              "predicted": 13.7,
+              "observed": 16.67,
+              "gap": 2.97,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.045465,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 4.55,
+              "observed": 0.0,
+              "gap": -4.55,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.145045,
+            "buckets": [
+              {
+                "range": "80-90%",
+                "matches": 6,
+                "predicted": 85.5,
+                "observed": 100.0,
+                "gap": 14.5,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.335794,
+            "buckets": [
+              {
+                "range": "60-70%",
+                "matches": 5,
+                "predicted": 65.49,
+                "observed": 100.0,
+                "gap": 34.51,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 71.09,
+                "observed": 100.0,
+                "gap": 28.91,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.386207,
+            "buckets": [
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 38.58,
+                "observed": 100.0,
+                "gap": 61.42,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 4,
+                "predicted": 44.89,
+                "observed": 75.0,
+                "gap": 30.11,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 50.14,
+                "observed": 100.0,
+                "gap": 49.86,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.238658,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 5,
+                "predicted": 25.19,
+                "observed": 40.0,
+                "gap": 14.81,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 30.87,
+                "observed": 100.0,
+                "gap": 69.13,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.066039,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 1,
+                "predicted": 9.95,
+                "observed": 0.0,
+                "gap": -9.95,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 14.07,
+                "observed": 20.0,
+                "gap": 5.93,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.060654,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 6.07,
+                "observed": 0.0,
+                "gap": -6.07,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.216393,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 4,
+                "predicted": 76.34,
+                "observed": 100.0,
+                "gap": 23.66,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 2,
+                "predicted": 82.41,
+                "observed": 100.0,
+                "gap": 17.59,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.327668,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 2,
+                "predicted": 49.32,
+                "observed": 100.0,
+                "gap": 50.68,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 3,
+                "predicted": 56.36,
+                "observed": 66.67,
+                "gap": 10.3,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 64.33,
+                "observed": 0.0,
+                "gap": -64.33,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.315657,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 27.42,
+                "observed": 100.0,
+                "gap": 72.58,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 3,
+                "predicted": 33.99,
+                "observed": 33.33,
+                "gap": -0.65,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 42.27,
+                "observed": 0.0,
+                "gap": -42.27,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.075929,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 15.69,
+                "observed": 20.0,
+                "gap": 4.31,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 1,
+                "predicted": 23.99,
+                "observed": 0.0,
+                "gap": -23.99,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.129767,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 5,
+                "predicted": 6.8,
+                "observed": 20.0,
+                "gap": 13.2,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 1,
+                "predicted": 11.88,
+                "observed": 0.0,
+                "gap": -11.88,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.030277,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 3.03,
+                "observed": 0.0,
+                "gap": -3.03,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     },
     "ATHENA X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.173461,
+          "buckets": [
+            {
+              "range": "60-70%",
+              "matches": 1,
+              "predicted": 69.81,
+              "observed": 100.0,
+              "gap": 30.19,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 2,
+              "predicted": 76.52,
+              "observed": 100.0,
+              "gap": 23.48,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 9,
+              "predicted": 85.44,
+              "observed": 100.0,
+              "gap": 14.56,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.234323,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 2,
+              "predicted": 46.09,
+              "observed": 100.0,
+              "gap": 53.91,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 3,
+              "predicted": 58.6,
+              "observed": 100.0,
+              "gap": 41.4,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 4,
+              "predicted": 66.2,
+              "observed": 75.0,
+              "gap": 8.8,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 3,
+              "predicted": 71.32,
+              "observed": 66.67,
+              "gap": -4.66,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.264282,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 2,
+              "predicted": 24.67,
+              "observed": 100.0,
+              "gap": 75.33,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 3,
+              "predicted": 36.22,
+              "observed": 66.67,
+              "gap": 30.45,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 5,
+              "predicted": 45.37,
+              "observed": 60.0,
+              "gap": 14.63,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 2,
+              "predicted": 50.98,
+              "observed": 50.0,
+              "gap": -0.98,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.202533,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 1,
+              "predicted": 9.97,
+              "observed": 0.0,
+              "gap": -9.97,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 3,
+              "predicted": 16.59,
+              "observed": 0.0,
+              "gap": -16.59,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 5,
+              "predicted": 24.66,
+              "observed": 60.0,
+              "gap": 35.34,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 3,
+              "predicted": 31.14,
+              "observed": 33.33,
+              "gap": 2.2,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.056517,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 5,
+              "predicted": 7.04,
+              "observed": 20.0,
+              "gap": 12.96,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 7,
+              "predicted": 14.72,
+              "observed": 14.29,
+              "gap": -0.43,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.051291,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 5.13,
+              "observed": 0.0,
+              "gap": -5.13,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.143964,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 79.64,
+                "observed": 100.0,
+                "gap": 20.36,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 5,
+                "predicted": 86.8,
+                "observed": 100.0,
+                "gap": 13.2,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.33303,
+            "buckets": [
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 57.01,
+                "observed": 100.0,
+                "gap": 42.99,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 3,
+                "predicted": 66.9,
+                "observed": 100.0,
+                "gap": 33.1,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 2,
+                "predicted": 71.23,
+                "observed": 100.0,
+                "gap": 28.77,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.382086,
+            "buckets": [
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 34.61,
+                "observed": 100.0,
+                "gap": 65.39,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 4,
+                "predicted": 46.21,
+                "observed": 75.0,
+                "gap": 28.79,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 51.3,
+                "observed": 100.0,
+                "gap": 48.7,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.294275,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 1,
+                "predicted": 17.98,
+                "observed": 0.0,
+                "gap": -17.98,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 3,
+                "predicted": 26.45,
+                "observed": 66.67,
+                "gap": 40.22,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 2,
+                "predicted": 31.03,
+                "observed": 50.0,
+                "gap": 18.97,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.056397,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 1,
+                "predicted": 8.09,
+                "observed": 0.0,
+                "gap": -8.09,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 14.85,
+                "observed": 20.0,
+                "gap": 5.15,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.062893,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 6.29,
+                "observed": 0.0,
+                "gap": -6.29,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.202957,
+            "buckets": [
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 69.81,
+                "observed": 100.0,
+                "gap": 30.19,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 73.41,
+                "observed": 100.0,
+                "gap": 26.59,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 4,
+                "predicted": 83.75,
+                "observed": 100.0,
+                "gap": 16.25,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.541042,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 2,
+                "predicted": 46.09,
+                "observed": 100.0,
+                "gap": 53.91,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 2,
+                "predicted": 59.4,
+                "observed": 100.0,
+                "gap": 40.6,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 64.09,
+                "observed": 0.0,
+                "gap": -64.09,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 71.51,
+                "observed": 0.0,
+                "gap": -71.51,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.448797,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 24.67,
+                "observed": 100.0,
+                "gap": 75.33,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 2,
+                "predicted": 37.02,
+                "observed": 50.0,
+                "gap": 12.98,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 42.0,
+                "observed": 0.0,
+                "gap": -42.0,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 50.66,
+                "observed": 0.0,
+                "gap": -50.66,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.215269,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 1,
+                "predicted": 9.97,
+                "observed": 0.0,
+                "gap": -9.97,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 2,
+                "predicted": 15.89,
+                "observed": 0.0,
+                "gap": -15.89,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 21.97,
+                "observed": 50.0,
+                "gap": 28.03,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 31.34,
+                "observed": 0.0,
+                "gap": -31.34,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.169431,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 4,
+                "predicted": 6.78,
+                "observed": 25.0,
+                "gap": 18.22,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 2,
+                "predicted": 14.38,
+                "observed": 0.0,
+                "gap": -14.38,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.039688,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 3.97,
+                "observed": 0.0,
+                "gap": -3.97,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     },
     "APOLLO X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.191443,
+          "buckets": [
+            {
+              "range": "70-80%",
+              "matches": 6,
+              "predicted": 76.68,
+              "observed": 100.0,
+              "gap": 23.32,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 6,
+              "predicted": 85.03,
+              "observed": 100.0,
+              "gap": 14.97,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.228308,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 1,
+              "predicted": 48.01,
+              "observed": 100.0,
+              "gap": 51.99,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 5,
+              "predicted": 55.69,
+              "observed": 80.0,
+              "gap": 24.31,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 5,
+              "predicted": 65.89,
+              "observed": 80.0,
+              "gap": 14.11,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 1,
+              "predicted": 70.12,
+              "observed": 100.0,
+              "gap": 29.88,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.269003,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 2,
+              "predicted": 28.04,
+              "observed": 100.0,
+              "gap": 71.96,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 4,
+              "predicted": 36.49,
+              "observed": 50.0,
+              "gap": 13.51,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 6,
+              "predicted": 45.86,
+              "observed": 66.67,
+              "gap": 20.81,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.230896,
+          "buckets": [
+            {
+              "range": "10-20%",
+              "matches": 3,
+              "predicted": 15.54,
+              "observed": 0.0,
+              "gap": -15.54,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 8,
+              "predicted": 25.08,
+              "observed": 50.0,
+              "gap": 24.92,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 1,
+              "predicted": 31.14,
+              "observed": 0.0,
+              "gap": -31.14,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.079956,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 3,
+              "predicted": 7.02,
+              "observed": 0.0,
+              "gap": -7.02,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 9,
+              "predicted": 13.9,
+              "observed": 22.22,
+              "gap": 8.32,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.058399,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 5.84,
+              "observed": 0.0,
+              "gap": -5.84,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.162385,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 77.49,
+                "observed": 100.0,
+                "gap": 22.51,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 5,
+                "predicted": 85.02,
+                "observed": 100.0,
+                "gap": 14.98,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.348376,
+            "buckets": [
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 57.11,
+                "observed": 100.0,
+                "gap": 42.89,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 4,
+                "predicted": 65.94,
+                "observed": 100.0,
+                "gap": 34.06,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 70.12,
+                "observed": 100.0,
+                "gap": 29.88,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.384733,
+            "buckets": [
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 37.79,
+                "observed": 100.0,
+                "gap": 62.21,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 5,
+                "predicted": 46.27,
+                "observed": 80.0,
+                "gap": 33.73,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.328961,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 5,
+                "predicted": 26.75,
+                "observed": 60.0,
+                "gap": 33.25,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 31.14,
+                "observed": 0.0,
+                "gap": -31.14,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.015215,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 6,
+                "predicted": 15.15,
+                "observed": 16.67,
+                "gap": 1.52,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.07602,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 7.6,
+                "observed": 0.0,
+                "gap": -7.6,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.220502,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 5,
+                "predicted": 76.52,
+                "observed": 100.0,
+                "gap": 23.48,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 1,
+                "predicted": 85.12,
+                "observed": 100.0,
+                "gap": 14.88,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.327216,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 48.01,
+                "observed": 100.0,
+                "gap": 51.99,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 4,
+                "predicted": 55.34,
+                "observed": 75.0,
+                "gap": 19.66,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 65.69,
+                "observed": 0.0,
+                "gap": -65.69,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.326491,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 28.04,
+                "observed": 100.0,
+                "gap": 71.96,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 3,
+                "predicted": 36.06,
+                "observed": 33.33,
+                "gap": -2.73,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 43.79,
+                "observed": 0.0,
+                "gap": -43.79,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.132832,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 3,
+                "predicted": 15.54,
+                "observed": 0.0,
+                "gap": -15.54,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 3,
+                "predicted": 22.3,
+                "observed": 33.33,
+                "gap": 11.03,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.144696,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 3,
+                "predicted": 7.02,
+                "observed": 0.0,
+                "gap": -7.02,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 3,
+                "predicted": 11.42,
+                "observed": 33.33,
+                "gap": 21.92,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.040778,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 4.08,
+                "observed": 0.0,
+                "gap": -4.08,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     },
     "ODIN X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.179574,
+          "buckets": [
+            {
+              "range": "70-80%",
+              "matches": 3,
+              "predicted": 75.25,
+              "observed": 100.0,
+              "gap": 24.75,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 9,
+              "predicted": 84.31,
+              "observed": 100.0,
+              "gap": 15.69,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.217802,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 2,
+              "predicted": 48.41,
+              "observed": 100.0,
+              "gap": 51.59,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 4,
+              "predicted": 58.62,
+              "observed": 75.0,
+              "gap": 16.38,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 5,
+              "predicted": 67.19,
+              "observed": 80.0,
+              "gap": 12.81,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 1,
+              "predicted": 71.38,
+              "observed": 100.0,
+              "gap": 28.62,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.265066,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 2,
+              "predicted": 27.07,
+              "observed": 100.0,
+              "gap": 72.93,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 4,
+              "predicted": 36.7,
+              "observed": 50.0,
+              "gap": 13.3,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 5,
+              "predicted": 46.01,
+              "observed": 60.0,
+              "gap": 13.99,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 1,
+              "predicted": 50.96,
+              "observed": 100.0,
+              "gap": 49.04,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.103539,
+          "buckets": [
+            {
+              "range": "10-20%",
+              "matches": 5,
+              "predicted": 16.96,
+              "observed": 20.0,
+              "gap": 3.04,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 5,
+              "predicted": 25.72,
+              "observed": 40.0,
+              "gap": 14.28,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 2,
+              "predicted": 31.18,
+              "observed": 50.0,
+              "gap": 18.82,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.052113,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 5,
+              "predicted": 7.75,
+              "observed": 20.0,
+              "gap": 12.25,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 7,
+              "predicted": 14.47,
+              "observed": 14.29,
+              "gap": -0.19,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.053281,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 5.33,
+              "observed": 0.0,
+              "gap": -5.33,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.14649,
+            "buckets": [
+              {
+                "range": "80-90%",
+                "matches": 6,
+                "predicted": 85.35,
+                "observed": 100.0,
+                "gap": 14.65,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.33367,
+            "buckets": [
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 59.76,
+                "observed": 100.0,
+                "gap": 40.24,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 4,
+                "predicted": 67.16,
+                "observed": 100.0,
+                "gap": 32.84,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 71.38,
+                "observed": 100.0,
+                "gap": 28.62,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.378621,
+            "buckets": [
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 37.9,
+                "observed": 100.0,
+                "gap": 62.1,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 4,
+                "predicted": 45.99,
+                "observed": 75.0,
+                "gap": 29.01,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 50.96,
+                "observed": 100.0,
+                "gap": 49.04,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.227691,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 4,
+                "predicted": 25.26,
+                "observed": 50.0,
+                "gap": 24.74,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 2,
+                "predicted": 31.18,
+                "observed": 50.0,
+                "gap": 18.82,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.022165,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 6,
+                "predicted": 14.45,
+                "observed": 16.67,
+                "gap": 2.22,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.0687,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 6.87,
+                "observed": 0.0,
+                "gap": -6.87,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.212658,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 3,
+                "predicted": 75.25,
+                "observed": 100.0,
+                "gap": 24.75,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 3,
+                "predicted": 82.22,
+                "observed": 100.0,
+                "gap": 17.78,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.326246,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 2,
+                "predicted": 48.41,
+                "observed": 100.0,
+                "gap": 51.59,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 3,
+                "predicted": 58.24,
+                "observed": 66.67,
+                "gap": 8.43,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 67.29,
+                "observed": 0.0,
+                "gap": -67.29,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.334687,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 27.07,
+                "observed": 100.0,
+                "gap": 72.93,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 3,
+                "predicted": 36.3,
+                "observed": 33.33,
+                "gap": -2.97,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 46.05,
+                "observed": 0.0,
+                "gap": -46.05,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.071355,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 16.96,
+                "observed": 20.0,
+                "gap": 3.04,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 1,
+                "predicted": 27.59,
+                "observed": 0.0,
+                "gap": -27.59,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.126391,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 5,
+                "predicted": 7.75,
+                "observed": 20.0,
+                "gap": 12.25,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 1,
+                "predicted": 14.6,
+                "observed": 0.0,
+                "gap": -14.6,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.037862,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 3.79,
+                "observed": 0.0,
+                "gap": -3.79,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     },
     "HADES X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.190321,
+          "buckets": [
+            {
+              "range": "70-80%",
+              "matches": 5,
+              "predicted": 75.84,
+              "observed": 100.0,
+              "gap": 24.16,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 7,
+              "predicted": 84.63,
+              "observed": 100.0,
+              "gap": 15.37,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.230029,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 1,
+              "predicted": 48.92,
+              "observed": 100.0,
+              "gap": 51.08,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 4,
+              "predicted": 53.7,
+              "observed": 75.0,
+              "gap": 21.3,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 6,
+              "predicted": 64.88,
+              "observed": 83.33,
+              "gap": 18.46,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "70-80%",
+              "matches": 1,
+              "predicted": 70.98,
+              "observed": 100.0,
+              "gap": 29.02,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.321424,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 1,
+              "predicted": 28.37,
+              "observed": 0.0,
+              "gap": -28.37,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 4,
+              "predicted": 32.28,
+              "observed": 75.0,
+              "gap": 42.72,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 7,
+              "predicted": 44.79,
+              "observed": 71.43,
+              "gap": 26.64,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.108162,
+          "buckets": [
+            {
+              "range": "10-20%",
+              "matches": 5,
+              "predicted": 16.39,
+              "observed": 20.0,
+              "gap": 3.61,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 6,
+              "predicted": 26.25,
+              "observed": 33.33,
+              "gap": 7.08,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 1,
+              "predicted": 30.74,
+              "observed": 100.0,
+              "gap": 69.26,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.097482,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 4,
+              "predicted": 6.92,
+              "observed": 0.0,
+              "gap": -6.92,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 8,
+              "predicted": 13.84,
+              "observed": 25.0,
+              "gap": 11.16,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.053421,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 5.34,
+              "observed": 0.0,
+              "gap": -5.34,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.152511,
+            "buckets": [
+              {
+                "range": "80-90%",
+                "matches": 6,
+                "predicted": 84.75,
+                "observed": 100.0,
+                "gap": 15.25,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.339126,
+            "buckets": [
+              {
+                "range": "60-70%",
+                "matches": 5,
+                "predicted": 65.11,
+                "observed": 100.0,
+                "gap": 34.89,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "70-80%",
+                "matches": 1,
+                "predicted": 70.98,
+                "observed": 100.0,
+                "gap": 29.02,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.380153,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 6,
+                "predicted": 45.32,
+                "observed": 83.33,
+                "gap": 38.02,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.225389,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 5,
+                "predicted": 26.81,
+                "observed": 40.0,
+                "gap": 13.19,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 30.74,
+                "observed": 100.0,
+                "gap": 69.26,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.018201,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 6,
+                "predicted": 14.85,
+                "observed": 16.67,
+                "gap": 1.82,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.072378,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 7.24,
+                "observed": 0.0,
+                "gap": -7.24,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.22813,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 5,
+                "predicted": 75.84,
+                "observed": 100.0,
+                "gap": 24.16,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 1,
+                "predicted": 83.91,
+                "observed": 100.0,
+                "gap": 16.09,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.333303,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 48.92,
+                "observed": 100.0,
+                "gap": 51.08,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 4,
+                "predicted": 53.7,
+                "observed": 75.0,
+                "gap": 21.3,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 63.71,
+                "observed": 0.0,
+                "gap": -63.71,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.401426,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 1,
+                "predicted": 28.37,
+                "observed": 0.0,
+                "gap": -28.37,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 4,
+                "predicted": 32.28,
+                "observed": 75.0,
+                "gap": 42.72,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 41.62,
+                "observed": 0.0,
+                "gap": -41.62,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.069208,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 16.39,
+                "observed": 20.0,
+                "gap": 3.61,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 1,
+                "predicted": 23.48,
+                "observed": 0.0,
+                "gap": -23.48,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.176763,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 4,
+                "predicted": 6.92,
+                "observed": 0.0,
+                "gap": -6.92,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 2,
+                "predicted": 10.82,
+                "observed": 50.0,
+                "gap": 39.18,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.034465,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 3.45,
+                "observed": 0.0,
+                "gap": -3.45,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     },
     "CHAOS X": {
-      "matches": 0,
+      "matches": 12,
       "global": {
         "1.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.183104,
+          "buckets": [
+            {
+              "range": "70-80%",
+              "matches": 5,
+              "predicted": 76.96,
+              "observed": 100.0,
+              "gap": 23.04,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "80-90%",
+              "matches": 7,
+              "predicted": 85.07,
+              "observed": 100.0,
+              "gap": 14.93,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "2.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.222337,
+          "buckets": [
+            {
+              "range": "40-50%",
+              "matches": 1,
+              "predicted": 48.11,
+              "observed": 100.0,
+              "gap": 51.89,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "50-60%",
+              "matches": 5,
+              "predicted": 56.27,
+              "observed": 80.0,
+              "gap": 23.73,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "60-70%",
+              "matches": 6,
+              "predicted": 67.29,
+              "observed": 83.33,
+              "gap": 16.04,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "3.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.269287,
+          "buckets": [
+            {
+              "range": "20-30%",
+              "matches": 2,
+              "predicted": 27.8,
+              "observed": 100.0,
+              "gap": 72.2,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "30-40%",
+              "matches": 4,
+              "predicted": 36.13,
+              "observed": 50.0,
+              "gap": 13.87,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "40-50%",
+              "matches": 6,
+              "predicted": 46.12,
+              "observed": 66.67,
+              "gap": 20.54,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "4.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.106659,
+          "buckets": [
+            {
+              "range": "10-20%",
+              "matches": 5,
+              "predicted": 16.77,
+              "observed": 20.0,
+              "gap": 3.23,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "20-30%",
+              "matches": 7,
+              "predicted": 26.88,
+              "observed": 42.86,
+              "gap": 15.97,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "5.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.051821,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 5,
+              "predicted": 7.68,
+              "observed": 20.0,
+              "gap": 12.32,
+              "status": "LOW_SAMPLE"
+            },
+            {
+              "range": "10-20%",
+              "matches": 7,
+              "predicted": 14.2,
+              "observed": 14.29,
+              "gap": 0.08,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         },
         "6.5": {
-          "matches": 0,
-          "calibration_error": null,
-          "buckets": []
+          "matches": 12,
+          "calibration_error": 0.052371,
+          "buckets": [
+            {
+              "range": "0-10%",
+              "matches": 12,
+              "predicted": 5.24,
+              "observed": 0.0,
+              "gap": -5.24,
+              "status": "LOW_SAMPLE"
+            }
+          ]
         }
       },
-      "leagues": {}
+      "leagues": {
+        "ger.1": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.150079,
+            "buckets": [
+              {
+                "range": "80-90%",
+                "matches": 6,
+                "predicted": 84.99,
+                "observed": 100.0,
+                "gap": 15.01,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.337999,
+            "buckets": [
+              {
+                "range": "50-60%",
+                "matches": 1,
+                "predicted": 59.98,
+                "observed": 100.0,
+                "gap": 40.02,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 5,
+                "predicted": 67.45,
+                "observed": 100.0,
+                "gap": 32.55,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.38236,
+            "buckets": [
+              {
+                "range": "30-40%",
+                "matches": 1,
+                "predicted": 38.72,
+                "observed": 100.0,
+                "gap": 61.28,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 5,
+                "predicted": 46.37,
+                "observed": 80.0,
+                "gap": 33.63,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.23025,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 6,
+                "predicted": 26.97,
+                "observed": 50.0,
+                "gap": 23.03,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.023572,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 6,
+                "predicted": 14.31,
+                "observed": 16.67,
+                "gap": 2.36,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.068129,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 6.81,
+                "observed": 0.0,
+                "gap": -6.81,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        },
+        "ger.2": {
+          "1.5": {
+            "matches": 6,
+            "calibration_error": 0.216128,
+            "buckets": [
+              {
+                "range": "70-80%",
+                "matches": 5,
+                "predicted": 76.96,
+                "observed": 100.0,
+                "gap": 23.04,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "80-90%",
+                "matches": 1,
+                "predicted": 85.52,
+                "observed": 100.0,
+                "gap": 14.48,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "2.5": {
+            "matches": 6,
+            "calibration_error": 0.32837,
+            "buckets": [
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 48.11,
+                "observed": 100.0,
+                "gap": 51.89,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "50-60%",
+                "matches": 4,
+                "predicted": 55.34,
+                "observed": 75.0,
+                "gap": 19.66,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "60-70%",
+                "matches": 1,
+                "predicted": 66.51,
+                "observed": 0.0,
+                "gap": -66.51,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "3.5": {
+            "matches": 6,
+            "calibration_error": 0.325122,
+            "buckets": [
+              {
+                "range": "20-30%",
+                "matches": 2,
+                "predicted": 27.8,
+                "observed": 100.0,
+                "gap": 72.2,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "30-40%",
+                "matches": 3,
+                "predicted": 35.27,
+                "observed": 33.33,
+                "gap": -1.93,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "40-50%",
+                "matches": 1,
+                "predicted": 44.88,
+                "observed": 0.0,
+                "gap": -44.88,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "4.5": {
+            "matches": 6,
+            "calibration_error": 0.070848,
+            "buckets": [
+              {
+                "range": "10-20%",
+                "matches": 5,
+                "predicted": 16.77,
+                "observed": 20.0,
+                "gap": 3.23,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "20-30%",
+                "matches": 1,
+                "predicted": 26.33,
+                "observed": 0.0,
+                "gap": -26.33,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "5.5": {
+            "matches": 6,
+            "calibration_error": 0.125275,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 5,
+                "predicted": 7.68,
+                "observed": 20.0,
+                "gap": 12.32,
+                "status": "LOW_SAMPLE"
+              },
+              {
+                "range": "10-20%",
+                "matches": 1,
+                "predicted": 13.56,
+                "observed": 0.0,
+                "gap": -13.56,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          },
+          "6.5": {
+            "matches": 6,
+            "calibration_error": 0.036614,
+            "buckets": [
+              {
+                "range": "0-10%",
+                "matches": 6,
+                "predicted": 3.66,
+                "observed": 0.0,
+                "gap": -3.66,
+                "status": "LOW_SAMPLE"
+              }
+            ]
+          }
+        }
+      }
     }
   }
 }

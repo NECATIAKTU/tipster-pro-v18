@@ -2,16 +2,16 @@
   "center": "MATEMATIK TUTARLILIK LIGI",
   "engines": {
     "ZEUS X": {
-      "checked": 1030,
-      "valid": 1030,
+      "checked": 1040,
+      "valid": 1040,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 791,
-        "3": 193,
+        "2": 797,
+        "3": 197,
         "1": 46
       },
-      "average_expected_goals": 3.0963,
+      "average_expected_goals": 3.0995,
       "errors": [],
       "status": "HEALTHY"
     },
@@ -75,25 +75,30 @@
       "status": "HEALTHY"
     },
     "CHAOS X": {
-      "checked": 1030,
-      "valid": 1030,
+      "checked": 1111,
+      "valid": 1111,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 801,
-        "3": 172,
-        "1": 57
+        "2": 864,
+        "3": 180,
+        "1": 67
       },
-      "average_expected_goals": 3.1378,
+      "average_expected_goals": 3.1233,
       "errors": [],
       "status": "HEALTHY"
     }
   },
   "ranking": [
     {
+      "engine": "CHAOS X",
+      "consistency": 100.0,
+      "checked": 1111
+    },
+    {
       "engine": "ZEUS X",
       "consistency": 100.0,
-      "checked": 1030
+      "checked": 1040
     },
     {
       "engine": "ATHENA X",
@@ -112,11 +117,6 @@
     },
     {
       "engine": "HADES X",
-      "consistency": 100.0,
-      "checked": 1030
-    },
-    {
-      "engine": "CHAOS X",
       "consistency": 100.0,
       "checked": 1030
     }

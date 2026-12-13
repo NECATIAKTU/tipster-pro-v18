@@ -1,1 +1,353 @@
-{}
+{
+  "2026-W50|85ef341092375c129f6bfafdb44fced14668d77a5e47228bbfc06a011c26a93a": {
+    "period": "2026-W50",
+    "start_date": null,
+    "end_date": null,
+    "common_matches": 12,
+    "overall_champions": [
+      "HADES X"
+    ],
+    "score_champions": [
+      "APOLLO X",
+      "ODIN X",
+      "HADES X"
+    ],
+    "overall_ranking": [
+      {
+        "engine": "HADES X",
+        "value": 0.143763,
+        "matches": 12,
+        "rank": 1
+      },
+      {
+        "engine": "ODIN X",
+        "value": 0.147622,
+        "matches": 12,
+        "rank": 2
+      },
+      {
+        "engine": "ZEUS X",
+        "value": 0.147682,
+        "matches": 12,
+        "rank": 3
+      },
+      {
+        "engine": "CHAOS X",
+        "value": 0.147696,
+        "matches": 12,
+        "rank": 4
+      },
+      {
+        "engine": "APOLLO X",
+        "value": 0.148435,
+        "matches": 12,
+        "rank": 5
+      },
+      {
+        "engine": "ATHENA X",
+        "value": 0.153126,
+        "matches": 12,
+        "rank": 6
+      }
+    ],
+    "score_league": [
+      {
+        "engine": "APOLLO X",
+        "value": 16.67,
+        "matches": 12,
+        "rank": 1
+      },
+      {
+        "engine": "ODIN X",
+        "value": 16.67,
+        "matches": 12,
+        "rank": 1
+      },
+      {
+        "engine": "HADES X",
+        "value": 16.67,
+        "matches": 12,
+        "rank": 1
+      },
+      {
+        "engine": "ZEUS X",
+        "value": 8.33,
+        "matches": 12,
+        "rank": 4
+      },
+      {
+        "engine": "CHAOS X",
+        "value": 8.33,
+        "matches": 12,
+        "rank": 4
+      },
+      {
+        "engine": "ATHENA X",
+        "value": 0.0,
+        "matches": 12,
+        "rank": 6
+      }
+    ],
+    "category_leagues": {
+      "1.5": {
+        "ranking": [
+          {
+            "engine": "ATHENA X",
+            "value": 0.033364,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.034642,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "ZEUS X",
+            "value": 0.034766,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.035634,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "HADES X",
+            "value": 0.038409,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.038995,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "ATHENA X"
+        ]
+      },
+      "2.5": {
+        "ranking": [
+          {
+            "engine": "HADES X",
+            "value": 0.189821,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.194598,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "ZEUS X",
+            "value": 0.195792,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.196788,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.197856,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "ATHENA X",
+            "value": 0.209456,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "HADES X"
+        ]
+      },
+      "3.5": {
+        "ranking": [
+          {
+            "engine": "HADES X",
+            "value": 0.283303,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.298475,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.298761,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "ZEUS X",
+            "value": 0.299333,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.299912,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "ATHENA X",
+            "value": 0.316214,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "HADES X"
+        ]
+      },
+      "4.5": {
+        "ranking": [
+          {
+            "engine": "HADES X",
+            "value": 0.210774,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "ZEUS X",
+            "value": 0.211426,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.213094,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.21343,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.214761,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "ATHENA X",
+            "value": 0.217343,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "HADES X"
+        ]
+      },
+      "5.5": {
+        "ranking": [
+          {
+            "engine": "HADES X",
+            "value": 0.136942,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.138004,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.138491,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.138767,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "ATHENA X",
+            "value": 0.139208,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "ZEUS X",
+            "value": 0.142331,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "HADES X"
+        ]
+      },
+      "6.5": {
+        "ranking": [
+          {
+            "engine": "ZEUS X",
+            "value": 0.002442,
+            "matches": 12,
+            "rank": 1
+          },
+          {
+            "engine": "CHAOS X",
+            "value": 0.003131,
+            "matches": 12,
+            "rank": 2
+          },
+          {
+            "engine": "ATHENA X",
+            "value": 0.003169,
+            "matches": 12,
+            "rank": 3
+          },
+          {
+            "engine": "ODIN X",
+            "value": 0.003326,
+            "matches": 12,
+            "rank": 4
+          },
+          {
+            "engine": "HADES X",
+            "value": 0.003328,
+            "matches": 12,
+            "rank": 5
+          },
+          {
+            "engine": "APOLLO X",
+            "value": 0.003851,
+            "matches": 12,
+            "rank": 6
+          }
+        ],
+        "champions": [
+          "ZEUS X"
+        ]
+      }
+    },
+    "recorded_at": "2026-12-13T12:18:58.599257+00:00"
+  }
+}

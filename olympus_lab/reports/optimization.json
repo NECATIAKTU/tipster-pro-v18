@@ -1,6 +1,6 @@
 {
   "status": "REVIEW_REQUIRED",
-  "validation_start": "2026-08-19",
+  "validation_start": "2024-04-21",
   "parameters": {},
   "proposed_parameters": {},
   "experiments": {
@@ -12,16 +12,16 @@
         "attack_weight": 0.55
       },
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.14949,
-        "challenger_loss": 0.149245,
-        "improvement_pct": 0.1639,
-        "lower_bound": -0.000313
+        "champion_loss": 0.13708,
+        "challenger_loss": 0.136882,
+        "improvement_pct": 0.1447,
+        "lower_bound": 8e-06
       }
     },
     "ATHENA X": {
@@ -32,16 +32,16 @@
         "form_weight": 0.35
       },
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.150374,
-        "challenger_loss": 0.149734,
-        "improvement_pct": 0.4257,
-        "lower_bound": -0.000124
+        "champion_loss": 0.137779,
+        "challenger_loss": 0.137009,
+        "improvement_pct": 0.5586,
+        "lower_bound": 0.000472
       }
     },
     "APOLLO X": {
@@ -51,16 +51,16 @@
         "variance_weight": 0.65
       },
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.149888,
-        "challenger_loss": 0.149899,
-        "improvement_pct": -0.0076,
-        "lower_bound": -0.000519
+        "champion_loss": 0.136848,
+        "challenger_loss": 0.136819,
+        "improvement_pct": 0.0214,
+        "lower_bound": -0.000127
       }
     },
     "ODIN X": {
@@ -70,16 +70,16 @@
         "venue_weight": 0.55
       },
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.15009,
-        "challenger_loss": 0.149898,
-        "improvement_pct": 0.1279,
-        "lower_bound": -0.000448
+        "champion_loss": 0.137158,
+        "challenger_loss": 0.136899,
+        "improvement_pct": 0.1886,
+        "lower_bound": 5.8e-05
       }
     },
     "HADES X": {
@@ -89,120 +89,120 @@
         "sensitivity": 0.35
       },
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.149838,
-        "challenger_loss": 0.149826,
-        "improvement_pct": 0.0082,
-        "lower_bound": -0.000631
+        "champion_loss": 0.13789,
+        "challenger_loss": 0.137381,
+        "improvement_pct": 0.3692,
+        "lower_bound": 0.000238
       }
     },
     "CHAOS X": {
       "current_parameters": {},
       "candidate_parameters": {},
       "comparable": true,
-      "baseline_matches": 473,
-      "challenger_matches": 473,
+      "baseline_matches": 3192,
+      "challenger_matches": 3192,
       "comparison": {
-        "matches": 473,
+        "matches": 3192,
         "status": "CHAMPION_RETAINED",
         "promote": false,
-        "champion_loss": 0.149712,
-        "challenger_loss": 0.149586,
-        "improvement_pct": 0.0839,
-        "lower_bound": -0.000431
+        "champion_loss": 0.136985,
+        "challenger_loss": 0.136792,
+        "improvement_pct": 0.1409,
+        "lower_bound": 1.1e-05
       }
     }
   },
   "baseline_summary": {
     "ZEUS X": {
-      "matches": 1864,
-      "brier": 0.13558512226351463,
-      "score_correct": 253,
-      "score_accuracy": 13.57,
+      "matches": 8847,
+      "brier": 0.1335835332909274,
+      "score_correct": 1171,
+      "score_accuracy": 13.24,
       "coverage": 100.0
     },
     "ATHENA X": {
-      "matches": 1864,
-      "brier": 0.13610481054634174,
-      "score_correct": 260,
-      "score_accuracy": 13.95,
+      "matches": 8847,
+      "brier": 0.13456954696044868,
+      "score_correct": 1186,
+      "score_accuracy": 13.41,
       "coverage": 100.0
     },
     "APOLLO X": {
-      "matches": 1864,
-      "brier": 0.1354773090706438,
-      "score_correct": 258,
-      "score_accuracy": 13.84,
+      "matches": 8847,
+      "brier": 0.1335568361361022,
+      "score_correct": 1162,
+      "score_accuracy": 13.13,
       "coverage": 100.0
     },
     "ODIN X": {
-      "matches": 1864,
-      "brier": 0.13583685529811268,
-      "score_correct": 254,
-      "score_accuracy": 13.63,
+      "matches": 8847,
+      "brier": 0.13386429553775253,
+      "score_correct": 1185,
+      "score_accuracy": 13.39,
       "coverage": 100.0
     },
     "HADES X": {
-      "matches": 1864,
-      "brier": 0.13634322834674203,
-      "score_correct": 249,
-      "score_accuracy": 13.36,
+      "matches": 8847,
+      "brier": 0.13424894820264557,
+      "score_correct": 1130,
+      "score_accuracy": 12.77,
       "coverage": 100.0
     },
     "CHAOS X": {
-      "matches": 1864,
-      "brier": 0.13564100841772894,
-      "score_correct": 257,
-      "score_accuracy": 13.79,
+      "matches": 8847,
+      "brier": 0.13355808623121726,
+      "score_correct": 1169,
+      "score_accuracy": 13.21,
       "coverage": 100.0
     }
   },
   "challenger_summary": {
     "ZEUS X": {
-      "matches": 1864,
-      "brier": 0.13537054227602457,
-      "score_correct": 250,
-      "score_accuracy": 13.41,
+      "matches": 8847,
+      "brier": 0.1334100592793413,
+      "score_correct": 1155,
+      "score_accuracy": 13.06,
       "coverage": 100.0
     },
     "ATHENA X": {
-      "matches": 1864,
-      "brier": 0.13552421709384216,
-      "score_correct": 252,
-      "score_accuracy": 13.52,
+      "matches": 8847,
+      "brier": 0.13370802777393273,
+      "score_correct": 1187,
+      "score_accuracy": 13.42,
       "coverage": 100.0
     },
     "APOLLO X": {
-      "matches": 1864,
-      "brier": 0.13543510554959268,
-      "score_correct": 255,
-      "score_accuracy": 13.68,
+      "matches": 8847,
+      "brier": 0.13342636388215795,
+      "score_correct": 1156,
+      "score_accuracy": 13.07,
       "coverage": 100.0
     },
     "ODIN X": {
-      "matches": 1864,
-      "brier": 0.13555287104953698,
-      "score_correct": 254,
-      "score_accuracy": 13.63,
+      "matches": 8847,
+      "brier": 0.13353804495786317,
+      "score_correct": 1180,
+      "score_accuracy": 13.34,
       "coverage": 100.0
     },
     "HADES X": {
-      "matches": 1864,
-      "brier": 0.13587776155067632,
-      "score_correct": 244,
-      "score_accuracy": 13.09,
+      "matches": 8847,
+      "brier": 0.13378946615829823,
+      "score_correct": 1129,
+      "score_accuracy": 12.76,
       "coverage": 100.0
     },
     "CHAOS X": {
-      "matches": 1864,
-      "brier": 0.13542919478847712,
-      "score_correct": 252,
-      "score_accuracy": 13.52,
+      "matches": 8847,
+      "brier": 0.1333431592468294,
+      "score_correct": 1178,
+      "score_accuracy": 13.32,
       "coverage": 100.0
     }
   },
