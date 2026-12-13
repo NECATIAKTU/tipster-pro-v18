@@ -66,7 +66,8 @@ def snapshot(now, getter=fetch):
 DVM_LIGLER = frozenset({
     'eng.1','eng.2','eng.3','eng.4','ger.1','ger.2','ger.3',
     'esp.1','esp.2','ita.1','ita.2','fra.1','fra.2','ned.1','por.1',
-    'sco.1',
+    'sco.1', 'fin.1', 'rou.1',
+
 })
 ADAY_LIGLER = frozenset({'hun.1','cze.1','cro.1'})
 
