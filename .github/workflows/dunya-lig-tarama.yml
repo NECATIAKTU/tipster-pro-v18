@@ -27,7 +27,6 @@ jobs:
       - name: Tum lig kaynaklarini tara
         run: |
           python -u lig_kaynak_dogrulama.py --oncelikli \
-
             --cikti dunya_lig_tarama_raporu.json
 
       - name: Tarama sonuclarini goster
