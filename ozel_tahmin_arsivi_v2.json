@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-13T03:37:18.006128+00:00",
+  "guncelleme_utc": "2026-12-13T15:03:40.585386+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -2411,6 +2411,136 @@
       "cizgi": "3.5",
       "yuzde": 52.8,
       "kilit": "2026-12-12T22:00:56.177877+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "aus.1|401892118",
+      "lig": "Avustralya A-League",
+      "mac": "Adelaide United FC - Newcastle Jets",
+      "tarih": "2026-12-20T06:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.4,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "eng.5|401889137",
+      "lig": "Ingiltere National League",
+      "mac": "Wealdstone - Barrow",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.4,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "usa.1|401938809",
+      "lig": "ABD MLS",
+      "mac": "Vancouver Whitecaps - New England Revolution",
+      "tarih": "2026-12-19T02:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.1,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "tur.1|401888362",
+      "lig": "Turkiye Super Lig",
+      "mac": "Genclerbirligi - Çorum FK",
+      "tarih": "2026-12-20T10:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.7,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ned.1|401875506",
+      "lig": "Hollanda Eredivisie",
+      "mac": "NEC Nijmegen - ADO Den Haag",
+      "tarih": "2026-12-20T11:15:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.7,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "aus.1|401892118",
+      "lig": "Avustralya A-League",
+      "mac": "Adelaide United FC - Newcastle Jets",
+      "tarih": "2026-12-20T06:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.5,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "eng.5|401889137",
+      "lig": "Ingiltere National League",
+      "mac": "Wealdstone - Barrow",
+      "tarih": "2026-12-20T14:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.5,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "usa.1|401938809",
+      "lig": "ABD MLS",
+      "mac": "Vancouver Whitecaps - New England Revolution",
+      "tarih": "2026-12-19T02:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.0,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875504",
+      "lig": "Hollanda Eredivisie",
+      "mac": "SC Cambuur - FC Groningen",
+      "tarih": "2026-12-20T13:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 64.7,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ger.3|dvm-ol-84922",
+      "lig": "Almanya 3. Liga",
+      "mac": "VfB Stuttgart II - 1. FC Saarbrücken",
+      "tarih": "2026-12-20T12:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 54.6,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "sco.1|401878304",
+      "lig": "Iskocya Premiership",
+      "mac": "Rangers - Heart of Midlothian",
+      "tarih": "2026-12-20T14:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 53.5,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "tur.1|401888218",
+      "lig": "Turkiye Super Lig",
+      "mac": "Istanbul Basaksehir - Erzurum BB",
+      "tarih": "2026-12-19T13:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.4,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "eng.3|401880050",
+      "lig": "Ingiltere League One",
+      "mac": "Wycombe Wanderers - Doncaster Rovers",
+      "tarih": "2026-12-19T15:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.4,
+      "kilit": "2026-12-13T15:03:40.585386+00:00"
     }
   ]
 }
