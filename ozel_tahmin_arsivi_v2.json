@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-13T15:03:40.585386+00:00",
+  "guncelleme_utc": "2026-12-13T16:03:16.808670+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -2541,6 +2541,136 @@
       "cizgi": "3.5",
       "yuzde": 51.4,
       "kilit": "2026-12-13T15:03:40.585386+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ger.3|dvm-ol-84919",
+      "lig": "Almanya 3. Liga",
+      "mac": "SC Verl - TSV Havelse",
+      "tarih": "2026-12-20T15:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.8,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "esp.1|401882759",
+      "lig": "Ispanya La Liga",
+      "mac": "Rayo Vallecano - Málaga",
+      "tarih": "2026-12-20T13:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 83.6,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ger.3|dvm-ol-84919",
+      "lig": "Almanya 3. Liga",
+      "mac": "SC Verl - TSV Havelse",
+      "tarih": "2026-12-20T15:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.4,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "tur.1|401888362",
+      "lig": "Turkiye Super Lig",
+      "mac": "Genclerbirligi - Çorum FK",
+      "tarih": "2026-12-20T10:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.3,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ned.1|401875506",
+      "lig": "Hollanda Eredivisie",
+      "mac": "NEC Nijmegen - ADO Den Haag",
+      "tarih": "2026-12-20T11:15:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 63.3,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.1|401875507",
+      "lig": "Hollanda Eredivisie",
+      "mac": "Go Ahead Eagles - Ajax Amsterdam",
+      "tarih": "2026-12-20T15:45:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 52.7,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "esp.1|401882758",
+      "lig": "Ispanya La Liga",
+      "mac": "Sevilla - Racing Santander",
+      "tarih": "2026-12-19T13:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 51.1,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ksa.1|401900853",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Fateh - Al Kholood",
+      "tarih": "2026-12-16T14:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.5,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "eng.4|401881206",
+      "lig": "Ingiltere League Two",
+      "mac": "Walsall - Shrewsbury Town",
+      "tarih": "2026-12-19T15:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.4,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ger.1|401884698",
+      "lig": "Almanya Bundesliga",
+      "mac": "Bayer Leverkusen - Eintracht Frankfurt",
+      "tarih": "2026-12-19T14:30:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.2,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ned.2|401876073",
+      "lig": "Hollanda Eerste Divisie",
+      "mac": "FC Volendam - FC Emmen",
+      "tarih": "2026-12-18T19:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 50.1,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ind.1|401925386",
+      "lig": "Hindistan Super League",
+      "mac": "Odisha FC - Sporting Club Delhi",
+      "tarih": "2026-12-16T14:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 49.6,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "eng.4|401881214",
+      "lig": "Ingiltere League Two",
+      "mac": "Crewe Alexandra - Salford City",
+      "tarih": "2026-12-17T20:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 49.3,
+      "kilit": "2026-12-13T16:03:16.808670+00:00"
     }
   ]
 }
