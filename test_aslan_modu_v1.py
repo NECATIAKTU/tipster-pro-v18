@@ -45,6 +45,7 @@ class TestAslanModu(unittest.TestCase):
             "model": "TIPSTER PRO V18",
             "tahminler": [{
                 "id": "123",
+                "lig_kodu": "tur.1",
                 "ev_sahibi": "A",
                 "deplasman": "B",
                 "tahmin": {"2.5_ust": 75}
