@@ -1,0 +1,3106 @@
+{
+  "federasyonlar": {
+    "avrupa": [
+      "alb",
+      "and",
+      "arm",
+      "aut",
+      "aze",
+      "blr",
+      "bel",
+      "bih",
+      "bul",
+      "cro",
+      "cyp",
+      "cze",
+      "den",
+      "eng",
+      "est",
+      "fro",
+      "fin",
+      "fra",
+      "geo",
+      "ger",
+      "gib",
+      "gre",
+      "hun",
+      "isl",
+      "isr",
+      "ita",
+      "kaz",
+      "kos",
+      "lva",
+      "ltu",
+      "lux",
+      "mlt",
+      "mda",
+      "mne",
+      "mkd",
+      "ned",
+      "nir",
+      "nor",
+      "pol",
+      "por",
+      "irl",
+      "rou",
+      "rus",
+      "smr",
+      "sco",
+      "srb",
+      "svk",
+      "svn",
+      "esp",
+      "swe",
+      "sui",
+      "tur",
+      "ukr",
+      "wal"
+    ],
+    "amerika": [
+      "arg",
+      "bol",
+      "bra",
+      "can",
+      "chi",
+      "col",
+      "crc",
+      "ecu",
+      "slv",
+      "gua",
+      "hon",
+      "mex",
+      "nic",
+      "pan",
+      "par",
+      "per",
+      "usa",
+      "uru",
+      "ven",
+      "blz"
+    ]
+  },
+  "adaylar": [
+    {
+      "kod": "alb.1",
+      "ad": "Arnavutluk Super Lig"
+    },
+    {
+      "kod": "alb.2",
+      "ad": "Arnavutluk First Division"
+    },
+    {
+      "kod": "alb.3",
+      "ad": "Arnavutluk Second Division"
+    },
+    {
+      "kod": "and.1",
+      "ad": "Andorra Primera"
+    },
+    {
+      "kod": "and.2",
+      "ad": "Andorra Second Division"
+    },
+    {
+      "kod": "arg.1",
+      "ad": "ARG 1. Lig"
+    },
+    {
+      "kod": "arg.2",
+      "ad": "Arjantin Primera Nacional"
+    },
+    {
+      "kod": "arg.3",
+      "ad": "Arjantin Primera B Metropolitana"
+    },
+    {
+      "kod": "arg.4",
+      "ad": "Arjantin Primera C"
+    },
+    {
+      "kod": "arg.tfa",
+      "ad": "Arjantin Federal A"
+    },
+    {
+      "kod": "arm.1",
+      "ad": "Ermenistan Premier Lig"
+    },
+    {
+      "kod": "arm.2",
+      "ad": "Ermenistan First League"
+    },
+    {
+      "kod": "aut.1",
+      "ad": "AUT 1. Lig"
+    },
+    {
+      "kod": "aut.2",
+      "ad": "Avusturya 2 Liga"
+    },
+    {
+      "kod": "aut.3",
+      "ad": "Avusturya Regionalliga"
+    },
+    {
+      "kod": "aut.4",
+      "ad": "Avusturya Landesliga"
+    },
+    {
+      "kod": "aze.1",
+      "ad": "Azerbaycan Premier Lig"
+    },
+    {
+      "kod": "aze.2",
+      "ad": "Azerbaycan First League"
+    },
+    {
+      "kod": "aze.3",
+      "ad": "Azerbaycan Second League"
+    },
+    {
+      "kod": "bel.1",
+      "ad": "BEL 1. Lig"
+    },
+    {
+      "kod": "bel.2",
+      "ad": "Belcika Challenger Pro League"
+    },
+    {
+      "kod": "bel.3",
+      "ad": "Belcika National 1"
+    },
+    {
+      "kod": "bel.4",
+      "ad": "Belcika National 2"
+    },
+    {
+      "kod": "bel.5",
+      "ad": "Belcika National 3"
+    },
+    {
+      "kod": "bih.1",
+      "ad": "Bosna Hersek Premier Lig"
+    },
+    {
+      "kod": "bih.2",
+      "ad": "Bosna Hersek First League"
+    },
+    {
+      "kod": "bih.3",
+      "ad": "Bosna Hersek Alt Lig"
+    },
+    {
+      "kod": "blr.1",
+      "ad": "Belarus Premier Lig"
+    },
+    {
+      "kod": "blr.2",
+      "ad": "Belarus First League"
+    },
+    {
+      "kod": "blr.3",
+      "ad": "Belarus Second League"
+    },
+    {
+      "kod": "blz.1",
+      "ad": "Belize Premier League"
+    },
+    {
+      "kod": "bol.1",
+      "ad": "Bolivya Primera Division"
+    },
+    {
+      "kod": "bol.2",
+      "ad": "Bolivya Copa Simon Bolivar"
+    },
+    {
+      "kod": "bra.1",
+      "ad": "BRA 1. Lig"
+    },
+    {
+      "kod": "bra.2",
+      "ad": "Brezilya Serie B"
+    },
+    {
+      "kod": "bra.3",
+      "ad": "Brezilya Serie C"
+    },
+    {
+      "kod": "bra.4",
+      "ad": "Brezilya Serie D"
+    },
+    {
+      "kod": "bra.camp.acreano",
+      "ad": "Brezilya Acreano"
+    },
+    {
+      "kod": "bra.camp.alagoano",
+      "ad": "Brezilya Alagoano"
+    },
+    {
+      "kod": "bra.camp.amapaense",
+      "ad": "Brezilya Amapaense"
+    },
+    {
+      "kod": "bra.camp.amazonense",
+      "ad": "Brezilya Amazonense"
+    },
+    {
+      "kod": "bra.camp.baiano",
+      "ad": "Brezilya Baiano"
+    },
+    {
+      "kod": "bra.camp.brasiliense",
+      "ad": "Brezilya Brasiliense"
+    },
+    {
+      "kod": "bra.camp.capixaba",
+      "ad": "Brezilya Capixaba"
+    },
+    {
+      "kod": "bra.camp.carioca",
+      "ad": "Brezilya Carioca"
+    },
+    {
+      "kod": "bra.camp.catarinense",
+      "ad": "Brezilya Catarinense"
+    },
+    {
+      "kod": "bra.camp.cearense",
+      "ad": "Brezilya Cearense"
+    },
+    {
+      "kod": "bra.camp.gaucho",
+      "ad": "Brezilya Gaucho"
+    },
+    {
+      "kod": "bra.camp.goiano",
+      "ad": "Brezilya Goiano"
+    },
+    {
+      "kod": "bra.camp.maranhense",
+      "ad": "Brezilya Maranhense"
+    },
+    {
+      "kod": "bra.camp.matogrossense",
+      "ad": "Brezilya Mato Grosso"
+    },
+    {
+      "kod": "bra.camp.mineiro",
+      "ad": "Brezilya Mineiro"
+    },
+    {
+      "kod": "bra.camp.paraense",
+      "ad": "Brezilya Paraense"
+    },
+    {
+      "kod": "bra.camp.paraibano",
+      "ad": "Brezilya Paraibano"
+    },
+    {
+      "kod": "bra.camp.paranaense",
+      "ad": "Brezilya Paranaense"
+    },
+    {
+      "kod": "bra.camp.paulista",
+      "ad": "Brezilya Paulista"
+    },
+    {
+      "kod": "bra.camp.pernambucano",
+      "ad": "Brezilya Pernambucano"
+    },
+    {
+      "kod": "bra.camp.piauiense",
+      "ad": "Brezilya Piauiense"
+    },
+    {
+      "kod": "bra.camp.potiguar",
+      "ad": "Brezilya Potiguar"
+    },
+    {
+      "kod": "bra.camp.rondoniense",
+      "ad": "Brezilya Rondoniense"
+    },
+    {
+      "kod": "bra.camp.roraimense",
+      "ad": "Brezilya Roraimense"
+    },
+    {
+      "kod": "bra.camp.sergipano",
+      "ad": "Brezilya Sergipano"
+    },
+    {
+      "kod": "bra.camp.sulmatogrossense",
+      "ad": "Brezilya Mato Grosso Sul"
+    },
+    {
+      "kod": "bra.camp.tocantinense",
+      "ad": "Brezilya Tocantinense"
+    },
+    {
+      "kod": "bul.1",
+      "ad": "Bulgaristan First League"
+    },
+    {
+      "kod": "bul.2",
+      "ad": "Bulgaristan Second League"
+    },
+    {
+      "kod": "bul.3",
+      "ad": "Bulgaristan Third League"
+    },
+    {
+      "kod": "can.1",
+      "ad": "Kanada Premier League"
+    },
+    {
+      "kod": "can.2",
+      "ad": "Kanada League1"
+    },
+    {
+      "kod": "chi.1",
+      "ad": "Sili Primera Division"
+    },
+    {
+      "kod": "chi.2",
+      "ad": "Sili Primera B"
+    },
+    {
+      "kod": "chi.3",
+      "ad": "Sili Segunda Division"
+    },
+    {
+      "kod": "col.1",
+      "ad": "COL 1. Lig"
+    },
+    {
+      "kod": "col.2",
+      "ad": "Kolombiya Primera B"
+    },
+    {
+      "kod": "crc.1",
+      "ad": "Kosta Rika Primera"
+    },
+    {
+      "kod": "cro.1",
+      "ad": "Hirvatistan HNL"
+    },
+    {
+      "kod": "cro.2",
+      "ad": "Hirvatistan First NL"
+    },
+    {
+      "kod": "cro.3",
+      "ad": "Hirvatistan Second NL"
+    },
+    {
+      "kod": "cro.4",
+      "ad": "Hirvatistan Third NL"
+    },
+    {
+      "kod": "cyp.1",
+      "ad": "Kibris First Division"
+    },
+    {
+      "kod": "cyp.2",
+      "ad": "Kibris Second Division"
+    },
+    {
+      "kod": "cyp.3",
+      "ad": "Kibris Third Division"
+    },
+    {
+      "kod": "cze.1",
+      "ad": "Cekya First League"
+    },
+    {
+      "kod": "cze.2",
+      "ad": "Cekya Second League"
+    },
+    {
+      "kod": "cze.3",
+      "ad": "Cekya Third League"
+    },
+    {
+      "kod": "cze.4",
+      "ad": "Cekya Fourth League"
+    },
+    {
+      "kod": "den.1",
+      "ad": "DEN 1. Lig"
+    },
+    {
+      "kod": "den.2",
+      "ad": "Danimarka First Division"
+    },
+    {
+      "kod": "den.3",
+      "ad": "Danimarka Second Division"
+    },
+    {
+      "kod": "den.4",
+      "ad": "Danimarka Third Division"
+    },
+    {
+      "kod": "den.5",
+      "ad": "Danimarka Series"
+    },
+    {
+      "kod": "ecu.1",
+      "ad": "Ekvador Serie A"
+    },
+    {
+      "kod": "ecu.2",
+      "ad": "Ekvador Serie B"
+    },
+    {
+      "kod": "eng.1",
+      "ad": "ENG 1. Lig"
+    },
+    {
+      "kod": "eng.2",
+      "ad": "Championship"
+    },
+    {
+      "kod": "eng.3",
+      "ad": "League One"
+    },
+    {
+      "kod": "eng.4",
+      "ad": "League Two"
+    },
+    {
+      "kod": "eng.5",
+      "ad": "National League"
+    },
+    {
+      "kod": "eng.6",
+      "ad": "Ingiltere National North South"
+    },
+    {
+      "kod": "eng.7",
+      "ad": "Ingiltere Regional Premier"
+    },
+    {
+      "kod": "eng.8",
+      "ad": "Ingiltere Regional Division One"
+    },
+    {
+      "kod": "esp.1",
+      "ad": "ESP 1. Lig"
+    },
+    {
+      "kod": "esp.2",
+      "ad": "La Liga 2"
+    },
+    {
+      "kod": "esp.3",
+      "ad": "Ispanya Primera Federacion"
+    },
+    {
+      "kod": "esp.4",
+      "ad": "Ispanya Segunda Federacion"
+    },
+    {
+      "kod": "esp.5",
+      "ad": "Ispanya Tercera Federacion"
+    },
+    {
+      "kod": "est.1",
+      "ad": "Estonya Meistriliiga"
+    },
+    {
+      "kod": "est.2",
+      "ad": "Estonya Esiliiga"
+    },
+    {
+      "kod": "est.3",
+      "ad": "Estonya Esiliiga B"
+    },
+    {
+      "kod": "est.4",
+      "ad": "Estonya Second League"
+    },
+    {
+      "kod": "fin.1",
+      "ad": "Finlandiya Veikkausliiga"
+    },
+    {
+      "kod": "fin.2",
+      "ad": "Finlandiya Ykkosliiga"
+    },
+    {
+      "kod": "fin.3",
+      "ad": "Finlandiya Ykkonen"
+    },
+    {
+      "kod": "fin.4",
+      "ad": "Finlandiya Kakkonen"
+    },
+    {
+      "kod": "fin.5",
+      "ad": "Finlandiya Kolmonen"
+    },
+    {
+      "kod": "fra.1",
+      "ad": "FRA 1. Lig"
+    },
+    {
+      "kod": "fra.2",
+      "ad": "Ligue 2"
+    },
+    {
+      "kod": "fra.3",
+      "ad": "Fransa National"
+    },
+    {
+      "kod": "fra.4",
+      "ad": "Fransa National 2"
+    },
+    {
+      "kod": "fra.5",
+      "ad": "Fransa National 3"
+    },
+    {
+      "kod": "fro.1",
+      "ad": "Faroe Adalari Premier Lig"
+    },
+    {
+      "kod": "fro.2",
+      "ad": "Faroe Adalari First Division"
+    },
+    {
+      "kod": "fro.3",
+      "ad": "Faroe Adalari Second Division"
+    },
+    {
+      "kod": "geo.1",
+      "ad": "Gurcistan Erovnuli Liga"
+    },
+    {
+      "kod": "geo.2",
+      "ad": "Gurcistan Erovnuli Liga 2"
+    },
+    {
+      "kod": "geo.3",
+      "ad": "Gurcistan Liga 3"
+    },
+    {
+      "kod": "geo.4",
+      "ad": "Gurcistan Liga 4"
+    },
+    {
+      "kod": "ger.1",
+      "ad": "GER 1. Lig"
+    },
+    {
+      "kod": "ger.2",
+      "ad": "2. Bundesliga"
+    },
+    {
+      "kod": "ger.3",
+      "ad": "Almanya 3 Liga"
+    },
+    {
+      "kod": "ger.4",
+      "ad": "Almanya Regionalliga"
+    },
+    {
+      "kod": "ger.5",
+      "ad": "Almanya Oberliga"
+    },
+    {
+      "kod": "gib.1",
+      "ad": "Cebelitarik Football League"
+    },
+    {
+      "kod": "gre.1",
+      "ad": "GRE 1. Lig"
+    },
+    {
+      "kod": "gre.2",
+      "ad": "Yunanistan Super League 2"
+    },
+    {
+      "kod": "gre.3",
+      "ad": "Yunanistan Gamma Ethniki"
+    },
+    {
+      "kod": "gua.1",
+      "ad": "Guatemala Liga Nacional"
+    },
+    {
+      "kod": "hon.1",
+      "ad": "Honduras Liga Nacional"
+    },
+    {
+      "kod": "hun.1",
+      "ad": "Macaristan NB I"
+    },
+    {
+      "kod": "hun.2",
+      "ad": "Macaristan NB II"
+    },
+    {
+      "kod": "hun.3",
+      "ad": "Macaristan NB III"
+    },
+    {
+      "kod": "irl.1",
+      "ad": "Irlanda Premier Division"
+    },
+    {
+      "kod": "irl.2",
+      "ad": "Irlanda First Division"
+    },
+    {
+      "kod": "isl.1",
+      "ad": "Izlanda Premier League"
+    },
+    {
+      "kod": "isl.2",
+      "ad": "Izlanda First Division"
+    },
+    {
+      "kod": "isl.3",
+      "ad": "Izlanda Second Division"
+    },
+    {
+      "kod": "isl.4",
+      "ad": "Izlanda Third Division"
+    },
+    {
+      "kod": "isl.5",
+      "ad": "Izlanda Fourth Division"
+    },
+    {
+      "kod": "isr.1",
+      "ad": "Israil Premier Lig"
+    },
+    {
+      "kod": "isr.2",
+      "ad": "Israil Liga Leumit"
+    },
+    {
+      "kod": "isr.3",
+      "ad": "Israil Liga Alef"
+    },
+    {
+      "kod": "isr.4",
+      "ad": "Israil Liga Bet"
+    },
+    {
+      "kod": "ita.1",
+      "ad": "ITA 1. Lig"
+    },
+    {
+      "kod": "ita.2",
+      "ad": "Serie B"
+    },
+    {
+      "kod": "ita.3",
+      "ad": "Italya Serie C"
+    },
+    {
+      "kod": "ita.4",
+      "ad": "Italya Serie D"
+    },
+    {
+      "kod": "ita.5",
+      "ad": "Italya Eccellenza"
+    },
+    {
+      "kod": "kaz.1",
+      "ad": "Kazakistan Premier Lig"
+    },
+    {
+      "kod": "kaz.2",
+      "ad": "Kazakistan First League"
+    },
+    {
+      "kod": "kaz.3",
+      "ad": "Kazakistan Second League"
+    },
+    {
+      "kod": "kos.1",
+      "ad": "Kosova Super Lig"
+    },
+    {
+      "kod": "kos.2",
+      "ad": "Kosova First League"
+    },
+    {
+      "kod": "kos.3",
+      "ad": "Kosova Second League"
+    },
+    {
+      "kod": "ltu.1",
+      "ad": "Litvanya A Lyga"
+    },
+    {
+      "kod": "ltu.2",
+      "ad": "Litvanya I Lyga"
+    },
+    {
+      "kod": "ltu.3",
+      "ad": "Litvanya II Lyga"
+    },
+    {
+      "kod": "lux.1",
+      "ad": "Luksemburg National Division"
+    },
+    {
+      "kod": "lux.2",
+      "ad": "Luksemburg Division Honour"
+    },
+    {
+      "kod": "lux.3",
+      "ad": "Luksemburg First Division"
+    },
+    {
+      "kod": "lva.1",
+      "ad": "Letonya Virsliga"
+    },
+    {
+      "kod": "lva.2",
+      "ad": "Letonya First League"
+    },
+    {
+      "kod": "lva.3",
+      "ad": "Letonya Second League"
+    },
+    {
+      "kod": "mda.1",
+      "ad": "Moldova Super Liga"
+    },
+    {
+      "kod": "mda.2",
+      "ad": "Moldova Liga 1"
+    },
+    {
+      "kod": "mda.3",
+      "ad": "Moldova Liga 2"
+    },
+    {
+      "kod": "mex.1",
+      "ad": "MEX 1. Lig"
+    },
+    {
+      "kod": "mex.2",
+      "ad": "Meksika Liga Expansion"
+    },
+    {
+      "kod": "mex.3",
+      "ad": "Meksika Liga Premier"
+    },
+    {
+      "kod": "mkd.1",
+      "ad": "Kuzey Makedonya First League"
+    },
+    {
+      "kod": "mkd.2",
+      "ad": "Kuzey Makedonya Second League"
+    },
+    {
+      "kod": "mkd.3",
+      "ad": "Kuzey Makedonya Third League"
+    },
+    {
+      "kod": "mlt.1",
+      "ad": "Malta Premier Lig"
+    },
+    {
+      "kod": "mlt.2",
+      "ad": "Malta Challenge League"
+    },
+    {
+      "kod": "mlt.3",
+      "ad": "Malta Amateur League"
+    },
+    {
+      "kod": "mne.1",
+      "ad": "Karadag First League"
+    },
+    {
+      "kod": "mne.2",
+      "ad": "Karadag Second League"
+    },
+    {
+      "kod": "mne.3",
+      "ad": "Karadag Third League"
+    },
+    {
+      "kod": "ned.1",
+      "ad": "NED 1. Lig"
+    },
+    {
+      "kod": "ned.2",
+      "ad": "Hollanda Eerste Divisie"
+    },
+    {
+      "kod": "ned.3",
+      "ad": "Hollanda Tweede Divisie"
+    },
+    {
+      "kod": "ned.4",
+      "ad": "Hollanda Derde Divisie"
+    },
+    {
+      "kod": "ned.5",
+      "ad": "Hollanda Vierde Divisie"
+    },
+    {
+      "kod": "nic.1",
+      "ad": "Nikaragua Liga Primera"
+    },
+    {
+      "kod": "nir.1",
+      "ad": "Kuzey Irlanda Premiership"
+    },
+    {
+      "kod": "nir.2",
+      "ad": "Kuzey Irlanda Championship"
+    },
+    {
+      "kod": "nir.3",
+      "ad": "Kuzey Irlanda Intermediate"
+    },
+    {
+      "kod": "nor.1",
+      "ad": "NOR 1. Lig"
+    },
+    {
+      "kod": "nor.2",
+      "ad": "Norvec First Division"
+    },
+    {
+      "kod": "nor.3",
+      "ad": "Norvec Second Division"
+    },
+    {
+      "kod": "nor.4",
+      "ad": "Norvec Third Division"
+    },
+    {
+      "kod": "nor.5",
+      "ad": "Norvec Fourth Division"
+    },
+    {
+      "kod": "pan.1",
+      "ad": "Panama Premier League"
+    },
+    {
+      "kod": "par.1",
+      "ad": "Paraguay Primera Division"
+    },
+    {
+      "kod": "par.2",
+      "ad": "Paraguay Division Intermedia"
+    },
+    {
+      "kod": "per.1",
+      "ad": "Peru Liga 1"
+    },
+    {
+      "kod": "per.2",
+      "ad": "Peru Liga 2"
+    },
+    {
+      "kod": "per.3",
+      "ad": "Peru Liga 3"
+    },
+    {
+      "kod": "pol.1",
+      "ad": "Polonya Ekstraklasa"
+    },
+    {
+      "kod": "pol.2",
+      "ad": "Polonya I Liga"
+    },
+    {
+      "kod": "pol.3",
+      "ad": "Polonya II Liga"
+    },
+    {
+      "kod": "pol.4",
+      "ad": "Polonya III Liga"
+    },
+    {
+      "kod": "pol.5",
+      "ad": "Polonya IV Liga"
+    },
+    {
+      "kod": "por.1",
+      "ad": "POR 1. Lig"
+    },
+    {
+      "kod": "por.2",
+      "ad": "Portekiz Liga 2"
+    },
+    {
+      "kod": "por.3",
+      "ad": "Portekiz Liga 3"
+    },
+    {
+      "kod": "por.4",
+      "ad": "Portekiz Campeonato"
+    },
+    {
+      "kod": "por.5",
+      "ad": "Portekiz Bolgesel Ligler"
+    },
+    {
+      "kod": "rou.1",
+      "ad": "Romanya SuperLiga"
+    },
+    {
+      "kod": "rou.2",
+      "ad": "Romanya Liga 2"
+    },
+    {
+      "kod": "rou.3",
+      "ad": "Romanya Liga 3"
+    },
+    {
+      "kod": "rou.4",
+      "ad": "Romanya Liga 4"
+    },
+    {
+      "kod": "rus.1",
+      "ad": "Rusya Premier Lig"
+    },
+    {
+      "kod": "rus.2",
+      "ad": "Rusya First League"
+    },
+    {
+      "kod": "rus.3",
+      "ad": "Rusya Second League"
+    },
+    {
+      "kod": "rus.4",
+      "ad": "Rusya Alt Lig"
+    },
+    {
+      "kod": "sco.1",
+      "ad": "SCO 1. Lig"
+    },
+    {
+      "kod": "sco.2",
+      "ad": "Championship"
+    },
+    {
+      "kod": "sco.3",
+      "ad": "Iskocya League One"
+    },
+    {
+      "kod": "sco.4",
+      "ad": "Iskocya League Two"
+    },
+    {
+      "kod": "sco.5",
+      "ad": "Iskocya Highland Lowland"
+    },
+    {
+      "kod": "slv.1",
+      "ad": "El Salvador Primera"
+    },
+    {
+      "kod": "smr.1",
+      "ad": "San Marino League"
+    },
+    {
+      "kod": "srb.1",
+      "ad": "Sirbistan SuperLiga"
+    },
+    {
+      "kod": "srb.2",
+      "ad": "Sirbistan First League"
+    },
+    {
+      "kod": "srb.3",
+      "ad": "Sirbistan Regional League"
+    },
+    {
+      "kod": "sui.1",
+      "ad": "Isvicre Super League"
+    },
+    {
+      "kod": "sui.2",
+      "ad": "Isvicre Challenge League"
+    },
+    {
+      "kod": "sui.3",
+      "ad": "Isvicre Promotion League"
+    },
+    {
+      "kod": "sui.4",
+      "ad": "Isvicre 1 Liga Classic"
+    },
+    {
+      "kod": "sui.5",
+      "ad": "Isvicre 2 Liga Interregional"
+    },
+    {
+      "kod": "svk.1",
+      "ad": "Slovakya First League"
+    },
+    {
+      "kod": "svk.2",
+      "ad": "Slovakya Second League"
+    },
+    {
+      "kod": "svk.3",
+      "ad": "Slovakya Third League"
+    },
+    {
+      "kod": "svk.4",
+      "ad": "Slovakya Fourth League"
+    },
+    {
+      "kod": "svn.1",
+      "ad": "Slovenya PrvaLiga"
+    },
+    {
+      "kod": "svn.2",
+      "ad": "Slovenya Second League"
+    },
+    {
+      "kod": "svn.3",
+      "ad": "Slovenya Third League"
+    },
+    {
+      "kod": "swe.1",
+      "ad": "SWE 1. Lig"
+    },
+    {
+      "kod": "swe.2",
+      "ad": "Isvec Superettan"
+    },
+    {
+      "kod": "swe.3",
+      "ad": "Isvec Ettan"
+    },
+    {
+      "kod": "swe.4",
+      "ad": "Isvec Division 2"
+    },
+    {
+      "kod": "swe.5",
+      "ad": "Isvec Division 3"
+    },
+    {
+      "kod": "tur.1",
+      "ad": "TUR 1. Lig"
+    },
+    {
+      "kod": "tur.2",
+      "ad": "Turkiye 1 Lig"
+    },
+    {
+      "kod": "tur.3",
+      "ad": "Turkiye 2 Lig"
+    },
+    {
+      "kod": "tur.4",
+      "ad": "Turkiye 3 Lig"
+    },
+    {
+      "kod": "tur.5",
+      "ad": "Turkiye BAL"
+    },
+    {
+      "kod": "ukr.1",
+      "ad": "Ukrayna Premier Lig"
+    },
+    {
+      "kod": "ukr.2",
+      "ad": "Ukrayna First League"
+    },
+    {
+      "kod": "ukr.3",
+      "ad": "Ukrayna Second League"
+    },
+    {
+      "kod": "uru.1",
+      "ad": "Uruguay Primera Division"
+    },
+    {
+      "kod": "uru.2",
+      "ad": "Uruguay Segunda Division"
+    },
+    {
+      "kod": "usa.1",
+      "ad": "USA 1. Lig"
+    },
+    {
+      "kod": "usa.2",
+      "ad": "ABD USL Championship"
+    },
+    {
+      "kod": "usa.3",
+      "ad": "ABD USL League One"
+    },
+    {
+      "kod": "usa.4",
+      "ad": "ABD MLS Next Pro"
+    },
+    {
+      "kod": "ven.1",
+      "ad": "Venezuela Liga FUTVE"
+    },
+    {
+      "kod": "ven.2",
+      "ad": "Venezuela Segunda Division"
+    },
+    {
+      "kod": "wal.1",
+      "ad": "Galler Premier Lig"
+    },
+    {
+      "kod": "wal.2",
+      "ad": "Galler Cymru North South"
+    },
+    {
+      "kod": "wal.3",
+      "ad": "Galler Ardal Leagues"
+    }
+  ],
+  "onceki_tarama": [
+    {
+      "lig_kodu": "por.2",
+      "lig": "Portekiz Liga 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ned.2",
+      "lig": "Hollanda Eerste Divisie",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 49,
+      "gelecek_mac": 12,
+      "kaynak_lig_adi": "Dutch Keuken Kampioen Divisie"
+    },
+    {
+      "lig_kodu": "bel.2",
+      "lig": "Belcika Challenger Pro League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "aut.2",
+      "lig": "Avusturya 2 Liga",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Austrian Division I"
+    },
+    {
+      "lig_kodu": "sui.2",
+      "lig": "Isvicre Challenge League",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Swiss Challenge League"
+    },
+    {
+      "lig_kodu": "den.2",
+      "lig": "Danimarka First Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Danish  1. Division"
+    },
+    {
+      "lig_kodu": "swe.2",
+      "lig": "Isvec Superettan",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Swedish SuperEttan"
+    },
+    {
+      "lig_kodu": "nor.2",
+      "lig": "Norvec First Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Norwegian 1. Division"
+    },
+    {
+      "lig_kodu": "fin.1",
+      "lig": "Finlandiya Veikkausliiga",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Finnish Veikkausliga"
+    },
+    {
+      "lig_kodu": "rou.1",
+      "lig": "Romanya SuperLiga",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Romanian Liga 1"
+    },
+    {
+      "lig_kodu": "cze.1",
+      "lig": "Cekya First League",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Gambrinus Liga"
+    },
+    {
+      "lig_kodu": "cro.1",
+      "lig": "Hirvatistan HNL",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "srb.1",
+      "lig": "Sirbistan SuperLiga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "hun.1",
+      "lig": "Macaristan NB I",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isl.1",
+      "lig": "Izlanda Premier League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.2",
+      "lig": "Brezilya Serie B",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 13,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Serie B"
+    },
+    {
+      "lig_kodu": "arg.2",
+      "lig": "Arjantin Primera Nacional",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 19,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Argentine Nacional B"
+    },
+    {
+      "lig_kodu": "usa.2",
+      "lig": "ABD USL Championship",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mex.2",
+      "lig": "Meksika Liga Expansion",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 5,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Mexican Liga de Expansión MX"
+    },
+    {
+      "lig_kodu": "chi.1",
+      "lig": "Sili Primera Division",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 24,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Chilean Primera División"
+    },
+    {
+      "lig_kodu": "uru.1",
+      "lig": "Uruguay Primera Division",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 19,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Liga AUF Uruguaya"
+    },
+    {
+      "lig_kodu": "ecu.1",
+      "lig": "Ekvador Serie A",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 22,
+      "gelecek_mac": 3,
+      "kaynak_lig_adi": "LigaPro Ecuador"
+    },
+    {
+      "lig_kodu": "per.1",
+      "lig": "Peru Liga 1",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 12,
+      "gelecek_mac": 1,
+      "kaynak_lig_adi": "Peruvian Liga 1"
+    },
+    {
+      "lig_kodu": "par.1",
+      "lig": "Paraguay Primera Division",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 18,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Paraguayan Primera División"
+    },
+    {
+      "lig_kodu": "bol.1",
+      "lig": "Bolivya Primera Division",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 38,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Bolivian Liga Profesional"
+    },
+    {
+      "lig_kodu": "ven.1",
+      "lig": "Venezuela Liga FUTVE",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 7,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Venezuelan Primera División"
+    },
+    {
+      "lig_kodu": "alb.1",
+      "lig": "Arnavutluk Super Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "and.1",
+      "lig": "Andorra Primera",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "arm.1",
+      "lig": "Ermenistan Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "aze.1",
+      "lig": "Azerbaycan Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "blr.1",
+      "lig": "Belarus Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bih.1",
+      "lig": "Bosna Hersek Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bul.1",
+      "lig": "Bulgaristan First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cyp.1",
+      "lig": "Kibris First Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Cypriot First Division"
+    },
+    {
+      "lig_kodu": "est.1",
+      "lig": "Estonya Meistriliiga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fro.1",
+      "lig": "Faroe Adalari Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "geo.1",
+      "lig": "Gurcistan Erovnuli Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "gib.1",
+      "lig": "Cebelitarik Football League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isr.1",
+      "lig": "Israil Premier Lig",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Israeli Premier League"
+    },
+    {
+      "lig_kodu": "kaz.1",
+      "lig": "Kazakistan Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "kos.1",
+      "lig": "Kosova Super Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lva.1",
+      "lig": "Letonya Virsliga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ltu.1",
+      "lig": "Litvanya A Lyga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lux.1",
+      "lig": "Luksemburg National Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mlt.1",
+      "lig": "Malta Premier Lig",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Maltese Premier League"
+    },
+    {
+      "lig_kodu": "mda.1",
+      "lig": "Moldova Super Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mne.1",
+      "lig": "Karadag First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mkd.1",
+      "lig": "Kuzey Makedonya First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "nir.1",
+      "lig": "Kuzey Irlanda Premiership",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Northern Irish Premiership"
+    },
+    {
+      "lig_kodu": "rus.1",
+      "lig": "Rusya Premier Lig",
+      "durum": "SADECE_GECMIS_VAR",
+      "gecmis_mac": 24,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Russian Premier League"
+    },
+    {
+      "lig_kodu": "smr.1",
+      "lig": "San Marino League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svk.1",
+      "lig": "Slovakya First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svn.1",
+      "lig": "Slovenya PrvaLiga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ukr.1",
+      "lig": "Ukrayna Premier Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "wal.1",
+      "lig": "Galler Premier Lig",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Welsh Premier League"
+    },
+    {
+      "lig_kodu": "tur.2",
+      "lig": "Turkiye 1 Lig",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Turkish 1. Ligi"
+    },
+    {
+      "lig_kodu": "tur.3",
+      "lig": "Turkiye 2 Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "tur.4",
+      "lig": "Turkiye 3 Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "tur.5",
+      "lig": "Turkiye BAL",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "eng.6",
+      "lig": "Ingiltere National North South",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "eng.7",
+      "lig": "Ingiltere Regional Premier",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "eng.8",
+      "lig": "Ingiltere Regional Division One",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ger.3",
+      "lig": "Almanya 3 Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ger.4",
+      "lig": "Almanya Regionalliga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ger.5",
+      "lig": "Almanya Oberliga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "esp.3",
+      "lig": "Ispanya Primera Federacion",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "esp.4",
+      "lig": "Ispanya Segunda Federacion",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "esp.5",
+      "lig": "Ispanya Tercera Federacion",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ita.3",
+      "lig": "Italya Serie C",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Italian Serie C1-A"
+    },
+    {
+      "lig_kodu": "ita.4",
+      "lig": "Italya Serie D",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Italian Serie C1-B"
+    },
+    {
+      "lig_kodu": "ita.5",
+      "lig": "Italya Eccellenza",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Italian Serie C2-A"
+    },
+    {
+      "lig_kodu": "fra.3",
+      "lig": "Fransa National",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fra.4",
+      "lig": "Fransa National 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fra.5",
+      "lig": "Fransa National 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ned.3",
+      "lig": "Hollanda Tweede Divisie",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Dutch Tweede Divisie"
+    },
+    {
+      "lig_kodu": "ned.4",
+      "lig": "Hollanda Derde Divisie",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ned.5",
+      "lig": "Hollanda Vierde Divisie",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "por.3",
+      "lig": "Portekiz Liga 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "por.4",
+      "lig": "Portekiz Campeonato",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "por.5",
+      "lig": "Portekiz Bolgesel Ligler",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bel.3",
+      "lig": "Belcika National 1",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bel.4",
+      "lig": "Belcika National 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bel.5",
+      "lig": "Belcika National 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "sui.1",
+      "lig": "Isvicre Super League",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Swiss Super League"
+    },
+    {
+      "lig_kodu": "sui.3",
+      "lig": "Isvicre Promotion League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "sui.4",
+      "lig": "Isvicre 1 Liga Classic",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "sui.5",
+      "lig": "Isvicre 2 Liga Interregional",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "swe.3",
+      "lig": "Isvec Ettan",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "swe.4",
+      "lig": "Isvec Division 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "swe.5",
+      "lig": "Isvec Division 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "nor.3",
+      "lig": "Norvec Second Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Norwegian 2. Division"
+    },
+    {
+      "lig_kodu": "nor.4",
+      "lig": "Norvec Third Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "nor.5",
+      "lig": "Norvec Fourth Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "den.3",
+      "lig": "Danimarka Second Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Danish  2. Division"
+    },
+    {
+      "lig_kodu": "den.4",
+      "lig": "Danimarka Third Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Danmarksserien Pulje 1"
+    },
+    {
+      "lig_kodu": "den.5",
+      "lig": "Danimarka Series",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Danmarksserien Pulje 2"
+    },
+    {
+      "lig_kodu": "aut.3",
+      "lig": "Avusturya Regionalliga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "aut.4",
+      "lig": "Avusturya Landesliga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "sco.3",
+      "lig": "Iskocya League One",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Scottish League One"
+    },
+    {
+      "lig_kodu": "sco.4",
+      "lig": "Iskocya League Two",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Scottish League Two"
+    },
+    {
+      "lig_kodu": "sco.5",
+      "lig": "Iskocya Highland Lowland",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "gre.2",
+      "lig": "Yunanistan Super League 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "gre.3",
+      "lig": "Yunanistan Gamma Ethniki",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "pol.1",
+      "lig": "Polonya Ekstraklasa",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "pol.2",
+      "lig": "Polonya I Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "pol.3",
+      "lig": "Polonya II Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "pol.4",
+      "lig": "Polonya III Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "pol.5",
+      "lig": "Polonya IV Liga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "irl.1",
+      "lig": "Irlanda Premier Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Irish Premier Division"
+    },
+    {
+      "lig_kodu": "irl.2",
+      "lig": "Irlanda First Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rou.2",
+      "lig": "Romanya Liga 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rou.3",
+      "lig": "Romanya Liga 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rou.4",
+      "lig": "Romanya Liga 4",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cze.2",
+      "lig": "Cekya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cze.3",
+      "lig": "Cekya Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cze.4",
+      "lig": "Cekya Fourth League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cro.2",
+      "lig": "Hirvatistan First NL",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cro.3",
+      "lig": "Hirvatistan Second NL",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cro.4",
+      "lig": "Hirvatistan Third NL",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "srb.2",
+      "lig": "Sirbistan First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "srb.3",
+      "lig": "Sirbistan Regional League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "hun.2",
+      "lig": "Macaristan NB II",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "hun.3",
+      "lig": "Macaristan NB III",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fin.2",
+      "lig": "Finlandiya Ykkosliiga",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Finnish 1. Division"
+    },
+    {
+      "lig_kodu": "fin.3",
+      "lig": "Finlandiya Ykkonen",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fin.4",
+      "lig": "Finlandiya Kakkonen",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fin.5",
+      "lig": "Finlandiya Kolmonen",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isl.2",
+      "lig": "Izlanda First Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isl.3",
+      "lig": "Izlanda Second Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isl.4",
+      "lig": "Izlanda Third Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isl.5",
+      "lig": "Izlanda Fourth Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rus.2",
+      "lig": "Rusya First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rus.3",
+      "lig": "Rusya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "rus.4",
+      "lig": "Rusya Alt Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ukr.2",
+      "lig": "Ukrayna First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ukr.3",
+      "lig": "Ukrayna Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "alb.2",
+      "lig": "Arnavutluk First Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "alb.3",
+      "lig": "Arnavutluk Second Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "and.2",
+      "lig": "Andorra Second Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "arm.2",
+      "lig": "Ermenistan First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "aze.2",
+      "lig": "Azerbaycan First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "aze.3",
+      "lig": "Azerbaycan Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "blr.2",
+      "lig": "Belarus First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "blr.3",
+      "lig": "Belarus Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bih.2",
+      "lig": "Bosna Hersek First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bih.3",
+      "lig": "Bosna Hersek Alt Lig",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bul.2",
+      "lig": "Bulgaristan Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bul.3",
+      "lig": "Bulgaristan Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cyp.2",
+      "lig": "Kibris Second Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "cyp.3",
+      "lig": "Kibris Third Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "est.2",
+      "lig": "Estonya Esiliiga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "est.3",
+      "lig": "Estonya Esiliiga B",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "est.4",
+      "lig": "Estonya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fro.2",
+      "lig": "Faroe Adalari First Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "fro.3",
+      "lig": "Faroe Adalari Second Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "geo.2",
+      "lig": "Gurcistan Erovnuli Liga 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "geo.3",
+      "lig": "Gurcistan Liga 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "geo.4",
+      "lig": "Gurcistan Liga 4",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isr.2",
+      "lig": "Israil Liga Leumit",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isr.3",
+      "lig": "Israil Liga Alef",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "isr.4",
+      "lig": "Israil Liga Bet",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "kaz.2",
+      "lig": "Kazakistan First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "kaz.3",
+      "lig": "Kazakistan Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "kos.2",
+      "lig": "Kosova First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "kos.3",
+      "lig": "Kosova Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lva.2",
+      "lig": "Letonya First League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lva.3",
+      "lig": "Letonya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ltu.2",
+      "lig": "Litvanya I Lyga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ltu.3",
+      "lig": "Litvanya II Lyga",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lux.2",
+      "lig": "Luksemburg Division Honour",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "lux.3",
+      "lig": "Luksemburg First Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mlt.2",
+      "lig": "Malta Challenge League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mlt.3",
+      "lig": "Malta Amateur League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mda.2",
+      "lig": "Moldova Liga 1",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mda.3",
+      "lig": "Moldova Liga 2",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mne.2",
+      "lig": "Karadag Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mne.3",
+      "lig": "Karadag Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mkd.2",
+      "lig": "Kuzey Makedonya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mkd.3",
+      "lig": "Kuzey Makedonya Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "nir.2",
+      "lig": "Kuzey Irlanda Championship",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "nir.3",
+      "lig": "Kuzey Irlanda Intermediate",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svk.2",
+      "lig": "Slovakya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svk.3",
+      "lig": "Slovakya Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svk.4",
+      "lig": "Slovakya Fourth League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svn.2",
+      "lig": "Slovenya Second League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "svn.3",
+      "lig": "Slovenya Third League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "wal.2",
+      "lig": "Galler Cymru North South",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "wal.3",
+      "lig": "Galler Ardal Leagues",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.3",
+      "lig": "Brezilya Serie C",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Serie C"
+    },
+    {
+      "lig_kodu": "bra.4",
+      "lig": "Brezilya Serie D",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Serie D"
+    },
+    {
+      "lig_kodu": "bra.camp.paulista",
+      "lig": "Brezilya Paulista",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Campeonato Paulista"
+    },
+    {
+      "lig_kodu": "bra.camp.carioca",
+      "lig": "Brezilya Carioca",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Campeonato Carioca"
+    },
+    {
+      "lig_kodu": "bra.camp.mineiro",
+      "lig": "Brezilya Mineiro",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Campeonato Mineiro"
+    },
+    {
+      "lig_kodu": "bra.camp.gaucho",
+      "lig": "Brezilya Gaucho",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Brazilian Campeonato Gaucho"
+    },
+    {
+      "lig_kodu": "bra.camp.baiano",
+      "lig": "Brezilya Baiano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.paranaense",
+      "lig": "Brezilya Paranaense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.cearense",
+      "lig": "Brezilya Cearense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.goiano",
+      "lig": "Brezilya Goiano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.pernambucano",
+      "lig": "Brezilya Pernambucano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.catarinense",
+      "lig": "Brezilya Catarinense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.paraense",
+      "lig": "Brezilya Paraense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.alagoano",
+      "lig": "Brezilya Alagoano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.amazonense",
+      "lig": "Brezilya Amazonense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.capixaba",
+      "lig": "Brezilya Capixaba",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.maranhense",
+      "lig": "Brezilya Maranhense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.paraibano",
+      "lig": "Brezilya Paraibano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.potiguar",
+      "lig": "Brezilya Potiguar",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.sergipano",
+      "lig": "Brezilya Sergipano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.brasiliense",
+      "lig": "Brezilya Brasiliense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.matogrossense",
+      "lig": "Brezilya Mato Grosso",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.sulmatogrossense",
+      "lig": "Brezilya Mato Grosso Sul",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.acreano",
+      "lig": "Brezilya Acreano",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.amapaense",
+      "lig": "Brezilya Amapaense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.piauiense",
+      "lig": "Brezilya Piauiense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.rondoniense",
+      "lig": "Brezilya Rondoniense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.roraimense",
+      "lig": "Brezilya Roraimense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "bra.camp.tocantinense",
+      "lig": "Brezilya Tocantinense",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "arg.3",
+      "lig": "Arjantin Primera B Metropolitana",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 12,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Argentine Primera B"
+    },
+    {
+      "lig_kodu": "arg.4",
+      "lig": "Arjantin Primera C",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Argentine Primera C"
+    },
+    {
+      "lig_kodu": "arg.tfa",
+      "lig": "Arjantin Federal A",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "col.2",
+      "lig": "Kolombiya Primera B",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Colombian Primera B"
+    },
+    {
+      "lig_kodu": "chi.2",
+      "lig": "Sili Primera B",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Segunda División de Chile"
+    },
+    {
+      "lig_kodu": "chi.3",
+      "lig": "Sili Segunda Division",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "uru.2",
+      "lig": "Uruguay Segunda Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Segunda División de Uruguay"
+    },
+    {
+      "lig_kodu": "par.2",
+      "lig": "Paraguay Division Intermedia",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Segunda División de Paraguay"
+    },
+    {
+      "lig_kodu": "per.2",
+      "lig": "Peru Liga 2",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Segunda División de Perú"
+    },
+    {
+      "lig_kodu": "per.3",
+      "lig": "Peru Liga 3",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "ecu.2",
+      "lig": "Ekvador Serie B",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Ecuador Serie B"
+    },
+    {
+      "lig_kodu": "ven.2",
+      "lig": "Venezuela Segunda Division",
+      "durum": "VERI_BULUNAMADI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": "Segunda División de Venezuela"
+    },
+    {
+      "lig_kodu": "bol.2",
+      "lig": "Bolivya Copa Simon Bolivar",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "usa.3",
+      "lig": "ABD USL League One",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "usa.4",
+      "lig": "ABD MLS Next Pro",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "mex.3",
+      "lig": "Meksika Liga Premier",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "can.1",
+      "lig": "Kanada Premier League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "can.2",
+      "lig": "Kanada League1",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "crc.1",
+      "lig": "Kosta Rika Primera",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 12,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Costa Rican Primera Division"
+    },
+    {
+      "lig_kodu": "hon.1",
+      "lig": "Honduras Liga Nacional",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 18,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Honduran Liga Nacional"
+    },
+    {
+      "lig_kodu": "gua.1",
+      "lig": "Guatemala Liga Nacional",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 25,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Guatemalan Liga Nacional"
+    },
+    {
+      "lig_kodu": "pan.1",
+      "lig": "Panama Premier League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "slv.1",
+      "lig": "El Salvador Primera",
+      "durum": "KAYNAK_ERISIMI_VAR",
+      "gecmis_mac": 19,
+      "gelecek_mac": 2,
+      "kaynak_lig_adi": "Salvadoran Primera Division"
+    },
+    {
+      "lig_kodu": "nic.1",
+      "lig": "Nikaragua Liga Primera",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    },
+    {
+      "lig_kodu": "blz.1",
+      "lig": "Belize Premier League",
+      "durum": "KAYNAK_HATASI",
+      "gecmis_mac": 0,
+      "gelecek_mac": 0,
+      "kaynak_lig_adi": null
+    }
+  ]
+}
