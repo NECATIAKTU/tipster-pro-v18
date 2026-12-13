@@ -1,0 +1,29 @@
+name: DVM WORLD EXPANSION V1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dvm-world-expansion-v1
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Offline tests
+        run: python -m unittest -v test_dvm_world_expansion_v1
+      - name: Source audit
+        run: python -u dvm_world_expansion_v1.py
+      - name: Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dvm-world-expansion-v1-report
+          path: dvm_world_expansion_report_v1.json
+          if-no-files-found: warn
+          retention-days: 30
