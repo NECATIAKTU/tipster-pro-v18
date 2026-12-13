@@ -1,26 +1,26 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-12T22:51:28.983056+00:00",
-  "toplam_kilitli_tahmin": 1087,
-  "degerlendirilen": 793,
-  "dogru": 491,
-  "yanlis": 302,
-  "bekleyen": 292,
+  "olusturulma_utc": "2026-12-13T03:37:07.591490+00:00",
+  "toplam_kilitli_tahmin": 1096,
+  "degerlendirilen": 797,
+  "dogru": 493,
+  "yanlis": 304,
+  "bekleyen": 297,
   "inceleme": 2,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 172,
+      "dogru": 173,
       "yanlis": 69,
-      "bekleyen": 101,
-      "degerlendirilen": 241,
-      "basari_yuzdesi": 71.37
+      "bekleyen": 107,
+      "degerlendirilen": 242,
+      "basari_yuzdesi": 71.49
     },
     "2.5": {
-      "dogru": 277,
-      "yanlis": 193,
-      "bekleyen": 151,
-      "degerlendirilen": 470,
-      "basari_yuzdesi": 58.94
+      "dogru": 278,
+      "yanlis": 195,
+      "bekleyen": 150,
+      "degerlendirilen": 473,
+      "basari_yuzdesi": 58.77
     },
     "3.5": {
       "dogru": 41,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.92,
+  "basari_yuzdesi": 61.86,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -60,16 +60,16 @@
       "basari_yuzdesi": null
     },
     "SARI": {
-      "dogru": 90,
+      "dogru": 91,
       "yanlis": 39,
-      "degerlendirilen": 129,
-      "basari_yuzdesi": 69.77
+      "degerlendirilen": 130,
+      "basari_yuzdesi": 70.0
     },
     "NORMAL": {
-      "dogru": 401,
-      "yanlis": 263,
-      "degerlendirilen": 664,
-      "basari_yuzdesi": 60.39
+      "dogru": 402,
+      "yanlis": 265,
+      "degerlendirilen": 667,
+      "basari_yuzdesi": 60.27
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -14474,10 +14474,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-05T22:31:11.836779+00:00",
       "kilit_zamani_utc": "2026-12-05T22:31:14.440254+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-13T03:37:07.591490+00:00"
     },
     {
       "id": "aus.1|401892123",
@@ -14956,10 +14957,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
       "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-13T03:37:07.591490+00:00"
     },
     {
       "id": "ecu.1|401921331",
@@ -14973,10 +14975,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
       "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-0",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-13T03:37:07.591490+00:00"
     },
     {
       "id": "ecu.1|401921311",
@@ -16351,10 +16354,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-08T15:06:57.077394+00:00",
       "kilit_zamani_utc": "2026-12-08T15:07:01.092628+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-13T03:37:07.591490+00:00"
     },
     {
       "id": "usa.1|401938810",
@@ -19343,6 +19347,159 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-12T22:51:24.777334+00:00",
       "kilit_zamani_utc": "2026-12-12T22:51:28.882220+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "arg.2|401938815",
+      "tarih": "2026-12-19T23:00:00+00:00",
+      "lig": "Arjantin Primera Nacional",
+      "ev_sahibi": "Deportivo Madryn",
+      "deplasman": "Colón (Santa Fe)",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 60.6,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "arg.3|401940161",
+      "tarih": "2026-12-13T20:00:00+00:00",
+      "lig": "Arjantin Primera B Metropolitana",
+      "ev_sahibi": "Camioneros",
+      "deplasman": "Arsenal Sarandi",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 56.9,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "arg.3|401940160",
+      "tarih": "2026-12-19T20:00:00+00:00",
+      "lig": "Arjantin Primera B Metropolitana",
+      "ev_sahibi": "Arsenal Sarandi",
+      "deplasman": "Camioneros",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 62.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.1|401892157",
+      "tarih": "2026-12-15T08:30:00+00:00",
+      "lig": "Avustralya A-League",
+      "ev_sahibi": "Adelaide United FC",
+      "deplasman": "Brisbane Roar FC",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 72.4,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.w.1|401913220",
+      "tarih": "2026-12-19T05:55:00+00:00",
+      "lig": "Avustralya A-League Women",
+      "ev_sahibi": "Melbourne City",
+      "deplasman": "Melbourne Victory",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 53.5,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "aus.w.1|401913217",
+      "tarih": "2026-12-20T02:00:00+00:00",
+      "lig": "Avustralya A-League Women",
+      "ev_sahibi": "Wellington Phoenix",
+      "deplasman": "Brisbane Roar",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 71.2,
+      "guven_sinifi": "SARI",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "crc.1|401915246",
+      "tarih": "2026-12-13T17:00:00+00:00",
+      "lig": "Kosta Rika Primera Division",
+      "ev_sahibi": "Cartaginés",
+      "deplasman": "Sporting San José",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 59.3,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "gua.1|401938816",
+      "tarih": "2026-12-14T00:00:00+00:00",
+      "lig": "Guatemala Liga Nacional",
+      "ev_sahibi": "Antigua GFC",
+      "deplasman": "Xelajú MC",
+      "tahmin": "1.5 UST",
+      "gol_cizgisi": "1.5",
+      "model_yuzdesi": 68.2,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
+    },
+    {
+      "id": "hon.1|401937461",
+      "tarih": "2026-12-13T21:00:00+00:00",
+      "lig": "Honduras Liga Nacional",
+      "ev_sahibi": "Club Deportivo Marathón",
+      "deplasman": "FC Motagua",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 56.1,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
+      "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
       "durum": "BEKLIYOR",
       "skor": null,
       "toplam_gol": null,
