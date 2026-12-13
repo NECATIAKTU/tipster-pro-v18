@@ -10,6 +10,12 @@ from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 
 LIGLER = {
+    "arg.3": "Arjantin Primera B Metropolitana",
+    "crc.1": "Kosta Rika Primera Division",
+    "hon.1": "Honduras Liga Nacional",
+    "gua.1": "Guatemala Liga Nacional",
+    "slv.1": "El Salvador Primera Division",
+
     "eng.1": "Ingiltere Premier League", "eng.2": "Ingiltere Championship",
     "eng.3": "Ingiltere League One", "eng.4": "Ingiltere League Two",
     "esp.1": "Ispanya La Liga", "ger.1": "Almanya Bundesliga",
