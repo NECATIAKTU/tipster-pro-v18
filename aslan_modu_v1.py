@@ -7,7 +7,7 @@ import json
 import math
 from datetime import datetime, timezone
 from pathlib import Path
-
+from motor_ulke_filtresi import izin_var
 LINES = ('6.5', '5.5', '4.5', '3.5', '2.5', '1.5')
 
 def inspect(match):
@@ -36,6 +36,8 @@ def build(data):
     items = []
     for m in matches:
         if not isinstance(m, dict):
+            continue
+        if not izin_var("ASLAN", m.get("lig_kodu")):
             continue
         items.append({'id': m.get('id'), 'tarih': m.get('tarih'), 'lig': m.get('lig'),
                       'ev_sahibi': m.get('ev_sahibi'), 'deplasman': m.get('deplasman'),
