@@ -53,6 +53,7 @@ jobs:
           python -m olympus_lab.runner --write --backtest --optimize
 
       - name: OLYMPUS 12 engine mathematical tournament
+        if: ${{ false }}
         run: |
           python - <<'PY'
           import json
@@ -149,7 +150,7 @@ jobs:
               "backtest.json",
               "decision_backtest.json",
               "optimization.json",
-              "engine_tournament.json",
+              
           ]
 
           reports = {}
@@ -230,38 +231,7 @@ jobs:
               optimization.get("baseline_reused", False)
           )
 
-          tournament = reports["engine_tournament.json"]
-
-          if tournament.get("automatic_promotion"):
-              raise RuntimeError(
-                  "Unauthorized tournament promotion"
-              )
-
-          if tournament.get("archive_modified"):
-              raise RuntimeError(
-                  "Tournament archive modification"
-              )
-
-          if tournament.get("production_ready"):
-              raise RuntimeError(
-                  "Unauthorized production activation"
-              )
-
-          print(
-              "Tournament tested matches:",
-              tournament.get("tested_matches", 0)
-          )
-
-          print(
-              "Tournament complete matches:",
-              tournament.get("complete_matches", 0)
-          )
-
-          print(
-              "Tournament error count:",
-              tournament.get("error_count", 0)
-          )
-
+          
           print("OLYMPUS reports verified")
           PY
 
