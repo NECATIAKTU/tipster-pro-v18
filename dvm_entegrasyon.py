@@ -238,7 +238,11 @@ def prepare_shared(output, now=None, bank_reader=None, getter=None):
         with urlopen(Request(url,headers={'User-Agent':'TIPSTER-PRO-V18'}),timeout=12) as response:
             return json.load(response)
     def source(code):
-        cfg=catalog['kaynak_eslestirmeleri'][code][0]; name=cfg['kaynak']; rows=[]
+        configs = catalog['kaynak_eslestirmeleri'].get(code, [])
+        if not configs:
+            return code, [], 'KAYNAK_ESLESTIRMESI_BEKLIYOR'
+        cfg=configs[0]; name=cfg['kaynak']; rows=[]
+
         try:
             if name=='OpenLigaDB':
                 shortcut=cfg['kaynak_kodu']; payload=load(f'https://api.openligadb.de/getmatchdata/{shortcut}/{year}')
