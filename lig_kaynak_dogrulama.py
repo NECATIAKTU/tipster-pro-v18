@@ -662,7 +662,13 @@ def main():
     now = datetime.now(timezone.utc)
     sonuclar = []
 
-    for kod, ad in list(ADAYLAR.items())[:args.limit]:
+    secilen = list(ADAYLAR.items())
+    if args.oncelikli:
+        kodlar = ("fin.1", "rou.1", "sui.1", "pol.1", "irl.1", "sco.3", "sco.4")
+        secilen = [(kod, ADAYLAR[kod]) for kod in kodlar]
+
+    for kod, ad in secilen[:args.limit]:
+
         sonuc = lig_dogrula(kod, ad, now)
         sonuclar.append(sonuc)
 
