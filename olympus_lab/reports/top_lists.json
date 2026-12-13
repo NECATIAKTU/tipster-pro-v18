@@ -5,22 +5,6 @@
       "available": 5,
       "predictions": [
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7646312223224464,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08501152462629645
-        },
-        {
           "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
           "engine": "ZEUS X",
           "league": "ned.1",
@@ -53,29 +37,13 @@
           "score_probability": 0.08226718250382262
         },
         {
-          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "Willem II",
-          "away": "ADO Den Haag",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7044084314101852,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.0869219231290853
-        },
-        {
-          "match_id": "fra 1|2026-12-13|lorient|lille",
+          "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
           "engine": "ZEUS X",
           "league": "fra.1",
-          "home": "Lorient",
-          "away": "Lille",
+          "home": "Stade Rennais",
+          "away": "AS Monaco",
           "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00+00:00",
+          "kickoff": "2026-12-13T16:15:00+00:00",
           "line": 2.5,
           "probability": 0.6035699086417424,
           "score": [
@@ -83,29 +51,45 @@
             1
           ],
           "score_probability": 0.10644178102734779
+        },
+        {
+          "match_id": "fra 1|2026-12-13|lyon|marseille",
+          "engine": "ZEUS X",
+          "league": "fra.1",
+          "home": "Lyon",
+          "away": "Marseille",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.6035699086417424,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10644178102734779
+        },
+        {
+          "match_id": "sco 1|2026-12-13|heart of midlothian|motherwell",
+          "engine": "ZEUS X",
+          "league": "sco.1",
+          "home": "Heart of Midlothian",
+          "away": "Motherwell",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.5970946021674006,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09942173422238197
         }
       ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 8,
+      "available": 5,
       "predictions": [
-        {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7646312223224464,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08501152462629645
-        },
         {
           "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
           "engine": "ZEUS X",
@@ -137,38 +121,6 @@
             2
           ],
           "score_probability": 0.08226718250382262
-        },
-        {
-          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "Willem II",
-          "away": "ADO Den Haag",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7044084314101852,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.0869219231290853
-        },
-        {
-          "match_id": "fra 1|2026-12-13|lorient|lille",
-          "engine": "ZEUS X",
-          "league": "fra.1",
-          "home": "Lorient",
-          "away": "Lille",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00+00:00",
-          "line": 2.5,
-          "probability": 0.6035699086417424,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.10644178102734779
         },
         {
           "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
@@ -241,22 +193,6 @@
           "score_probability": 0.0792327969785482
         },
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7646312223224464,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08501152462629645
-        },
-        {
           "match_id": "ned 1|2026-12-19|fortuna sittard|sparta rotterdam",
           "engine": "ZEUS X",
           "league": "ned.1",
@@ -335,38 +271,6 @@
             2
           ],
           "score_probability": 0.08226718250382262
-        },
-        {
-          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "Willem II",
-          "away": "ADO Den Haag",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7044084314101852,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.0869219231290853
-        },
-        {
-          "match_id": "fra 1|2026-12-13|lorient|lille",
-          "engine": "ZEUS X",
-          "league": "fra.1",
-          "home": "Lorient",
-          "away": "Lille",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00+00:00",
-          "line": 2.5,
-          "probability": 0.6035699086417424,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.10644178102734779
         },
         {
           "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
@@ -543,6 +447,54 @@
             1
           ],
           "score_probability": 0.12011617998341227
+        },
+        {
+          "match_id": "sco 2|2026-12-19|stenhousemuir|inverness caledonian thistle",
+          "engine": "ZEUS X",
+          "league": "sco.2",
+          "home": "Stenhousemuir",
+          "away": "Inverness Caledonian Thistle",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.5172157342116541,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12104026647697412
+        },
+        {
+          "match_id": "aus 1|2026-12-19|melbourne city fc|melbourne victory",
+          "engine": "ZEUS X",
+          "league": "aus.1",
+          "home": "Melbourne City FC",
+          "away": "Melbourne Victory",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T08:40:00+00:00",
+          "line": 2.5,
+          "probability": 0.4798798833053701,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12402762675646248
+        },
+        {
+          "match_id": "aus 1|2026-12-19|wellington phoenix|auckland fc",
+          "engine": "ZEUS X",
+          "league": "aus.1",
+          "home": "Wellington Phoenix",
+          "away": "Auckland FC",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T04:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.46872781268477126,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562495900866763
         }
       ]
     },
@@ -567,22 +519,6 @@
           "score_probability": 0.0792327969785482
         },
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7646312223224464,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08501152462629645
-        },
-        {
           "match_id": "ned 1|2026-12-19|fortuna sittard|sparta rotterdam",
           "engine": "ZEUS X",
           "league": "ned.1",
@@ -661,38 +597,6 @@
             2
           ],
           "score_probability": 0.08226718250382262
-        },
-        {
-          "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "Willem II",
-          "away": "ADO Den Haag",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7044084314101852,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.0869219231290853
-        },
-        {
-          "match_id": "fra 1|2026-12-13|lorient|lille",
-          "engine": "ZEUS X",
-          "league": "fra.1",
-          "home": "Lorient",
-          "away": "Lille",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T14:00:00+00:00",
-          "line": 2.5,
-          "probability": 0.6035699086417424,
-          "score": [
-            1,
-            1
-          ],
-          "score_probability": 0.10644178102734779
         },
         {
           "match_id": "fra 1|2026-12-13|stade rennais|as monaco",
@@ -869,6 +773,54 @@
             1
           ],
           "score_probability": 0.12011617998341227
+        },
+        {
+          "match_id": "sco 2|2026-12-19|stenhousemuir|inverness caledonian thistle",
+          "engine": "ZEUS X",
+          "league": "sco.2",
+          "home": "Stenhousemuir",
+          "away": "Inverness Caledonian Thistle",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.5172157342116541,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12104026647697412
+        },
+        {
+          "match_id": "aus 1|2026-12-19|melbourne city fc|melbourne victory",
+          "engine": "ZEUS X",
+          "league": "aus.1",
+          "home": "Melbourne City FC",
+          "away": "Melbourne Victory",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T08:40:00+00:00",
+          "line": 2.5,
+          "probability": 0.4798798833053701,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12402762675646248
+        },
+        {
+          "match_id": "aus 1|2026-12-19|wellington phoenix|auckland fc",
+          "engine": "ZEUS X",
+          "league": "aus.1",
+          "home": "Wellington Phoenix",
+          "away": "Auckland FC",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T04:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.46872781268477126,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12562495900866763
         }
       ]
     },
@@ -877,22 +829,6 @@
       "available": 2,
       "predictions": [
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "ZEUS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7646312223224464,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08501152462629645
-        },
-        {
           "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
           "engine": "ZEUS X",
           "league": "ned.1",
@@ -900,6 +836,22 @@
           "away": "NEC Nijmegen",
           "date": "2026-12-13",
           "kickoff": "2026-12-13T15:45:00+00:00",
+          "line": 2.5,
+          "probability": 0.7423740072852649,
+          "score": [
+            1,
+            2
+          ],
+          "score_probability": 0.08226718250382262
+        },
+        {
+          "match_id": "ned 1|2026-12-13|ajax amsterdam|sc cambuur",
+          "engine": "ZEUS X",
+          "league": "ned.1",
+          "home": "Ajax Amsterdam",
+          "away": "SC Cambuur",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T19:00:00+00:00",
           "line": 2.5,
           "probability": 0.7423740072852649,
           "score": [
@@ -914,28 +866,225 @@
   "ATHENA X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+          "engine": "ATHENA X",
+          "league": "crc.1",
+          "home": "Cartaginés",
+          "away": "Sporting San José",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479128270336891,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09677264740120106
+        },
+        {
+          "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Camioneros",
+          "away": "Arsenal Sarandi",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.41859273486635273,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.15289195272762215
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+          "engine": "ATHENA X",
+          "league": "crc.1",
+          "home": "Cartaginés",
+          "away": "Sporting San José",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479128270336891,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09677264740120106
+        },
+        {
+          "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Camioneros",
+          "away": "Arsenal Sarandi",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.41859273486635273,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.15289195272762215
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
-      "available": 0,
-      "predictions": []
+      "available": 3,
+      "predictions": [
+        {
+          "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+          "engine": "ATHENA X",
+          "league": "crc.1",
+          "home": "Cartaginés",
+          "away": "Sporting San José",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479128270336891,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09677264740120106
+        },
+        {
+          "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Camioneros",
+          "away": "Arsenal Sarandi",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.41859273486635273,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.15289195272762215
+        },
+        {
+          "match_id": "arg 3|2026-12-19|arsenal sarandi|camioneros",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Arsenal Sarandi",
+          "away": "Camioneros",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.413765430852816,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12971100153900383
+        }
+      ]
     },
     "TOP20_MIX": {
       "requested": 20,
-      "available": 0,
-      "predictions": []
+      "available": 3,
+      "predictions": [
+        {
+          "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+          "engine": "ATHENA X",
+          "league": "crc.1",
+          "home": "Cartaginés",
+          "away": "Sporting San José",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479128270336891,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09677264740120106
+        },
+        {
+          "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Camioneros",
+          "away": "Arsenal Sarandi",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.41859273486635273,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.15289195272762215
+        },
+        {
+          "match_id": "arg 3|2026-12-19|arsenal sarandi|camioneros",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Arsenal Sarandi",
+          "away": "Camioneros",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.413765430852816,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.12971100153900383
+        }
+      ]
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 2,
+      "predictions": [
+        {
+          "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+          "engine": "ATHENA X",
+          "league": "crc.1",
+          "home": "Cartaginés",
+          "away": "Sporting San José",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6479128270336891,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09677264740120106
+        },
+        {
+          "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+          "engine": "ATHENA X",
+          "league": "arg.3",
+          "home": "Camioneros",
+          "away": "Arsenal Sarandi",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.41859273486635273,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.15289195272762215
+        }
+      ]
     }
   },
   "APOLLO X": {
@@ -951,7 +1100,7 @@
     },
     "TOP20": {
       "requested": 20,
-      "available": 12,
+      "available": 13,
       "predictions": [
         {
           "match_id": "jpn 1|2026-12-19|jef united ichihara chiba|cerezo osaka",
@@ -1144,12 +1293,28 @@
             0
           ],
           "score_probability": 0.13427895794554182
+        },
+        {
+          "match_id": "gua 1|2026-12-14|antigua gfc|xelaju mc",
+          "engine": "APOLLO X",
+          "league": "gua.1",
+          "home": "Antigua GFC",
+          "away": "Xelajú MC",
+          "date": "2026-12-14",
+          "kickoff": "2026-12-14T00:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.35502920674334343,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.1854807452940366
         }
       ]
     },
     "TOP20_MIX": {
       "requested": 20,
-      "available": 12,
+      "available": 13,
       "predictions": [
         {
           "match_id": "jpn 1|2026-12-19|jef united ichihara chiba|cerezo osaka",
@@ -1342,6 +1507,22 @@
             0
           ],
           "score_probability": 0.13427895794554182
+        },
+        {
+          "match_id": "gua 1|2026-12-14|antigua gfc|xelaju mc",
+          "engine": "APOLLO X",
+          "league": "gua.1",
+          "home": "Antigua GFC",
+          "away": "Xelajú MC",
+          "date": "2026-12-14",
+          "kickoff": "2026-12-14T00:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.35502920674334343,
+          "score": [
+            1,
+            0
+          ],
+          "score_probability": 0.1854807452940366
         }
       ]
     },
@@ -1354,18 +1535,68 @@
   "ODIN X": {
     "TOP5": {
       "requested": 5,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+          "engine": "ODIN X",
+          "league": "hon.1",
+          "home": "Club Deportivo Marathón",
+          "away": "FC Motagua",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T21:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380989462989449,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09397628909631588
+        }
+      ]
     },
     "TOP10": {
       "requested": 10,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+          "engine": "ODIN X",
+          "league": "hon.1",
+          "home": "Club Deportivo Marathón",
+          "away": "FC Motagua",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T21:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380989462989449,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09397628909631588
+        }
+      ]
     },
     "TOP20": {
       "requested": 20,
-      "available": 2,
+      "available": 3,
       "predictions": [
+        {
+          "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+          "engine": "ODIN X",
+          "league": "hon.1",
+          "home": "Club Deportivo Marathón",
+          "away": "FC Motagua",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T21:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380989462989449,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09397628909631588
+        },
         {
           "match_id": "mex 1|2026-12-14|guadalajara|cruz azul",
           "engine": "ODIN X",
@@ -1402,8 +1633,24 @@
     },
     "TOP20_MIX": {
       "requested": 20,
-      "available": 2,
+      "available": 3,
       "predictions": [
+        {
+          "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+          "engine": "ODIN X",
+          "league": "hon.1",
+          "home": "Club Deportivo Marathón",
+          "away": "FC Motagua",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T21:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380989462989449,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09397628909631588
+        },
         {
           "match_id": "mex 1|2026-12-14|guadalajara|cruz azul",
           "engine": "ODIN X",
@@ -1440,8 +1687,25 @@
     },
     "BANKO2": {
       "requested": 2,
-      "available": 0,
-      "predictions": []
+      "available": 1,
+      "predictions": [
+        {
+          "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+          "engine": "ODIN X",
+          "league": "hon.1",
+          "home": "Club Deportivo Marathón",
+          "away": "FC Motagua",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T21:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.6380989462989449,
+          "score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09397628909631588
+        }
+      ]
     }
   },
   "HADES X": {
@@ -1642,22 +1906,6 @@
           "score_probability": 0.08040720473549987
         },
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "CHAOS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7760169716509202,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08181894231734042
-        },
-        {
           "match_id": "nor 1|2026-12-13|sk brann|aalesund",
           "engine": "CHAOS X",
           "league": "nor.1",
@@ -1672,6 +1920,22 @@
             1
           ],
           "score_probability": 0.07908130198900012
+        },
+        {
+          "match_id": "nor 1|2026-12-13|bodo glimt|sarpsborg fk",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Bodo/Glimt",
+          "away": "Sarpsborg FK",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7476259113633048,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08699517502090176
         }
       ]
     },
@@ -1726,22 +1990,6 @@
             1
           ],
           "score_probability": 0.08040720473549987
-        },
-        {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "CHAOS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7760169716509202,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08181894231734042
         },
         {
           "match_id": "nor 1|2026-12-13|sk brann|aalesund",
@@ -1838,6 +2086,22 @@
             2
           ],
           "score_probability": 0.08071416603861895
+        },
+        {
+          "match_id": "nor 1|2026-12-13|lillestrom|tromso",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Lillestrom",
+          "away": "Tromso",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7343259328004942,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08721960276257006
         }
       ]
     },
@@ -1910,22 +2174,6 @@
           "score_probability": 0.08040720473549987
         },
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "CHAOS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7760169716509202,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08181894231734042
-        },
-        {
           "match_id": "nor 1|2026-12-13|sk brann|aalesund",
           "engine": "CHAOS X",
           "league": "nor.1",
@@ -2118,22 +2366,6 @@
           "score_probability": 0.08746620298500118
         },
         {
-          "match_id": "aut 1|2026-12-13|rb salzburg|wolfsberger",
-          "engine": "CHAOS X",
-          "league": "aut.1",
-          "home": "RB Salzburg",
-          "away": "Wolfsberger",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7295876230362328,
-          "score": [
-            2,
-            0
-          ],
-          "score_probability": 0.08634846465328988
-        },
-        {
           "match_id": "ger 1|2026-12-18|fc bayern munchen|sv werder bremen",
           "engine": "CHAOS X",
           "league": "ger.1",
@@ -2164,6 +2396,38 @@
             1
           ],
           "score_probability": 0.09160309113292824
+        },
+        {
+          "match_id": "eng 1|2026-12-19|chelsea fc|aston villa fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Chelsea FC",
+          "away": "Aston Villa FC",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7023218352744484,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08646459054181085
+        },
+        {
+          "match_id": "ger 1|2026-12-19|bayer leverkusen|eintracht frankfurt",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Bayer Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6987638930391209,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09020642597170253
         }
       ]
     },
@@ -2236,22 +2500,6 @@
           "score_probability": 0.08040720473549987
         },
         {
-          "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-          "engine": "CHAOS X",
-          "league": "ned.1",
-          "home": "FC Groningen",
-          "away": "Feyenoord Rotterdam",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7760169716509202,
-          "score": [
-            1,
-            2
-          ],
-          "score_probability": 0.08181894231734042
-        },
-        {
           "match_id": "nor 1|2026-12-13|sk brann|aalesund",
           "engine": "CHAOS X",
           "league": "nor.1",
@@ -2444,22 +2692,6 @@
           "score_probability": 0.08746620298500118
         },
         {
-          "match_id": "aut 1|2026-12-13|rb salzburg|wolfsberger",
-          "engine": "CHAOS X",
-          "league": "aut.1",
-          "home": "RB Salzburg",
-          "away": "Wolfsberger",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T13:30:00+00:00",
-          "line": 2.5,
-          "probability": 0.7295876230362328,
-          "score": [
-            2,
-            0
-          ],
-          "score_probability": 0.08634846465328988
-        },
-        {
           "match_id": "ger 1|2026-12-18|fc bayern munchen|sv werder bremen",
           "engine": "CHAOS X",
           "league": "ger.1",
@@ -2490,6 +2722,38 @@
             1
           ],
           "score_probability": 0.09160309113292824
+        },
+        {
+          "match_id": "eng 1|2026-12-19|chelsea fc|aston villa fc",
+          "engine": "CHAOS X",
+          "league": "eng.1",
+          "home": "Chelsea FC",
+          "away": "Aston Villa FC",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "line": 2.5,
+          "probability": 0.7023218352744484,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08646459054181085
+        },
+        {
+          "match_id": "ger 1|2026-12-19|bayer leverkusen|eintracht frankfurt",
+          "engine": "CHAOS X",
+          "league": "ger.1",
+          "home": "Bayer Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "date": "2026-12-19",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "line": 2.5,
+          "probability": 0.6987638930391209,
+          "score": [
+            2,
+            1
+          ],
+          "score_probability": 0.09020642597170253
         }
       ]
     },

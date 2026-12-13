@@ -1,17 +1,17 @@
 {
   "center": "DERIN VERI DENETIM MERKEZI",
   "version": "1.0.0",
-  "generated_at": "2026-12-13T12:59:03.353933+00:00",
+  "generated_at": "2026-12-13T14:22:08.781832+00:00",
   "status": "PARTIAL_COVERAGE",
   "source_statuses": {
-    "AVAILABLE": 1060
+    "AVAILABLE": 1064
   },
   "source_match_count": 13061,
   "global": {
-    "matches": 1060,
-    "xg_available": 113,
-    "xg_used": 113,
-    "xg_missing": 947,
+    "matches": 1064,
+    "xg_available": 114,
+    "xg_used": 114,
+    "xg_missing": 950,
     "xg_stale": 0,
     "xg_low_sample": 8,
     "deep_fields": {
@@ -20,11 +20,11 @@
       "striker": 0,
       "motivation": 0
     },
-    "xg_coverage": 10.66,
-    "xg_usage_rate": 10.66,
-    "average_effective_weight": 0.12726,
-    "average_data_age_days": 41.95,
-    "average_sample": 9.2,
+    "xg_coverage": 10.71,
+    "xg_usage_rate": 10.71,
+    "average_effective_weight": 0.12727,
+    "average_data_age_days": 41.96,
+    "average_sample": 9.21,
     "deep_field_coverage": {
       "goalkeeper": 0.0,
       "injuries": 0.0,
@@ -34,55 +34,80 @@
   },
   "engines": {
     "ZEUS X": {
-      "predictions": 1060,
+      "predictions": 1064,
       "xg_used": 0,
-      "xg_not_used": 1060,
+      "xg_not_used": 1064,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "ATHENA X": {
-      "predictions": 1060,
-      "xg_used": 113,
-      "xg_not_used": 947,
-      "usage_rate": 10.66,
-      "average_effective_weight": 0.12726,
+      "predictions": 1064,
+      "xg_used": 114,
+      "xg_not_used": 950,
+      "usage_rate": 10.71,
+      "average_effective_weight": 0.12727,
       "xg_connected": true
     },
     "APOLLO X": {
-      "predictions": 1060,
+      "predictions": 1064,
       "xg_used": 0,
-      "xg_not_used": 1060,
+      "xg_not_used": 1064,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "ODIN X": {
-      "predictions": 1060,
+      "predictions": 1064,
       "xg_used": 0,
-      "xg_not_used": 1060,
+      "xg_not_used": 1064,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "HADES X": {
-      "predictions": 1060,
+      "predictions": 1064,
       "xg_used": 0,
-      "xg_not_used": 1060,
+      "xg_not_used": 1064,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     },
     "CHAOS X": {
-      "predictions": 1060,
+      "predictions": 1064,
       "xg_used": 0,
-      "xg_not_used": 1060,
+      "xg_not_used": 1064,
       "usage_rate": 0.0,
       "average_effective_weight": null,
       "xg_connected": false
     }
   },
   "leagues": {
+    "arg.3": {
+      "matches": 2,
+      "xg_available": 0,
+      "xg_used": 0,
+      "xg_missing": 2,
+      "xg_stale": 0,
+      "xg_low_sample": 0,
+      "deep_fields": {
+        "goalkeeper": 0,
+        "injuries": 0,
+        "striker": 0,
+        "motivation": 0
+      },
+      "xg_coverage": 0.0,
+      "xg_usage_rate": 0.0,
+      "average_effective_weight": null,
+      "average_data_age_days": null,
+      "average_sample": null,
+      "deep_field_coverage": {
+        "goalkeeper": 0.0,
+        "injuries": 0.0,
+        "striker": 0.0,
+        "motivation": 0.0
+      }
+    },
     "aus.1": {
       "matches": 6,
       "xg_available": 0,
@@ -109,10 +134,10 @@
       }
     },
     "aut.1": {
-      "matches": 3,
+      "matches": 1,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 3,
+      "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -183,11 +208,11 @@
         "motivation": 0.0
       }
     },
-    "eng.1": {
-      "matches": 241,
-      "xg_available": 3,
-      "xg_used": 3,
-      "xg_missing": 238,
+    "crc.1": {
+      "matches": 1,
+      "xg_available": 0,
+      "xg_used": 0,
+      "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -196,11 +221,36 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 1.24,
-      "xg_usage_rate": 1.24,
-      "average_effective_weight": 0.119381,
-      "average_data_age_days": 43,
-      "average_sample": 8.33,
+      "xg_coverage": 0.0,
+      "xg_usage_rate": 0.0,
+      "average_effective_weight": null,
+      "average_data_age_days": null,
+      "average_sample": null,
+      "deep_field_coverage": {
+        "goalkeeper": 0.0,
+        "injuries": 0.0,
+        "striker": 0.0,
+        "motivation": 0.0
+      }
+    },
+    "eng.1": {
+      "matches": 241,
+      "xg_available": 4,
+      "xg_used": 4,
+      "xg_missing": 237,
+      "xg_stale": 0,
+      "xg_low_sample": 0,
+      "deep_fields": {
+        "goalkeeper": 0,
+        "injuries": 0,
+        "striker": 0,
+        "motivation": 0
+      },
+      "xg_coverage": 1.66,
+      "xg_usage_rate": 1.66,
+      "average_effective_weight": 0.123198,
+      "average_data_age_days": 42.5,
+      "average_sample": 8.75,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -209,10 +259,10 @@
       }
     },
     "eng.2": {
-      "matches": 49,
+      "matches": 48,
       "xg_available": 2,
       "xg_used": 2,
-      "xg_missing": 47,
+      "xg_missing": 46,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -221,8 +271,8 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 4.08,
-      "xg_usage_rate": 4.08,
+      "xg_coverage": 4.17,
+      "xg_usage_rate": 4.17,
       "average_effective_weight": 0.130234,
       "average_data_age_days": 43,
       "average_sample": 10,
@@ -259,10 +309,10 @@
       }
     },
     "eng.4": {
-      "matches": 12,
+      "matches": 13,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 12,
+      "xg_missing": 13,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -284,10 +334,10 @@
       }
     },
     "eng.5": {
-      "matches": 11,
+      "matches": 12,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 11,
+      "xg_missing": 12,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -323,9 +373,9 @@
       },
       "xg_coverage": 88.89,
       "xg_usage_rate": 88.89,
-      "average_effective_weight": 0.126038,
-      "average_data_age_days": 43.75,
-      "average_sample": 9.5,
+      "average_effective_weight": 0.122804,
+      "average_data_age_days": 43.88,
+      "average_sample": 9,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -359,9 +409,9 @@
       }
     },
     "fra.1": {
-      "matches": 3,
-      "xg_available": 2,
-      "xg_used": 2,
+      "matches": 2,
+      "xg_available": 1,
+      "xg_used": 1,
       "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
@@ -371,10 +421,10 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 66.67,
-      "xg_usage_rate": 66.67,
-      "average_effective_weight": 0.133536,
-      "average_data_age_days": 41.5,
+      "xg_coverage": 50.0,
+      "xg_usage_rate": 50.0,
+      "average_effective_weight": 0.132423,
+      "average_data_age_days": 42,
       "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -508,11 +558,11 @@
         "motivation": 0.0
       }
     },
-    "ita.1": {
-      "matches": 11,
-      "xg_available": 9,
-      "xg_used": 9,
-      "xg_missing": 2,
+    "gua.1": {
+      "matches": 1,
+      "xg_available": 0,
+      "xg_used": 0,
+      "xg_missing": 1,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -521,10 +571,60 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 81.82,
-      "xg_usage_rate": 81.82,
-      "average_effective_weight": 0.137347,
-      "average_data_age_days": 39.89,
+      "xg_coverage": 0.0,
+      "xg_usage_rate": 0.0,
+      "average_effective_weight": null,
+      "average_data_age_days": null,
+      "average_sample": null,
+      "deep_field_coverage": {
+        "goalkeeper": 0.0,
+        "injuries": 0.0,
+        "striker": 0.0,
+        "motivation": 0.0
+      }
+    },
+    "hon.1": {
+      "matches": 1,
+      "xg_available": 0,
+      "xg_used": 0,
+      "xg_missing": 1,
+      "xg_stale": 0,
+      "xg_low_sample": 0,
+      "deep_fields": {
+        "goalkeeper": 0,
+        "injuries": 0,
+        "striker": 0,
+        "motivation": 0
+      },
+      "xg_coverage": 0.0,
+      "xg_usage_rate": 0.0,
+      "average_effective_weight": null,
+      "average_data_age_days": null,
+      "average_sample": null,
+      "deep_field_coverage": {
+        "goalkeeper": 0.0,
+        "injuries": 0.0,
+        "striker": 0.0,
+        "motivation": 0.0
+      }
+    },
+    "ita.1": {
+      "matches": 12,
+      "xg_available": 11,
+      "xg_used": 11,
+      "xg_missing": 1,
+      "xg_stale": 0,
+      "xg_low_sample": 0,
+      "deep_fields": {
+        "goalkeeper": 0,
+        "injuries": 0,
+        "striker": 0,
+        "motivation": 0
+      },
+      "xg_coverage": 91.67,
+      "xg_usage_rate": 91.67,
+      "average_effective_weight": 0.136252,
+      "average_data_age_days": 40.36,
       "average_sample": 10,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
@@ -534,10 +634,10 @@
       }
     },
     "ita.2": {
-      "matches": 13,
+      "matches": 11,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 13,
+      "xg_missing": 11,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -610,9 +710,9 @@
     },
     "ned.1": {
       "matches": 9,
-      "xg_available": 6,
-      "xg_used": 6,
-      "xg_missing": 3,
+      "xg_available": 5,
+      "xg_used": 5,
+      "xg_missing": 4,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -621,11 +721,11 @@
         "striker": 0,
         "motivation": 0
       },
-      "xg_coverage": 66.67,
-      "xg_usage_rate": 66.67,
-      "average_effective_weight": 0.126731,
-      "average_data_age_days": 41.33,
-      "average_sample": 8.67,
+      "xg_coverage": 55.56,
+      "xg_usage_rate": 55.56,
+      "average_effective_weight": 0.130408,
+      "average_data_age_days": 41.2,
+      "average_sample": 9.2,
       "deep_field_coverage": {
         "goalkeeper": 0.0,
         "injuries": 0.0,
@@ -684,10 +784,10 @@
       }
     },
     "rsa.1": {
-      "matches": 10,
+      "matches": 13,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 10,
+      "xg_missing": 13,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -759,10 +859,10 @@
       }
     },
     "tur.1": {
-      "matches": 10,
+      "matches": 9,
       "xg_available": 0,
       "xg_used": 0,
-      "xg_missing": 10,
+      "xg_missing": 9,
       "xg_stale": 0,
       "xg_low_sample": 0,
       "deep_fields": {
@@ -810,49 +910,9 @@
     }
   },
   "missing_reasons": {
-    "UNAVAILABLE": 947
+    "UNAVAILABLE": 950
   },
   "used_matches": [
-    {
-      "match_id": "esp 1|2026-12-13|atletico madrid|valencia",
-      "league": "esp.1",
-      "home": "Atlético Madrid",
-      "away": "Valencia",
-      "effective_weight": 0.1324227476777092,
-      "age_days": 42,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
-      "league": "ned.1",
-      "home": "Willem II",
-      "away": "ADO Den Haag",
-      "effective_weight": 0.10834588446358025,
-      "age_days": 42,
-      "sample": 6,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "eng 1|2026-12-13|sunderland|nottingham forest",
-      "league": "eng.1",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "effective_weight": 0.1302339921776499,
-      "age_days": 43,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
-    {
-      "match_id": "fra 1|2026-12-13|lorient|lille",
-      "league": "fra.1",
-      "home": "Lorient",
-      "away": "Lille",
-      "effective_weight": 0.13464828812583726,
-      "age_days": 41,
-      "sample": 10,
-      "source": "XG_V2_PILOT"
-    },
     {
       "match_id": "ned 1|2026-12-13|az alkmaar|nec nijmegen",
       "league": "ned.1",
@@ -1260,6 +1320,56 @@
       "away": "Bologna",
       "effective_weight": 0.1463497696250737,
       "age_days": 36,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "esp 1|2026-12-20|rayo vallecano|malaga",
+      "league": "esp.1",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "effective_weight": 0.10655508450898628,
+      "age_days": 43,
+      "sample": 6,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "eng 1|2026-12-20|nottingham forest|everton",
+      "league": "eng.1",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "effective_weight": 0.13464828812583726,
+      "age_days": 41,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "eng 1|2026-12-20|sunderland|crystal palace",
+      "league": "eng.1",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-20|torino|cagliari",
+      "league": "ita.1",
+      "home": "Torino",
+      "away": "Cagliari",
+      "effective_weight": 0.1324227476777092,
+      "age_days": 42,
+      "sample": 10,
+      "source": "XG_V2_PILOT"
+    },
+    {
+      "match_id": "ita 1|2026-12-20|venezia|monza",
+      "league": "ita.1",
+      "home": "Venezia",
+      "away": "Monza",
+      "effective_weight": 0.1302339921776499,
+      "age_days": 43,
       "sample": 10,
       "source": "XG_V2_PILOT"
     },
@@ -1946,97 +2056,6 @@
   ],
   "unavailable_matches": [
     {
-      "match_id": "esp 2|2026-12-13|eibar|sporting gijon",
-      "league": "esp.2",
-      "home": "Eibar",
-      "away": "Sporting Gijón",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "tur 1|2026-12-13|caykur rizespor|istanbul basaksehir",
-      "league": "tur.1",
-      "home": "Caykur Rizespor",
-      "away": "Istanbul Basaksehir",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "tur 1|2026-12-13|goztepe|konyaspor",
-      "league": "tur.1",
-      "home": "Goztepe",
-      "away": "Konyaspor",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "aut 1|2026-12-13|grazer ak|sk sturm graz",
-      "league": "aut.1",
-      "home": "Grazer AK",
-      "away": "SK Sturm Graz",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "aut 1|2026-12-13|rb salzburg|wolfsberger",
-      "league": "aut.1",
-      "home": "RB Salzburg",
-      "away": "Wolfsberger",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ned 1|2026-12-13|fc groningen|feyenoord rotterdam",
-      "league": "ned.1",
-      "home": "FC Groningen",
-      "away": "Feyenoord Rotterdam",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-13|arsenal|afc bournemouth",
-      "league": "eng.1",
-      "home": "Arsenal",
-      "away": "AFC Bournemouth",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 1|2026-12-13|brighton hove albion|everton",
-      "league": "eng.1",
-      "home": "Brighton & Hove Albion",
-      "away": "Everton",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "eng 2|2026-12-13|lincoln city|norwich city",
-      "league": "eng.2",
-      "home": "Lincoln City",
-      "away": "Norwich City",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 1|2026-12-13|internazionale|torino",
-      "league": "ita.1",
-      "home": "Internazionale",
-      "away": "Torino",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-13|cremonese|carrarese",
-      "league": "ita.2",
-      "home": "Cremonese",
-      "away": "Carrarese",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-13|sudtirol|hellas verona",
-      "league": "ita.2",
-      "home": "Sudtirol",
-      "away": "Hellas Verona",
-      "reason": "UNAVAILABLE"
-    },
-    {
-      "match_id": "ita 2|2026-12-13|virtus entella|arezzo",
-      "league": "ita.2",
-      "home": "Virtus Entella",
-      "away": "Arezzo",
-      "reason": "UNAVAILABLE"
-    },
-    {
       "match_id": "ger 1|2026-12-13|1 fsv mainz 05|sc freiburg",
       "league": "ger.1",
       "home": "1. FSV Mainz 05",
@@ -2212,6 +2231,13 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "crc 1|2026-12-13|cartagines|sporting san jose",
+      "league": "crc.1",
+      "home": "Cartaginés",
+      "away": "Sporting San José",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "gre 1|2026-12-13|aek athens|volos nfc",
       "league": "gre.1",
       "home": "AEK Athens",
@@ -2289,6 +2315,13 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "arg 3|2026-12-13|camioneros|arsenal sarandi",
+      "league": "arg.3",
+      "home": "Camioneros",
+      "away": "Arsenal Sarandi",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "esp 2|2026-12-13|real valladolid|tenerife",
       "league": "esp.2",
       "home": "Real Valladolid",
@@ -2296,10 +2329,24 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "hon 1|2026-12-13|club deportivo marathon|fc motagua",
+      "league": "hon.1",
+      "home": "Club Deportivo Marathón",
+      "away": "FC Motagua",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "col 1|2026-12-13|independiente santa fe|atletico bucaramanga",
       "league": "col.1",
       "home": "Independiente Santa Fe",
       "away": "Atlético Bucaramanga",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "gua 1|2026-12-14|antigua gfc|xelaju mc",
+      "league": "gua.1",
+      "home": "Antigua GFC",
+      "away": "Xelajú MC",
       "reason": "UNAVAILABLE"
     },
     {
@@ -3423,6 +3470,13 @@
       "reason": "UNAVAILABLE"
     },
     {
+      "match_id": "arg 3|2026-12-19|arsenal sarandi|camioneros",
+      "league": "arg.3",
+      "home": "Arsenal Sarandi",
+      "away": "Camioneros",
+      "reason": "UNAVAILABLE"
+    },
+    {
       "match_id": "esp 2|2026-12-19|almeria|real valladolid",
       "league": "esp.2",
       "home": "Almería",
@@ -3511,6 +3565,83 @@
       "league": "ger.2",
       "home": "Hannover 96",
       "away": "Kaiserslautern",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 4|2026-12-20|colchester united|fleetwood town",
+      "league": "eng.4",
+      "home": "Colchester United",
+      "away": "Fleetwood Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "esp 2|2026-12-20|albacete|mallorca",
+      "league": "esp.2",
+      "home": "Albacete",
+      "away": "Mallorca",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "tur 1|2026-12-20|samsunspor|gaziantep fk",
+      "league": "tur.1",
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ned 1|2026-12-20|feyenoord rotterdam|fc twente",
+      "league": "ned.1",
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ned 1|2026-12-20|sc cambuur|fc groningen",
+      "league": "ned.1",
+      "home": "SC Cambuur",
+      "away": "FC Groningen",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "rsa 1|2026-12-20|richards bay fc|siwelele",
+      "league": "rsa.1",
+      "home": "Richards Bay FC",
+      "away": "Siwelele",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "rsa 1|2026-12-20|stellenbosch|mamelodi sundowns",
+      "league": "rsa.1",
+      "home": "Stellenbosch",
+      "away": "Mamelodi Sundowns",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "rsa 1|2026-12-20|ts galaxy fc|milford fc",
+      "league": "rsa.1",
+      "home": "TS Galaxy FC",
+      "away": "Milford FC",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 1|2026-12-20|brighton hove albion|ipswich town",
+      "league": "eng.1",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "eng 5|2026-12-20|wealdstone|barrow",
+      "league": "eng.5",
+      "home": "Wealdstone",
+      "away": "Barrow",
+      "reason": "UNAVAILABLE"
+    },
+    {
+      "match_id": "ita 2|2026-12-20|catanzaro|arezzo",
+      "league": "ita.2",
+      "home": "Catanzaro",
+      "away": "Arezzo",
       "reason": "UNAVAILABLE"
     },
     {

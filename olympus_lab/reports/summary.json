@@ -1,44 +1,44 @@
 {
   "system": "OLYMPUS LAB",
   "version": "OLYMPUS-1.0",
-  "generated_at": "2026-12-13T12:58:47.835274+00:00",
-  "history_count": 11494,
-  "fixture_count": 1060,
+  "generated_at": "2026-12-13T14:21:52.332474+00:00",
+  "history_count": 11567,
+  "fixture_count": 1064,
   "settled_predictions": 0,
   "archive_status": {
-    "added": 117,
-    "preserved": 990,
+    "added": 28,
+    "preserved": 1087,
     "rejected": 0
   },
-  "new_top_lists": 16,
+  "new_top_lists": 21,
   "engine_summary": {
     "ZEUS X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     },
     "ATHENA X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     },
     "APOLLO X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     },
     "ODIN X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     },
     "HADES X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     },
     "CHAOS X": {
-      "success": 1060,
+      "success": 1064,
       "errors": 0,
       "degraded": 0
     }
