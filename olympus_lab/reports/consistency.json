@@ -2,16 +2,16 @@
   "center": "MATEMATIK TUTARLILIK LIGI",
   "engines": {
     "ZEUS X": {
-      "checked": 1040,
-      "valid": 1040,
+      "checked": 1052,
+      "valid": 1052,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 797,
+        "2": 805,
         "3": 197,
-        "1": 46
+        "1": 50
       },
-      "average_expected_goals": 3.0995,
+      "average_expected_goals": 3.0933,
       "errors": [],
       "status": "HEALTHY"
     },
@@ -31,60 +31,61 @@
       "status": "HEALTHY"
     },
     "APOLLO X": {
-      "checked": 1030,
-      "valid": 1030,
+      "checked": 1042,
+      "valid": 1042,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
         "3": 153,
-        "2": 800,
-        "1": 76,
-        "0": 1
+        "2": 809,
+        "1": 78,
+        "0": 2
       },
-      "average_expected_goals": 3.1636,
+      "average_expected_goals": 3.1558,
       "errors": [],
       "status": "HEALTHY"
     },
     "ODIN X": {
-      "checked": 1030,
-      "valid": 1030,
+      "checked": 1032,
+      "valid": 1032,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 856,
+        "2": 857,
         "3": 142,
-        "1": 32
+        "1": 33
       },
-      "average_expected_goals": 3.1646,
+      "average_expected_goals": 3.1643,
       "errors": [],
       "status": "HEALTHY"
     },
     "HADES X": {
-      "checked": 1030,
-      "valid": 1030,
+      "checked": 1032,
+      "valid": 1032,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 808,
+        "2": 809,
         "3": 140,
-        "1": 80,
+        "1": 81,
         "0": 2
       },
-      "average_expected_goals": 3.1112,
+      "average_expected_goals": 3.1099,
       "errors": [],
       "status": "HEALTHY"
     },
     "CHAOS X": {
-      "checked": 1111,
-      "valid": 1111,
+      "checked": 1200,
+      "valid": 1200,
       "invalid": 0,
       "consistency_rate": 100.0,
       "score_goal_distribution": {
-        "2": 864,
-        "3": 180,
-        "1": 67
+        "2": 920,
+        "3": 191,
+        "1": 87,
+        "4": 2
       },
-      "average_expected_goals": 3.1233,
+      "average_expected_goals": 3.1052,
       "errors": [],
       "status": "HEALTHY"
     }
@@ -93,30 +94,30 @@
     {
       "engine": "CHAOS X",
       "consistency": 100.0,
-      "checked": 1111
+      "checked": 1200
     },
     {
       "engine": "ZEUS X",
       "consistency": 100.0,
-      "checked": 1040
-    },
-    {
-      "engine": "ATHENA X",
-      "consistency": 100.0,
-      "checked": 1030
+      "checked": 1052
     },
     {
       "engine": "APOLLO X",
       "consistency": 100.0,
-      "checked": 1030
+      "checked": 1042
     },
     {
       "engine": "ODIN X",
       "consistency": 100.0,
-      "checked": 1030
+      "checked": 1032
     },
     {
       "engine": "HADES X",
+      "consistency": 100.0,
+      "checked": 1032
+    },
+    {
+      "engine": "ATHENA X",
       "consistency": 100.0,
       "checked": 1030
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:19:00.053563+00:00",
+  "generated_at": "2026-12-13T12:59:02.942229+00:00",
   "start_date": null,
   "end_date": null,
   "engines": {
@@ -525,9 +525,9 @@
         }
       ],
       "performance": {
-        "predictions": 1040,
+        "predictions": 1052,
         "completed": 12,
-        "pending": 1028,
+        "pending": 1040,
         "correct": 1,
         "wrong": 11,
         "accuracy": 8.33,
@@ -538,9 +538,9 @@
         "total_goal_mae": 1.75
       },
       "all_time_performance": {
-        "predictions": 1040,
+        "predictions": 1052,
         "completed": 12,
-        "pending": 1028,
+        "pending": 1040,
         "correct": 1,
         "wrong": 11,
         "accuracy": 8.33,
@@ -551,6 +551,19 @@
         "total_goal_mae": 1.75
       },
       "league_performance": {
+        "aus.1": {
+          "predictions": 6,
+          "completed": 0,
+          "pending": 6,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "eng.1": {
           "predictions": 250,
           "completed": 0,
@@ -750,6 +763,19 @@
           "predictions": 9,
           "completed": 0,
           "pending": 9,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "sco.2": {
+          "predictions": 6,
+          "completed": 0,
+          "pending": 6,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -1655,9 +1681,9 @@
         }
       ],
       "performance": {
-        "predictions": 1030,
+        "predictions": 1042,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1030,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -1668,9 +1694,9 @@
         "total_goal_mae": 2.0833
       },
       "all_time_performance": {
-        "predictions": 1030,
+        "predictions": 1042,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1030,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -1841,6 +1867,19 @@
           "predictions": 10,
           "completed": 0,
           "pending": 10,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "jpn.1": {
+          "predictions": 12,
+          "completed": 0,
+          "pending": 12,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -2220,9 +2259,9 @@
         }
       ],
       "performance": {
-        "predictions": 1030,
+        "predictions": 1032,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1020,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -2233,9 +2272,9 @@
         "total_goal_mae": 1.8333
       },
       "all_time_performance": {
-        "predictions": 1030,
+        "predictions": 1032,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1020,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -2415,6 +2454,19 @@
           "away_goal_mae": null,
           "total_goal_mae": null
         },
+        "mex.1": {
+          "predictions": 1,
+          "completed": 0,
+          "pending": 1,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "ned.1": {
           "predictions": 8,
           "completed": 0,
@@ -2453,11 +2505,49 @@
           "home_goal_mae": null,
           "away_goal_mae": null,
           "total_goal_mae": null
+        },
+        "usa.1": {
+          "predictions": 1,
+          "completed": 0,
+          "pending": 1,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
         }
       }
     },
     "HADES X": {
-      "daily_scores": [],
+      "daily_scores": [
+        {
+          "match_id": "col 1|2026-12-13|independiente santa fe|atletico bucaramanga",
+          "engine": "HADES X",
+          "league": "col.1",
+          "home": "Independiente Santa Fe",
+          "away": "Atlético Bucaramanga",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T23:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11449888966439835,
+          "expected_goals": {
+            "home": 1.6944761258115464,
+            "away": 1.0132986049401829,
+            "total": 2.707774730751729
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.997543+00:00",
+          "model_version": "1.0.0"
+        }
+      ],
       "score_results": [
         {
           "match_id": "ger 2|2026-12-12|dynamo dresden|energie cottbus",
@@ -2785,9 +2875,9 @@
         }
       ],
       "performance": {
-        "predictions": 1030,
+        "predictions": 1032,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1020,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -2798,9 +2888,9 @@
         "total_goal_mae": 1.8333
       },
       "all_time_performance": {
-        "predictions": 1030,
+        "predictions": 1032,
         "completed": 12,
-        "pending": 1018,
+        "pending": 1020,
         "correct": 2,
         "wrong": 10,
         "accuracy": 16.67,
@@ -2811,6 +2901,19 @@
         "total_goal_mae": 1.8333
       },
       "league_performance": {
+        "col.1": {
+          "predictions": 2,
+          "completed": 0,
+          "pending": 2,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "eng.1": {
           "predictions": 250,
           "completed": 0,
@@ -3024,126 +3127,6 @@
     "CHAOS X": {
       "daily_scores": [
         {
-          "match_id": "ger 2|2026-12-13|spvgg greuther furth|vfl wolfsburg",
-          "engine": "CHAOS X",
-          "league": "ger.2",
-          "home": "SpVgg Greuther Fürth",
-          "away": "VfL Wolfsburg",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T12:30:00+00:00",
-          "predicted_score": [
-            1,
-            1
-          ],
-          "score_probability": 0.11324647265441894,
-          "expected_goals": {
-            "home": 1.4069161102081011,
-            "away": 1.3560735408136184,
-            "total": 2.7629896510217193
-          },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T11:19:41.232475+00:00",
-          "model_version": "1.0.0"
-        },
-        {
-          "match_id": "ger 2|2026-12-13|vfl bochum|1 fc heidenheim 1846",
-          "engine": "CHAOS X",
-          "league": "ger.2",
-          "home": "VfL Bochum",
-          "away": "1. FC Heidenheim 1846",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T12:30:00+00:00",
-          "predicted_score": [
-            1,
-            1
-          ],
-          "score_probability": 0.11179752994825118,
-          "expected_goals": {
-            "home": 1.690900265439501,
-            "away": 1.1571853796336693,
-            "total": 2.84808564507317
-          },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T11:19:41.230146+00:00",
-          "model_version": "1.0.0"
-        },
-        {
-          "match_id": "ger 3|2026-12-13|sg sonnenhof grossaspach|alemannia aachen",
-          "engine": "CHAOS X",
-          "league": "ger.3",
-          "home": "SG Sonnenhof Großaspach",
-          "away": "Alemannia Aachen",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T12:30:00+00:00",
-          "predicted_score": [
-            1,
-            1
-          ],
-          "score_probability": 0.11718337428144712,
-          "expected_goals": {
-            "home": 1.2887337091121696,
-            "away": 1.4894481198848153,
-            "total": 2.778181828996985
-          },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T11:19:41.236101+00:00",
-          "model_version": "1.0.0"
-        },
-        {
-          "match_id": "ger 2|2026-12-13|vfl osnabruck|fc st pauli",
-          "engine": "CHAOS X",
-          "league": "ger.2",
-          "home": "VfL Osnabrück",
-          "away": "FC St. Pauli",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T12:30:00+00:00",
-          "predicted_score": [
-            1,
-            1
-          ],
-          "score_probability": 0.12008774331863228,
-          "expected_goals": {
-            "home": 1.489530874668563,
-            "away": 1.189551169847444,
-            "total": 2.679082044516007
-          },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T11:19:41.234347+00:00",
-          "model_version": "1.0.0"
-        },
-        {
-          "match_id": "ger 2|2026-12-13|vfl osnabruck|st pauli",
-          "engine": "CHAOS X",
-          "league": "ger.2",
-          "home": "VfL Osnabruck",
-          "away": "St. Pauli",
-          "date": "2026-12-13",
-          "kickoff": "2026-12-13T12:30:00+00:00",
-          "predicted_score": [
-            1,
-            1
-          ],
-          "score_probability": 0.11863846570667289,
-          "expected_goals": {
-            "home": 1.4545773766487191,
-            "away": 1.2561202171233392,
-            "total": 2.7106975937720583
-          },
-          "actual_score": null,
-          "result": "BEKLIYOR",
-          "total_goal_error": null,
-          "locked_at": "2026-12-09T20:45:31.929074+00:00",
-          "model_version": "1.0.0"
-        },
-        {
           "match_id": "esp 1|2026-12-13|atletico madrid|valencia",
           "engine": "CHAOS X",
           "league": "esp.1",
@@ -3192,6 +3175,54 @@
           "model_version": "1.0.0"
         },
         {
+          "match_id": "tur 1|2026-12-13|caykur rizespor|istanbul basaksehir",
+          "engine": "CHAOS X",
+          "league": "tur.1",
+          "home": "Caykur Rizespor",
+          "away": "Istanbul Basaksehir",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09429175459692363,
+          "expected_goals": {
+            "home": 1.73602673411211,
+            "away": 1.7098634216970863,
+            "total": 3.445890155809196
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.989249+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "tur 1|2026-12-13|goztepe|konyaspor",
+          "engine": "CHAOS X",
+          "league": "tur.1",
+          "home": "Goztepe",
+          "away": "Konyaspor",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12147651867201675,
+          "expected_goals": {
+            "home": 1.4316694678554773,
+            "away": 1.2191853237076489,
+            "total": 2.650854791563126
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.989695+00:00",
+          "model_version": "1.0.0"
+        },
+        {
           "match_id": "ned 1|2026-12-13|willem ii|ado den haag",
           "engine": "CHAOS X",
           "league": "ned.1",
@@ -3237,6 +3268,54 @@
           "result": "BEKLIYOR",
           "total_goal_error": null,
           "locked_at": "2026-12-09T20:45:31.934978+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "aut 1|2026-12-13|grazer ak|sk sturm graz",
+          "engine": "CHAOS X",
+          "league": "aut.1",
+          "home": "Grazer AK",
+          "away": "SK Sturm Graz",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10903860096325131,
+          "expected_goals": {
+            "home": 1.4756282286359252,
+            "away": 1.5699283610447536,
+            "total": 3.045556589680679
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.990059+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "aut 1|2026-12-13|rb salzburg|wolfsberger",
+          "engine": "CHAOS X",
+          "league": "aut.1",
+          "home": "RB Salzburg",
+          "away": "Wolfsberger",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T13:30:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.08634846465328988,
+          "expected_goals": {
+            "home": 2.79312486566829,
+            "away": 1.0153994341354022,
+            "total": 3.8085242998036923
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.990805+00:00",
           "model_version": "1.0.0"
         },
         {
@@ -3528,6 +3607,54 @@
           "model_version": "1.0.0"
         },
         {
+          "match_id": "bel 1|2026-12-13|club brugge|kvc westerlo",
+          "engine": "CHAOS X",
+          "league": "bel.1",
+          "home": "Club Brugge",
+          "away": "KVC Westerlo",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.09185919798679448,
+          "expected_goals": {
+            "home": 2.0221907601217795,
+            "away": 1.404620217648997,
+            "total": 3.4268109777707765
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.991253+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "gre 1|2026-12-13|atromitos|olympiacos",
+          "engine": "CHAOS X",
+          "league": "gre.1",
+          "home": "Atromitos",
+          "away": "Olympiacos",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T15:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.11841447359213383,
+          "expected_goals": {
+            "home": 1.2025370680718013,
+            "away": 1.5232144903951466,
+            "total": 2.725751558466948
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.991643+00:00",
+          "model_version": "1.0.0"
+        },
+        {
           "match_id": "esp 2|2026-12-13|granada|girona",
           "engine": "CHAOS X",
           "league": "esp.2",
@@ -3669,6 +3796,246 @@
           "result": "BEKLIYOR",
           "total_goal_error": null,
           "locked_at": "2026-12-09T20:45:31.966357+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "aut 1|2026-12-13|lask linz|austria vienna",
+          "engine": "CHAOS X",
+          "league": "aut.1",
+          "home": "LASK Linz",
+          "away": "Austria Vienna",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10109625492614063,
+          "expected_goals": {
+            "home": 1.8580911408635552,
+            "away": 1.3461588153702468,
+            "total": 3.2042499562338023
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.991962+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|bodo glimt|sarpsborg fk",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Bodo/Glimt",
+          "away": "Sarpsborg FK",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08699517502090176,
+          "expected_goals": {
+            "home": 2.485285928126697,
+            "away": 1.4324051857860254,
+            "total": 3.9176911139127224
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.992339+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|fredrikstad|molde",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Fredrikstad",
+          "away": "Molde",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            2
+          ],
+          "score_probability": 0.07095765098543733,
+          "expected_goals": {
+            "home": 2.1895291902551657,
+            "away": 2.231956699533733,
+            "total": 4.421485889788899
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.992729+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|ik start|kristiansund bk",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "IK Start",
+          "away": "Kristiansund BK",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.0854859849387289,
+          "expected_goals": {
+            "home": 2.248536014047882,
+            "away": 1.5958945074772561,
+            "total": 3.844430521525138
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.993169+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|lillestrom|tromso",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Lillestrom",
+          "away": "Tromso",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08721960276257006,
+          "expected_goals": {
+            "home": 2.304901697507793,
+            "away": 1.5269868188234497,
+            "total": 3.831888516331243
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.993582+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|rosenborg|kfum oslo",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Rosenborg",
+          "away": "KFUM Oslo",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08040720473549987,
+          "expected_goals": {
+            "home": 2.8304590595156975,
+            "away": 1.4175485654914526,
+            "total": 4.24800762500715
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.993983+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|sandefjord|valerenga",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Sandefjord",
+          "away": "Vålerenga",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.08173916227128977,
+          "expected_goals": {
+            "home": 2.3186193416810568,
+            "away": 1.6318352597089454,
+            "total": 3.9504546013900024
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.994387+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|sk brann|aalesund",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "SK Brann",
+          "away": "Aalesund",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            2,
+            1
+          ],
+          "score_probability": 0.07908130198900012,
+          "expected_goals": {
+            "home": 2.20908857150668,
+            "away": 1.7981191919897836,
+            "total": 4.007207763496464
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.994920+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "nor 1|2026-12-13|viking fk|hamarkameratene",
+          "engine": "CHAOS X",
+          "league": "nor.1",
+          "home": "Viking FK",
+          "away": "Hamarkameratene",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            3,
+            1
+          ],
+          "score_probability": 0.0738586552480493,
+          "expected_goals": {
+            "home": 3.0513227379115855,
+            "away": 1.500985632451701,
+            "total": 4.552308370363287
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.995335+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "tur 1|2026-12-13|fenerbahce|trabzonspor",
+          "engine": "CHAOS X",
+          "league": "tur.1",
+          "home": "Fenerbahce",
+          "away": "Trabzonspor",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T16:00:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.10604541601531965,
+          "expected_goals": {
+            "home": 1.735787381917171,
+            "away": 1.367525810755692,
+            "total": 3.103313192672863
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.995772+00:00",
           "model_version": "1.0.0"
         },
         {
@@ -3816,6 +4183,30 @@
           "model_version": "1.0.0"
         },
         {
+          "match_id": "gre 1|2026-12-13|aek athens|volos nfc",
+          "engine": "CHAOS X",
+          "league": "gre.1",
+          "home": "AEK Athens",
+          "away": "Volos NFC",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "predicted_score": [
+            2,
+            0
+          ],
+          "score_probability": 0.12670240590104986,
+          "expected_goals": {
+            "home": 2.2105078697079605,
+            "away": 0.7415034630107518,
+            "total": 2.9520113327187123
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.996155+00:00",
+          "model_version": "1.0.0"
+        },
+        {
           "match_id": "esp 1|2026-12-13|real sociedad|getafe",
           "engine": "CHAOS X",
           "league": "esp.1",
@@ -3888,6 +4279,54 @@
           "model_version": "1.0.0"
         },
         {
+          "match_id": "bel 1|2026-12-13|kv mechelen|union st gilloise",
+          "engine": "CHAOS X",
+          "league": "bel.1",
+          "home": "KV Mechelen",
+          "away": "Union St.-Gilloise",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0982321865977868,
+          "expected_goals": {
+            "home": 1.281718076970395,
+            "away": 1.9381095864796332,
+            "total": 3.2198276634500282
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.996472+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "gre 1|2026-12-13|paok|panathinaikos",
+          "engine": "CHAOS X",
+          "league": "gre.1",
+          "home": "PAOK",
+          "away": "Panathinaikos",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.12398029183992182,
+          "expected_goals": {
+            "home": 1.362152096427945,
+            "away": 1.2363935584863732,
+            "total": 2.598545654914318
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.996856+00:00",
+          "model_version": "1.0.0"
+        },
+        {
           "match_id": "por 1|2026-12-13|vitoria de guimaraes|alverca",
           "engine": "CHAOS X",
           "league": "por.1",
@@ -3909,6 +4348,30 @@
           "result": "BEKLIYOR",
           "total_goal_error": null,
           "locked_at": "2026-12-09T20:45:31.983111+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "bel 1|2026-12-13|kaa gent|sint truidense",
+          "engine": "CHAOS X",
+          "league": "bel.1",
+          "home": "KAA Gent",
+          "away": "Sint-Truidense",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T18:15:00+00:00",
+          "predicted_score": [
+            1,
+            1
+          ],
+          "score_probability": 0.0959796197495178,
+          "expected_goals": {
+            "home": 1.9904718039252274,
+            "away": 1.2978163270335643,
+            "total": 3.288288130958792
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.997181+00:00",
           "model_version": "1.0.0"
         },
         {
@@ -4173,6 +4636,30 @@
           "result": "BEKLIYOR",
           "total_goal_error": null,
           "locked_at": "2026-12-09T20:45:32.000259+00:00",
+          "model_version": "1.0.0"
+        },
+        {
+          "match_id": "col 1|2026-12-13|independiente santa fe|atletico bucaramanga",
+          "engine": "CHAOS X",
+          "league": "col.1",
+          "home": "Independiente Santa Fe",
+          "away": "Atlético Bucaramanga",
+          "date": "2026-12-13",
+          "kickoff": "2026-12-13T23:30:00+00:00",
+          "predicted_score": [
+            1,
+            0
+          ],
+          "score_probability": 0.11890814426367616,
+          "expected_goals": {
+            "home": 1.6739014787192719,
+            "away": 0.974988097875315,
+            "total": 2.648889576594587
+          },
+          "actual_score": null,
+          "result": "BEKLIYOR",
+          "total_goal_error": null,
+          "locked_at": "2026-12-13T12:59:00.997805+00:00",
           "model_version": "1.0.0"
         }
       ],
@@ -4503,9 +4990,9 @@
         }
       ],
       "performance": {
-        "predictions": 1111,
+        "predictions": 1200,
         "completed": 12,
-        "pending": 1099,
+        "pending": 1188,
         "correct": 1,
         "wrong": 11,
         "accuracy": 8.33,
@@ -4516,9 +5003,9 @@
         "total_goal_mae": 1.8333
       },
       "all_time_performance": {
-        "predictions": 1111,
+        "predictions": 1200,
         "completed": 12,
-        "pending": 1099,
+        "pending": 1188,
         "correct": 1,
         "wrong": 11,
         "accuracy": 8.33,
@@ -4529,6 +5016,58 @@
         "total_goal_mae": 1.8333
       },
       "league_performance": {
+        "aus.1": {
+          "predictions": 6,
+          "completed": 0,
+          "pending": 6,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "aut.1": {
+          "predictions": 3,
+          "completed": 0,
+          "pending": 3,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "bel.1": {
+          "predictions": 9,
+          "completed": 0,
+          "pending": 9,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "col.1": {
+          "predictions": 2,
+          "completed": 0,
+          "pending": 2,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "eng.1": {
           "predictions": 255,
           "completed": 0,
@@ -4572,6 +5111,19 @@
           "predictions": 24,
           "completed": 0,
           "pending": 24,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "eng.5": {
+          "predictions": 11,
+          "completed": 0,
+          "pending": 11,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -4647,9 +5199,9 @@
           "total_goal_mae": 1.8333
         },
         "ger.2": {
-          "predictions": 186,
+          "predictions": 188,
           "completed": 6,
-          "pending": 180,
+          "pending": 182,
           "correct": 0,
           "wrong": 6,
           "accuracy": 0.0,
@@ -4663,6 +5215,19 @@
           "predictions": 220,
           "completed": 0,
           "pending": 220,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "gre.1": {
+          "predictions": 8,
+          "completed": 0,
+          "pending": 8,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -4698,10 +5263,49 @@
           "away_goal_mae": null,
           "total_goal_mae": null
         },
+        "jpn.1": {
+          "predictions": 12,
+          "completed": 0,
+          "pending": 12,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "mex.1": {
+          "predictions": 1,
+          "completed": 0,
+          "pending": 1,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "ned.1": {
           "predictions": 13,
           "completed": 0,
           "pending": 13,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "nor.1": {
+          "predictions": 8,
+          "completed": 0,
+          "pending": 8,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,
@@ -4724,10 +5328,62 @@
           "away_goal_mae": null,
           "total_goal_mae": null
         },
+        "rsa.1": {
+          "predictions": 10,
+          "completed": 0,
+          "pending": 10,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
         "sco.1": {
           "predictions": 9,
           "completed": 0,
           "pending": 9,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "sco.2": {
+          "predictions": 6,
+          "completed": 0,
+          "pending": 6,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "tur.1": {
+          "predictions": 10,
+          "completed": 0,
+          "pending": 10,
+          "correct": 0,
+          "wrong": 0,
+          "accuracy": null,
+          "total_goals_correct": 0,
+          "total_goals_accuracy": null,
+          "home_goal_mae": null,
+          "away_goal_mae": null,
+          "total_goal_mae": null
+        },
+        "usa.1": {
+          "predictions": 1,
+          "completed": 0,
+          "pending": 1,
           "correct": 0,
           "wrong": 0,
           "accuracy": null,

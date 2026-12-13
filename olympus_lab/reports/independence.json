@@ -1,51 +1,51 @@
 {
   "center": "MOTOR BAGIMSIZLIK MERKEZI",
   "version": "1.0.0",
-  "generated_at": "2026-12-13T12:19:00.223703+00:00",
-  "total_matches": 976,
-  "checked_matches": 895,
-  "excluded_matches": 81,
+  "generated_at": "2026-12-13T12:59:03.162813+00:00",
+  "total_matches": 1060,
+  "checked_matches": 890,
+  "excluded_matches": 170,
   "engine_count": 6,
   "status": "REVIEW_REQUIRED",
   "score_agreement": {
-    "all_same": 602,
-    "different": 293,
-    "agreement_rate": 67.26
+    "all_same": 598,
+    "different": 292,
+    "agreement_rate": 67.19
   },
   "goal_categories": {
     "1.5": {
-      "matches": 895,
-      "average_spread": 3.902,
+      "matches": 890,
+      "average_spread": 3.896,
       "maximum_spread": 16.0713,
       "zero_spread_matches": 0
     },
     "2.5": {
-      "matches": 895,
-      "average_spread": 5.494,
+      "matches": 890,
+      "average_spread": 5.4925,
       "maximum_spread": 18.5903,
       "zero_spread_matches": 0
     },
     "3.5": {
-      "matches": 895,
-      "average_spread": 5.5741,
+      "matches": 890,
+      "average_spread": 5.5748,
       "maximum_spread": 17.205,
       "zero_spread_matches": 0
     },
     "4.5": {
-      "matches": 895,
-      "average_spread": 4.6321,
+      "matches": 890,
+      "average_spread": 4.6306,
       "maximum_spread": 15.9394,
       "zero_spread_matches": 0
     },
     "5.5": {
-      "matches": 895,
-      "average_spread": 3.2347,
+      "matches": 890,
+      "average_spread": 3.233,
       "maximum_spread": 12.2226,
       "zero_spread_matches": 0
     },
     "6.5": {
-      "matches": 895,
-      "average_spread": 1.9601,
+      "matches": 890,
+      "average_spread": 1.9592,
       "maximum_spread": 8.5552,
       "zero_spread_matches": 0
     }
@@ -54,361 +54,361 @@
     {
       "first_engine": "ZEUS X",
       "second_engine": "ATHENA X",
-      "matches": 895,
-      "same_scores": 741,
-      "score_agreement_rate": 82.79,
+      "matches": 890,
+      "same_scores": 736,
+      "score_agreement_rate": 82.7,
       "identical_probabilities": 18,
       "goal_correlations": {
-        "1.5": 0.908954,
-        "2.5": 0.914568,
-        "3.5": 0.91779,
-        "4.5": 0.918855,
-        "5.5": 0.917898,
-        "6.5": 0.914964
+        "1.5": 0.909104,
+        "2.5": 0.914576,
+        "3.5": 0.917688,
+        "4.5": 0.918673,
+        "5.5": 0.917662,
+        "6.5": 0.914696
       },
       "average_probability_difference": {
-        "1.5": 1.9684,
-        "2.5": 3.0634,
-        "3.5": 3.2393,
-        "4.5": 2.6172,
-        "5.5": 1.7224,
-        "6.5": 0.9611
+        "1.5": 1.9661,
+        "2.5": 3.0625,
+        "3.5": 3.2412,
+        "4.5": 2.6208,
+        "5.5": 1.726,
+        "6.5": 0.9638
       }
     },
     {
       "first_engine": "ZEUS X",
       "second_engine": "APOLLO X",
-      "matches": 895,
-      "same_scores": 776,
-      "score_agreement_rate": 86.7,
-      "identical_probabilities": 30,
-      "goal_correlations": {
-        "1.5": 0.911,
-        "2.5": 0.926162,
-        "3.5": 0.925738,
-        "4.5": 0.911706,
-        "5.5": 0.884884,
-        "6.5": 0.844996
-      },
-      "average_probability_difference": {
-        "1.5": 1.3184,
-        "2.5": 1.9976,
-        "3.5": 2.298,
-        "4.5": 2.1262,
-        "5.5": 1.6133,
-        "6.5": 1.0288
-      }
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "ODIN X",
-      "matches": 895,
-      "same_scores": 781,
-      "score_agreement_rate": 87.26,
-      "identical_probabilities": 0,
-      "goal_correlations": {
-        "1.5": 0.905406,
-        "2.5": 0.91623,
-        "3.5": 0.924024,
-        "4.5": 0.929146,
-        "5.5": 0.931866,
-        "6.5": 0.932382
-      },
-      "average_probability_difference": {
-        "1.5": 1.5682,
-        "2.5": 2.3005,
-        "3.5": 2.4286,
-        "4.5": 2.145,
-        "5.5": 1.5946,
-        "6.5": 1.0076
-      }
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "HADES X",
-      "matches": 895,
-      "same_scores": 757,
-      "score_agreement_rate": 84.58,
-      "identical_probabilities": 30,
-      "goal_correlations": {
-        "1.5": 0.858177,
-        "2.5": 0.892442,
-        "3.5": 0.906361,
-        "4.5": 0.905702,
-        "5.5": 0.894429,
-        "6.5": 0.874869
-      },
-      "average_probability_difference": {
-        "1.5": 1.7759,
-        "2.5": 2.3336,
-        "3.5": 2.2519,
-        "4.5": 1.8202,
-        "5.5": 1.2554,
-        "6.5": 0.7499
-      }
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "CHAOS X",
-      "matches": 895,
-      "same_scores": 818,
-      "score_agreement_rate": 91.4,
-      "identical_probabilities": 0,
-      "goal_correlations": {
-        "1.5": 0.966297,
-        "2.5": 0.969268,
-        "3.5": 0.969672,
-        "4.5": 0.968454,
-        "5.5": 0.9659,
-        "6.5": 0.961923
-      },
-      "average_probability_difference": {
-        "1.5": 0.8774,
-        "2.5": 1.3389,
-        "3.5": 1.489,
-        "4.5": 1.3265,
-        "5.5": 0.9778,
-        "6.5": 0.6119
-      }
-    },
-    {
-      "first_engine": "ATHENA X",
-      "second_engine": "APOLLO X",
-      "matches": 895,
-      "same_scores": 709,
-      "score_agreement_rate": 79.22,
-      "identical_probabilities": 18,
-      "goal_correlations": {
-        "1.5": 0.938542,
-        "2.5": 0.950947,
-        "3.5": 0.948366,
-        "4.5": 0.930518,
-        "5.5": 0.897036,
-        "6.5": 0.847246
-      },
-      "average_probability_difference": {
-        "1.5": 1.7663,
-        "2.5": 2.7399,
-        "3.5": 3.0293,
-        "4.5": 2.6525,
-        "5.5": 1.9043,
-        "6.5": 1.1783
-      }
-    },
-    {
-      "first_engine": "ATHENA X",
-      "second_engine": "ODIN X",
-      "matches": 895,
-      "same_scores": 713,
-      "score_agreement_rate": 79.66,
-      "identical_probabilities": 0,
-      "goal_correlations": {
-        "1.5": 0.970287,
-        "2.5": 0.974929,
-        "3.5": 0.976238,
-        "4.5": 0.974587,
-        "5.5": 0.970245,
-        "6.5": 0.963381
-      },
-      "average_probability_difference": {
-        "1.5": 1.3706,
-        "2.5": 1.9674,
-        "3.5": 2.0608,
-        "4.5": 1.7844,
-        "5.5": 1.2769,
-        "6.5": 0.7767
-      }
-    },
-    {
-      "first_engine": "ATHENA X",
-      "second_engine": "HADES X",
-      "matches": 895,
-      "same_scores": 679,
-      "score_agreement_rate": 75.87,
-      "identical_probabilities": 18,
-      "goal_correlations": {
-        "1.5": 0.753032,
-        "2.5": 0.803723,
-        "3.5": 0.830765,
-        "4.5": 0.838792,
-        "5.5": 0.83162,
-        "6.5": 0.811872
-      },
-      "average_probability_difference": {
-        "1.5": 2.8931,
-        "2.5": 4.1391,
-        "3.5": 4.1336,
-        "4.5": 3.2443,
-        "5.5": 2.119,
-        "6.5": 1.191
-      }
-    },
-    {
-      "first_engine": "ATHENA X",
-      "second_engine": "CHAOS X",
-      "matches": 895,
-      "same_scores": 757,
-      "score_agreement_rate": 84.58,
-      "identical_probabilities": 0,
-      "goal_correlations": {
-        "1.5": 0.968791,
-        "2.5": 0.974218,
-        "3.5": 0.976087,
-        "4.5": 0.975161,
-        "5.5": 0.971666,
-        "6.5": 0.9655
-      },
-      "average_probability_difference": {
-        "1.5": 1.4095,
-        "2.5": 2.1316,
-        "3.5": 2.236,
-        "4.5": 1.8322,
-        "5.5": 1.2392,
-        "6.5": 0.7158
-      }
-    },
-    {
-      "first_engine": "APOLLO X",
-      "second_engine": "ODIN X",
-      "matches": 895,
-      "same_scores": 786,
-      "score_agreement_rate": 87.82,
-      "identical_probabilities": 0,
-      "goal_correlations": {
-        "1.5": 0.945299,
-        "2.5": 0.97834,
-        "3.5": 0.987828,
-        "4.5": 0.975642,
-        "5.5": 0.943223,
-        "6.5": 0.891173
-      },
-      "average_probability_difference": {
-        "1.5": 1.1586,
-        "2.5": 1.2392,
-        "3.5": 1.1232,
-        "4.5": 1.1341,
-        "5.5": 1.0307,
-        "6.5": 0.7749
-      }
-    },
-    {
-      "first_engine": "APOLLO X",
-      "second_engine": "HADES X",
-      "matches": 895,
+      "matches": 890,
       "same_scores": 771,
-      "score_agreement_rate": 86.15,
+      "score_agreement_rate": 86.63,
       "identical_probabilities": 30,
       "goal_correlations": {
-        "1.5": 0.786544,
-        "2.5": 0.804035,
-        "3.5": 0.815954,
-        "4.5": 0.824513,
-        "5.5": 0.831124,
-        "6.5": 0.836402
+        "1.5": 0.910261,
+        "2.5": 0.92577,
+        "3.5": 0.92562,
+        "4.5": 0.911849,
+        "5.5": 0.885311,
+        "6.5": 0.845744
       },
       "average_probability_difference": {
-        "1.5": 2.2033,
-        "2.5": 3.1077,
-        "3.5": 3.0779,
-        "4.5": 2.4053,
-        "5.5": 1.5755,
-        "6.5": 0.8989
+        "1.5": 1.3182,
+        "2.5": 1.9927,
+        "3.5": 2.2898,
+        "4.5": 2.1165,
+        "5.5": 1.6057,
+        "6.5": 1.0242
+      }
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "ODIN X",
+      "matches": 890,
+      "same_scores": 776,
+      "score_agreement_rate": 87.19,
+      "identical_probabilities": 0,
+      "goal_correlations": {
+        "1.5": 0.905577,
+        "2.5": 0.916281,
+        "3.5": 0.923975,
+        "4.5": 0.929016,
+        "5.5": 0.931674,
+        "6.5": 0.932144
+      },
+      "average_probability_difference": {
+        "1.5": 1.5647,
+        "2.5": 2.2958,
+        "3.5": 2.4255,
+        "4.5": 2.1447,
+        "5.5": 1.5962,
+        "6.5": 1.0094
+      }
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "HADES X",
+      "matches": 890,
+      "same_scores": 753,
+      "score_agreement_rate": 84.61,
+      "identical_probabilities": 30,
+      "goal_correlations": {
+        "1.5": 0.857821,
+        "2.5": 0.891622,
+        "3.5": 0.905508,
+        "4.5": 0.904935,
+        "5.5": 0.893761,
+        "6.5": 0.874284
+      },
+      "average_probability_difference": {
+        "1.5": 1.7696,
+        "2.5": 2.3338,
+        "3.5": 2.2568,
+        "4.5": 1.8223,
+        "5.5": 1.2561,
+        "6.5": 0.7501
+      }
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "CHAOS X",
+      "matches": 890,
+      "same_scores": 813,
+      "score_agreement_rate": 91.35,
+      "identical_probabilities": 0,
+      "goal_correlations": {
+        "1.5": 0.966107,
+        "2.5": 0.969144,
+        "3.5": 0.969592,
+        "4.5": 0.968401,
+        "5.5": 0.965865,
+        "6.5": 0.961902
+      },
+      "average_probability_difference": {
+        "1.5": 0.8766,
+        "2.5": 1.3361,
+        "3.5": 1.4862,
+        "4.5": 1.3253,
+        "5.5": 0.9773,
+        "6.5": 0.6117
+      }
+    },
+    {
+      "first_engine": "ATHENA X",
+      "second_engine": "APOLLO X",
+      "matches": 890,
+      "same_scores": 704,
+      "score_agreement_rate": 79.1,
+      "identical_probabilities": 18,
+      "goal_correlations": {
+        "1.5": 0.938497,
+        "2.5": 0.950756,
+        "3.5": 0.94812,
+        "4.5": 0.930313,
+        "5.5": 0.89696,
+        "6.5": 0.847382
+      },
+      "average_probability_difference": {
+        "1.5": 1.7681,
+        "2.5": 2.7422,
+        "3.5": 3.0246,
+        "4.5": 2.645,
+        "5.5": 1.8979,
+        "6.5": 1.1742
+      }
+    },
+    {
+      "first_engine": "ATHENA X",
+      "second_engine": "ODIN X",
+      "matches": 890,
+      "same_scores": 708,
+      "score_agreement_rate": 79.55,
+      "identical_probabilities": 0,
+      "goal_correlations": {
+        "1.5": 0.970236,
+        "2.5": 0.974859,
+        "3.5": 0.976144,
+        "4.5": 0.974466,
+        "5.5": 0.970102,
+        "6.5": 0.963221
+      },
+      "average_probability_difference": {
+        "1.5": 1.3701,
+        "2.5": 1.9652,
+        "3.5": 2.0575,
+        "4.5": 1.7823,
+        "5.5": 1.2763,
+        "6.5": 0.777
+      }
+    },
+    {
+      "first_engine": "ATHENA X",
+      "second_engine": "HADES X",
+      "matches": 890,
+      "same_scores": 675,
+      "score_agreement_rate": 75.84,
+      "identical_probabilities": 18,
+      "goal_correlations": {
+        "1.5": 0.753546,
+        "2.5": 0.803133,
+        "3.5": 0.829804,
+        "4.5": 0.837753,
+        "5.5": 0.830608,
+        "6.5": 0.81092
+      },
+      "average_probability_difference": {
+        "1.5": 2.8879,
+        "2.5": 4.1407,
+        "3.5": 4.1416,
+        "4.5": 3.253,
+        "5.5": 2.1241,
+        "6.5": 1.1934
+      }
+    },
+    {
+      "first_engine": "ATHENA X",
+      "second_engine": "CHAOS X",
+      "matches": 890,
+      "same_scores": 752,
+      "score_agreement_rate": 84.49,
+      "identical_probabilities": 0,
+      "goal_correlations": {
+        "1.5": 0.96903,
+        "2.5": 0.974239,
+        "3.5": 0.976017,
+        "4.5": 0.975048,
+        "5.5": 0.971531,
+        "6.5": 0.965356
+      },
+      "average_probability_difference": {
+        "1.5": 1.4086,
+        "2.5": 2.1335,
+        "3.5": 2.2393,
+        "4.5": 1.8338,
+        "5.5": 1.2397,
+        "6.5": 0.7159
+      }
+    },
+    {
+      "first_engine": "APOLLO X",
+      "second_engine": "ODIN X",
+      "matches": 890,
+      "same_scores": 781,
+      "score_agreement_rate": 87.75,
+      "identical_probabilities": 0,
+      "goal_correlations": {
+        "1.5": 0.945372,
+        "2.5": 0.978338,
+        "3.5": 0.987778,
+        "4.5": 0.975621,
+        "5.5": 0.943331,
+        "6.5": 0.891507
+      },
+      "average_probability_difference": {
+        "1.5": 1.1583,
+        "2.5": 1.24,
+        "3.5": 1.1225,
+        "4.5": 1.1302,
+        "5.5": 1.0271,
+        "6.5": 0.7727
+      }
+    },
+    {
+      "first_engine": "APOLLO X",
+      "second_engine": "HADES X",
+      "matches": 890,
+      "same_scores": 767,
+      "score_agreement_rate": 86.18,
+      "identical_probabilities": 30,
+      "goal_correlations": {
+        "1.5": 0.785569,
+        "2.5": 0.802939,
+        "3.5": 0.815026,
+        "4.5": 0.823848,
+        "5.5": 0.830744,
+        "6.5": 0.836313
+      },
+      "average_probability_difference": {
+        "1.5": 2.1972,
+        "2.5": 3.1053,
+        "3.5": 3.0769,
+        "4.5": 2.4047,
+        "5.5": 1.5741,
+        "6.5": 0.8975
       }
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "CHAOS X",
-      "matches": 895,
-      "same_scores": 823,
-      "score_agreement_rate": 91.96,
+      "matches": 890,
+      "same_scores": 818,
+      "score_agreement_rate": 91.91,
       "identical_probabilities": 0,
       "goal_correlations": {
-        "1.5": 0.96721,
-        "2.5": 0.973444,
-        "3.5": 0.972781,
-        "4.5": 0.964937,
-        "5.5": 0.94983,
-        "6.5": 0.927303
+        "1.5": 0.966928,
+        "2.5": 0.973276,
+        "3.5": 0.972702,
+        "4.5": 0.964965,
+        "5.5": 0.950004,
+        "6.5": 0.927664
       },
       "average_probability_difference": {
-        "1.5": 0.8723,
-        "2.5": 1.2705,
-        "3.5": 1.4198,
-        "4.5": 1.2905,
-        "5.5": 0.9725,
-        "6.5": 0.6272
+        "1.5": 0.873,
+        "2.5": 1.2684,
+        "3.5": 1.4146,
+        "4.5": 1.2841,
+        "5.5": 0.9673,
+        "6.5": 0.6239
       }
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "HADES X",
-      "matches": 895,
-      "same_scores": 744,
-      "score_agreement_rate": 83.13,
+      "matches": 890,
+      "same_scores": 740,
+      "score_agreement_rate": 83.15,
       "identical_probabilities": 0,
       "goal_correlations": {
-        "1.5": 0.731559,
-        "2.5": 0.796006,
-        "3.5": 0.832288,
-        "4.5": 0.845938,
-        "5.5": 0.841785,
-        "6.5": 0.823285
+        "1.5": 0.732492,
+        "2.5": 0.795704,
+        "3.5": 0.831488,
+        "4.5": 0.844959,
+        "5.5": 0.840758,
+        "6.5": 0.822262
       },
       "average_probability_difference": {
-        "1.5": 2.5301,
-        "2.5": 3.3659,
-        "3.5": 3.2054,
-        "4.5": 2.5225,
-        "5.5": 1.7002,
-        "6.5": 1.0095
+        "1.5": 2.5236,
+        "2.5": 3.3652,
+        "3.5": 3.21,
+        "4.5": 2.5298,
+        "5.5": 1.707,
+        "6.5": 1.0143
       }
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "CHAOS X",
-      "matches": 895,
-      "same_scores": 816,
-      "score_agreement_rate": 91.17,
+      "matches": 890,
+      "same_scores": 811,
+      "score_agreement_rate": 91.12,
       "identical_probabilities": 0,
       "goal_correlations": {
-        "1.5": 0.963446,
-        "2.5": 0.976685,
-        "3.5": 0.98327,
-        "4.5": 0.984981,
-        "5.5": 0.982704,
-        "6.5": 0.976754
+        "1.5": 0.963814,
+        "2.5": 0.976806,
+        "3.5": 0.983273,
+        "4.5": 0.98492,
+        "5.5": 0.982605,
+        "6.5": 0.976633
       },
       "average_probability_difference": {
-        "1.5": 0.9551,
-        "2.5": 1.1944,
-        "3.5": 1.1193,
-        "4.5": 0.9686,
-        "5.5": 0.7481,
-        "6.5": 0.4902
+        "1.5": 0.9524,
+        "2.5": 1.1919,
+        "3.5": 1.1184,
+        "4.5": 0.9698,
+        "5.5": 0.7505,
+        "6.5": 0.4924
       }
     },
     {
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
-      "matches": 895,
-      "same_scores": 787,
-      "score_agreement_rate": 87.93,
+      "matches": 890,
+      "same_scores": 783,
+      "score_agreement_rate": 87.98,
       "identical_probabilities": 0,
       "goal_correlations": {
-        "1.5": 0.868524,
-        "2.5": 0.892597,
-        "3.5": 0.906704,
-        "4.5": 0.912581,
-        "5.5": 0.91229,
-        "6.5": 0.907552
+        "1.5": 0.868294,
+        "2.5": 0.892016,
+        "3.5": 0.906039,
+        "4.5": 0.91194,
+        "5.5": 0.911705,
+        "6.5": 0.907027
       },
       "average_probability_difference": {
-        "1.5": 1.7379,
-        "2.5": 2.382,
-        "3.5": 2.2892,
-        "4.5": 1.7417,
-        "5.5": 1.1152,
-        "6.5": 0.6167
+        "1.5": 1.7331,
+        "2.5": 2.3822,
+        "3.5": 2.2941,
+        "4.5": 1.7481,
+        "5.5": 1.1204,
+        "6.5": 0.6197
       }
     }
   ],
@@ -435,7 +435,7 @@
       "first_engine": "ZEUS X",
       "second_engine": "ATHENA X",
       "list": "TOP20",
-      "first_count": 17,
+      "first_count": 20,
       "second_count": 0,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -444,7 +444,7 @@
       "first_engine": "ZEUS X",
       "second_engine": "ATHENA X",
       "list": "TOP20_MIX",
-      "first_count": 17,
+      "first_count": 20,
       "second_count": 0,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -480,8 +480,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "APOLLO X",
       "list": "TOP20",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 12,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -489,8 +489,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "APOLLO X",
       "list": "TOP20_MIX",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 12,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -525,8 +525,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "ODIN X",
       "list": "TOP20",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 2,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -534,8 +534,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "ODIN X",
       "list": "TOP20_MIX",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 2,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -553,7 +553,7 @@
       "second_engine": "HADES X",
       "list": "TOP5",
       "first_count": 5,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -562,7 +562,7 @@
       "second_engine": "HADES X",
       "list": "TOP10",
       "first_count": 8,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -570,8 +570,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "HADES X",
       "list": "TOP20",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 2,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -579,8 +579,8 @@
       "first_engine": "ZEUS X",
       "second_engine": "HADES X",
       "list": "TOP20_MIX",
-      "first_count": 17,
-      "second_count": 0,
+      "first_count": 20,
+      "second_count": 2,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -589,7 +589,7 @@
       "second_engine": "HADES X",
       "list": "BANKO2",
       "first_count": 2,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
       "overlap_rate": 0.0
     },
@@ -599,44 +599,44 @@
       "list": "TOP5",
       "first_count": 5,
       "second_count": 5,
-      "common_matches": 4,
-      "overlap_rate": 66.67
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "CHAOS X",
-      "list": "TOP10",
-      "first_count": 8,
-      "second_count": 10,
-      "common_matches": 4,
-      "overlap_rate": 28.57
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "CHAOS X",
-      "list": "TOP20",
-      "first_count": 17,
-      "second_count": 20,
-      "common_matches": 8,
-      "overlap_rate": 27.59
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "CHAOS X",
-      "list": "TOP20_MIX",
-      "first_count": 17,
-      "second_count": 20,
-      "common_matches": 8,
-      "overlap_rate": 27.59
-    },
-    {
-      "first_engine": "ZEUS X",
-      "second_engine": "CHAOS X",
-      "list": "BANKO2",
-      "first_count": 2,
-      "second_count": 2,
       "common_matches": 1,
-      "overlap_rate": 33.33
+      "overlap_rate": 11.11
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "CHAOS X",
+      "list": "TOP10",
+      "first_count": 8,
+      "second_count": 10,
+      "common_matches": 3,
+      "overlap_rate": 20.0
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "CHAOS X",
+      "list": "TOP20",
+      "first_count": 20,
+      "second_count": 20,
+      "common_matches": 7,
+      "overlap_rate": 21.21
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "CHAOS X",
+      "list": "TOP20_MIX",
+      "first_count": 20,
+      "second_count": 20,
+      "common_matches": 7,
+      "overlap_rate": 21.21
+    },
+    {
+      "first_engine": "ZEUS X",
+      "second_engine": "CHAOS X",
+      "list": "BANKO2",
+      "first_count": 2,
+      "second_count": 2,
+      "common_matches": 0,
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
@@ -661,18 +661,18 @@
       "second_engine": "APOLLO X",
       "list": "TOP20",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 12,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "APOLLO X",
       "list": "TOP20_MIX",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 12,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
@@ -706,18 +706,18 @@
       "second_engine": "ODIN X",
       "list": "TOP20",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "list": "TOP20_MIX",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
@@ -733,45 +733,45 @@
       "second_engine": "HADES X",
       "list": "TOP5",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "HADES X",
       "list": "TOP10",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "HADES X",
       "list": "TOP20",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "HADES X",
       "list": "TOP20_MIX",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
       "second_engine": "HADES X",
       "list": "BANKO2",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ATHENA X",
@@ -840,19 +840,19 @@
       "first_engine": "APOLLO X",
       "second_engine": "ODIN X",
       "list": "TOP20",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 12,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "ODIN X",
       "list": "TOP20_MIX",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 12,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
@@ -868,45 +868,45 @@
       "second_engine": "HADES X",
       "list": "TOP5",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "HADES X",
       "list": "TOP10",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "HADES X",
       "list": "TOP20",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 12,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "HADES X",
       "list": "TOP20_MIX",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 12,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
       "second_engine": "HADES X",
       "list": "BANKO2",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "APOLLO X",
@@ -930,7 +930,7 @@
       "first_engine": "APOLLO X",
       "second_engine": "CHAOS X",
       "list": "TOP20",
-      "first_count": 0,
+      "first_count": 12,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -939,7 +939,7 @@
       "first_engine": "APOLLO X",
       "second_engine": "CHAOS X",
       "list": "TOP20_MIX",
-      "first_count": 0,
+      "first_count": 12,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -958,45 +958,45 @@
       "second_engine": "HADES X",
       "list": "TOP5",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "HADES X",
       "list": "TOP10",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "HADES X",
       "list": "TOP20",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 2,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "HADES X",
       "list": "TOP20_MIX",
-      "first_count": 0,
-      "second_count": 0,
+      "first_count": 2,
+      "second_count": 2,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ODIN X",
       "second_engine": "HADES X",
       "list": "BANKO2",
       "first_count": 0,
-      "second_count": 0,
+      "second_count": 1,
       "common_matches": 0,
-      "overlap_rate": null
+      "overlap_rate": 0.0
     },
     {
       "first_engine": "ODIN X",
@@ -1020,7 +1020,7 @@
       "first_engine": "ODIN X",
       "second_engine": "CHAOS X",
       "list": "TOP20",
-      "first_count": 0,
+      "first_count": 2,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1029,7 +1029,7 @@
       "first_engine": "ODIN X",
       "second_engine": "CHAOS X",
       "list": "TOP20_MIX",
-      "first_count": 0,
+      "first_count": 2,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1047,7 +1047,7 @@
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
       "list": "TOP5",
-      "first_count": 0,
+      "first_count": 1,
       "second_count": 5,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1056,7 +1056,7 @@
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
       "list": "TOP10",
-      "first_count": 0,
+      "first_count": 1,
       "second_count": 10,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1065,7 +1065,7 @@
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
       "list": "TOP20",
-      "first_count": 0,
+      "first_count": 2,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1074,7 +1074,7 @@
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
       "list": "TOP20_MIX",
-      "first_count": 0,
+      "first_count": 2,
       "second_count": 20,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1083,7 +1083,7 @@
       "first_engine": "HADES X",
       "second_engine": "CHAOS X",
       "list": "BANKO2",
-      "first_count": 0,
+      "first_count": 1,
       "second_count": 2,
       "common_matches": 0,
       "overlap_rate": 0.0
@@ -1095,56 +1095,56 @@
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "line": "1.5",
-      "correlation": 0.970287
+      "correlation": 0.970236
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "line": "2.5",
-      "correlation": 0.974929
+      "correlation": 0.974859
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "line": "3.5",
-      "correlation": 0.976238
+      "correlation": 0.976144
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "line": "4.5",
-      "correlation": 0.974587
+      "correlation": 0.974466
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "ATHENA X",
       "second_engine": "ODIN X",
       "line": "5.5",
-      "correlation": 0.970245
+      "correlation": 0.970102
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "APOLLO X",
       "second_engine": "ODIN X",
       "line": "2.5",
-      "correlation": 0.97834
+      "correlation": 0.978338
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "APOLLO X",
       "second_engine": "ODIN X",
       "line": "3.5",
-      "correlation": 0.987828
+      "correlation": 0.987778
     },
     {
       "type": "HIGH_CORRELATION",
       "first_engine": "APOLLO X",
       "second_engine": "ODIN X",
       "line": "4.5",
-      "correlation": 0.975642
+      "correlation": 0.975621
     }
   ]
 }
