@@ -372,7 +372,7 @@ class PasifArsivTest(unittest.TestCase):
 
     def test_31_ag_kilidi(self):
         with patch.object(veri_toplayici, "veri_getir") as ag:
-             for lig in ("rus.1",):
+            for lig in ("rus.1",):
                 with self.assertRaises(PermissionError):
                     veri_toplayici.football_data_maclari("X.csv", lig, "UTC")
                 with self.assertRaises(PermissionError):
