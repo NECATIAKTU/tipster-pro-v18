@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2026-12-13T16:03:16.808670+00:00",
+  "guncelleme_utc": "2026-12-14T04:08:56.155792+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -2671,6 +2671,66 @@
       "cizgi": "3.5",
       "yuzde": 49.3,
       "kilit": "2026-12-13T16:03:16.808670+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "por.1|401885365",
+      "lig": "Portekiz Primeira Liga",
+      "mac": "Estrela - Maritimo",
+      "tarih": "2026-12-20T18:00:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.6,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "esp.2|401883085",
+      "lig": "Ispanya La Liga 2",
+      "mac": "FC Andorra - Cádiz",
+      "tarih": "2026-12-20T17:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 84.1,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "por.1|401885365",
+      "lig": "Portekiz Primeira Liga",
+      "mac": "Estrela - Maritimo",
+      "tarih": "2026-12-20T18:00:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.9,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "esp.2|401883085",
+      "lig": "Ispanya La Liga 2",
+      "mac": "FC Andorra - Cádiz",
+      "tarih": "2026-12-20T17:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 64.0,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "bel.1|401878907",
+      "lig": "Belcika Pro League",
+      "mac": "KVC Westerlo - KAA Gent",
+      "tarih": "2026-12-20T18:15:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 49.8,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "aus.w.1|401913216",
+      "lig": "Avustralya A-League Women",
+      "mac": "Sydney FC - Central Coast Mariners",
+      "tarih": "2026-12-20T06:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 49.0,
+      "kilit": "2026-12-14T04:08:56.155792+00:00"
     }
   ]
 }
