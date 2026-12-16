@@ -889,16 +889,80 @@
           "sonuc_kayit": "2026-12-15T11:52:18.670767+00:00"
         }
       ]
+    },
+    {
+      "key": "2026-12-16|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2026-12-16",
+      "kilit": "2026-12-16T04:26:46.625457+00:00",
+      "rows": [
+        {
+          "id": "ksa.1|401900853",
+          "mac": "Al Fateh - Al Kholood",
+          "lig": "Suudi Arabistan Pro League",
+          "tarih": "2026-12-16T14:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 71.4,
+          "kaynak_kilit": "2026-12-10T01:00:23.841542+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-16|ASLAN MODU",
+      "sistem": "ASLAN MODU",
+      "tarih": "2026-12-16",
+      "kilit": "2026-12-16T04:26:46.625457+00:00",
+      "rows": [
+        {
+          "id": "ind.1|401925386",
+          "mac": "Odisha FC - Sporting Club Delhi",
+          "lig": "Hindistan Super League",
+          "tarih": "2026-12-16T14:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 70.7,
+          "kaynak_kilit": "2026-12-10T01:00:34.203675+00:00",
+          "kaynak": "ASLAN MODU",
+          "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-16|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2026-12-16",
+      "kilit": "2026-12-16T04:26:46.625457+00:00",
+      "rows": [
+        {
+          "id": "ksa.1|401900853",
+          "mac": "Al Fateh - Al Kholood",
+          "lig": "Suudi Arabistan Pro League",
+          "tarih": "2026-12-16T14:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 71.4,
+          "kaynak_kilit": "2026-12-14T04:08:57.788375+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
     }
   ],
   "gunler": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "guncelleme": "2026-12-15T11:52:18.670767+00:00",
-  "bugun": "2026-12-15",
+  "guncelleme": "2026-12-16T04:26:46.625457+00:00",
+  "bugun": "2026-12-16",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
