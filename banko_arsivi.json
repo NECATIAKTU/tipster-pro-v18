@@ -906,8 +906,9 @@
           "kaynak_kilit": "2026-12-10T01:00:23.841542+00:00",
           "kaynak": "ANA MOTOR V18",
           "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-16T23:11:47.696006+00:00"
         }
       ]
     },
@@ -927,8 +928,9 @@
           "kaynak_kilit": "2026-12-10T01:00:34.203675+00:00",
           "kaynak": "ASLAN MODU",
           "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "YANLIS",
+          "skor": "0-1",
+          "sonuc_kayit": "2026-12-16T23:11:47.696006+00:00"
         }
       ]
     },
@@ -948,8 +950,9 @@
           "kaynak_kilit": "2026-12-14T04:08:57.788375+00:00",
           "kaynak": "TOP ELIT",
           "secim_kilit": "2026-12-16T04:26:46.625457+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-16T23:11:47.696006+00:00"
         }
       ]
     }
@@ -961,7 +964,7 @@
     "2026-12-15",
     "2026-12-16"
   ],
-  "guncelleme": "2026-12-16T04:26:46.625457+00:00",
+  "guncelleme": "2026-12-16T23:11:47.696006+00:00",
   "bugun": "2026-12-16",
   "sistemler": [
     "ANA MOTOR V18",
