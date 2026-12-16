@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1228,
-  "yeni_mac": 13,
-  "tekrar_mac": 1215,
+  "toplam_mac": 1239,
+  "yeni_mac": 11,
+  "tekrar_mac": 1228,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 276
+    "unverified_result": 270
   },
   "maclar": [
     {
@@ -12287,6 +12287,116 @@
       "ev_gol": 0,
       "dep_gol": 1,
       "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900851",
+      "tarih": "2026-12-15T14:50:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Hazem",
+      "deplasman": "Al Qadsiah",
+      "ev_gol": 1,
+      "dep_gol": 6,
+      "toplam_gol": 7
+    },
+    {
+      "id": "ksa.1|401900854",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Ahli",
+      "deplasman": "Al Ettifaq",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "rsa.1|401901987",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Kaizer Chiefs",
+      "deplasman": "TS Galaxy FC",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "rsa.1|401901988",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Durban City",
+      "deplasman": "Marumo Gallants",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "rsa.1|401901989",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Stellenbosch",
+      "deplasman": "Milford FC",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "rsa.1|401901991",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Kruger United",
+      "deplasman": "Siwelele",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "rsa.1|401901992",
+      "tarih": "2026-12-15T17:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Chippa United",
+      "deplasman": "AmaZulu",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.3|401880818",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Peterborough United",
+      "deplasman": "Notts County",
+      "ev_gol": 1,
+      "dep_gol": 4,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.3|401880825",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Barnsley",
+      "deplasman": "Milton Keynes Dons",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880836",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Doncaster Rovers",
+      "deplasman": "Oxford United",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.4|401881345",
+      "tarih": "2026-12-15T19:45:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Colchester United",
+      "deplasman": "Port Vale",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
     }
   ]
 }
