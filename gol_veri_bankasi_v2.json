@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1239,
-  "yeni_mac": 11,
-  "tekrar_mac": 1228,
+  "toplam_mac": 1249,
+  "yeni_mac": 10,
+  "tekrar_mac": 1239,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 270
+    "unverified_result": 263
   },
   "maclar": [
     {
@@ -12397,6 +12397,106 @@
       "ev_gol": 2,
       "dep_gol": 1,
       "toplam_gol": 3
+    },
+    {
+      "id": "jpn.1|401877526",
+      "tarih": "2026-12-16T10:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Gamba Osaka",
+      "deplasman": "Kashiwa Reysol",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "jpn.1|401877544",
+      "tarih": "2026-12-16T10:00:00+00:00",
+      "lig_kodu": "jpn.1",
+      "ev_sahibi": "Kashima Antlers",
+      "deplasman": "Machida Zelvia",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ind.1|401925387",
+      "tarih": "2026-12-16T11:30:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Chennaiyin FC",
+      "deplasman": "Inter Kashi",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "rsa.1|401901986",
+      "tarih": "2026-12-16T13:30:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Richards Bay FC",
+      "deplasman": "Orlando Pirates",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "ind.1|401925386",
+      "tarih": "2026-12-16T14:00:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Odisha FC",
+      "deplasman": "Sporting Club Delhi",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900853",
+      "tarih": "2026-12-16T14:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Fateh",
+      "deplasman": "Al Kholood",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ksa.1|401900847",
+      "tarih": "2026-12-16T14:45:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Shabab",
+      "deplasman": "Neom SC",
+      "ev_gol": 4,
+      "dep_gol": 2,
+      "toplam_gol": 6
+    },
+    {
+      "id": "rsa.1|401901985",
+      "tarih": "2026-12-16T16:00:00+00:00",
+      "lig_kodu": "rsa.1",
+      "ev_sahibi": "Polokwane City FC",
+      "deplasman": "Golden Arrows",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "gre.1|401896749",
+      "tarih": "2026-12-16T17:00:00+00:00",
+      "lig_kodu": "gre.1",
+      "ev_sahibi": "Atromitos",
+      "deplasman": "AEK Athens",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ksa.1|401900852",
+      "tarih": "2026-12-16T17:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Fayha",
+      "deplasman": "Al Nassr",
+      "ev_gol": 2,
+      "dep_gol": 4,
+      "toplam_gol": 6
     }
   ]
 }
