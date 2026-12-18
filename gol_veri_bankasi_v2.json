@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1249,
-  "yeni_mac": 10,
-  "tekrar_mac": 1239,
+  "toplam_mac": 1257,
+  "yeni_mac": 8,
+  "tekrar_mac": 1249,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 263
+    "unverified_result": 255
   },
   "maclar": [
     {
@@ -12497,6 +12497,86 @@
       "ev_gol": 2,
       "dep_gol": 4,
       "toplam_gol": 6
+    },
+    {
+      "id": "hon.1|401942479",
+      "tarih": "2026-12-17T02:00:00+00:00",
+      "lig_kodu": "hon.1",
+      "ev_sahibi": "Club Deportivo Marathón",
+      "deplasman": "Club Deportivo Olimpia",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ind.1|401925385",
+      "tarih": "2026-12-17T11:30:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Mumbai City FC",
+      "deplasman": "Mohun Bagan Super Giant",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "ind.1|401925384",
+      "tarih": "2026-12-17T14:00:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Bengaluru FC",
+      "deplasman": "East Bengal FC",
+      "ev_gol": 3,
+      "dep_gol": 3,
+      "toplam_gol": 6
+    },
+    {
+      "id": "ksa.1|401900848",
+      "tarih": "2026-12-17T14:45:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Riyadh",
+      "deplasman": "Al Ittihad",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ksa.1|401900850",
+      "tarih": "2026-12-17T17:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Hilal",
+      "deplasman": "Abha",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.4|401881214",
+      "tarih": "2026-12-17T20:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Crewe Alexandra",
+      "deplasman": "Salford City",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "gua.1|401942454",
+      "tarih": "2026-12-17T21:00:00+00:00",
+      "lig_kodu": "gua.1",
+      "ev_sahibi": "Xelajú MC",
+      "deplasman": "Municipal",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.1|401892122",
+      "tarih": "2026-12-18T08:40:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Sydney FC",
+      "deplasman": "Perth Glory FC",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
     }
   ]
 }
