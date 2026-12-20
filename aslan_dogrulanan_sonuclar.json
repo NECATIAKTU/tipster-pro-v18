@@ -1,19 +1,19 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-19T23:53:07.721387+00:00",
+  "olusturulma_utc": "2026-12-20T09:32:20.320125+00:00",
   "toplam_kilitli_tahmin": 1108,
-  "degerlendirilen": 1071,
-  "dogru": 661,
+  "degerlendirilen": 1072,
+  "dogru": 662,
   "yanlis": 410,
-  "bekleyen": 34,
+  "bekleyen": 33,
   "inceleme": 3,
   "gol_cizgileri": {
     "1.5": {
-      "dogru": 242,
+      "dogru": 243,
       "yanlis": 97,
-      "bekleyen": 13,
-      "degerlendirilen": 339,
-      "basari_yuzdesi": 71.39
+      "bekleyen": 12,
+      "degerlendirilen": 340,
+      "basari_yuzdesi": 71.47
     },
     "2.5": {
       "dogru": 361,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.72,
+  "basari_yuzdesi": 61.75,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -60,10 +60,10 @@
       "basari_yuzdesi": null
     },
     "SARI": {
-      "dogru": 116,
+      "dogru": 117,
       "yanlis": 48,
-      "degerlendirilen": 164,
-      "basari_yuzdesi": 70.73
+      "degerlendirilen": 165,
+      "basari_yuzdesi": 70.91
     },
     "NORMAL": {
       "dogru": 545,
@@ -19721,10 +19721,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-13T03:37:03.946150+00:00",
       "kilit_zamani_utc": "2026-12-13T03:37:07.517958+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-0",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-20T09:32:20.320125+00:00"
     },
     {
       "id": "crc.1|401915246",
