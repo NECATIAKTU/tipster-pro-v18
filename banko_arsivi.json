@@ -1647,6 +1647,258 @@
           "skor": null
         }
       ]
+    },
+    {
+      "key": "2026-12-20|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned.1|401875504",
+          "mac": "SC Cambuur - FC Groningen",
+          "lig": "Hollanda Eredivisie",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 81.9,
+          "kaynak_kilit": "2026-12-13T15:03:19.865389+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|ASLAN MODU",
+      "sistem": "ASLAN MODU",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "tur.1|401888215",
+          "mac": "Besiktas - Caykur Rizespor",
+          "lig": "Turkiye Super Lig",
+          "tarih": "2026-12-20T16:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 66.2,
+          "kaynak_kilit": "2026-12-14T04:08:45.870128+00:00",
+          "kaynak": "ASLAN MODU",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|TEMPO X",
+      "sistem": "TEMPO X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ger.1|401884694",
+          "mac": "1. FC Union Berlin - TSG Hoffenheim",
+          "lig": "Almanya Bundesliga",
+          "tarih": "2026-12-20T16:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 66.79,
+          "kaynak_kilit": "2026-12-14T15:16:35.221394+00:00",
+          "kaynak": "TEMPO X",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|MERSIN LAB",
+      "sistem": "MERSIN LAB",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned.1|401875504",
+          "mac": "SC Cambuur - FC Groningen",
+          "lig": "Hollanda Eredivisie",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 71.96,
+          "kaynak_kilit": "2026-12-13T15:30:25.982910+00:00",
+          "kaynak": "MERSIN LAB",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned.1|401875504",
+          "mac": "SC Cambuur - FC Groningen",
+          "lig": "Hollanda Eredivisie",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 81.9,
+          "kaynak_kilit": "2026-12-13T15:03:42.514941+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned.1|401875504",
+          "mac": "SC Cambuur - FC Groningen",
+          "lig": "Hollanda Eredivisie",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 81.9,
+          "kaynak_kilit": "2026-12-13T15:03:42.514941+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|ZEUS X",
+      "sistem": "ZEUS X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned 1|2026-12-20|feyenoord rotterdam|fc twente",
+          "mac": "Feyenoord Rotterdam - FC Twente",
+          "lig": "ned.1",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 75.6347082602064,
+          "kaynak_kilit": "2026-12-13T14:22:06.492233+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|ATHENA X",
+      "sistem": "ATHENA X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ger 3|2026-12-20|vfb stuttgart ii|1 fc saarbrucken",
+          "mac": "VfB Stuttgart II - 1. FC Saarbrücken",
+          "lig": "ger.3",
+          "tarih": "2026-12-20T12:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 76.63321297708544,
+          "kaynak_kilit": "2026-12-09T11:19:41.386097+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|APOLLO X",
+      "sistem": "APOLLO X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ger 3|2026-12-20|vfb stuttgart ii|1 fc saarbrucken",
+          "mac": "VfB Stuttgart II - 1. FC Saarbrücken",
+          "lig": "ger.3",
+          "tarih": "2026-12-20T12:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 70.36440220304144,
+          "kaynak_kilit": "2026-12-09T11:19:41.386457+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|ODIN X",
+      "sistem": "ODIN X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ger 3|2026-12-20|vfb stuttgart ii|1 fc saarbrucken",
+          "mac": "VfB Stuttgart II - 1. FC Saarbrücken",
+          "lig": "ger.3",
+          "tarih": "2026-12-20T12:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 71.98600963969352,
+          "kaynak_kilit": "2026-12-09T11:19:41.386763+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|HADES X",
+      "sistem": "HADES X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ger 3|2026-12-20|vfb stuttgart ii|1 fc saarbrucken",
+          "mac": "VfB Stuttgart II - 1. FC Saarbrücken",
+          "lig": "ger.3",
+          "tarih": "2026-12-20T12:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 67.58517583207069,
+          "kaynak_kilit": "2026-12-09T11:19:41.387120+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-20|CHAOS X",
+      "sistem": "CHAOS X",
+      "tarih": "2026-12-20",
+      "kilit": "2026-12-20T09:32:55.285073+00:00",
+      "rows": [
+        {
+          "id": "ned 1|2026-12-20|feyenoord rotterdam|fc twente",
+          "mac": "Feyenoord Rotterdam - FC Twente",
+          "lig": "ned.1",
+          "tarih": "2026-12-20T13:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 76.65594818374811,
+          "kaynak_kilit": "2026-12-13T14:22:06.492568+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
     }
   ],
   "gunler": [
@@ -1656,10 +1908,11 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "guncelleme": "2026-12-19T23:53:45.277529+00:00",
-  "bugun": "2026-12-19",
+  "guncelleme": "2026-12-20T09:32:55.285073+00:00",
+  "bugun": "2026-12-20",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
