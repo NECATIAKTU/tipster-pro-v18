@@ -21300,10 +21300,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "YANLIS",
+          "skor": "0-1",
           "secim_kilit": "2026-12-13T15:03:48.179892+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-20T09:32:39.003820+00:00"
         },
         {
           "id": "eng.5|401889137",
@@ -25591,23 +25592,857 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2026-12-26|CUMARTESI|PUSULA X",
+      "sistem": "PUSULA X",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-26",
+      "bitis": "2026-12-26",
+      "kilit": "2026-12-20T09:32:39.003820+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "eng.5|401889132",
+          "mac": "Eastleigh - Worthing",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-26T12:30:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 84.65,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "PUSULA X",
+          "secim_puani": 88.09,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.8,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 1.6,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.37,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.33,
+                "yedigi": 1.73,
+                "ust_frekansi": 86.7,
+                "gol_atamama": 13.3,
+                "gol_yememe": 13.3,
+                "puan_ort": 1.13,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.39,
+                "iki_takim_gol": 73.3,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 2.2,
+                "yedigi": 2.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.85,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.2,
+                "yedigi": 1.9,
+                "ust_frekansi": 100,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.7,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 2.07,
+                "yedigi": 1.53,
+                "ust_frekansi": 93.3,
+                "gol_atamama": 6.7,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.87,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.67,
+                "iki_takim_gol": 73.3,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "eng.5|401889133",
+          "mac": "Boreham Wood - Wealdstone",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-26T15:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 84.65,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "PUSULA X",
+          "secim_puani": 88.54,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2.8,
+                "yedigi": 1.6,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 2.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 0.49,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.9,
+                "yedigi": 1.3,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.6,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 2.8,
+                "yedigi": 1.13,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.24,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.8,
+                "ust_frekansi": 100,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.02,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 2.1,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.56,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.47,
+                "yedigi": 1.8,
+                "ust_frekansi": 86.7,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.48,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-26|CUMARTESI|MATRIX X",
+      "sistem": "MATRIX X",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-26",
+      "bitis": "2026-12-26",
+      "kilit": "2026-12-20T09:32:39.003820+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "bel.1|401878906",
+          "mac": "Club Brugge - Royal Charleroi SC",
+          "lig": "Belcika Pro League",
+          "tarih": "2026-12-26T12:30:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 81.17,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "MATRIX X",
+          "secim_puani": 83.6,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2.6,
+                "yedigi": 1.6,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.6,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.7,
+                "yedigi": 1.2,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.5,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.58,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 14,
+                "attigi": 2.5,
+                "yedigi": 1,
+                "ust_frekansi": 85.7,
+                "gol_atamama": 0,
+                "gol_yememe": 35.7,
+                "puan_ort": 2.43,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.55,
+                "iki_takim_gol": 64.3,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 2.4,
+                "yedigi": 1.6,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 2.45,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.9,
+                "yedigi": 1.6,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 30.0,
+                "gol_yememe": 30.0,
+                "puan_ort": 1.7,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 2.2,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 14,
+                "attigi": 2,
+                "yedigi": 1.29,
+                "ust_frekansi": 71.4,
+                "gol_atamama": 21.4,
+                "gol_yememe": 35.7,
+                "puan_ort": 2.07,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 2.02,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 7.1
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "bel.1|401878902",
+          "mac": "OH Leuven - KVC Westerlo",
+          "lig": "Belcika Pro League",
+          "tarih": "2026-12-26T17:15:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 80.7,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "MATRIX X",
+          "secim_puani": 83.08,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.2,
+                "yedigi": 0.8,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.1,
+                "iki_takim_gol": 20.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.4,
+                "yedigi": 0.9,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 30.0,
+                "puan_ort": 1.6,
+                "medyan_toplam": 2.0,
+                "toplam_gol_std": 1.0,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.07,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 33.3,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.07,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.02,
+                "iki_takim_gol": 46.7,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 0.6,
+                "yedigi": 2.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 0,
+                "puan_ort": 0,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.85,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.2,
+                "yedigi": 2.1,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 2.15,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 14,
+                "attigi": 1.93,
+                "yedigi": 2.5,
+                "ust_frekansi": 92.9,
+                "gol_atamama": 21.4,
+                "gol_yememe": 14.3,
+                "puan_ort": 1,
+                "medyan_toplam": 4.5,
+                "toplam_gol_std": 1.88,
+                "iki_takim_gol": 64.3,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-26|CUMARTESI|MERSIN LAB",
+      "sistem": "MERSIN LAB",
+      "donem": "CUMARTESI",
+      "baslangic": "2026-12-26",
+      "bitis": "2026-12-26",
+      "kilit": "2026-12-20T09:32:39.003820+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "eng.5|401889132",
+          "mac": "Eastleigh - Worthing",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-26T12:30:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 83.75,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "MERSIN LAB",
+          "secim_puani": 87.28,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1.8,
+                "yedigi": 1.4,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 1.6,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 10.0,
+                "puan_ort": 1.3,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.37,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.33,
+                "yedigi": 1.73,
+                "ust_frekansi": 86.7,
+                "gol_atamama": 13.3,
+                "gol_yememe": 13.3,
+                "puan_ort": 1.13,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.39,
+                "iki_takim_gol": 73.3,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 2.2,
+                "yedigi": 2.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.85,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.2,
+                "yedigi": 1.9,
+                "ust_frekansi": 100,
+                "gol_atamama": 10.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.7,
+                "iki_takim_gol": 70.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 2.07,
+                "yedigi": 1.53,
+                "ust_frekansi": 93.3,
+                "gol_atamama": 6.7,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.87,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.67,
+                "iki_takim_gol": 73.3,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "eng.5|401889133",
+          "mac": "Boreham Wood - Wealdstone",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-26T15:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 83.85,
+          "kaynak_kilit": "2026-12-20T09:14:53.308478+00:00",
+          "kaynak": "MERSIN LAB",
+          "secim_puani": 87.81,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2.8,
+                "yedigi": 1.6,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 2.2,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 0.49,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.9,
+                "yedigi": 1.3,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.6,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 2.8,
+                "yedigi": 1.13,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.24,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.6,
+                "yedigi": 1.8,
+                "ust_frekansi": 100,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.02,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 2.1,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.56,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.47,
+                "yedigi": 1.8,
+                "ust_frekansi": 86.7,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.48,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-27|PAZAR|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "donem": "PAZAR",
+      "baslangic": "2026-12-27",
+      "bitis": "2026-12-27",
+      "kilit": "2026-12-20T09:32:39.003820+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "aus.1|401892115",
+          "mac": "Melbourne City FC - Auckland FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2026-12-27T07:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 79.4,
+          "kaynak_kilit": "2026-12-20T09:32:04.932849+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_puani": 79.81,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 1,
+                "yedigi": 0.8,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 2,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 40.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 7,
+                "attigi": 1,
+                "yedigi": 1.14,
+                "ust_frekansi": 71.4,
+                "gol_atamama": 28.6,
+                "gol_yememe": 28.6,
+                "puan_ort": 1.57,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 57.1,
+                "golsuz_mac": 14.3
+              },
+              "15": {
+                "n": 7,
+                "attigi": 1,
+                "yedigi": 1.14,
+                "ust_frekansi": 71.4,
+                "gol_atamama": 28.6,
+                "gol_yememe": 28.6,
+                "puan_ort": 1.57,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 57.1,
+                "golsuz_mac": 14.3
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.4,
+                "yedigi": 1,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.6,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.85,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 8,
+                "attigi": 1.62,
+                "yedigi": 1.5,
+                "ust_frekansi": 75.0,
+                "gol_atamama": 25.0,
+                "gol_yememe": 12.5,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.15,
+                "iki_takim_gol": 75.0,
+                "golsuz_mac": 12.5
+              },
+              "15": {
+                "n": 8,
+                "attigi": 1.62,
+                "yedigi": 1.5,
+                "ust_frekansi": 75.0,
+                "gol_atamama": 25.0,
+                "gol_yememe": 12.5,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 2.15,
+                "iki_takim_gol": 75.0,
+                "golsuz_mac": 12.5
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2026-12-20T09:32:39.003820+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2026-12-19T23:53:28.012530+00:00",
+  "guncelleme": "2026-12-20T09:32:39.003820+00:00",
   "saglik": [
-    "2026-12-19|CUMARTESI|FIRSAT TAHMIN: 1/2 uygun aday (esik korunuyor)",
-    "2026-12-19|CUMARTESI|GOL KESIF: 1/2 uygun aday (esik korunuyor)",
     "2026-12-20|PAZAR|ASLAN MODU: 1/2 uygun aday (esik korunuyor)",
     "2026-12-20|PAZAR|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-20|PAZAR|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-26|CUMARTESI|PUSULA X: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|ATLAS X: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-26|CUMARTESI|MATRIX X: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|TEMPO X: 0/2 uygun aday (esik korunuyor)",
-    "2026-12-26|CUMARTESI|MERSIN LAB: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|ANA MOTOR V18: 1/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|PUSULA X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|ATLAS X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|MATRIX X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|TEMPO X: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|MERSIN LAB: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|TOP ELIT: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|YILDIZ TAHMIN: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
+    "2026-12-27|PAZAR|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2026-12-21|PAZARTESI-SALI-CARSAMBA|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
     "2026-12-21|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2026-12-21|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
@@ -25625,8 +26460,8 @@
   ],
   "sayaclar": {
     "DOGRU": 148,
-    "YANLIS": 27,
-    "BEKLIYOR": 40
+    "YANLIS": 28,
+    "BEKLIYOR": 46
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
