@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1406,
-  "yeni_mac": 118,
-  "tekrar_mac": 1288,
+  "toplam_mac": 1409,
+  "yeni_mac": 3,
+  "tekrar_mac": 1406,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 176
+    "unverified_result": 177
   },
   "maclar": [
     {
@@ -14067,6 +14067,36 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "toplam_gol": 5
+    },
+    {
+      "id": "hon.1|401942478",
+      "tarih": "2026-12-20T00:00:00+00:00",
+      "lig_kodu": "hon.1",
+      "ev_sahibi": "Club Deportivo Olimpia",
+      "deplasman": "Club Deportivo Marathón",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.w.1|401913217",
+      "tarih": "2026-12-20T02:00:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Wellington Phoenix",
+      "deplasman": "Brisbane Roar",
+      "ev_gol": 4,
+      "dep_gol": 0,
+      "toplam_gol": 4
+    },
+    {
+      "id": "aus.w.1|401913216",
+      "tarih": "2026-12-20T06:00:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Sydney FC",
+      "deplasman": "Central Coast Mariners",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
     }
   ]
 }
