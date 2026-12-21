@@ -1664,8 +1664,9 @@
           "kaynak_kilit": "2026-12-13T15:03:19.865389+00:00",
           "kaynak": "ANA MOTOR V18",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1685,8 +1686,9 @@
           "kaynak_kilit": "2026-12-14T04:08:45.870128+00:00",
           "kaynak": "ASLAN MODU",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "3-0",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1706,8 +1708,9 @@
           "kaynak_kilit": "2026-12-14T15:16:35.221394+00:00",
           "kaynak": "TEMPO X",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-5",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1727,8 +1730,9 @@
           "kaynak_kilit": "2026-12-13T15:30:25.982910+00:00",
           "kaynak": "MERSIN LAB",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1748,8 +1752,9 @@
           "kaynak_kilit": "2026-12-13T15:03:42.514941+00:00",
           "kaynak": "TOP ELIT",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1769,8 +1774,9 @@
           "kaynak_kilit": "2026-12-13T15:03:42.514941+00:00",
           "kaynak": "YILDIZ TAHMIN",
           "secim_kilit": "2026-12-20T09:32:55.285073+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "1-2",
+          "sonuc_kayit": "2026-12-21T01:31:49.749250+00:00"
         }
       ]
     },
@@ -1899,6 +1905,69 @@
           "skor": null
         }
       ]
+    },
+    {
+      "key": "2026-12-21|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2026-12-21",
+      "kilit": "2026-12-21T01:31:49.749250+00:00",
+      "rows": [
+        {
+          "id": "eng.1|401879202",
+          "mac": "Chelsea - Aston Villa",
+          "lig": "Ingiltere Premier League",
+          "tarih": "2026-12-21T20:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.2,
+          "kaynak_kilit": "2026-12-15T11:51:31.218815+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2026-12-21T01:31:49.749250+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2026-12-21",
+      "kilit": "2026-12-21T01:31:49.749250+00:00",
+      "rows": [
+        {
+          "id": "eng.1|401879202",
+          "mac": "Chelsea - Aston Villa",
+          "lig": "Ingiltere Premier League",
+          "tarih": "2026-12-21T20:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.2,
+          "kaynak_kilit": "2026-12-15T11:51:54.435112+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2026-12-21T01:31:49.749250+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-21|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "tarih": "2026-12-21",
+      "kilit": "2026-12-21T01:31:49.749250+00:00",
+      "rows": [
+        {
+          "id": "eng.1|401879202",
+          "mac": "Chelsea - Aston Villa",
+          "lig": "Ingiltere Premier League",
+          "tarih": "2026-12-21T20:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.2,
+          "kaynak_kilit": "2026-12-15T11:51:54.435112+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_kilit": "2026-12-21T01:31:49.749250+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
     }
   ],
   "gunler": [
@@ -1909,10 +1978,11 @@
     "2026-12-16",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
-  "guncelleme": "2026-12-20T09:32:55.285073+00:00",
-  "bugun": "2026-12-20",
+  "guncelleme": "2026-12-21T01:31:49.749250+00:00",
+  "bugun": "2026-12-21",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
