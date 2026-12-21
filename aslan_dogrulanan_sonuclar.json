@@ -1,26 +1,26 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-20T09:32:20.320125+00:00",
+  "olusturulma_utc": "2026-12-21T01:31:21.088133+00:00",
   "toplam_kilitli_tahmin": 1108,
-  "degerlendirilen": 1072,
-  "dogru": 662,
-  "yanlis": 410,
-  "bekleyen": 33,
+  "degerlendirilen": 1081,
+  "dogru": 666,
+  "yanlis": 415,
+  "bekleyen": 24,
   "inceleme": 3,
   "gol_cizgileri": {
     "1.5": {
       "dogru": 243,
-      "yanlis": 97,
-      "bekleyen": 12,
-      "degerlendirilen": 340,
-      "basari_yuzdesi": 71.47
+      "yanlis": 100,
+      "bekleyen": 9,
+      "degerlendirilen": 343,
+      "basari_yuzdesi": 70.85
     },
     "2.5": {
-      "dogru": 361,
-      "yanlis": 251,
-      "bekleyen": 19,
-      "degerlendirilen": 612,
-      "basari_yuzdesi": 58.99
+      "dogru": 365,
+      "yanlis": 253,
+      "bekleyen": 13,
+      "degerlendirilen": 618,
+      "basari_yuzdesi": 59.06
     },
     "3.5": {
       "dogru": 57,
@@ -51,7 +51,7 @@
       "basari_yuzdesi": null
     }
   },
-  "basari_yuzdesi": 61.75,
+  "basari_yuzdesi": 61.61,
   "guven_siniflari": {
     "YESIL": {
       "dogru": 0,
@@ -61,15 +61,15 @@
     },
     "SARI": {
       "dogru": 117,
-      "yanlis": 48,
-      "degerlendirilen": 165,
-      "basari_yuzdesi": 70.91
+      "yanlis": 50,
+      "degerlendirilen": 167,
+      "basari_yuzdesi": 70.06
     },
     "NORMAL": {
-      "dogru": 545,
-      "yanlis": 362,
-      "degerlendirilen": 907,
-      "basari_yuzdesi": 60.09
+      "dogru": 549,
+      "yanlis": 365,
+      "degerlendirilen": 914,
+      "basari_yuzdesi": 60.07
     }
   },
   "not": "Yalnizca mac baslamadan once kilitlenmis ASLAN secimleri basari hesabina girer. Model yuzdeleri gercek basari oranlari degildir.",
@@ -19058,10 +19058,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-12T16:18:07.195294+00:00",
       "kilit_zamani_utc": "2026-12-12T16:18:11.387360+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "tur.1|401888216",
@@ -19792,10 +19793,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-13T15:03:27.970666+00:00",
       "kilit_zamani_utc": "2026-12-13T15:03:31.617164+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-0",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "rsa.1|401901984",
@@ -19826,10 +19828,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-13T15:03:27.970666+00:00",
       "kilit_zamani_utc": "2026-12-13T15:03:31.617164+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "2-1",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "tur.1|401888214",
@@ -19843,10 +19846,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-13T15:03:27.970666+00:00",
       "kilit_zamani_utc": "2026-12-13T15:03:31.617164+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "gre.1|401896704",
@@ -19860,10 +19864,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-13T16:03:00.981352+00:00",
       "kilit_zamani_utc": "2026-12-13T16:03:04.917603+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "4-0",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "gre.1|401896801",
@@ -19877,10 +19882,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-13T16:03:00.981352+00:00",
       "kilit_zamani_utc": "2026-12-13T16:03:04.917603+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-1",
+      "toplam_gol": 4,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "gre.1|401896802",
@@ -19894,10 +19900,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-14T04:08:41.534223+00:00",
       "kilit_zamani_utc": "2026-12-14T04:08:45.870128+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "1-0",
+      "toplam_gol": 1,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "gre.1|401896707",
@@ -19911,10 +19918,11 @@
       "guven_sinifi": "SARI",
       "rapor_zamani_utc": "2026-12-14T04:08:41.534223+00:00",
       "kilit_zamani_utc": "2026-12-14T04:08:45.870128+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "0-0",
+      "toplam_gol": 0,
+      "tahmin_sonucu": "YANLIS",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "rsa.1|401901977",
@@ -19945,10 +19953,11 @@
       "guven_sinifi": "NORMAL",
       "rapor_zamani_utc": "2026-12-14T04:08:41.534223+00:00",
       "kilit_zamani_utc": "2026-12-14T04:08:45.870128+00:00",
-      "durum": "BEKLIYOR",
-      "skor": null,
-      "toplam_gol": null,
-      "tahmin_sonucu": null
+      "durum": "DOGRULANDI",
+      "skor": "3-0",
+      "toplam_gol": 3,
+      "tahmin_sonucu": "DOGRU",
+      "dogrulama_zamani_utc": "2026-12-21T01:31:21.088133+00:00"
     },
     {
       "id": "tur.1|401888220",
