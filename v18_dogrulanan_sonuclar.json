@@ -1,9 +1,9 @@
 {
   "model": "TIPSTER PRO V18",
-  "olusturulma_utc": "2026-12-22T01:13:08.346065+00:00",
-  "toplam_arsiv": 1618,
-  "dogrulanan_mac": 1481,
-  "bekleyen_mac": 137,
+  "olusturulma_utc": "2026-12-22T14:02:57.146340+00:00",
+  "toplam_arsiv": 1620,
+  "dogrulanan_mac": 1482,
+  "bekleyen_mac": 138,
   "degerlendirilen_tahmin": 986,
   "dogru": 729,
   "yanlis": 257,
@@ -215836,8 +215836,15 @@
         }
       },
       "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-      "durum": "BEKLIYOR",
-      "sonuc": null,
+      "durum": "DOGRULANDI",
+      "sonuc": {
+        "ev_gol": 0,
+        "dep_gol": 0,
+        "toplam_gol": 0,
+        "skor": "0-0",
+        "durum": "TAMAMLANDI",
+        "kaynak": "ESPN"
+      },
       "olasiliklar": {
         "1.5_ust": 69.7,
         "2.5_ust": 43.7,
@@ -215855,6 +215862,33 @@
         "4.5": 65.0,
         "5.5": 65.0,
         "6.5": 65.0
+      },
+      "sonuc_dogrulama_zamani_utc": "2026-12-22T13:59:12.907647+00:00",
+      "cizgi_sonuclari": {
+        "1.5_ust": {
+          "model_yuzdesi": 69.7,
+          "gerceklesti": false
+        },
+        "2.5_ust": {
+          "model_yuzdesi": 43.7,
+          "gerceklesti": false
+        },
+        "3.5_ust": {
+          "model_yuzdesi": 22.7,
+          "gerceklesti": false
+        },
+        "4.5_ust": {
+          "model_yuzdesi": 9.9,
+          "gerceklesti": false
+        },
+        "5.5_ust": {
+          "model_yuzdesi": 3.7,
+          "gerceklesti": false
+        },
+        "6.5_ust": {
+          "model_yuzdesi": 1.2,
+          "gerceklesti": false
+        }
       }
     },
     {
@@ -240800,6 +240834,268 @@
         "6.5_ust": 3.3
       },
       "kilitli_secim": "1.5 UST",
+      "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+      "secim_esikleri": {
+        "1.5": 75.0,
+        "2.5": 65.0,
+        "3.5": 65.0,
+        "4.5": 65.0,
+        "5.5": 65.0,
+        "6.5": 65.0
+      }
+    },
+    {
+      "kimlik": "aus.1|401892112",
+      "mac": {
+        "id": "aus.1|401892112",
+        "tarih": "2026-12-29T08:00:00+00:00",
+        "lig_kodu": "aus.1",
+        "lig": "Avustralya A-League",
+        "ev_sahibi": "Melbourne Victory",
+        "deplasman": "Wellington Phoenix",
+        "istatistik_ev": "Melbourne Victory",
+        "istatistik_deplasman": "Wellington Phoenix",
+        "tahmin": {
+          "beklenen_gol": 2.92,
+          "1.5_ust": 78.8,
+          "2.5_ust": 55.8,
+          "3.5_ust": 33.4,
+          "4.5_ust": 17.1,
+          "5.5_ust": 7.6,
+          "6.5_ust": 2.9
+        },
+        "hesaplama_zamani_utc": "2026-12-22T13:59:18.515966+00:00",
+        "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+        "banka_eklenen": 0,
+        "dvm_eklenen": 0,
+        "gecmis_gun": 150,
+        "kaynak_mac_sayisi": 46,
+        "gol_gecmisi": {
+          "ev": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "dep": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        "form_veri_denetimi": {
+          "ev_mac_sayisi": 8,
+          "dep_mac_sayisi": 8,
+          "kesim_utc": "2026-12-22T13:59:18.515966+00:00",
+          "durum": "SINIRLI_ORNEKLEM"
+        },
+        "alternatif_tahmin": {
+          "1.5_ust": 78.9,
+          "2.5_ust": 55.9,
+          "3.5_ust": 33.5,
+          "4.5_ust": 17.1,
+          "5.5_ust": 7.6,
+          "6.5_ust": 3.0
+        }
+      },
+      "kilit_zamani_utc": "2026-12-22T14:02:49.409038+00:00",
+      "durum": "BEKLIYOR",
+      "sonuc": null,
+      "olasiliklar": {
+        "1.5_ust": 78.8,
+        "2.5_ust": 55.8,
+        "3.5_ust": 33.4,
+        "4.5_ust": 17.1,
+        "5.5_ust": 7.6,
+        "6.5_ust": 2.9
+      },
+      "kilitli_secim": "1.5 UST",
+      "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+      "secim_esikleri": {
+        "1.5": 75.0,
+        "2.5": 65.0,
+        "3.5": 65.0,
+        "4.5": 65.0,
+        "5.5": 65.0,
+        "6.5": 65.0
+      }
+    },
+    {
+      "kimlik": "aus.w.1|401913212",
+      "mac": {
+        "id": "aus.w.1|401913212",
+        "tarih": "2026-12-29T05:15:00+00:00",
+        "lig_kodu": "aus.w.1",
+        "lig": "Avustralya A-League Women",
+        "ev_sahibi": "Melbourne Victory",
+        "deplasman": "Wellington Phoenix",
+        "istatistik_ev": "Melbourne Victory ",
+        "istatistik_deplasman": "Wellington Phoenix",
+        "tahmin": {
+          "beklenen_gol": 1.5,
+          "1.5_ust": 44.1,
+          "2.5_ust": 19.1,
+          "3.5_ust": 6.5,
+          "4.5_ust": 1.8,
+          "5.5_ust": 0.4,
+          "6.5_ust": 0.1
+        },
+        "hesaplama_zamani_utc": "2026-12-22T13:59:18.515966+00:00",
+        "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+        "banka_eklenen": 0,
+        "dvm_eklenen": 0,
+        "gecmis_gun": 150,
+        "kaynak_mac_sayisi": 38,
+        "gol_gecmisi": {
+          "ev": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "dep": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        "form_veri_denetimi": {
+          "ev_mac_sayisi": 7,
+          "dep_mac_sayisi": 8,
+          "kesim_utc": "2026-12-22T13:59:18.515966+00:00",
+          "durum": "SINIRLI_ORNEKLEM"
+        },
+        "alternatif_tahmin": {
+          "1.5_ust": 44.2,
+          "2.5_ust": 19.1,
+          "3.5_ust": 6.6,
+          "4.5_ust": 1.9,
+          "5.5_ust": 0.4,
+          "6.5_ust": 0.1
+        }
+      },
+      "kilit_zamani_utc": "2026-12-22T14:02:49.409038+00:00",
+      "durum": "BEKLIYOR",
+      "sonuc": null,
+      "olasiliklar": {
+        "1.5_ust": 44.1,
+        "2.5_ust": 19.1,
+        "3.5_ust": 6.5,
+        "4.5_ust": 1.8,
+        "5.5_ust": 0.4,
+        "6.5_ust": 0.1
+      },
+      "kilitli_secim": "RISKLI",
       "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
       "secim_esikleri": {
         "1.5": 75.0,
