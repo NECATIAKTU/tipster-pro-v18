@@ -19896,10 +19896,11 @@
     "guven_sinifi": "SARI",
     "rapor_zamani_utc": "2026-12-15T11:51:37.800843+00:00",
     "kilit_zamani_utc": "2026-12-15T11:51:42.224045+00:00",
-    "durum": "BEKLIYOR",
-    "skor": null,
-    "toplam_gol": null,
-    "tahmin_sonucu": null
+    "durum": "DOGRULANDI",
+    "skor": "0-1",
+    "toplam_gol": 1,
+    "tahmin_sonucu": "YANLIS",
+    "dogrulama_zamani_utc": "2026-12-22T01:13:11.511043+00:00"
   },
   {
     "id": "gre.1|401896717",
