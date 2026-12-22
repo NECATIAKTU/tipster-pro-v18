@@ -214742,8 +214742,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-14T15:27:55.384314+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1,
+      "skor": "1-0",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 75.0,
       "2.5_ust": 50.4,
@@ -214761,7 +214768,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 75.0,
+        "gerceklesti": false
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 50.4,
+        "gerceklesti": false
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 28.4,
+        "gerceklesti": false
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 13.6,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 5.6,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 2.0,
+        "gerceklesti": false
+      }
+    },
+    "tahmin_sonucu": "YANLIS"
   },
   {
     "kimlik": "ksa.1|401900900",
@@ -214923,8 +214958,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-14T15:27:55.384314+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 0,
+      "dep_gol": 4,
+      "toplam_gol": 4,
+      "skor": "0-4",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 90.6,
       "2.5_ust": 75.7,
@@ -214942,7 +214984,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 90.6,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 75.7,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 56.0,
+        "gerceklesti": true
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 36.4,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 20.9,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 10.7,
+        "gerceklesti": false
+      }
+    },
+    "tahmin_sonucu": "DOGRU"
   },
   {
     "kimlik": "eng.1|401879202",
@@ -215112,8 +215182,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2,
+      "skor": "0-2",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 91.8,
       "2.5_ust": 78.2,
@@ -215131,7 +215208,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 91.8,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 78.2,
+        "gerceklesti": false
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 59.4,
+        "gerceklesti": false
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 39.9,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 23.7,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 12.6,
+        "gerceklesti": false
+      }
+    },
+    "tahmin_sonucu": "YANLIS"
   },
   {
     "kimlik": "esp.1|401882765",
@@ -215309,8 +215414,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3,
+      "skor": "2-1",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 82.3,
       "2.5_ust": 61.0,
@@ -215328,7 +215440,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 82.3,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 61.0,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 38.7,
+        "gerceklesti": false
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 21.1,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 10.0,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 4.2,
+        "gerceklesti": false
+      }
+    },
+    "tahmin_sonucu": "DOGRU"
   },
   {
     "kimlik": "esp.2|401883300",
@@ -215522,8 +215662,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4,
+      "skor": "1-3",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 73.7,
       "2.5_ust": 48.8,
@@ -215541,6 +215688,33 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 73.7,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 48.8,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 26.9,
+        "gerceklesti": true
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 12.6,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 5.1,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 1.8,
+        "gerceklesti": false
+      }
     }
   },
   {
@@ -215832,8 +216006,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 4,
+      "dep_gol": 4,
+      "toplam_gol": 8,
+      "skor": "4-4",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 69.2,
       "2.5_ust": 43.1,
@@ -215851,6 +216032,33 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 69.2,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 43.1,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 22.2,
+        "gerceklesti": true
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 9.6,
+        "gerceklesti": true
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 3.6,
+        "gerceklesti": true
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 1.2,
+        "gerceklesti": true
+      }
     }
   },
   {
@@ -216013,8 +216221,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 2,
+      "dep_gol": 5,
+      "toplam_gol": 7,
+      "skor": "2-5",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 89.5,
       "2.5_ust": 73.6,
@@ -216032,7 +216247,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 89.5,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 73.6,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 53.3,
+        "gerceklesti": true
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 33.9,
+        "gerceklesti": true
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 18.9,
+        "gerceklesti": true
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 9.4,
+        "gerceklesti": true
+      }
+    },
+    "tahmin_sonucu": "DOGRU"
   },
   {
     "kimlik": "por.1|401885362",
@@ -216194,8 +216437,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 3,
+      "dep_gol": 4,
+      "toplam_gol": 7,
+      "skor": "3-4",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 79.8,
       "2.5_ust": 57.2,
@@ -216213,7 +216463,35 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
-    }
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 79.8,
+        "gerceklesti": true
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 57.2,
+        "gerceklesti": true
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 34.8,
+        "gerceklesti": true
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 18.1,
+        "gerceklesti": true
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 8.2,
+        "gerceklesti": true
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 3.2,
+        "gerceklesti": true
+      }
+    },
+    "tahmin_sonucu": "DOGRU"
   },
   {
     "kimlik": "tur.1|401888220",
@@ -216383,8 +216661,15 @@
       }
     },
     "kilit_zamani_utc": "2026-12-15T11:51:31.218815+00:00",
-    "durum": "BEKLIYOR",
-    "sonuc": null,
+    "durum": "DOGRULANDI",
+    "sonuc": {
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1,
+      "skor": "0-1",
+      "durum": "TAMAMLANDI",
+      "kaynak": "ESPN"
+    },
     "olasiliklar": {
       "1.5_ust": 74.3,
       "2.5_ust": 49.5,
@@ -216402,6 +216687,33 @@
       "4.5": 65.0,
       "5.5": 65.0,
       "6.5": 65.0
+    },
+    "sonuc_dogrulama_zamani_utc": "2026-12-22T01:06:38.425736+00:00",
+    "cizgi_sonuclari": {
+      "1.5_ust": {
+        "model_yuzdesi": 74.3,
+        "gerceklesti": false
+      },
+      "2.5_ust": {
+        "model_yuzdesi": 49.5,
+        "gerceklesti": false
+      },
+      "3.5_ust": {
+        "model_yuzdesi": 27.6,
+        "gerceklesti": false
+      },
+      "4.5_ust": {
+        "model_yuzdesi": 13.0,
+        "gerceklesti": false
+      },
+      "5.5_ust": {
+        "model_yuzdesi": 5.3,
+        "gerceklesti": false
+      },
+      "6.5_ust": {
+        "model_yuzdesi": 1.9,
+        "gerceklesti": false
+      }
     }
   },
   {
@@ -237695,6 +238007,2786 @@
       "4.5_ust": 16.1,
       "5.5_ust": 7.0,
       "6.5_ust": 2.7
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889124",
+    "mac": {
+      "id": "eng.5|401889124",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "AFC Fylde",
+      "deplasman": "Gateshead",
+      "istatistik_ev": "AFC Fylde",
+      "istatistik_deplasman": "Gateshead",
+      "tahmin": {
+        "beklenen_gol": 2.99,
+        "1.5_ust": 80.0,
+        "2.5_ust": 57.5,
+        "3.5_ust": 35.1,
+        "4.5_ust": 18.3,
+        "5.5_ust": 8.3,
+        "6.5_ust": 3.3
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "dep": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 22,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 79.9,
+        "2.5_ust": 57.5,
+        "3.5_ust": 35.1,
+        "4.5_ust": 18.3,
+        "5.5_ust": 8.3,
+        "6.5_ust": 3.3
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 80.0,
+      "2.5_ust": 57.5,
+      "3.5_ust": 35.1,
+      "4.5_ust": 18.3,
+      "5.5_ust": 8.3,
+      "6.5_ust": 3.3
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889410",
+    "mac": {
+      "id": "eng.5|401889410",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "AFC Hornchurch",
+      "deplasman": "Boreham Wood",
+      "istatistik_ev": "AFC Hornchurch",
+      "istatistik_deplasman": "Boreham Wood",
+      "tahmin": {
+        "beklenen_gol": 2.68,
+        "1.5_ust": 74.9,
+        "2.5_ust": 50.3,
+        "3.5_ust": 28.3,
+        "4.5_ust": 13.5,
+        "5.5_ust": 5.6,
+        "6.5_ust": 2.0
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "dep": [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 23,
+        "dep_mac_sayisi": 22,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 74.8,
+        "2.5_ust": 50.1,
+        "3.5_ust": 28.2,
+        "4.5_ust": 13.4,
+        "5.5_ust": 5.5,
+        "6.5_ust": 2.0
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 74.9,
+      "2.5_ust": 50.3,
+      "3.5_ust": 28.3,
+      "4.5_ust": 13.5,
+      "5.5_ust": 5.6,
+      "6.5_ust": 2.0
+    },
+    "kilitli_secim": "RISKLI",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889123",
+    "mac": {
+      "id": "eng.5|401889123",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Altrincham",
+      "deplasman": "Barrow",
+      "istatistik_ev": "Altrincham",
+      "istatistik_deplasman": "Barrow",
+      "tahmin": {
+        "beklenen_gol": 2.79,
+        "1.5_ust": 76.8,
+        "2.5_ust": 52.9,
+        "3.5_ust": 30.6,
+        "4.5_ust": 15.1,
+        "5.5_ust": 6.4,
+        "6.5_ust": 2.4
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "dep": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 23,
+        "dep_mac_sayisi": 21,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 76.7,
+        "2.5_ust": 52.8,
+        "3.5_ust": 30.6,
+        "4.5_ust": 15.1,
+        "5.5_ust": 6.4,
+        "6.5_ust": 2.4
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 76.8,
+      "2.5_ust": 52.9,
+      "3.5_ust": 30.6,
+      "4.5_ust": 15.1,
+      "5.5_ust": 6.4,
+      "6.5_ust": 2.4
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889121",
+    "mac": {
+      "id": "eng.5|401889121",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Carlisle United",
+      "deplasman": "Hartlepool United",
+      "istatistik_ev": "Carlisle United",
+      "istatistik_deplasman": "Hartlepool United",
+      "tahmin": {
+        "beklenen_gol": 3.43,
+        "1.5_ust": 85.7,
+        "2.5_ust": 66.6,
+        "3.5_ust": 44.8,
+        "4.5_ust": 26.2,
+        "5.5_ust": 13.3,
+        "6.5_ust": 6.0
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "dep": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 23,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 85.7,
+        "2.5_ust": 66.6,
+        "3.5_ust": 44.8,
+        "4.5_ust": 26.1,
+        "5.5_ust": 13.3,
+        "6.5_ust": 6.0
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 85.7,
+      "2.5_ust": 66.6,
+      "3.5_ust": 44.8,
+      "4.5_ust": 26.2,
+      "5.5_ust": 13.3,
+      "6.5_ust": 6.0
+    },
+    "kilitli_secim": "2.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889120",
+    "mac": {
+      "id": "eng.5|401889120",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "FC Halifax Town",
+      "deplasman": "Scunthorpe United",
+      "istatistik_ev": "FC Halifax Town",
+      "istatistik_deplasman": "Scunthorpe United",
+      "tahmin": {
+        "beklenen_gol": 3.29,
+        "1.5_ust": 84.1,
+        "2.5_ust": 63.9,
+        "3.5_ust": 41.8,
+        "4.5_ust": 23.6,
+        "5.5_ust": 11.6,
+        "6.5_ust": 5.1
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "dep": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 21,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 84.0,
+        "2.5_ust": 63.9,
+        "3.5_ust": 41.7,
+        "4.5_ust": 23.6,
+        "5.5_ust": 11.6,
+        "6.5_ust": 5.0
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 84.1,
+      "2.5_ust": 63.9,
+      "3.5_ust": 41.8,
+      "4.5_ust": 23.6,
+      "5.5_ust": 11.6,
+      "6.5_ust": 5.1
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889118",
+    "mac": {
+      "id": "eng.5|401889118",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Sutton United",
+      "deplasman": "Southend United",
+      "istatistik_ev": "Sutton United",
+      "istatistik_deplasman": "Southend United",
+      "tahmin": {
+        "beklenen_gol": 3.08,
+        "1.5_ust": 81.2,
+        "2.5_ust": 59.4,
+        "3.5_ust": 37.0,
+        "4.5_ust": 19.8,
+        "5.5_ust": 9.2,
+        "6.5_ust": 3.8
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "dep": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 23,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 81.2,
+        "2.5_ust": 59.4,
+        "3.5_ust": 37.1,
+        "4.5_ust": 19.8,
+        "5.5_ust": 9.2,
+        "6.5_ust": 3.8
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 81.2,
+      "2.5_ust": 59.4,
+      "3.5_ust": 37.0,
+      "4.5_ust": 19.8,
+      "5.5_ust": 9.2,
+      "6.5_ust": 3.8
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889117",
+    "mac": {
+      "id": "eng.5|401889117",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Tamworth",
+      "deplasman": "Kidderminster Harriers",
+      "istatistik_ev": "Tamworth",
+      "istatistik_deplasman": "Kidderminster Harriers",
+      "tahmin": {
+        "beklenen_gol": 2.85,
+        "1.5_ust": 77.7,
+        "2.5_ust": 54.2,
+        "3.5_ust": 31.9,
+        "4.5_ust": 16.0,
+        "5.5_ust": 6.9,
+        "6.5_ust": 2.6
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dep": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 22,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 77.7,
+        "2.5_ust": 54.2,
+        "3.5_ust": 31.9,
+        "4.5_ust": 16.0,
+        "5.5_ust": 7.0,
+        "6.5_ust": 2.7
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 77.7,
+      "2.5_ust": 54.2,
+      "3.5_ust": 31.9,
+      "4.5_ust": 16.0,
+      "5.5_ust": 6.9,
+      "6.5_ust": 2.6
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889115",
+    "mac": {
+      "id": "eng.5|401889115",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Woking",
+      "deplasman": "Yeovil Town",
+      "istatistik_ev": "Woking",
+      "istatistik_deplasman": "Yeovil Town",
+      "tahmin": {
+        "beklenen_gol": 3.58,
+        "1.5_ust": 87.3,
+        "2.5_ust": 69.4,
+        "3.5_ust": 48.1,
+        "4.5_ust": 29.0,
+        "5.5_ust": 15.3,
+        "6.5_ust": 7.2
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "dep": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 22,
+        "dep_mac_sayisi": 22,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 87.2,
+        "2.5_ust": 69.4,
+        "3.5_ust": 48.1,
+        "4.5_ust": 29.0,
+        "5.5_ust": 15.3,
+        "6.5_ust": 7.2
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 87.3,
+      "2.5_ust": 69.4,
+      "3.5_ust": 48.1,
+      "4.5_ust": 29.0,
+      "5.5_ust": 15.3,
+      "6.5_ust": 7.2
+    },
+    "kilitli_secim": "2.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "eng.5|401889114",
+    "mac": {
+      "id": "eng.5|401889114",
+      "tarih": "2026-12-28T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "lig": "Ingiltere National League",
+      "ev_sahibi": "Worthing",
+      "deplasman": "Aldershot Town",
+      "istatistik_ev": "Worthing",
+      "istatistik_deplasman": "Aldershot Town",
+      "tahmin": {
+        "beklenen_gol": 3.05,
+        "1.5_ust": 80.8,
+        "2.5_ust": 58.7,
+        "3.5_ust": 36.4,
+        "4.5_ust": 19.3,
+        "5.5_ust": 8.9,
+        "6.5_ust": 3.6
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 267,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "dep": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 23,
+        "dep_mac_sayisi": 23,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 80.4,
+        "2.5_ust": 58.5,
+        "3.5_ust": 36.4,
+        "4.5_ust": 19.5,
+        "5.5_ust": 9.2,
+        "6.5_ust": 3.8
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 80.8,
+      "2.5_ust": 58.7,
+      "3.5_ust": 36.4,
+      "4.5_ust": 19.3,
+      "5.5_ust": 8.9,
+      "6.5_ust": 3.6
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "por.1|401885354",
+    "mac": {
+      "id": "por.1|401885354",
+      "tarih": "2026-12-28T18:00:00+00:00",
+      "lig_kodu": "por.1",
+      "lig": "Portekiz Primeira Liga",
+      "ev_sahibi": "Maritimo",
+      "deplasman": "Braga",
+      "istatistik_ev": "Maritimo",
+      "istatistik_deplasman": "Braga",
+      "tahmin": {
+        "beklenen_gol": 2.75,
+        "1.5_ust": 76.0,
+        "2.5_ust": 51.9,
+        "3.5_ust": 29.7,
+        "4.5_ust": 14.5,
+        "5.5_ust": 6.1,
+        "6.5_ust": 2.2
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 132,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "dep": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 14,
+        "dep_mac_sayisi": 14,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 76.0,
+        "2.5_ust": 51.9,
+        "3.5_ust": 29.7,
+        "4.5_ust": 14.5,
+        "5.5_ust": 6.1,
+        "6.5_ust": 2.2
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 76.0,
+      "2.5_ust": 51.9,
+      "3.5_ust": 29.7,
+      "4.5_ust": 14.5,
+      "5.5_ust": 6.1,
+      "6.5_ust": 2.2
+    },
+    "kilitli_secim": "1.5 UST",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "por.1|401885355",
+    "mac": {
+      "id": "por.1|401885355",
+      "tarih": "2026-12-28T18:45:00+00:00",
+      "lig_kodu": "por.1",
+      "lig": "Portekiz Primeira Liga",
+      "ev_sahibi": "Gil Vicente",
+      "deplasman": "Arouca",
+      "istatistik_ev": "Gil Vicente",
+      "istatistik_deplasman": "Arouca",
+      "tahmin": {
+        "beklenen_gol": 2.09,
+        "1.5_ust": 61.8,
+        "2.5_ust": 34.8,
+        "3.5_ust": 16.0,
+        "4.5_ust": 6.1,
+        "5.5_ust": 2.0,
+        "6.5_ust": 0.6
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 132,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "dep": [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 15,
+        "dep_mac_sayisi": 15,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 60.8,
+        "2.5_ust": 34.7,
+        "3.5_ust": 16.5,
+        "4.5_ust": 6.8,
+        "5.5_ust": 2.4,
+        "6.5_ust": 0.8
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 61.8,
+      "2.5_ust": 34.8,
+      "3.5_ust": 16.0,
+      "4.5_ust": 6.1,
+      "5.5_ust": 2.0,
+      "6.5_ust": 0.6
+    },
+    "kilitli_secim": "RISKLI",
+    "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
+    "secim_esikleri": {
+      "1.5": 75.0,
+      "2.5": 65.0,
+      "3.5": 65.0,
+      "4.5": 65.0,
+      "5.5": 65.0,
+      "6.5": 65.0
+    }
+  },
+  {
+    "kimlik": "por.1|401885352",
+    "mac": {
+      "id": "por.1|401885352",
+      "tarih": "2026-12-28T20:45:00+00:00",
+      "lig_kodu": "por.1",
+      "lig": "Portekiz Primeira Liga",
+      "ev_sahibi": "FC Porto",
+      "deplasman": "C.D. Nacional",
+      "istatistik_ev": "FC Porto",
+      "istatistik_deplasman": "C.D. Nacional",
+      "tahmin": {
+        "beklenen_gol": 2.98,
+        "1.5_ust": 79.8,
+        "2.5_ust": 57.3,
+        "3.5_ust": 34.9,
+        "4.5_ust": 18.2,
+        "5.5_ust": 8.2,
+        "6.5_ust": 3.3
+      },
+      "hesaplama_zamani_utc": "2026-12-22T01:06:53.551562+00:00",
+      "veri_kaynagi": "ESPN tamamlanmis mac skorlari",
+      "banka_eklenen": 0,
+      "dvm_eklenen": 0,
+      "gecmis_gun": 150,
+      "kaynak_mac_sayisi": 132,
+      "gol_gecmisi": {
+        "ev": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "dep": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "form_veri_denetimi": {
+        "ev_mac_sayisi": 15,
+        "dep_mac_sayisi": 15,
+        "kesim_utc": "2026-12-22T01:06:53.551562+00:00",
+        "durum": "YETERLI_10"
+      },
+      "alternatif_tahmin": {
+        "1.5_ust": 79.8,
+        "2.5_ust": 57.2,
+        "3.5_ust": 34.8,
+        "4.5_ust": 18.1,
+        "5.5_ust": 8.2,
+        "6.5_ust": 3.3
+      }
+    },
+    "kilit_zamani_utc": "2026-12-22T01:12:57.465086+00:00",
+    "durum": "BEKLIYOR",
+    "sonuc": null,
+    "olasiliklar": {
+      "1.5_ust": 79.8,
+      "2.5_ust": 57.3,
+      "3.5_ust": 34.9,
+      "4.5_ust": 18.2,
+      "5.5_ust": 8.2,
+      "6.5_ust": 3.3
     },
     "kilitli_secim": "1.5 UST",
     "secim_politikasi": "YUKSEK_CIZGIDEN_BASLA_V1",
