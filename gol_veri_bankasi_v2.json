@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1481,
-  "yeni_mac": 9,
-  "tekrar_mac": 1472,
+  "toplam_mac": 1482,
+  "yeni_mac": 1,
+  "tekrar_mac": 1481,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 137
+    "unverified_result": 138
   },
   "maclar": [
     {
@@ -14817,6 +14817,16 @@
       "ev_gol": 3,
       "dep_gol": 4,
       "toplam_gol": 7
+    },
+    {
+      "id": "ind.1|401925379",
+      "tarih": "2026-12-22T11:30:00+00:00",
+      "lig_kodu": "ind.1",
+      "ev_sahibi": "Bengaluru FC",
+      "deplasman": "Punjab FC",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
     }
   ]
 }
