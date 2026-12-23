@@ -24666,10 +24666,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "1-1",
           "secim_kilit": "2026-12-16T23:11:29.116934+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2026-12-23T02:15:15.840945+00:00"
         }
       ]
     },
@@ -29193,7 +29194,7 @@
       ]
     }
   ],
-  "guncelleme": "2026-12-22T14:03:26.025881+00:00",
+  "guncelleme": "2026-12-23T02:15:15.840945+00:00",
   "saglik": [
     "2026-12-26|CUMARTESI|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
     "2026-12-26|CUMARTESI|ATLAS X: 0/2 uygun aday (esik korunuyor)",
@@ -29227,9 +29228,9 @@
     "2026-12-28|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
-    "DOGRU": 173,
+    "DOGRU": 174,
     "YANLIS": 34,
-    "BEKLIYOR": 38
+    "BEKLIYOR": 37
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
