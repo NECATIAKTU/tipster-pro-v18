@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1486,
-  "yeni_mac": 4,
-  "tekrar_mac": 1482,
+  "toplam_mac": 1489,
+  "yeni_mac": 3,
+  "tekrar_mac": 1486,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 178
+    "unverified_result": 191
   },
   "maclar": [
     {
@@ -14867,6 +14867,36 @@
       "ev_gol": 3,
       "dep_gol": 1,
       "toplam_gol": 4
+    },
+    {
+      "id": "gre.1|401896717",
+      "tarih": "2026-12-23T18:00:00+00:00",
+      "lig_kodu": "gre.1",
+      "ev_sahibi": "Olympiacos",
+      "deplasman": "AEK Athens",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "sco.2|401878501",
+      "tarih": "2026-12-23T19:30:00+00:00",
+      "lig_kodu": "sco.2",
+      "ev_sahibi": "Arbroath",
+      "deplasman": "Inverness Caledonian Thistle",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "sco.2|401878500",
+      "tarih": "2026-12-23T19:45:00+00:00",
+      "lig_kodu": "sco.2",
+      "ev_sahibi": "Ayr United",
+      "deplasman": "Greenock Morton",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
     }
   ]
 }
