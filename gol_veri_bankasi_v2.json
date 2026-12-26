@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1489,
-  "yeni_mac": 0,
+  "toplam_mac": 1558,
+  "yeni_mac": 69,
   "tekrar_mac": 1489,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 234
+    "unverified_result": 231
   },
   "maclar": [
     {
@@ -14897,6 +14897,696 @@
       "ev_gol": 1,
       "dep_gol": 0,
       "toplam_gol": 1
+    },
+    {
+      "id": "aus.1|401892116",
+      "tarih": "2026-12-26T08:40:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Western Sydney Wanderers FC",
+      "deplasman": "Newcastle Jets",
+      "ev_gol": 4,
+      "dep_gol": 2,
+      "toplam_gol": 6
+    },
+    {
+      "id": "bel.1|401878906",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "Club Brugge",
+      "deplasman": "Royal Charleroi SC",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.1|401878737",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Aston Villa",
+      "deplasman": "Leeds United",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401879681",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Sheffield United",
+      "deplasman": "Middlesbrough",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880075",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Bolton Wanderers",
+      "deplasman": "Burnley",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.5|401889132",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Eastleigh",
+      "deplasman": "Worthing",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.5|401889135",
+      "tarih": "2026-12-26T12:30:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Aldershot Town",
+      "deplasman": "Woking",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bel.1|401878903",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "KV Kortrijk",
+      "deplasman": "Cercle Brugge KSV",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.1|401878731",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Tottenham Hotspur",
+      "deplasman": "AFC Bournemouth",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.1|401878734",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Fulham",
+      "deplasman": "Brighton & Hove Albion",
+      "ev_gol": 0,
+      "dep_gol": 4,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.1|401879196",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Ipswich Town",
+      "deplasman": "Brentford",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "eng.1|401879197",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Everton",
+      "deplasman": "Sunderland",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401879678",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Wolverhampton Wanderers",
+      "deplasman": "Swansea City",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401879679",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "West Ham United",
+      "deplasman": "Norwich City",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401879680",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Stoke City",
+      "deplasman": "Wrexham",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401880069",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Queens Park Rangers",
+      "deplasman": "Bristol City",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401880070",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Preston North End",
+      "deplasman": "Derby County",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401880071",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Portsmouth",
+      "deplasman": "Watford",
+      "ev_gol": 4,
+      "dep_gol": 4,
+      "toplam_gol": 8
+    },
+    {
+      "id": "eng.2|401880072",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Lincoln City",
+      "deplasman": "West Bromwich Albion",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "eng.2|401880073",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Charlton Athletic",
+      "deplasman": "Southampton",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401880074",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Cardiff City",
+      "deplasman": "Millwall",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880076",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Blackburn Rovers",
+      "deplasman": "Birmingham City",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880038",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Stevenage",
+      "deplasman": "Reading",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.3|401880039",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Peterborough United",
+      "deplasman": "Wycombe Wanderers",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.3|401880040",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Oxford United",
+      "deplasman": "Plymouth Argyle",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880041",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Notts County",
+      "deplasman": "Cambridge United",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880042",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Milton Keynes Dons",
+      "deplasman": "Leyton Orient",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.3|401880043",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Mansfield Town",
+      "deplasman": "Barnsley",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.3|401880044",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Luton Town",
+      "deplasman": "Bromley",
+      "ev_gol": 5,
+      "dep_gol": 0,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.3|401880045",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Leicester City",
+      "deplasman": "AFC Wimbledon",
+      "ev_gol": 4,
+      "dep_gol": 1,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.3|401880046",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Huddersfield Town",
+      "deplasman": "Blackpool",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880047",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Doncaster Rovers",
+      "deplasman": "Wigan Athletic",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880048",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Burton Albion",
+      "deplasman": "Sheffield Wednesday",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880049",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Bradford City",
+      "deplasman": "Stockport County",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880689",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Tranmere Rovers",
+      "deplasman": "Accrington Stanley",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880690",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Shrewsbury Town",
+      "deplasman": "Swindon Town",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.4|401880691",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Salford City",
+      "deplasman": "Grimsby Town",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880692",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Rotherham United",
+      "deplasman": "Rochdale",
+      "ev_gol": 2,
+      "dep_gol": 3,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.4|401880693",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Oldham Athletic",
+      "deplasman": "York City",
+      "ev_gol": 5,
+      "dep_gol": 1,
+      "toplam_gol": 6
+    },
+    {
+      "id": "eng.4|401880694",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Fleetwood Town",
+      "deplasman": "Crewe Alexandra",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880695",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Exeter City",
+      "deplasman": "Newport County",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880696",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Crawley Town",
+      "deplasman": "Gillingham",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.4|401880697",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Chesterfield",
+      "deplasman": "Northampton Town",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880698",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Cheltenham Town",
+      "deplasman": "Port Vale",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880699",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Bristol Rovers",
+      "deplasman": "Walsall",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880700",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Barnet",
+      "deplasman": "Colchester United",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.5|401889125",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Yeovil Town",
+      "deplasman": "Sutton United",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.5|401889126",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Solihull Moors",
+      "deplasman": "Tamworth",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889127",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Scunthorpe United",
+      "deplasman": "Altrincham",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.5|401889128",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Kidderminster Harriers",
+      "deplasman": "Forest Green Rovers",
+      "ev_gol": 0,
+      "dep_gol": 4,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889129",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Hartlepool United",
+      "deplasman": "Boston United",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889130",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Harrogate Town",
+      "deplasman": "FC Halifax Town",
+      "ev_gol": 1,
+      "dep_gol": 3,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889131",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Gateshead",
+      "deplasman": "Carlisle United",
+      "ev_gol": 2,
+      "dep_gol": 3,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.5|401889133",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Boreham Wood",
+      "deplasman": "Wealdstone",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.5|401889411",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "eng.5",
+      "ev_sahibi": "Southend United",
+      "deplasman": "AFC Hornchurch",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "sco.1|401878297",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "St Johnstone",
+      "deplasman": "Aberdeen",
+      "ev_gol": 2,
+      "dep_gol": 3,
+      "toplam_gol": 5
+    },
+    {
+      "id": "sco.1|401878300",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Falkirk",
+      "deplasman": "Dundee United",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "sco.1|401878301",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Dundee",
+      "deplasman": "St Mirren",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "sco.1|401878302",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Celtic",
+      "deplasman": "Motherwell",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "sco.2|401878497",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.2",
+      "ev_sahibi": "Partick Thistle",
+      "deplasman": "Queen's Park",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "sco.2|401878498",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.2",
+      "ev_sahibi": "Livingston",
+      "deplasman": "Stenhousemuir",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "sco.2|401878499",
+      "tarih": "2026-12-26T15:00:00+00:00",
+      "lig_kodu": "sco.2",
+      "ev_sahibi": "Dunfermline Athletic",
+      "deplasman": "Raith Rovers",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ita.2|401899478",
+      "tarih": "2026-12-26T16:15:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "US Avellino",
+      "deplasman": "Juve Stabia",
+      "ev_gol": 6,
+      "dep_gol": 0,
+      "toplam_gol": 6
+    },
+    {
+      "id": "bel.1|401878902",
+      "tarih": "2026-12-26T17:15:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "OH Leuven",
+      "deplasman": "KVC Westerlo",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "toplam_gol": 0
+    },
+    {
+      "id": "eng.1|401878733",
+      "tarih": "2026-12-26T17:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Hull City",
+      "deplasman": "Liverpool",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "sco.1|401878298",
+      "tarih": "2026-12-26T17:45:00+00:00",
+      "lig_kodu": "sco.1",
+      "ev_sahibi": "Kilmarnock",
+      "deplasman": "Rangers",
+      "ev_gol": 1,
+      "dep_gol": 4,
+      "toplam_gol": 5
+    },
+    {
+      "id": "bel.1|401878898",
+      "tarih": "2026-12-26T19:45:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "Standard Liege",
+      "deplasman": "Union St.-Gilloise",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bel.1|401878899",
+      "tarih": "2026-12-26T19:45:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "RAAL La Louvière",
+      "deplasman": "Waasland-Beveren",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.1|401878732",
+      "tarih": "2026-12-26T20:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Newcastle United",
+      "deplasman": "Manchester City",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
     }
   ]
 }
