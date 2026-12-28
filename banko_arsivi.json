@@ -1988,6 +1988,70 @@
           "kaynak_kilit": "2026-12-21T01:31:10.144144+00:00",
           "kaynak": "ANA MOTOR V18",
           "secim_kilit": "2026-12-27T17:42:12.374589+00:00",
+          "sonuc": "DOGRU",
+          "skor": "2-1",
+          "sonuc_kayit": "2026-12-28T12:02:37.274206+00:00"
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2026-12-28",
+      "kilit": "2026-12-28T12:02:37.274206+00:00",
+      "rows": [
+        {
+          "id": "eng.5|401889115",
+          "mac": "Woking - Yeovil Town",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-28T15:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.4,
+          "kaynak_kilit": "2026-12-22T01:12:57.465086+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2026-12-28T12:02:37.274206+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2026-12-28",
+      "kilit": "2026-12-28T12:02:37.274206+00:00",
+      "rows": [
+        {
+          "id": "eng.5|401889115",
+          "mac": "Woking - Yeovil Town",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-28T15:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.4,
+          "kaynak_kilit": "2026-12-22T01:13:23.656398+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2026-12-28T12:02:37.274206+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-28|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "tarih": "2026-12-28",
+      "kilit": "2026-12-28T12:02:37.274206+00:00",
+      "rows": [
+        {
+          "id": "eng.5|401889115",
+          "mac": "Woking - Yeovil Town",
+          "lig": "Ingiltere National League",
+          "tarih": "2026-12-28T15:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.4,
+          "kaynak_kilit": "2026-12-22T01:13:23.656398+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_kilit": "2026-12-28T12:02:37.274206+00:00",
           "sonuc": "BEKLIYOR",
           "skor": null
         }
@@ -2009,10 +2073,11 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
-  "guncelleme": "2026-12-27T17:42:12.374589+00:00",
-  "bugun": "2026-12-27",
+  "guncelleme": "2026-12-28T12:02:37.274206+00:00",
+  "bugun": "2026-12-28",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
