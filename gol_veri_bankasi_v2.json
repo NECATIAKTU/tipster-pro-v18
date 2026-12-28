@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1574,
-  "yeni_mac": 16,
-  "tekrar_mac": 1558,
+  "toplam_mac": 1582,
+  "yeni_mac": 8,
+  "tekrar_mac": 1574,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 234
+    "unverified_result": 235
   },
   "maclar": [
     {
@@ -15747,6 +15747,86 @@
       "ev_gol": 4,
       "dep_gol": 0,
       "toplam_gol": 4
+    },
+    {
+      "id": "ita.2|401899476",
+      "tarih": "2026-12-27T16:15:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Cesena",
+      "deplasman": "Pisa",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.1|401879195",
+      "tarih": "2026-12-27T16:30:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Manchester United",
+      "deplasman": "Nottingham Forest",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "bel.1|401878904",
+      "tarih": "2026-12-27T17:30:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "KAA Gent",
+      "deplasman": "Antwerp",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "bel.1|401878900",
+      "tarih": "2026-12-27T18:15:00+00:00",
+      "lig_kodu": "bel.1",
+      "ev_sahibi": "KV Mechelen",
+      "deplasman": "Zulte-Waregem",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "ita.2|401899472",
+      "tarih": "2026-12-27T18:30:00+00:00",
+      "lig_kodu": "ita.2",
+      "ev_sahibi": "Sampdoria",
+      "deplasman": "Hellas Verona",
+      "ev_gol": 2,
+      "dep_gol": 3,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.1|401878735",
+      "tarih": "2026-12-27T19:00:00+00:00",
+      "lig_kodu": "eng.1",
+      "ev_sahibi": "Crystal Palace",
+      "deplasman": "Arsenal",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "aus.w.1|401913213",
+      "tarih": "2026-12-28T06:00:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Western Sydney",
+      "deplasman": "Canberra United",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.1|401892113",
+      "tarih": "2026-12-28T08:00:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Sydney FC",
+      "deplasman": "Macarthur FC",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
     }
   ]
 }
