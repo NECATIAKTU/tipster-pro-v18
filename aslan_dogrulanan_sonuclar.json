@@ -1,11 +1,11 @@
 {
   "modul": "ASLAN MODU V1 SONUC TAKIP",
-  "olusturulma_utc": "2026-12-29T11:29:13.120579+00:00",
-  "toplam_kilitli_tahmin": 1108,
+  "olusturulma_utc": "2026-12-30T05:21:33.705667+00:00",
+  "toplam_kilitli_tahmin": 1109,
   "degerlendirilen": 1083,
   "dogru": 666,
   "yanlis": 417,
-  "bekleyen": 22,
+  "bekleyen": 23,
   "inceleme": 3,
   "gol_cizgileri": {
     "1.5": {
@@ -18,7 +18,7 @@
     "2.5": {
       "dogru": 365,
       "yanlis": 254,
-      "bekleyen": 12,
+      "bekleyen": 13,
       "degerlendirilen": 619,
       "basari_yuzdesi": 58.97
     },
@@ -19994,6 +19994,23 @@
       "toplam_gol": 2,
       "tahmin_sonucu": "YANLIS",
       "dogrulama_zamani_utc": "2026-12-24T01:24:12.386296+00:00"
+    },
+    {
+      "id": "rsa.1|401901974",
+      "tarih": "2027-01-05T17:30:00+00:00",
+      "lig": "Guney Afrika Premiership",
+      "ev_sahibi": "Mamelodi Sundowns",
+      "deplasman": "Orlando Pirates",
+      "tahmin": "2.5 UST",
+      "gol_cizgisi": "2.5",
+      "model_yuzdesi": 56.7,
+      "guven_sinifi": "NORMAL",
+      "rapor_zamani_utc": "2026-12-30T05:21:28.937916+00:00",
+      "kilit_zamani_utc": "2026-12-30T05:21:33.615957+00:00",
+      "durum": "BEKLIYOR",
+      "skor": null,
+      "toplam_gol": null,
+      "tahmin_sonucu": null
     }
   ]
 }
