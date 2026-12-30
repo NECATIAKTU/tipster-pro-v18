@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1639,
-  "yeni_mac": 44,
-  "tekrar_mac": 1595,
+  "toplam_mac": 1641,
+  "yeni_mac": 2,
+  "tekrar_mac": 1639,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 198
+    "unverified_result": 205
   },
   "maclar": [
     {
@@ -16396,6 +16396,26 @@
       "deplasman": "Sporting CP",
       "ev_gol": 3,
       "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "aus.w.1|401913211",
+      "tarih": "2026-12-30T05:50:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Brisbane Roar",
+      "deplasman": "Perth Glory",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "aus.1|401892111",
+      "tarih": "2026-12-30T08:40:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Brisbane Roar FC",
+      "deplasman": "Perth Glory FC",
+      "ev_gol": 1,
+      "dep_gol": 3,
       "toplam_gol": 4
     }
   ]
