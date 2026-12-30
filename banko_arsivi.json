@@ -2076,8 +2076,9 @@
           "kaynak_kilit": "2026-12-23T02:14:39.577145+00:00",
           "kaynak": "ANA MOTOR V18",
           "secim_kilit": "2026-12-29T11:29:56.203062+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "6-0",
+          "sonuc_kayit": "2026-12-30T05:22:16.990811+00:00"
         }
       ]
     },
@@ -2097,8 +2098,9 @@
           "kaynak_kilit": "2026-12-23T02:15:06.602271+00:00",
           "kaynak": "TOP ELIT",
           "secim_kilit": "2026-12-29T11:29:56.203062+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "6-0",
+          "sonuc_kayit": "2026-12-30T05:22:16.990811+00:00"
         }
       ]
     },
@@ -2118,8 +2120,9 @@
           "kaynak_kilit": "2026-12-23T02:15:06.602271+00:00",
           "kaynak": "YILDIZ TAHMIN",
           "secim_kilit": "2026-12-29T11:29:56.203062+00:00",
-          "sonuc": "BEKLIYOR",
-          "skor": null
+          "sonuc": "DOGRU",
+          "skor": "6-0",
+          "sonuc_kayit": "2026-12-30T05:22:16.990811+00:00"
         }
       ]
     },
@@ -2248,6 +2251,174 @@
           "skor": null
         }
       ]
+    },
+    {
+      "key": "2026-12-30|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "sco.1|401878291",
+          "mac": "St Johnstone - Heart of Midlothian",
+          "lig": "Iskocya Premiership",
+          "tarih": "2026-12-30T19:45:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.3,
+          "kaynak_kilit": "2026-12-24T01:23:59.364392+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "sco.1|401878291",
+          "mac": "St Johnstone - Heart of Midlothian",
+          "lig": "Iskocya Premiership",
+          "tarih": "2026-12-30T19:45:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.3,
+          "kaynak_kilit": "2026-12-24T01:24:25.536925+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "sco.1|401878291",
+          "mac": "St Johnstone - Heart of Midlothian",
+          "lig": "Iskocya Premiership",
+          "tarih": "2026-12-30T19:45:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 78.3,
+          "kaynak_kilit": "2026-12-24T01:24:25.536925+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|ZEUS X",
+      "sistem": "ZEUS X",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "eng 1|2026-12-30|manchester united fc|sunderland afc",
+          "mac": "Manchester United FC - Sunderland AFC",
+          "lig": "eng.1",
+          "tarih": "2026-12-30T19:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 65.48572527263936,
+          "kaynak_kilit": "2026-12-09T11:19:41.513670+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|ATHENA X",
+      "sistem": "ATHENA X",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "eng 1|2026-12-30|manchester united fc|sunderland afc",
+          "mac": "Manchester United FC - Sunderland AFC",
+          "lig": "eng.1",
+          "tarih": "2026-12-30T19:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 67.92367737566548,
+          "kaynak_kilit": "2026-12-09T11:19:41.513956+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|ODIN X",
+      "sistem": "ODIN X",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "eng 1|2026-12-30|crystal palace fc|afc bournemouth",
+          "mac": "Crystal Palace FC - AFC Bournemouth",
+          "lig": "eng.1",
+          "tarih": "2026-12-30T19:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 65.9385933014487,
+          "kaynak_kilit": "2026-12-09T11:19:41.516599+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|HADES X",
+      "sistem": "HADES X",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "eng 1|2026-12-30|crystal palace fc|afc bournemouth",
+          "mac": "Crystal Palace FC - AFC Bournemouth",
+          "lig": "eng.1",
+          "tarih": "2026-12-30T19:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 66.26651250465947,
+          "kaynak_kilit": "2026-12-09T11:19:41.516950+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30|CHAOS X",
+      "sistem": "CHAOS X",
+      "tarih": "2026-12-30",
+      "kilit": "2026-12-30T05:22:16.990811+00:00",
+      "rows": [
+        {
+          "id": "eng 1|2026-12-30|crystal palace fc|afc bournemouth",
+          "mac": "Crystal Palace FC - AFC Bournemouth",
+          "lig": "eng.1",
+          "tarih": "2026-12-30T19:30:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 66.04152288473426,
+          "kaynak_kilit": "2026-12-09T11:19:41.517495+00:00",
+          "kaynak": "OLYMPUS ARSIV",
+          "secim_kilit": "2026-12-30T05:22:16.990811+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
     }
   ],
   "gunler": [
@@ -2267,10 +2438,11 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "guncelleme": "2026-12-29T11:29:56.203062+00:00",
-  "bugun": "2026-12-29",
+  "guncelleme": "2026-12-30T05:22:16.990811+00:00",
+  "bugun": "2026-12-30",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
