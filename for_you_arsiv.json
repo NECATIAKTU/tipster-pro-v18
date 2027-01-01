@@ -29814,10 +29814,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-25T23:17:15.969704+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2027-01-01T18:44:05.258314+00:00"
         }
       ]
     },
@@ -30053,10 +30054,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "YANLIS",
+          "skor": "0-1",
           "secim_kilit": "2026-12-25T23:17:15.969704+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2027-01-01T18:44:05.258314+00:00"
         }
       ]
     },
@@ -31361,10 +31363,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "DOGRU",
+          "skor": "2-1",
           "secim_kilit": "2026-12-26T22:59:47.342654+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2027-01-01T18:44:05.258314+00:00"
         },
         {
           "id": "eng.4|401880676",
@@ -31475,10 +31478,11 @@
             "Ilk ve ikinci yari gol verileri",
             "Sistem bazli kalibrasyon"
           ],
-          "sonuc": "BEKLIYOR",
-          "skor": null,
+          "sonuc": "YANLIS",
+          "skor": "1-0",
           "secim_kilit": "2026-12-26T22:59:47.342654+00:00",
-          "secim_surum": "FOR-YOU-V1.1"
+          "secim_surum": "FOR-YOU-V1.1",
+          "sonuc_kayit": "2027-01-01T18:44:05.258314+00:00"
         }
       ]
     },
@@ -36364,6 +36368,120 @@
           "skor": null,
           "secim_kilit": "2026-12-31T19:04:49.331895+00:00",
           "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "ksa.1|401900837",
+          "mac": "Al Ahli - Al Diriyah",
+          "lig": "Suudi Arabistan Pro League",
+          "tarih": "2027-01-08T17:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.9,
+          "kaynak_kilit": "2027-01-01T18:43:56.119350+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_puani": 70.51,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2.4,
+                "yedigi": 1,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 0,
+                "gol_yememe": 0,
+                "puan_ort": 2.6,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 0.8,
+                "iki_takim_gol": 100,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 2.7,
+                "yedigi": 1.5,
+                "ust_frekansi": 90.0,
+                "gol_atamama": 0,
+                "gol_yememe": 10.0,
+                "puan_ort": 2.5,
+                "medyan_toplam": 4.0,
+                "toplam_gol_std": 1.25,
+                "iki_takim_gol": 90.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 2.6,
+                "yedigi": 1.6,
+                "ust_frekansi": 93.3,
+                "gol_atamama": 6.7,
+                "gol_yememe": 20.0,
+                "puan_ort": 2.07,
+                "medyan_toplam": 4,
+                "toplam_gol_std": 1.11,
+                "iki_takim_gol": 73.3,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 1.8,
+                "yedigi": 1.8,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 0,
+                "puan_ort": 1,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.36,
+                "iki_takim_gol": 80.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.1,
+                "yedigi": 1.5,
+                "ust_frekansi": 50.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1,
+                "medyan_toplam": 2.5,
+                "toplam_gol_std": 1.56,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.2,
+                "yedigi": 1.27,
+                "ust_frekansi": 46.7,
+                "gol_atamama": 33.3,
+                "gol_yememe": 26.7,
+                "puan_ort": 1.33,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.36,
+                "iki_takim_gol": 46.7,
+                "golsuz_mac": 6.7
+              }
+            }
+          },
+          "uyarilar": [
+            "dep: sık gol atamama"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2027-01-01T18:44:05.258314+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
         }
       ]
     },
@@ -36724,6 +36842,121 @@
           "sonuc": "BEKLIYOR",
           "skor": null,
           "secim_kilit": "2027-01-01T01:32:18.925929+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        },
+        {
+          "id": "ita.1|401874787",
+          "mac": "Napoli - Cagliari",
+          "lig": "Italya Serie A",
+          "tarih": "2027-01-07T19:45:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 81.59,
+          "kaynak_kilit": "2027-01-01T18:33:01.179146+00:00",
+          "kaynak": "MATRIX X",
+          "secim_puani": 80.03,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 0.8,
+                "yedigi": 0.8,
+                "ust_frekansi": 40.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.2,
+                "medyan_toplam": 1,
+                "toplam_gol_std": 1.36,
+                "iki_takim_gol": 40.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.2,
+                "yedigi": 1.2,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 40.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.1,
+                "medyan_toplam": 2.0,
+                "toplam_gol_std": 1.85,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.33,
+                "yedigi": 1.2,
+                "ust_frekansi": 66.7,
+                "gol_atamama": 26.7,
+                "gol_yememe": 26.7,
+                "puan_ort": 1.2,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.71,
+                "iki_takim_gol": 53.3,
+                "golsuz_mac": 6.7
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 0.2,
+                "yedigi": 1.4,
+                "ust_frekansi": 40.0,
+                "gol_atamama": 80.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 0.2,
+                "medyan_toplam": 1,
+                "toplam_gol_std": 1.36,
+                "iki_takim_gol": 20.0,
+                "golsuz_mac": 20.0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 0.5,
+                "yedigi": 1.9,
+                "ust_frekansi": 60.0,
+                "gol_atamama": 60.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 0.4,
+                "medyan_toplam": 2.0,
+                "toplam_gol_std": 1.74,
+                "iki_takim_gol": 30.0,
+                "golsuz_mac": 10.0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 0.67,
+                "yedigi": 1.47,
+                "ust_frekansi": 53.3,
+                "gol_atamama": 46.7,
+                "gol_yememe": 26.7,
+                "puan_ort": 0.93,
+                "medyan_toplam": 2,
+                "toplam_gol_std": 1.54,
+                "iki_takim_gol": 33.3,
+                "golsuz_mac": 6.7
+              }
+            }
+          },
+          "uyarilar": [
+            "ev: sık gol atamama",
+            "dep: sık gol atamama"
+          ],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2027-01-01T18:44:05.258314+00:00",
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
@@ -37202,9 +37435,132 @@
           "secim_surum": "FOR-YOU-V1.1"
         }
       ]
+    },
+    {
+      "key": "2027-01-07|PERSEMBE-CUMA|PUSULA X",
+      "sistem": "PUSULA X",
+      "donem": "PERSEMBE-CUMA",
+      "baslangic": "2027-01-07",
+      "bitis": "2027-01-08",
+      "kilit": "2027-01-01T18:44:05.258314+00:00",
+      "surum": "FOR-YOU-V1.1",
+      "rows": [
+        {
+          "id": "eng.1|401879170",
+          "mac": "Manchester United - Newcastle United",
+          "lig": "Ingiltere Premier League",
+          "tarih": "2027-01-07T20:00:00+00:00",
+          "cizgi": 1.5,
+          "yuzde": 80.59,
+          "kaynak_kilit": "2027-01-01T18:33:01.179146+00:00",
+          "kaynak": "PUSULA X",
+          "secim_puani": 82.83,
+          "form": {
+            "ev": {
+              "5": {
+                "n": 5,
+                "attigi": 2,
+                "yedigi": 1.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 0,
+                "gol_yememe": 40.0,
+                "puan_ort": 1.8,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.17,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.5,
+                "yedigi": 2.2,
+                "ust_frekansi": 100,
+                "gol_atamama": 30.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1,
+                "medyan_toplam": 3.5,
+                "toplam_gol_std": 1.73,
+                "iki_takim_gol": 50.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.2,
+                "yedigi": 1.93,
+                "ust_frekansi": 93.3,
+                "gol_atamama": 33.3,
+                "gol_yememe": 13.3,
+                "puan_ort": 0.87,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.67,
+                "iki_takim_gol": 53.3,
+                "golsuz_mac": 0
+              }
+            },
+            "dep": {
+              "5": {
+                "n": 5,
+                "attigi": 2,
+                "yedigi": 1.2,
+                "ust_frekansi": 80.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.33,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "10": {
+                "n": 10,
+                "attigi": 1.6,
+                "yedigi": 1.1,
+                "ust_frekansi": 70.0,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.5,
+                "medyan_toplam": 3.0,
+                "toplam_gol_std": 1.35,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              },
+              "15": {
+                "n": 15,
+                "attigi": 1.47,
+                "yedigi": 1.4,
+                "ust_frekansi": 73.3,
+                "gol_atamama": 20.0,
+                "gol_yememe": 20.0,
+                "puan_ort": 1.4,
+                "medyan_toplam": 3,
+                "toplam_gol_std": 1.45,
+                "iki_takim_gol": 60.0,
+                "golsuz_mac": 0
+              }
+            }
+          },
+          "uyarilar": [],
+          "eksik_veri": [
+            "Kaleci bireysel performansi",
+            "Forvet ve savunma eksiklikleri",
+            "Sakat ve cezali oyuncular",
+            "Muhtemel ilk 11",
+            "xG ve xGA",
+            "Puan ihtiyaci",
+            "Taktik ve teknik direktor",
+            "Dinlenme suresi",
+            "Ilk ve ikinci yari gol verileri",
+            "Sistem bazli kalibrasyon"
+          ],
+          "sonuc": "BEKLIYOR",
+          "skor": null,
+          "secim_kilit": "2027-01-01T18:44:05.258314+00:00",
+          "secim_surum": "FOR-YOU-V1.1"
+        }
+      ]
     }
   ],
-  "guncelleme": "2027-01-01T01:32:18.925929+00:00",
+  "guncelleme": "2027-01-01T18:44:05.258314+00:00",
   "saglik": [
     "2027-01-02|CUMARTESI|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
     "2027-01-02|CUMARTESI|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
@@ -37223,17 +37579,15 @@
     "2027-01-04|PAZARTESI-SALI-CARSAMBA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2027-01-04|PAZARTESI-SALI-CARSAMBA|GOL KESIF: 0/2 uygun aday (esik korunuyor)",
     "2027-01-07|PERSEMBE-CUMA|ASLAN MODU: 0/2 uygun aday (esik korunuyor)",
-    "2027-01-07|PERSEMBE-CUMA|PUSULA X: 0/2 uygun aday (esik korunuyor)",
+    "2027-01-07|PERSEMBE-CUMA|PUSULA X: 1/2 uygun aday (esik korunuyor)",
     "2027-01-07|PERSEMBE-CUMA|ATLAS X: 0/2 uygun aday (esik korunuyor)",
-    "2027-01-07|PERSEMBE-CUMA|MATRIX X: 1/2 uygun aday (esik korunuyor)",
-    "2027-01-07|PERSEMBE-CUMA|TOP ELIT: 1/2 uygun aday (esik korunuyor)",
     "2027-01-07|PERSEMBE-CUMA|FIRSAT TAHMIN: 0/2 uygun aday (esik korunuyor)",
     "2027-01-07|PERSEMBE-CUMA|GOL KESIF: 0/2 uygun aday (esik korunuyor)"
   ],
   "sayaclar": {
-    "DOGRU": 213,
-    "YANLIS": 40,
-    "BEKLIYOR": 59
+    "DOGRU": 215,
+    "YANLIS": 42,
+    "BEKLIYOR": 58
   },
   "motor_surum": "FOR-YOU-V1.1"
 }
