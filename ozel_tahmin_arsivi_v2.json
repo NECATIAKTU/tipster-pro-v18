@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "guncelleme_utc": "2027-01-01T01:32:09.468442+00:00",
+  "guncelleme_utc": "2027-01-01T18:43:54.018485+00:00",
   "kayitlar": [
     {
       "bolum": "star",
@@ -4821,6 +4821,86 @@
       "cizgi": "3.5",
       "yuzde": 43.2,
       "kilit": "2027-01-01T01:32:09.468442+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ksa.1|401900834",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Khaleej - Al Taawoun",
+      "tarih": "2027-01-08T14:45:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 82.4,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "ksa.1|401900836",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Fateh - Al Nassr",
+      "tarih": "2027-01-07T16:30:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 81.9,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "star",
+      "id": "fra.1|401876359",
+      "lig": "Fransa Ligue 1",
+      "mac": "Lens - Paris Saint-Germain",
+      "tarih": "2027-01-03T19:45:00+00:00",
+      "cizgi": "1.5",
+      "yuzde": 81.7,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ksa.1|401900834",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Khaleej - Al Taawoun",
+      "tarih": "2027-01-08T14:45:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 61.2,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "ksa.1|401900836",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Fateh - Al Nassr",
+      "tarih": "2027-01-07T16:30:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 60.5,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "opp",
+      "id": "fra.1|401876359",
+      "lig": "Fransa Ligue 1",
+      "mac": "Lens - Paris Saint-Germain",
+      "tarih": "2027-01-03T19:45:00+00:00",
+      "cizgi": "2.5",
+      "yuzde": 60.2,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ksa.1|401900837",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Ahli - Al Diriyah",
+      "tarih": "2027-01-08T17:00:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 48.7,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
+    },
+    {
+      "bolum": "discover",
+      "id": "ksa.1|401900832",
+      "lig": "Suudi Arabistan Pro League",
+      "mac": "Al Faisaly - Al Hilal",
+      "tarih": "2027-01-08T13:35:00+00:00",
+      "cizgi": "3.5",
+      "yuzde": 47.4,
+      "kilit": "2027-01-01T18:43:54.018485+00:00"
     }
   ]
 }
