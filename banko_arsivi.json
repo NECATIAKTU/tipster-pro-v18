@@ -2422,6 +2422,69 @@
           "skor": null
         }
       ]
+    },
+    {
+      "key": "2027-01-01|ANA MOTOR V18",
+      "sistem": "ANA MOTOR V18",
+      "tarih": "2027-01-01",
+      "kilit": "2027-01-01T01:32:36.685518+00:00",
+      "rows": [
+        {
+          "id": "aus.1|401892108",
+          "mac": "Western Sydney Wanderers FC - Macarthur FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2027-01-01T08:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.6,
+          "kaynak_kilit": "2026-12-25T23:16:36.589928+00:00",
+          "kaynak": "ANA MOTOR V18",
+          "secim_kilit": "2027-01-01T01:32:36.685518+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2027-01-01|TOP ELIT",
+      "sistem": "TOP ELIT",
+      "tarih": "2027-01-01",
+      "kilit": "2027-01-01T01:32:36.685518+00:00",
+      "rows": [
+        {
+          "id": "aus.1|401892108",
+          "mac": "Western Sydney Wanderers FC - Macarthur FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2027-01-01T08:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.6,
+          "kaynak_kilit": "2026-12-30T20:10:44.855648+00:00",
+          "kaynak": "TOP ELIT",
+          "secim_kilit": "2027-01-01T01:32:36.685518+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
+    },
+    {
+      "key": "2027-01-01|YILDIZ TAHMIN",
+      "sistem": "YILDIZ TAHMIN",
+      "tarih": "2027-01-01",
+      "kilit": "2027-01-01T01:32:36.685518+00:00",
+      "rows": [
+        {
+          "id": "aus.1|401892108",
+          "mac": "Western Sydney Wanderers FC - Macarthur FC",
+          "lig": "Avustralya A-League",
+          "tarih": "2027-01-01T08:00:00+00:00",
+          "cizgi": 2.5,
+          "yuzde": 69.6,
+          "kaynak_kilit": "2026-12-25T23:17:07.526032+00:00",
+          "kaynak": "YILDIZ TAHMIN",
+          "secim_kilit": "2027-01-01T01:32:36.685518+00:00",
+          "sonuc": "BEKLIYOR",
+          "skor": null
+        }
+      ]
     }
   ],
   "gunler": [
@@ -2443,10 +2506,11 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "guncelleme": "2026-12-31T19:05:13.119636+00:00",
-  "bugun": "2026-12-31",
+  "guncelleme": "2027-01-01T01:32:36.685518+00:00",
+  "bugun": "2027-01-01",
   "sistemler": [
     "ANA MOTOR V18",
     "ASLAN MODU",
