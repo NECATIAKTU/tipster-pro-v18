@@ -1,11 +1,11 @@
 {
   "surum": "KALICI VERI BANKASI V2",
-  "toplam_mac": 1661,
-  "yeni_mac": 0,
+  "toplam_mac": 1695,
+  "yeni_mac": 34,
   "tekrar_mac": 1661,
   "celiskili_mac": 0,
   "atlanan": {
-    "unverified_result": 193
+    "unverified_result": 166
   },
   "maclar": [
     {
@@ -16617,6 +16617,346 @@
       "ev_gol": 2,
       "dep_gol": 2,
       "toplam_gol": 4
+    },
+    {
+      "id": "aus.1|401892109",
+      "tarih": "2027-01-01T04:00:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Auckland FC",
+      "deplasman": "Adelaide United FC",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.w.1|401913209",
+      "tarih": "2027-01-01T06:00:00+00:00",
+      "lig_kodu": "aus.w.1",
+      "ev_sahibi": "Newcastle Jets",
+      "deplasman": "Wellington Phoenix",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "aus.1|401892108",
+      "tarih": "2027-01-01T08:00:00+00:00",
+      "lig_kodu": "aus.1",
+      "ev_sahibi": "Western Sydney Wanderers FC",
+      "deplasman": "Macarthur FC",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401879660",
+      "tarih": "2027-01-01T12:30:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Millwall",
+      "deplasman": "Wolverhampton Wanderers",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ksa.1|401900845",
+      "tarih": "2027-01-01T12:50:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Abha",
+      "deplasman": "Al Fateh",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "ksa.1|401900838",
+      "tarih": "2027-01-01T14:00:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Neom SC",
+      "deplasman": "Al Ahli",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401879657",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Swansea City",
+      "deplasman": "Charlton Athletic",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.2|401879658",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Southampton",
+      "deplasman": "Cardiff City",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401879659",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Norwich City",
+      "deplasman": "Lincoln City",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401879661",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Middlesbrough",
+      "deplasman": "Preston North End",
+      "ev_gol": 7,
+      "dep_gol": 1,
+      "toplam_gol": 8
+    },
+    {
+      "id": "eng.2|401879662",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Derby County",
+      "deplasman": "Blackburn Rovers",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.2|401879664",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Bristol City",
+      "deplasman": "West Ham United",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401879665",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Birmingham City",
+      "deplasman": "Portsmouth",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.2|401880562",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Watford",
+      "deplasman": "Queens Park Rangers",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880563",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "West Bromwich Albion",
+      "deplasman": "Stoke City",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.2|401880564",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.2",
+      "ev_sahibi": "Wrexham",
+      "deplasman": "Bolton Wanderers",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.3|401880014",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Wycombe Wanderers",
+      "deplasman": "Leicester City",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880015",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Wigan Athletic",
+      "deplasman": "Bradford City",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880017",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Sheffield Wednesday",
+      "deplasman": "Huddersfield Town",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.3|401880018",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Reading",
+      "deplasman": "Milton Keynes Dons",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.3|401880020",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Leyton Orient",
+      "deplasman": "Oxford United",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.3|401880022",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Bromley",
+      "deplasman": "Stevenage",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.3|401880023",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Blackpool",
+      "deplasman": "Doncaster Rovers",
+      "ev_gol": 2,
+      "dep_gol": 2,
+      "toplam_gol": 4
+    },
+    {
+      "id": "eng.3|401880024",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "Barnsley",
+      "deplasman": "Notts County",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.3|401880025",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.3",
+      "ev_sahibi": "AFC Wimbledon",
+      "deplasman": "Peterborough United",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880665",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "York City",
+      "deplasman": "Salford City",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880666",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Walsall",
+      "deplasman": "Cheltenham Town",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.4|401880668",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Rochdale",
+      "deplasman": "Chesterfield",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880669",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Port Vale",
+      "deplasman": "Fleetwood Town",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
+    },
+    {
+      "id": "eng.4|401880671",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Newport County",
+      "deplasman": "Barnet",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "toplam_gol": 2
+    },
+    {
+      "id": "eng.4|401880672",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Grimsby Town",
+      "deplasman": "Tranmere Rovers",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "toplam_gol": 5
+    },
+    {
+      "id": "eng.4|401880674",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Crewe Alexandra",
+      "deplasman": "Oldham Athletic",
+      "ev_gol": 1,
+      "dep_gol": 2,
+      "toplam_gol": 3
+    },
+    {
+      "id": "eng.4|401880676",
+      "tarih": "2027-01-01T15:00:00+00:00",
+      "lig_kodu": "eng.4",
+      "ev_sahibi": "Accrington Stanley",
+      "deplasman": "Shrewsbury Town",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "toplam_gol": 1
+    },
+    {
+      "id": "ksa.1|401900840",
+      "tarih": "2027-01-01T16:30:00+00:00",
+      "lig_kodu": "ksa.1",
+      "ev_sahibi": "Al Nassr",
+      "deplasman": "Al Hilal",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "toplam_gol": 1
     }
   ]
 }
